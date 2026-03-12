@@ -1,0 +1,132 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ProfileGrid Widgets Privacy\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-12 05:01+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.7.1; wp-6.8.1\n"
+"X-Domain: profilegrid-widgets-privacy"
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:128
+msgid " Privacy Options"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Adds additional multi-level privacy options to all ProfileGrid widgets. Now "
+"you can restrict relevant information only to intended audience. You can "
+"also create multiple instances of a widget to deliver different information "
+"to different types of audiences."
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-admin-display.php:60
+msgid "Cancel"
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-admin-display.php:51
+msgid ""
+"Enable to turn-on the Privacy Widget in Appearance &#8594; Widgets area of "
+"your Dashboard. "
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-admin-display.php:45
+msgid "Enable Widget Privacy"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:168
+msgid "Enter comma seperated user IDs. "
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:180
+msgid "Groups to show widget"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:149
+msgid "Logged In Users"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:145
+msgid "Only Admins"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:195
+msgid ""
+"Press ctrl or ⌘ (in Mac) while clicking to assign multiple ProfileGrid Groups"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:235
+msgid "Press ctrl or ⌘ (in Mac) while clicking to assign multiple User roles"
+msgstr ""
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:299
+#, php-format
+msgid ""
+"Profilegrid Widget Privacy work with ProfileGrid Plugin. You can install it  "
+"from <a href='%s'>Here</a>."
+msgstr ""
+
+#. Name of the plugin
+msgid "ProfileGrid Widgets Privacy"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:132
+msgid "Public"
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-admin-display.php:64
+msgid "Save"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:153
+msgid "Selected Users"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:176
+msgid "Specific Groups"
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-setting-option.php:9
+msgid "Turn Widgets Privacy on/off."
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:136
+msgid "User"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:141
+msgid "User and Group Admins"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:204
+msgid "User Roles"
+msgstr ""
+
+#: admin/class-profilegrid-widgets-privacy-admin.php:209
+msgid "User roles to show widget"
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-admin-display.php:34
+msgid "Widget Privacy Settings"
+msgstr ""
+
+#: admin/partials/profilegrid-widgets-privacy-setting-option.php:7
+msgid "Widgets Privacy"
+msgstr ""

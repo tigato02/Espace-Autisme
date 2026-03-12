@@ -1,0 +1,33 @@
+.wp-block-bbp-core-forum-ajax {
+    &.forum-post-widget {
+        a {
+            text-decoration: none;
+        }
+    }
+
+    // Avatar inside author section.
+    .author {
+        img.avatar {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            object-fit: cover;
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+    }
+
+    // Topic excerpt.
+    .frmx-topic-excerpt {
+        margin: 0;
+        padding: 0;
+    }
+
+    // Status badge alignment.
+    .post-title h6 {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+}

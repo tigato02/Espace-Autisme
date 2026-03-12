@@ -1,0 +1,33 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 30 June, 2017, 6:0:46 PM
+    Author     : 
+*/
+
+.uimagic ul.uimradio li.pg-add-field input.pm_click_add_option {   
+    width: auto;
+}
+
+ .uimagic .pg-group-tabs-panel  #group_fields_option_html ul.uimradio li {
+    display: inline-block;
+    float: left;
+    margin-right: 10px;
+ }
+ 
+ .uimagic .pg-group-tabs-panel #group_fields_option_html ul.uimradio li textarea {
+     margin-top: 10px;
+ }
+ 
+ .uimagic ul.uimradio li.pg-add-field input.pm_click_add_option {
+     color: #0DB14B;
+    border-color: #0DB14B;
+ }
+ 
+ .uimagic ul.uimradio li.pg-add-field input.pm_click_add_option:hover {
+     background-color: #0DB14B;
+     color: #fff;
+ }

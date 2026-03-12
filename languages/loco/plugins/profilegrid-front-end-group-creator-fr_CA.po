@@ -1,0 +1,126 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2019-05-22 05:40+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:01+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid Frontend Group Creator\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/class-profilegrid-front-end-groups-admin.php:107
+msgid "Front End Groups Settings"
+msgstr "Paramètres des groupes de l'interface utilisateur"
+
+#: admin/class-profilegrid-front-end-groups-admin.php:136
+#, php-format
+msgid ""
+"ProfileGrid Front End Groups work with ProfileGrid Plugin. You can install "
+"it  from <a href='%s'>Here</a>."
+msgstr ""
+"Les groupes de l&#39;interface utilisateur de ProfileGrid fonctionnent avec "
+"le plugin ProfileGrid. Vous pouvez l&#39;installer <a href='%s'>ici</a> ."
+
+#: admin/class-profilegrid-front-end-groups-admin.php:174
+msgid "Group Creation Form"
+msgstr "Formulaire de création de groupe"
+
+#. Description of the plugin
+#: admin/class-profilegrid-front-end-groups-admin.php:177
+msgid ""
+"Allow registered users to create new Groups on front end. These Groups "
+"behave and work just like regular ProfileGrid groups."
+msgstr ""
+"Autoriser les utilisateurs enregistrés à créer de nouveaux groupes sur "
+"l'interface publique. Ces groupes fonctionnent exactement comme les groupes "
+"ProfileGrid classiques."
+
+#: public/profile_magic_custom_group.php:90
+msgid "Create Group"
+msgstr "Créer un groupe"
+
+#: public/profile_magic_custom_group.php:99
+msgid "Group Name"
+msgstr "Nom du groupe"
+
+#: public/profile_magic_custom_group.php:113
+msgid "Group Description:"
+msgstr "Description du groupe :"
+
+#: public/profile_magic_custom_group.php:127
+msgid "Group Icon/ Badge"
+msgstr "Icône/badge de groupe"
+
+#: public/profile_magic_custom_group.php:141
+msgid "Hide Group Card"
+msgstr "Masquer la carte de groupe"
+
+#: public/profile_magic_custom_group.php:154
+msgid "Membership Limit"
+msgstr "Limite d'adhésion"
+
+#: public/profile_magic_custom_group.php:169
+msgid "Max no. of Members"
+msgstr "Nombre maximal de membres"
+
+#: public/profile_magic_custom_group.php:182
+msgid "Limit Reached Message"
+msgstr "Message de limite atteinte"
+
+#: public/profile_magic_custom_group.php:196
+msgid "Display a Message after Registration"
+msgstr "Afficher un message après l'inscription"
+
+#: public/profile_magic_custom_group.php:211
+msgid "Success Message"
+msgstr "Message de réussite"
+
+#: public/profile_magic_custom_group.php:230
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:61
+msgid "Save"
+msgstr "Sauvegarder"
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:31
+msgid "Frontend Group Creator Setting"
+msgstr "Paramètres du créateur de groupe frontal"
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:42
+msgid "Enable Frontend Group Creator Setting"
+msgstr "Activer le paramètre du créateur de groupe frontal"
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:48
+msgid "Enable this setting to allow creation of Groups on the site front end."
+msgstr ""
+"Activez ce paramètre pour autoriser la création de groupes sur l'interface "
+"publique du site."
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:57
+msgid "Cancel"
+msgstr "Annuler"
+
+#: admin/partials/profilegrid-front-end-groups-setting-option.php:7
+msgid "Frontend Group Creator"
+msgstr "Créateur de groupe Frontend"
+
+#: admin/partials/profilegrid-front-end-groups-setting-option.php:9
+msgid "Customized Front End Groups"
+msgstr "Groupes frontaux personnalisés"
+
+#. Name of the plugin
+msgid "ProfileGrid Frontend Group Creator"
+msgstr "Créateur de groupe d'interface ProfileGrid"
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr "http://profilegrid.co"
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr "grille de profil"

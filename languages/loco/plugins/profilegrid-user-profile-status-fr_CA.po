@@ -1,0 +1,250 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2019-04-11 06:09+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:01+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid User Profile Status\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/class-profilegrid-user-profile-status-admin.php:106
+msgid "Display Name Settings"
+msgstr "Paramètres d'affichage du nom"
+
+#: admin/class-profilegrid-user-profile-status-admin.php:135
+#, php-format
+msgid ""
+"ProfileGrid Display Name work with ProfileGrid Plugin. You can install it  "
+"from <a href='%s'>Here</a>."
+msgstr ""
+"Le nom d&#39;affichage de ProfileGrid fonctionne avec le plugin ProfileGrid. "
+"Vous pouvez l&#39;installer <a href='%s'>ici</a> ."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:33
+msgid "User Display Name Settings"
+msgstr "Paramètres du nom d'affichage de l'utilisateur"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:44
+msgid "Enable Display Name"
+msgstr "Activer le nom d'affichage"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:50
+msgid "Turn on customized display names for user profiles."
+msgstr ""
+"Activez la personnalisation des noms d'affichage pour les profils "
+"utilisateurs."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:58
+#: admin/partials/profilegrid-user-profile-status-group-option.php:17
+msgid "Name Pattern"
+msgstr "Modèle de nom"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:62
+#: admin/partials/profilegrid-user-profile-status-group-option.php:21
+msgid "FirstName LastName"
+msgstr "Prénom Nom de famille"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:63
+#: admin/partials/profilegrid-user-profile-status-group-option.php:22
+msgid "LastName, FirstName"
+msgstr "Nom, Prénom"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:64
+#: admin/partials/profilegrid-user-profile-status-group-option.php:23
+msgid "F. LastName"
+msgstr "F. Nom de famille"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:65
+#: admin/partials/profilegrid-user-profile-status-group-option.php:24
+msgid "FirstName L."
+msgstr "Prénom L."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:66
+#: admin/partials/profilegrid-user-profile-status-group-option.php:25
+msgid "F.L."
+msgstr "F.L."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:67
+#: admin/partials/profilegrid-user-profile-status-group-option.php:26
+msgid "NickName"
+msgstr "Surnom"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:69
+#: admin/partials/profilegrid-user-profile-status-group-option.php:27
+msgid "UserName"
+msgstr "Nom d'utilisateur"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:70
+#: admin/partials/profilegrid-user-profile-status-group-option.php:28
+msgid "Email"
+msgstr "E-mail"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:74
+msgid "Select a pattern for displaying names."
+msgstr "Choisissez un modèle d'affichage des noms."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:79
+#: admin/partials/profilegrid-user-profile-status-group-option.php:40
+msgid "Display Name Style"
+msgstr "Style du nom d'affichage"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:83
+#: admin/partials/profilegrid-user-profile-status-group-option.php:45
+msgid "Default"
+msgstr "Défaut"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:84
+#: admin/partials/profilegrid-user-profile-status-group-option.php:46
+msgid "Capitalized"
+msgstr "Capitalisé"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:85
+#: admin/partials/profilegrid-user-profile-status-group-option.php:47
+msgid "Uppercase"
+msgstr "Majuscule"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:86
+#: admin/partials/profilegrid-user-profile-status-group-option.php:48
+msgid "lowercase"
+msgstr "minuscule"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:87
+#: admin/partials/profilegrid-user-profile-status-group-option.php:49
+msgid "Underlined"
+msgstr "souligné"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:88
+#: admin/partials/profilegrid-user-profile-status-group-option.php:50
+msgid "Bold"
+msgstr "Audacieux"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:92
+#: admin/partials/profilegrid-user-profile-status-group-option.php:54
+msgid "Select a text style for the user display name on their profiles."
+msgstr ""
+"Sélectionnez un style de texte pour le nom d'affichage de l'utilisateur sur "
+"son profil."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:97
+msgid "Enable Display Style for Prefix and Suffix"
+msgstr "Activer le style d'affichage pour les préfixes et suffixes"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:103
+msgid ""
+"Apply a seperate style to the Prefix and Suffix you are using with display "
+"names."
+msgstr ""
+"Appliquez un style distinct au préfixe et au suffixe que vous utilisez avec "
+"les noms d'affichage."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:108
+#: admin/partials/profilegrid-user-profile-status-group-option.php:58
+msgid "Add Prefix"
+msgstr "Ajouter un préfixe"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:115
+msgid "Define a common prefix for all display names."
+msgstr "Définissez un préfixe commun pour tous les noms d'affichage."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:120
+#: admin/partials/profilegrid-user-profile-status-group-option.php:69
+msgid "Prefix"
+msgstr "Préfixe"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:127
+#: admin/partials/profilegrid-user-profile-status-group-option.php:76
+msgid "Define prefix text."
+msgstr "Définir le texte du préfixe."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:134
+#: admin/partials/profilegrid-user-profile-status-group-option.php:83
+msgid "Add Suffix"
+msgstr "Ajouter un suffixe"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:141
+msgid "Define a common suffix for all display names."
+msgstr "Définissez un suffixe commun à tous les noms d'affichage."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:146
+msgid "Suffix "
+msgstr "Suffix"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:153
+#: admin/partials/profilegrid-user-profile-status-group-option.php:101
+msgid "Define suffix text."
+msgstr "Définir le texte du suffixe."
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:164
+msgid "Cancel"
+msgstr "Annuler"
+
+#: admin/partials/profilegrid-user-profile-status-admin-display.php:168
+msgid "Save"
+msgstr "Sauvegarder"
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:3
+msgid "Display Name Pattern"
+msgstr "Modèle de nom d'affichage"
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:9
+msgid "Turn on customized display names for user profiles for this group."
+msgstr ""
+"Activez la personnalisation des noms d'affichage des profils utilisateurs "
+"pour ce groupe."
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:33
+msgid "Select a pattern for displaying names for this group."
+msgstr "Sélectionnez un modèle d'affichage des noms pour ce groupe."
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:64
+msgid "Define a common prefix for all display names for this group."
+msgstr ""
+"Définissez un préfixe commun pour tous les noms d'affichage de ce groupe."
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:89
+msgid "Define a common suffix for all display names for this group."
+msgstr ""
+"Définissez un suffixe commun pour tous les noms d'affichage de ce groupe."
+
+#: admin/partials/profilegrid-user-profile-status-group-option.php:94
+msgid "Suffix"
+msgstr "Suffixe"
+
+#: admin/partials/profilegrid-user-profile-status-setting-option.php:7
+msgid "User Display Names"
+msgstr "Noms d'affichage des utilisateurs"
+
+#: admin/partials/profilegrid-user-profile-status-setting-option.php:9
+msgid "Customize display names, define patterns"
+msgstr "Personnalisez les noms d'affichage, définissez les modèles"
+
+#. Name of the plugin
+msgid "ProfileGrid User Display Name"
+msgstr "Nom d'affichage de l'utilisateur ProfileGrid"
+
+#. Description of the plugin
+msgid ""
+"Now take complete control of your users' display names. Mix and match "
+"patterns and add predefined suffixes and prefixes. There's a both global and "
+"per group option allowing display names in different groups stand out!."
+msgstr ""
+"Prenez désormais le contrôle total des noms d'affichage de vos utilisateurs. "
+"Combinez différents modèles et ajoutez des préfixes et suffixes prédéfinis. "
+"Une option globale et une option par groupe permettent de différencier les "
+"noms d'affichage selon les groupes."
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr "http://profilegrid.co"
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr "grille de profil"

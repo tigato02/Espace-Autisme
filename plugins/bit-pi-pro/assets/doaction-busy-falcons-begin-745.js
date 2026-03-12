@@ -1,0 +1,1 @@
+import{default as r}from"./doaction-busy-falcons-begin-716.js";import"./_applist-busy-falcons-begin-636.js";import"./lodash-busy-falcons-begin-97.js";import"./main-busy-falcons-begin.js";globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(t,e){return this.cache.has(t)?this.cache.get(t):(this.cache.set(t,e),e)}};export{r as default};

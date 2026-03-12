@@ -1,0 +1,13552 @@
+<?php
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
+/* THIS IS A GENERATED FILE. DO NOT EDIT DIRECTLY. */
+return [
+    '1' => __('1', 'bit-pi'),
+
+    '10' => __('10', 'bit-pi'),
+
+    '15' => __('15', 'bit-pi'),
+
+    '20' => __('20', 'bit-pi'),
+
+    '50' => __('50', 'bit-pi'),
+
+    '404' => __('404', 'bit-pi'),
+
+    'Changelog' => __('Changelog', 'bit-pi'),
+
+    'Join Our Facebook Community' => __('Join Our Facebook Community', 'bit-pi'),
+
+    'Connect, share, and grow with like-minded individuals' => __('Connect, share, and grow with like-minded individuals', 'bit-pi'),
+
+    'Exclusive Content' => __('Exclusive Content', 'bit-pi'),
+
+    'Daily Discussion' => __('Daily Discussion', 'bit-pi'),
+
+    'Special Events' => __('Special Events', 'bit-pi'),
+
+    'Join Now' => __('Join Now', 'bit-pi'),
+
+    'License & Activation' => __('License & Activation', 'bit-pi'),
+
+    'Dev Version On' => __('Dev Version On', 'bit-pi'),
+
+    'Version' => __('Version', 'bit-pi'),
+
+    'Code Name:' => __('Code Name:', 'bit-pi'),
+
+    'Pro Version' => __('Pro Version', 'bit-pi'),
+
+    'Not Activated' => __('Not Activated', 'bit-pi'),
+
+    'Buy Pro Version' => __('Buy Pro Version', 'bit-pi'),
+
+    'Deactivate License' => __('Deactivate License', 'bit-pi'),
+
+    'Activate License' => __('Activate License', 'bit-pi'),
+
+    'Please ensure that your product subscription is valid. If needed, try deactivating and reactivating your license.' => __('Please ensure that your product subscription is valid. If needed, try deactivating and reactivating your license.', 'bit-pi'),
+
+    'For further assistance, feel free to reach out to our live support or email us at support@bitapps.pro .' => __('For further assistance, feel free to reach out to our live support or email us at support@bitapps.pro .', 'bit-pi'),
+
+    'Your license is invalid, try reactivate' => __('Your license is invalid, try reactivate', 'bit-pi'),
+
+    'Manage license' => __('Manage license', 'bit-pi'),
+
+    'Please update your license to ensure you receive the latest security updates and bug fixes. 
+          Using an outdated or unofficial license may leave your system vulnerable to security breaches and data leaks. 
+          We cannot take responsibility for issues arising from such scenarios. For your safety, always download from the official Bit Apps server.' => __('Please update your license to ensure you receive the latest security updates and bug fixes. 
+          Using an outdated or unofficial license may leave your system vulnerable to security breaches and data leaks. 
+          We cannot take responsibility for issues arising from such scenarios. For your safety, always download from the official Bit Apps server.', 'bit-pi'),
+
+    'Your license is invalid' => __('Your license is invalid', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Plugin Update Required (%s)' => __('Plugin Update Required (%s)', 'bit-pi'),
+
+    'Please update both Free and Pro plugins to the latest version. Keeping them the same is crucial to avoid potential issues.' => __('Please update both Free and Pro plugins to the latest version. Keeping them the same is crucial to avoid potential issues.', 'bit-pi'),
+
+    'Updating...' => __('Updating...', 'bit-pi'),
+
+    'Update Now' => __('Update Now', 'bit-pi'),
+
+    'Checking updates' => __('Checking updates', 'bit-pi'),
+
+    'New version available' => __('New version available', 'bit-pi'),
+
+    'Please update to the latest version to ensure plugin security and optimal performance. Stay safe and enjoy the enhanced features!' => __('Please update to the latest version to ensure plugin security and optimal performance. Stay safe and enjoy the enhanced features!', 'bit-pi'),
+
+    'is up to date' => __('is up to date', 'bit-pi'),
+
+    'Zapier Alternative in WordPress Unlimited Task.' => __('Zapier Alternative in WordPress Unlimited Task.', 'bit-pi'),
+
+    'An social media management plugin for WordPress, that allows you to share your post to different social media platform, schedule post, manage social media account and many more feature.' => __('An social media management plugin for WordPress, that allows you to share your post to different social media platform, schedule post, manage social media account and many more feature.', 'bit-pi'),
+
+    'Cash Back' => __('Cash Back', 'bit-pi'),
+
+    'Hi' => __('Hi', 'bit-pi'),
+
+    'We want your feedback!' => __('We want your feedback!', 'bit-pi'),
+
+    'Write a review' => __('Write a review', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'of your experience with %s, and we\'ll send you a' => __('of your experience with %s, and we\'ll send you a', 'bit-pi'),
+
+    '$10 Cash back' => __('$10 Cash back', 'bit-pi'),
+
+    'to say thanks!' => __('to say thanks!', 'bit-pi'),
+
+    'To claim your cash back, simply reply to support with a screenshot or link of your review.' => __('To claim your cash back, simply reply to support with a screenshot or link of your review.', 'bit-pi'),
+
+    'Review Now' => __('Review Now', 'bit-pi'),
+
+    'Improvement' => __('Improvement', 'bit-pi'),
+
+    'Allow the collection of diagnostic data and error reports to enhance the application\'s performance. Please review our' => __('Allow the collection of diagnostic data and error reports to enhance the application\'s performance. Please review our', 'bit-pi'),
+
+    'Privacy Policy' => __('Privacy Policy', 'bit-pi'),
+
+    'for more information.' => __('for more information.', 'bit-pi'),
+
+    'Recommended Plugins' => __('Recommended Plugins', 'bit-pi'),
+
+    'Support' => __('Support', 'bit-pi'),
+
+    'About' => __('About', 'bit-pi'),
+
+    'Returns this flow id' => __('Returns this flow id', 'bit-pi'),
+
+    'number' => __('number', 'bit-pi'),
+
+    'Returns this flow name' => __('Returns this flow name', 'bit-pi'),
+
+    'string' => __('string', 'bit-pi'),
+
+    'Returns this flow status' => __('Returns this flow status', 'bit-pi'),
+
+    'Constant π.' => __('Constant π.', 'bit-pi'),
+
+    'return e value' => __('return e value', 'bit-pi'),
+
+    'A floating-point, random number between 0 (inclusive) and 1 (exclusive).' => __('A floating-point, random number between 0 (inclusive) and 1 (exclusive).', 'bit-pi'),
+
+    'Returns the absolute value of a number.' => __('Returns the absolute value of a number.', 'bit-pi'),
+
+    'Returns the largest number in a specified array, or the largest number among numbers entered individually.' => __('Returns the largest number in a specified array, or the largest number among numbers entered individually.', 'bit-pi'),
+
+    'array of values' => __('array of values', 'bit-pi'),
+
+    'value1' => __('value1', 'bit-pi'),
+
+    'value2' => __('value2', 'bit-pi'),
+
+    'Returns the smallest number in a specified array, or the smallest number among numbers entered individually.' => __('Returns the smallest number in a specified array, or the smallest number among numbers entered individually.', 'bit-pi'),
+
+    'Returns the smallest integer greater than or equal to a number.' => __('Returns the smallest integer greater than or equal to a number.', 'bit-pi'),
+
+    'Returns the value of a mathematical expression.' => __('Returns the value of a mathematical expression.', 'bit-pi'),
+
+    'value' => __('value', 'bit-pi'),
+
+    'Returns the length of the string.' => __('Returns the length of the string.', 'bit-pi'),
+
+    'text' => __('text', 'bit-pi'),
+
+    'Converts all alphabetical characters in a text string to lowercase.' => __('Converts all alphabetical characters in a text string to lowercase.', 'bit-pi'),
+
+    'Converts all alphabetical characters in a text string to uppercase.' => __('Converts all alphabetical characters in a text string to uppercase.', 'bit-pi'),
+
+    'Converts the first character of a text string to uppercase.' => __('Converts the first character of a text string to uppercase.', 'bit-pi'),
+
+    'Converts the first character of each word in a text string to uppercase.' => __('Converts the first character of each word in a text string to uppercase.', 'bit-pi'),
+
+    'Converts a string to camelCase.' => __('Converts a string to camelCase.', 'bit-pi'),
+
+    'Removes whitespace from both ends of a string.' => __('Removes whitespace from both ends of a string.', 'bit-pi'),
+
+    'Extracts the characters from a string, between two specified indices.' => __('Extracts the characters from a string, between two specified indices.', 'bit-pi'),
+
+    'start' => __('start', 'bit-pi'),
+
+    'end' => __('end', 'bit-pi'),
+
+    'Converts any value to a number.' => __('Converts any value to a number.', 'bit-pi'),
+
+    'Converts any value to a boolean.' => __('Converts any value to a boolean.', 'bit-pi'),
+
+    'boolean' => __('boolean', 'bit-pi'),
+
+    'Replace the search string with the new string.' => __('Replace the search string with the new string.', 'bit-pi'),
+
+    'search' => __('search', 'bit-pi'),
+
+    'replace' => __('replace', 'bit-pi'),
+
+    'Returns the position of the first occurrence of a specified value in a string. This method returns -1 if the value to search for never occurs.' => __('Returns the position of the first occurrence of a specified value in a string. This method returns -1 if the value to search for never occurs.', 'bit-pi'),
+
+    'Converts any value to a string.' => __('Converts any value to a string.', 'bit-pi'),
+
+    'Encodes a text string as a valid URL.' => __('Encodes a text string as a valid URL.', 'bit-pi'),
+
+    'Decodes a URL-encoded string.' => __('Decodes a URL-encoded string.', 'bit-pi'),
+
+    'Encodes a text string as a base64 string.' => __('Encodes a text string as a base64 string.', 'bit-pi'),
+
+    'Escapes a text string for use in HTML.' => __('Escapes a text string for use in HTML.', 'bit-pi'),
+
+    'Strips HTML and PHP tags from a string.' => __('Strips HTML and PHP tags from a string.', 'bit-pi'),
+
+    'Returns the MD5 hash of a string.' => __('Returns the MD5 hash of a string.', 'bit-pi'),
+
+    'Returns the sha1 hash of a string.' => __('Returns the sha1 hash of a string.', 'bit-pi'),
+
+    'sha1( text ; secret-key ) <string>' => __('sha1( text ; secret-key ) <string>', 'bit-pi'),
+
+    'Returns the sha224 hash of a string.' => __('Returns the sha224 hash of a string.', 'bit-pi'),
+
+    'sha224( text ; secret-key) <string>' => __('sha224( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha256 hash of a string.' => __('Returns the sha256 hash of a string.', 'bit-pi'),
+
+    'sha256( text ; secret-key) <string>' => __('sha256( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha3-224 hash of a string.' => __('Returns the sha3-224 hash of a string.', 'bit-pi'),
+
+    'sha3-224( text ; secret-key) <string>' => __('sha3-224( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha3-256 hash of a string.' => __('Returns the sha3-256 hash of a string.', 'bit-pi'),
+
+    'sha3-256( text ; secret-key) <string>' => __('sha3-256( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha3-384 hash of a string.' => __('Returns the sha3-384 hash of a string.', 'bit-pi'),
+
+    'sha3-384( text ; secret-key) <string>' => __('sha3-384( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha3-512 hash of a string.' => __('Returns the sha3-512 hash of a string.', 'bit-pi'),
+
+    'sha3-512( text ; secret-key) <string>' => __('sha3-512( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha384 hash of a string.' => __('Returns the sha384 hash of a string.', 'bit-pi'),
+
+    'sha384( text ; secret-key) <string>' => __('sha384( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the sha512 hash of a string.' => __('Returns the sha512 hash of a string.', 'bit-pi'),
+
+    'sha512( text ; secret-key) <string>' => __('sha512( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the ripemd160 hash of a string.' => __('Returns the ripemd160 hash of a string.', 'bit-pi'),
+
+    'ripemd160( text ; secret-key) <string>' => __('ripemd160( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns the snefru256 hash of a string.' => __('Returns the snefru256 hash of a string.', 'bit-pi'),
+
+    'snefru256( text ; secret-key) <string>' => __('snefru256( text ; secret-key) <string>', 'bit-pi'),
+
+    'Returns server php version' => __('Returns server php version', 'bit-pi'),
+
+    'Returns wp version' => __('Returns wp version', 'bit-pi'),
+
+    'Returns server name' => __('Returns server name', 'bit-pi'),
+
+    'Returns server protocol' => __('Returns server protocol', 'bit-pi'),
+
+    'Returns server timestamp' => __('Returns server timestamp', 'bit-pi'),
+
+    'Returns server date' => __('Returns server date', 'bit-pi'),
+
+    'Returns server time' => __('Returns server time', 'bit-pi'),
+
+    'Returns day of week' => __('Returns day of week', 'bit-pi'),
+
+    'Returns day of month' => __('Returns day of month', 'bit-pi'),
+
+    'Returns logged in user id' => __('Returns logged in user id', 'bit-pi'),
+
+    'Returns logged in user name' => __('Returns logged in user name', 'bit-pi'),
+
+    'Returns logged in user email' => __('Returns logged in user email', 'bit-pi'),
+
+    'Returns wp timestamp' => __('Returns wp timestamp', 'bit-pi'),
+
+    'Returns total post count' => __('Returns total post count', 'bit-pi'),
+
+    'Welcome to Bit Flow' => __('Welcome to Bit Flow', 'bit-pi'),
+
+    'Thank you for installing Bit Flow.' => __('Thank you for installing Bit Flow.', 'bit-pi'),
+
+    'Create Integration' => __('Create Integration', 'bit-pi'),
+
+    'Apps' => __('Apps', 'bit-pi'),
+
+    'Tools' => __('Tools', 'bit-pi'),
+
+    'Results in other categories' => __('Results in other categories', 'bit-pi'),
+
+    'Select App & Action' => __('Select App & Action', 'bit-pi'),
+
+    'Pro' => __('Pro', 'bit-pi'),
+
+    'Search' => __('Search', 'bit-pi'),
+
+    'Help your agent understand when to use the tool. Describe what it does and in what situations it should be used.' => __('Help your agent understand when to use the tool. Describe what it does and in what situations it should be used.', 'bit-pi'),
+
+    'Description' => __('Description', 'bit-pi'),
+
+    'Defined automatically by the' => __('Defined automatically by the', 'bit-pi'),
+
+    'model' => __('model', 'bit-pi'),
+
+    'Let the model define this parameter' => __('Let the model define this parameter', 'bit-pi'),
+
+    'Connection' => __('Connection', 'bit-pi'),
+
+    'Choose a connection' => __('Choose a connection', 'bit-pi'),
+
+    'Connection updated successfully' => __('Connection updated successfully', 'bit-pi'),
+
+    'Add new connection' => __('Add new connection', 'bit-pi'),
+
+    'Add Connection' => __('Add Connection', 'bit-pi'),
+
+    'Add New Connection' => __('Add New Connection', 'bit-pi'),
+
+    'Connection type' => __('Connection type', 'bit-pi'),
+
+    'Choose type' => __('Choose type', 'bit-pi'),
+
+    'Connection Name' => __('Connection Name', 'bit-pi'),
+
+    'Name' => __('Name', 'bit-pi'),
+
+    'Value' => __('Value', 'bit-pi'),
+
+    'Add to' => __('Add to', 'bit-pi'),
+
+    'Header' => __('Header', 'bit-pi'),
+
+    'Query Params' => __('Query Params', 'bit-pi'),
+
+    'Cancel' => __('Cancel', 'bit-pi'),
+
+    'Connect' => __('Connect', 'bit-pi'),
+
+    'Key / Username' => __('Key / Username', 'bit-pi'),
+
+    'Secret / Password' => __('Secret / Password', 'bit-pi'),
+
+    'Token' => __('Token', 'bit-pi'),
+
+    'Grant Type' => __('Grant Type', 'bit-pi'),
+
+    'Authorization Code' => __('Authorization Code', 'bit-pi'),
+
+    'Authorization Code with PKCE' => __('Authorization Code with PKCE', 'bit-pi'),
+
+    'Client Credentials' => __('Client Credentials', 'bit-pi'),
+
+    'Callback URL' => __('Callback URL', 'bit-pi'),
+
+    'Authorization URL' => __('Authorization URL', 'bit-pi'),
+
+    'Access Token URL' => __('Access Token URL', 'bit-pi'),
+
+    'if not provided, the token URL will be used to refresh the token' => __('if not provided, the token URL will be used to refresh the token', 'bit-pi'),
+
+    'Refresh Token URL' => __('Refresh Token URL', 'bit-pi'),
+
+    'Client Id' => __('Client Id', 'bit-pi'),
+
+    'Client Secret' => __('Client Secret', 'bit-pi'),
+
+    'Scope' => __('Scope', 'bit-pi'),
+
+    'Add' => __('Add', 'bit-pi'),
+
+    'Key' => __('Key', 'bit-pi'),
+
+    'Additional Query Params' => __('Additional Query Params', 'bit-pi'),
+
+    'Client Authentication' => __('Client Authentication', 'bit-pi'),
+
+    'Send as Basic Auth header' => __('Send as Basic Auth header', 'bit-pi'),
+
+    'Send Client Credentials in body' => __('Send Client Credentials in body', 'bit-pi'),
+
+    'Default Condition' => __('Default Condition', 'bit-pi'),
+
+    'Untitled Condition 1' => __('Untitled Condition 1', 'bit-pi'),
+
+    'Untitled Condition 2' => __('Untitled Condition 2', 'bit-pi'),
+
+    'Untitled Condition 3' => __('Untitled Condition 3', 'bit-pi'),
+
+    'Untitled' => __('Untitled', 'bit-pi'),
+
+    'Untitled Condition 4' => __('Untitled Condition 4', 'bit-pi'),
+
+    'No apps or tools found' => __('No apps or tools found', 'bit-pi'),
+
+    'AI Agent' => __('AI Agent', 'bit-pi'),
+
+    'Router' => __('Router', 'bit-pi'),
+
+    'Condition' => __('Condition', 'bit-pi'),
+
+    'Delay' => __('Delay', 'bit-pi'),
+
+    'Iterator' => __('Iterator', 'bit-pi'),
+
+    'Repeater/Loop' => __('Repeater/Loop', 'bit-pi'),
+
+    'Enter flow title' => __('Enter flow title', 'bit-pi'),
+
+    'Zoom In' => __('Zoom In', 'bit-pi'),
+
+    'Zoom Out' => __('Zoom Out', 'bit-pi'),
+
+    'Fit View' => __('Fit View', 'bit-pi'),
+
+    'Auto Align' => __('Auto Align', 'bit-pi'),
+
+    'Back' => __('Back', 'bit-pi'),
+
+    'Try Pro' => __('Try Pro', 'bit-pi'),
+
+    'Saving' => __('Saving', 'bit-pi'),
+
+    'Saved' => __('Saved', 'bit-pi'),
+
+    'Listen New Response' => __('Listen New Response', 'bit-pi'),
+
+    'Use Existing Data' => __('Use Existing Data', 'bit-pi'),
+
+    'Flow is executing in background. Please check the logs for more details.' => __('Flow is executing in background. Please check the logs for more details.', 'bit-pi'),
+
+    'Stop' => __('Stop', 'bit-pi'),
+
+    'Listening' => __('Listening', 'bit-pi'),
+
+    'Flow Executing' => __('Flow Executing', 'bit-pi'),
+
+    'Test Flow Once' => __('Test Flow Once', 'bit-pi'),
+
+    'Condition ID Missing' => __('Condition ID Missing', 'bit-pi'),
+
+    'No Condition Matched' => __('No Condition Matched', 'bit-pi'),
+
+    'No' => __('No', 'bit-pi'),
+
+    'Are you sure to delete this app?' => __('Are you sure to delete this app?', 'bit-pi'),
+
+    'Yes' => __('Yes', 'bit-pi'),
+
+    'Delete condition' => __('Delete condition', 'bit-pi'),
+
+    'Conditional Logic' => __('Conditional Logic', 'bit-pi'),
+
+    'Basic operators' => __('Basic operators', 'bit-pi'),
+
+    'Exist' => __('Exist', 'bit-pi'),
+
+    'Does not exist' => __('Does not exist', 'bit-pi'),
+
+    'Text operators' => __('Text operators', 'bit-pi'),
+
+    'Equal to' => __('Equal to', 'bit-pi'),
+
+    'Equal to (case insensitive)' => __('Equal to (case insensitive)', 'bit-pi'),
+
+    'Not equal to' => __('Not equal to', 'bit-pi'),
+
+    'Not equal to (case insensitive)' => __('Not equal to (case insensitive)', 'bit-pi'),
+
+    'Contains' => __('Contains', 'bit-pi'),
+
+    'Contains (case insensitive)' => __('Contains (case insensitive)', 'bit-pi'),
+
+    'Does not contain' => __('Does not contain', 'bit-pi'),
+
+    'Does not contain (case insensitive)' => __('Does not contain (case insensitive)', 'bit-pi'),
+
+    'Starts with' => __('Starts with', 'bit-pi'),
+
+    'Starts with (case insensitive)' => __('Starts with (case insensitive)', 'bit-pi'),
+
+    'Does not start with' => __('Does not start with', 'bit-pi'),
+
+    'Does not start with (case insensitive)' => __('Does not start with (case insensitive)', 'bit-pi'),
+
+    'Ends with' => __('Ends with', 'bit-pi'),
+
+    'Ends with (case insensitive)' => __('Ends with (case insensitive)', 'bit-pi'),
+
+    'Does not end with' => __('Does not end with', 'bit-pi'),
+
+    'Does not end with (case insensitive)' => __('Does not end with (case insensitive)', 'bit-pi'),
+
+    'Numeric operators' => __('Numeric operators', 'bit-pi'),
+
+    'Greater than' => __('Greater than', 'bit-pi'),
+
+    'Less than' => __('Less than', 'bit-pi'),
+
+    'Greater than or equal to' => __('Greater than or equal to', 'bit-pi'),
+
+    'Less than or equal to' => __('Less than or equal to', 'bit-pi'),
+
+    'Datetime operators' => __('Datetime operators', 'bit-pi'),
+
+    'Later than' => __('Later than', 'bit-pi'),
+
+    'Earlier than' => __('Earlier than', 'bit-pi'),
+
+    'Later than or equal to' => __('Later than or equal to', 'bit-pi'),
+
+    'Earlier than or equal to' => __('Earlier than or equal to', 'bit-pi'),
+
+    'Boolean operators' => __('Boolean operators', 'bit-pi'),
+
+    'Array operators' => __('Array operators', 'bit-pi'),
+
+    'Does not contains' => __('Does not contains', 'bit-pi'),
+
+    'Does not contains (case insensitive)' => __('Does not contains (case insensitive)', 'bit-pi'),
+
+    'Array length equal to' => __('Array length equal to', 'bit-pi'),
+
+    'Array length not equal to' => __('Array length not equal to', 'bit-pi'),
+
+    'And' => __('And', 'bit-pi'),
+
+    'Or' => __('Or', 'bit-pi'),
+
+    'add node' => __('add node', 'bit-pi'),
+
+    'add new node here' => __('add new node here', 'bit-pi'),
+
+    'Are you sure to delete this edge?' => __('Are you sure to delete this edge?', 'bit-pi'),
+
+    'Delete the edge' => __('Delete the edge', 'bit-pi'),
+
+    'delete edge' => __('delete edge', 'bit-pi'),
+
+    'Custom App' => __('Custom App', 'bit-pi'),
+
+    'A trigger must be the first node in the flow.' => __('A trigger must be the first node in the flow.', 'bit-pi'),
+
+    'This node is not connected to the data flow.' => __('This node is not connected to the data flow.', 'bit-pi'),
+
+    'This tool requires a Pro plan. Flows containing this node will not run until upgraded.' => __('This tool requires a Pro plan. Flows containing this node will not run until upgraded.', 'bit-pi'),
+
+    'Flow Settings' => __('Flow Settings', 'bit-pi'),
+
+    'If Any Node Fail' => __('If Any Node Fail', 'bit-pi'),
+
+    'When a node fails in the flow execution process' => __('When a node fails in the flow execution process', 'bit-pi'),
+
+    'Block execution' => __('Block execution', 'bit-pi'),
+
+    'Continue execution' => __('Continue execution', 'bit-pi'),
+
+    'Export Flow' => __('Export Flow', 'bit-pi'),
+
+    'Import Flow' => __('Import Flow', 'bit-pi'),
+
+    'General' => __('General', 'bit-pi'),
+
+    'Export/Import' => __('Export/Import', 'bit-pi'),
+
+    'Flow Import' => __('Flow Import', 'bit-pi'),
+
+    'Import' => __('Import', 'bit-pi'),
+
+    'Click or drag file to this area to upload flow JSON' => __('Click or drag file to this area to upload flow JSON', 'bit-pi'),
+
+    'Only supports Bit Flows exported JSON file with .json extension' => __('Only supports Bit Flows exported JSON file with .json extension', 'bit-pi'),
+
+    'Flow App Item' => __('Flow App Item', 'bit-pi'),
+
+    'Select an app' => __('Select an app', 'bit-pi'),
+
+    'Unlink' => __('Unlink', 'bit-pi'),
+
+    'Delete' => __('Delete', 'bit-pi'),
+
+    'Edit' => __('Edit', 'bit-pi'),
+
+    'Clone' => __('Clone', 'bit-pi'),
+
+    /* translators: 1: placeholder value, 2: placeholder value */
+    'Are you sure %1$s this %2$s?' => __('Are you sure %1$s this %2$s?', 'bit-pi'),
+
+    'Chat Model' => __('Chat Model', 'bit-pi'),
+
+    'Memory' => __('Memory', 'bit-pi'),
+
+    'Tool' => __('Tool', 'bit-pi'),
+
+    'Tools Agent' => __('Tools Agent', 'bit-pi'),
+
+    'Conditions/Filters' => __('Conditions/Filters', 'bit-pi'),
+
+    'Add more condition' => __('Add more condition', 'bit-pi'),
+
+    'CSV Tool' => __('CSV Tool', 'bit-pi'),
+
+    'Delay Node' => __('Delay Node', 'bit-pi'),
+
+    'Router Tool Node' => __('Router Tool Node', 'bit-pi'),
+
+    'Image Helper Node' => __('Image Helper Node', 'bit-pi'),
+
+    'Json Parser Node' => __('Json Parser Node', 'bit-pi'),
+
+    'Action' => __('Action', 'bit-pi'),
+
+    'Condition Logic' => __('Condition Logic', 'bit-pi'),
+
+    'CSV' => __('CSV', 'bit-pi'),
+
+    'Custom Code' => __('Custom Code', 'bit-pi'),
+
+    'Default Condition Logic' => __('Default Condition Logic', 'bit-pi'),
+
+    'Email Parser' => __('Email Parser', 'bit-pi'),
+
+    'Image Helper' => __('Image Helper', 'bit-pi'),
+
+    'Json Parser' => __('Json Parser', 'bit-pi'),
+
+    'PDF Parser' => __('PDF Parser', 'bit-pi'),
+
+    'Schedule' => __('Schedule', 'bit-pi'),
+
+    'Sub Node' => __('Sub Node', 'bit-pi'),
+
+    'Trigger' => __('Trigger', 'bit-pi'),
+
+    'XML' => __('XML', 'bit-pi'),
+
+    'Are you sure to delete this' => __('Are you sure to delete this', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Delete the %s' => __('Delete the %s', 'bit-pi'),
+
+    'Schedule Node' => __('Schedule Node', 'bit-pi'),
+
+    'XML Node' => __('XML Node', 'bit-pi'),
+
+    'Planned' => __('Planned', 'bit-pi'),
+
+    'Flow deleted successfully' => __('Flow deleted successfully', 'bit-pi'),
+
+    'Status updated successfully' => __('Status updated successfully', 'bit-pi'),
+
+    'Flow updated successfully' => __('Flow updated successfully', 'bit-pi'),
+
+    'If you delete you can\'t recover it' => __('If you delete you can\'t recover it', 'bit-pi'),
+
+    'Are you Confirm to Delete?' => __('Are you Confirm to Delete?', 'bit-pi'),
+
+    'Update' => __('Update', 'bit-pi'),
+
+    'Edit Flow' => __('Edit Flow', 'bit-pi'),
+
+    'Title' => __('Title', 'bit-pi'),
+
+    'Edit flow title' => __('Edit flow title', 'bit-pi'),
+
+    'Tags' => __('Tags', 'bit-pi'),
+
+    'Search variables' => __('Search variables', 'bit-pi'),
+
+    'Path' => __('Path', 'bit-pi'),
+
+    'Make sure you captured test response in trigger node.' => __('Make sure you captured test response in trigger node.', 'bit-pi'),
+
+    'learn about trigger capture' => __('learn about trigger capture', 'bit-pi'),
+
+    'Make sure your selected node is connected to other nodes to see their variables.' => __('Make sure your selected node is connected to other nodes to see their variables.', 'bit-pi'),
+
+    'No variables to display.' => __('No variables to display.', 'bit-pi'),
+
+    'Variables' => __('Variables', 'bit-pi'),
+
+    'Functions' => __('Functions', 'bit-pi'),
+
+    'System' => __('System', 'bit-pi'),
+
+    'WP' => __('WP', 'bit-pi'),
+
+    'Flow' => __('Flow', 'bit-pi'),
+
+    'Math' => __('Math', 'bit-pi'),
+
+    'String' => __('String', 'bit-pi'),
+
+    'Test run failed.' => __('Test run failed.', 'bit-pi'),
+
+    'Test run successful.' => __('Test run successful.', 'bit-pi'),
+
+    'First Name' => __('First Name', 'bit-pi'),
+
+    'Last Name' => __('Last Name', 'bit-pi'),
+
+    'Email' => __('Email', 'bit-pi'),
+
+    'api_key' => __('api_key', 'bit-pi'),
+
+    'Page' => __('Page', 'bit-pi'),
+
+    'Quidem fugit, tempor.' => __('Quidem fugit, tempor.', 'bit-pi'),
+
+    'Action 1' => __('Action 1', 'bit-pi'),
+
+    'API Key' => __('API Key', 'bit-pi'),
+
+    'Bearer Token' => __('Bearer Token', 'bit-pi'),
+
+    'Basic Auth' => __('Basic Auth', 'bit-pi'),
+
+    'OAuth 2' => __('OAuth 2', 'bit-pi'),
+
+    'Select Connection' => __('Select Connection', 'bit-pi'),
+
+    'Trigger 1 (wp_hook)' => __('Trigger 1 (wp_hook)', 'bit-pi'),
+
+    'WP Hook' => __('WP Hook', 'bit-pi'),
+
+    'Trigger 2 (webhook)' => __('Trigger 2 (webhook)', 'bit-pi'),
+
+    'Webhook' => __('Webhook', 'bit-pi'),
+
+    'Define Prompt' => __('Define Prompt', 'bit-pi'),
+
+    'Enter the main instruction or question you want your AI Agent to use for generating responses. You can use variables from previous steps or conversation.' => __('Enter the main instruction or question you want your AI Agent to use for generating responses. You can use variables from previous steps or conversation.', 'bit-pi'),
+
+    'Provides additional rules, context, or background information for the AI Agent. For example, use this field to specify the agent’s role, style, or important restrictions.' => __('Provides additional rules, context, or background information for the AI Agent. For example, use this field to specify the agent’s role, style, or important restrictions.', 'bit-pi'),
+
+    'Specifies the format of the AI response.' => __('Specifies the format of the AI response.', 'bit-pi'),
+
+    'Text' => __('Text', 'bit-pi'),
+
+    'JSON Object' => __('JSON Object', 'bit-pi'),
+
+    'Generate From JSON Example' => __('Generate From JSON Example', 'bit-pi'),
+
+    'Define using JSON Schema' => __('Define using JSON Schema', 'bit-pi'),
+
+    'Generate a schema from example JSON object' => __('Generate a schema from example JSON object', 'bit-pi'),
+
+    'Define [Json Schema](https://json-schema.org/learn/miscellaneous-examples#basic) manually.' => __('Define [Json Schema](https://json-schema.org/learn/miscellaneous-examples#basic) manually.', 'bit-pi'),
+
+    'Close Popup' => __('Close Popup', 'bit-pi'),
+
+    'Open App & Action Popup' => __('Open App & Action Popup', 'bit-pi'),
+
+    'Select App' => __('Select App', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Select %s' => __('Select %s', 'bit-pi'),
+
+    'Select Event' => __('Select Event', 'bit-pi'),
+
+    'Integrations' => __('Integrations', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'No apps found for "%s"' => __('No apps found for "%s"', 'bit-pi'),
+
+    'Request for new Integration' => __('Request for new Integration', 'bit-pi'),
+
+    'here' => __('here', 'bit-pi'),
+
+    'Have a integration request ?' => __('Have a integration request ?', 'bit-pi'),
+
+    'Join our' => __('Join our', 'bit-pi'),
+
+    'forum discussion' => __('forum discussion', 'bit-pi'),
+
+    'and ask for new integration' => __('and ask for new integration', 'bit-pi'),
+
+    'Coming Soon' => __('Coming Soon', 'bit-pi'),
+
+    'CSV contains headers' => __('CSV contains headers', 'bit-pi'),
+
+    'Minutes' => __('Minutes', 'bit-pi'),
+
+    'Hours' => __('Hours', 'bit-pi'),
+
+    'Days' => __('Days', 'bit-pi'),
+
+    'Weeks' => __('Weeks', 'bit-pi'),
+
+    'Months' => __('Months', 'bit-pi'),
+
+    'Select time & unit how long the delay should be to execute the next node' => __('Select time & unit how long the delay should be to execute the next node', 'bit-pi'),
+
+    'Execution delay time' => __('Execution delay time', 'bit-pi'),
+
+    'Conversion Type' => __('Conversion Type', 'bit-pi'),
+
+    'Image to Base64' => __('Image to Base64', 'bit-pi'),
+
+    'Base64 to Image' => __('Base64 to Image', 'bit-pi'),
+
+    'Resize Image' => __('Resize Image', 'bit-pi'),
+
+    'Rotate Image' => __('Rotate Image', 'bit-pi'),
+
+    'Enter the base64 encoded image string. The image will be decoded and uploaded to WordPress Media Library.' => __('Enter the base64 encoded image string. The image will be decoded and uploaded to WordPress Media Library.', 'bit-pi'),
+
+    'Provide an image URL or file path to convert to base64 format.' => __('Provide an image URL or file path to convert to base64 format.', 'bit-pi'),
+
+    'Base64 String' => __('Base64 String', 'bit-pi'),
+
+    'Image Input (URL or File Path)' => __('Image Input (URL or File Path)', 'bit-pi'),
+
+    'Enter the image URL or file path to resize' => __('Enter the image URL or file path to resize', 'bit-pi'),
+
+    'Image URL' => __('Image URL', 'bit-pi'),
+
+    'Target width in pixels. Note: Should not exceed original image width.' => __('Target width in pixels. Note: Should not exceed original image width.', 'bit-pi'),
+
+    'Width' => __('Width', 'bit-pi'),
+
+    'Target height in pixels. Note: Should not exceed original image height.' => __('Target height in pixels. Note: Should not exceed original image height.', 'bit-pi'),
+
+    'Height' => __('Height', 'bit-pi'),
+
+    'Enter the image URL or file path to rotate' => __('Enter the image URL or file path to rotate', 'bit-pi'),
+
+    'Rotation Degree' => __('Rotation Degree', 'bit-pi'),
+
+    '90° Clockwise' => __('90° Clockwise', 'bit-pi'),
+
+    '180°' => __('180°', 'bit-pi'),
+
+    '270° Clockwise (90° Counter-clockwise)' => __('270° Clockwise (90° Counter-clockwise)', 'bit-pi'),
+
+    'Select rotation degree' => __('Select rotation degree', 'bit-pi'),
+
+    'Select the degree to rotate the image' => __('Select the degree to rotate the image', 'bit-pi'),
+
+    'The title for the uploaded image. This will be used as the attachment title in WordPress Media Library.' => __('The title for the uploaded image. This will be used as the attachment title in WordPress Media Library.', 'bit-pi'),
+
+    'Alternative text for accessibility. This describes the image for screen readers and improves SEO.' => __('Alternative text for accessibility. This describes the image for screen readers and improves SEO.', 'bit-pi'),
+
+    'Alternative Text' => __('Alternative Text', 'bit-pi'),
+
+    'A short caption that will be displayed with the image. This appears as the post excerpt in WordPress.' => __('A short caption that will be displayed with the image. This appears as the post excerpt in WordPress.', 'bit-pi'),
+
+    'Caption' => __('Caption', 'bit-pi'),
+
+    'A detailed description of the image content. This will be stored as the post content in WordPress.' => __('A detailed description of the image content. This will be stored as the post content in WordPress.', 'bit-pi'),
+
+    'Array' => __('Array', 'bit-pi'),
+
+    'Iteration start from' => __('Iteration start from', 'bit-pi'),
+
+    'Iteration end at' => __('Iteration end at', 'bit-pi'),
+
+    'Advance options' => __('Advance options', 'bit-pi'),
+
+    'Json String' => __('Json String', 'bit-pi'),
+
+    'Pro feature' => __('Pro feature', 'bit-pi'),
+
+    'Repeat count' => __('Repeat count', 'bit-pi'),
+
+    'Initial value' => __('Initial value', 'bit-pi'),
+
+    'Step' => __('Step', 'bit-pi'),
+
+    'Add Schedule' => __('Add Schedule', 'bit-pi'),
+
+    'Trigger Interval' => __('Trigger Interval', 'bit-pi'),
+
+    'Minute' => __('Minute', 'bit-pi'),
+
+    'Hour' => __('Hour', 'bit-pi'),
+
+    'Day' => __('Day', 'bit-pi'),
+
+    'Week' => __('Week', 'bit-pi'),
+
+    'Month' => __('Month', 'bit-pi'),
+
+    'Minutes Between Triggers' => __('Minutes Between Triggers', 'bit-pi'),
+
+    'Hours Between Triggers' => __('Hours Between Triggers', 'bit-pi'),
+
+    'Trigger at Minute' => __('Trigger at Minute', 'bit-pi'),
+
+    'Days Between Triggers' => __('Days Between Triggers', 'bit-pi'),
+
+    'Weeks Between Triggers' => __('Weeks Between Triggers', 'bit-pi'),
+
+    'Months Between Triggers' => __('Months Between Triggers', 'bit-pi'),
+
+    'Trigger at Time' => __('Trigger at Time', 'bit-pi'),
+
+    'Trigger on Weekday' => __('Trigger on Weekday', 'bit-pi'),
+
+    'Monday' => __('Monday', 'bit-pi'),
+
+    'Tuesday' => __('Tuesday', 'bit-pi'),
+
+    'Wednesday' => __('Wednesday', 'bit-pi'),
+
+    'Thursday' => __('Thursday', 'bit-pi'),
+
+    'Friday' => __('Friday', 'bit-pi'),
+
+    'Saturday' => __('Saturday', 'bit-pi'),
+
+    'Sunday' => __('Sunday', 'bit-pi'),
+
+    'Trigger on Day of Month' => __('Trigger on Day of Month', 'bit-pi'),
+
+    'Response' => __('Response', 'bit-pi'),
+
+    'Input' => __('Input', 'bit-pi'),
+
+    'Output' => __('Output', 'bit-pi'),
+
+    'Runs a test to check if the node is working properly' => __('Runs a test to check if the node is working properly', 'bit-pi'),
+
+    'Test Run' => __('Test Run', 'bit-pi'),
+
+    'Add Poll Time' => __('Add Poll Time', 'bit-pi'),
+
+    'Poll Times' => __('Poll Times', 'bit-pi'),
+
+    'Mode' => __('Mode', 'bit-pi'),
+
+    'Parse XML' => __('Parse XML', 'bit-pi'),
+
+    'Perform XPath Query' => __('Perform XPath Query', 'bit-pi'),
+
+    'Content' => __('Content', 'bit-pi'),
+
+    'Query to extract data from XML using XPath syntax. Example: /root/element.' => __('Query to extract data from XML using XPath syntax. Example: /root/element.', 'bit-pi'),
+
+    'XPath Query' => __('XPath Query', 'bit-pi'),
+
+    'Unable to load configuration. Please try reloading the page.' => __('Unable to load configuration. Please try reloading the page.', 'bit-pi'),
+
+    'Open in modal' => __('Open in modal', 'bit-pi'),
+
+    'Open in right panel' => __('Open in right panel', 'bit-pi'),
+
+    'Close' => __('Close', 'bit-pi'),
+
+    'Webhook updated successfully' => __('Webhook updated successfully', 'bit-pi'),
+
+    'webhook' => __('webhook', 'bit-pi'),
+
+    'Untitled webhook' => __('Untitled webhook', 'bit-pi'),
+
+    'Webhook name' => __('Webhook name', 'bit-pi'),
+
+    'Create a webhook' => __('Create a webhook', 'bit-pi'),
+
+    'Add new webhook' => __('Add new webhook', 'bit-pi'),
+
+    'Add Webhook' => __('Add Webhook', 'bit-pi'),
+
+    'Edit webhook' => __('Edit webhook', 'bit-pi'),
+
+    'Edit Webhook' => __('Edit Webhook', 'bit-pi'),
+
+    'Webhook title is required' => __('Webhook title is required', 'bit-pi'),
+
+    'Webhook title cannot exceed 255 characters' => __('Webhook title cannot exceed 255 characters', 'bit-pi'),
+
+    'Enter webhook title' => __('Enter webhook title', 'bit-pi'),
+
+    'Listen Response' => __('Listen Response', 'bit-pi'),
+
+    'Click the <b>Listen Response</b> button and submit your trigger. The captured response will be displayed below. The listener will stop automatically after <b>3 minutes</b>.' => __('Click the <b>Listen Response</b> button and submit your trigger. The captured response will be displayed below. The listener will stop automatically after <b>3 minutes</b>.', 'bit-pi'),
+
+    'Response captured' => __('Response captured', 'bit-pi'),
+
+    'Use a Condition node immediately after the Trigger node to filter the hook responses—like Form ID, Page ID, or other criteria—so that only the relevant data continues in the workflow.' => __('Use a Condition node immediately after the Trigger node to filter the hook responses—like Form ID, Page ID, or other criteria—so that only the relevant data continues in the workflow.', 'bit-pi'),
+
+    'Captured Response' => __('Captured Response', 'bit-pi'),
+
+    'Instant Webhook Response' => __('Instant Webhook Response', 'bit-pi'),
+
+    'Default Response' => __('Default Response', 'bit-pi'),
+
+    'Custom response feature is not available yet. But planned.' => __('Custom response feature is not available yet. But planned.', 'bit-pi'),
+
+    'Custom Response' => __('Custom Response', 'bit-pi'),
+
+    'Disable' => __('Disable', 'bit-pi'),
+
+    'Choose a webhook' => __('Choose a webhook', 'bit-pi'),
+
+    'Component/ContextMenu' => __('Component/ContextMenu', 'bit-pi'),
+
+    'Are you sure delete this item?' => __('Are you sure delete this item?', 'bit-pi'),
+
+    'Right Mouse Click Here' => __('Right Mouse Click Here', 'bit-pi'),
+
+    'Component/DropDown' => __('Component/DropDown', 'bit-pi'),
+
+    'Outline Input' => __('Outline Input', 'bit-pi'),
+
+    'large' => __('large', 'bit-pi'),
+
+    'middle' => __('middle', 'bit-pi'),
+
+    'small' => __('small', 'bit-pi'),
+
+    'Component/Input' => __('Component/Input', 'bit-pi'),
+
+    'Tag name' => __('Tag name', 'bit-pi'),
+
+    'Invalid message' => __('Invalid message', 'bit-pi'),
+
+    'Write tag name' => __('Write tag name', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Array start is missing for "%s", try remove and add it again' => __('Array start is missing for "%s", try remove and add it again', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Array path is invalid for "%s", try remove and add it again' => __('Array path is invalid for "%s", try remove and add it again', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Array end is missing for "%s", try remove and add it again' => __('Array end is missing for "%s", try remove and add it again', 'bit-pi'),
+
+    'Question' => __('Question', 'bit-pi'),
+
+    'A' => __('A', 'bit-pi'),
+
+    'B' => __('B', 'bit-pi'),
+
+    'C' => __('C', 'bit-pi'),
+
+    'Answer' => __('Answer', 'bit-pi'),
+
+    'test' => __('test', 'bit-pi'),
+
+    'label-action' => __('label-action', 'bit-pi'),
+
+    /* translators: %d: placeholder value */
+    'Item %d' => __('Item %d', 'bit-pi'),
+
+    'Load More...' => __('Load More...', 'bit-pi'),
+
+    'Tag 1' => __('Tag 1', 'bit-pi'),
+
+    'Tag 2' => __('Tag 2', 'bit-pi'),
+
+    'Tag 3' => __('Tag 3', 'bit-pi'),
+
+    'pin or unpin tag' => __('pin or unpin tag', 'bit-pi'),
+
+    'edit tag' => __('edit tag', 'bit-pi'),
+
+    'delete tag' => __('delete tag', 'bit-pi'),
+
+    'All tags' => __('All tags', 'bit-pi'),
+
+    'All' => __('All', 'bit-pi'),
+
+    'pinned tag' => __('pinned tag', 'bit-pi'),
+
+    'more tags' => __('more tags', 'bit-pi'),
+
+    'tags list' => __('tags list', 'bit-pi'),
+
+    'add tag' => __('add tag', 'bit-pi'),
+
+    'Add Tag' => __('Add Tag', 'bit-pi'),
+
+    'Auth Response Captured' => __('Auth Response Captured', 'bit-pi'),
+
+    'Edit connection' => __('Edit connection', 'bit-pi'),
+
+    'Edit Connection Name' => __('Edit Connection Name', 'bit-pi'),
+
+    'Connection name is required' => __('Connection name is required', 'bit-pi'),
+
+    'Connection name cannot exceed 255 characters' => __('Connection name cannot exceed 255 characters', 'bit-pi'),
+
+    'Enter connection name' => __('Enter connection name', 'bit-pi'),
+
+    'Connections' => __('Connections', 'bit-pi'),
+
+    'Are you sure to delete this connection?' => __('Are you sure to delete this connection?', 'bit-pi'),
+
+    'Delete the connection' => __('Delete the connection', 'bit-pi'),
+
+    'Delete connection' => __('Delete connection', 'bit-pi'),
+
+    'Test Description' => __('Test Description', 'bit-pi'),
+
+    'Media' => __('Media', 'bit-pi'),
+
+    'Create new app' => __('Create new app', 'bit-pi'),
+
+    'Create an app' => __('Create an app', 'bit-pi'),
+
+    'App Name' => __('App Name', 'bit-pi'),
+
+    'Logo' => __('Logo', 'bit-pi'),
+
+    'Select Logo' => __('Select Logo', 'bit-pi'),
+
+    'PNG format, max dimensions 512 x 512 px' => __('PNG format, max dimensions 512 x 512 px', 'bit-pi'),
+
+    'Theme' => __('Theme', 'bit-pi'),
+
+    'Create' => __('Create', 'bit-pi'),
+
+    'Add Module' => __('Add Module', 'bit-pi'),
+
+    'Create a Module' => __('Create a Module', 'bit-pi'),
+
+    'Select the type of module you want to create. A trigger is an event that starts a workflow, and an action is a step that performs a task.' => __('Select the type of module you want to create. A trigger is an event that starts a workflow, and an action is a step that performs a task.', 'bit-pi'),
+
+    'label' => __('label', 'bit-pi'),
+
+    'Field type' => __('Field type', 'bit-pi'),
+
+    'Number' => __('Number', 'bit-pi'),
+
+    'Default value' => __('Default value', 'bit-pi'),
+
+    'Make this field Required' => __('Make this field Required', 'bit-pi'),
+
+    'Body' => __('Body', 'bit-pi'),
+
+    'Headers' => __('Headers', 'bit-pi'),
+
+    'Label' => __('Label', 'bit-pi'),
+
+    'QueryParams' => __('QueryParams', 'bit-pi'),
+
+    'Action name should be unique and descriptive. For example, "Create Lead".' => __('Action name should be unique and descriptive. For example, "Create Lead".', 'bit-pi'),
+
+    'Enable Authentication' => __('Enable Authentication', 'bit-pi'),
+
+    'You can set a default connection for this action. which will be used to authenticate the request. you can also select other connections during flow setup.' => __('You can set a default connection for this action. which will be used to authenticate the request. you can also select other connections during flow setup.', 'bit-pi'),
+
+    'Default Connection' => __('Default Connection', 'bit-pi'),
+
+    'Request URL' => __('Request URL', 'bit-pi'),
+
+    'Content Type' => __('Content Type', 'bit-pi'),
+
+    'Custom Request Body (Raw JSON)' => __('Custom Request Body (Raw JSON)', 'bit-pi'),
+
+    'Save' => __('Save', 'bit-pi'),
+
+    'Export' => __('Export', 'bit-pi'),
+
+    'Published' => __('Published', 'bit-pi'),
+
+    'Unpublished' => __('Unpublished', 'bit-pi'),
+
+    'Delete the custom app' => __('Delete the custom app', 'bit-pi'),
+
+    'Are you sure to delete this module?' => __('Are you sure to delete this module?', 'bit-pi'),
+
+    'Delete the module' => __('Delete the module', 'bit-pi'),
+
+    'No module' => __('No module', 'bit-pi'),
+
+    'No Custom App Found!' => __('No Custom App Found!', 'bit-pi'),
+
+    'Custom App deleted successfully' => __('Custom App deleted successfully', 'bit-pi'),
+
+    'Module deleted successfully' => __('Module deleted successfully', 'bit-pi'),
+
+    'WP action hook' => __('WP action hook', 'bit-pi'),
+
+    'Trigger name should be unique and descriptive. For example, "New Order Received".' => __('Trigger name should be unique and descriptive. For example, "New Order Received".', 'bit-pi'),
+
+    'Trigger Type' => __('Trigger Type', 'bit-pi'),
+
+    'Enter the name of the WordPress action hook that will trigger this module. For example, "woocommerce_new_order".' => __('Enter the name of the WordPress action hook that will trigger this module. For example, "woocommerce_new_order".', 'bit-pi'),
+
+    'WP Action Hook Name' => __('WP Action Hook Name', 'bit-pi'),
+
+    'add_action hook name' => __('add_action hook name', 'bit-pi'),
+
+    'Edit app' => __('Edit app', 'bit-pi'),
+
+    'Edit Module' => __('Edit Module', 'bit-pi'),
+
+    'Custom App Import' => __('Custom App Import', 'bit-pi'),
+
+    'Custom Apps' => __('Custom Apps', 'bit-pi'),
+
+    'Sorry, the page you visited does not exist.' => __('Sorry, the page you visited does not exist.', 'bit-pi'),
+
+    'No flow found!' => __('No flow found!', 'bit-pi'),
+
+    'CREATED AT' => __('CREATED AT', 'bit-pi'),
+
+    'STATUS' => __('STATUS', 'bit-pi'),
+
+    'sec' => __('sec', 'bit-pi'),
+
+    'KB' => __('KB', 'bit-pi'),
+
+    'DURATION/SIZE' => __('DURATION/SIZE', 'bit-pi'),
+
+    'NODES' => __('NODES', 'bit-pi'),
+
+    'Details' => __('Details', 'bit-pi'),
+
+    'ACTIONS' => __('ACTIONS', 'bit-pi'),
+
+    'Refresh' => __('Refresh', 'bit-pi'),
+
+    'Log Details' => __('Log Details', 'bit-pi'),
+
+    'Log History' => __('Log History', 'bit-pi'),
+
+    'Logs' => __('Logs', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    '%s (Tools)' => __('%s (Tools)', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Duration: %s\'s' => __('Duration: %s\'s', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Size: %s KB' => __('Size: %s KB', 'bit-pi'),
+
+    'Re-execute' => __('Re-execute', 'bit-pi'),
+
+    'Requires Pro' => __('Requires Pro', 'bit-pi'),
+
+    'Choose template:' => __('Choose template:', 'bit-pi'),
+
+    'Create Tag' => __('Create Tag', 'bit-pi'),
+
+    'Edit Tag' => __('Edit Tag', 'bit-pi'),
+
+    'Edit tag name' => __('Edit tag name', 'bit-pi'),
+
+    'Create from scratch.' => __('Create from scratch.', 'bit-pi'),
+
+    'Blank' => __('Blank', 'bit-pi'),
+
+    'Manage bulk data and send it to MailChimp and Google Sheets  (handled and filtered by tools).' => __('Manage bulk data and send it to MailChimp and Google Sheets  (handled and filtered by tools).', 'bit-pi'),
+
+    'Example Flow' => __('Example Flow', 'bit-pi'),
+
+    'Send data to MailerLite and Brevo using the router after forms new record.' => __('Send data to MailerLite and Brevo using the router after forms new record.', 'bit-pi'),
+
+    'Elementor Form to Email Marketing' => __('Elementor Form to Email Marketing', 'bit-pi'),
+
+    'Create Flow' => __('Create Flow', 'bit-pi'),
+
+    'Title is required' => __('Title is required', 'bit-pi'),
+
+    'Flows' => __('Flows', 'bit-pi'),
+
+    'No Flow Found' => __('No Flow Found', 'bit-pi'),
+
+    'Flow title input' => __('Flow title input', 'bit-pi'),
+
+    'Write title here...' => __('Write title here...', 'bit-pi'),
+
+    'Loading...' => __('Loading...', 'bit-pi'),
+
+    'Loading' => __('Loading', 'bit-pi'),
+
+    'Dashboard' => __('Dashboard', 'bit-pi'),
+
+    'Webhooks' => __('Webhooks', 'bit-pi'),
+
+    'Settings' => __('Settings', 'bit-pi'),
+
+    'Bit Pi Logo' => __('Bit Pi Logo', 'bit-pi'),
+
+    'License' => __('License', 'bit-pi'),
+
+    'Switch to' => __('Switch to', 'bit-pi'),
+
+    'light' => __('light', 'bit-pi'),
+
+    'dark' => __('dark', 'bit-pi'),
+
+    'mode' => __('mode', 'bit-pi'),
+
+    'Expand' => __('Expand', 'bit-pi'),
+
+    'Collapse' => __('Collapse', 'bit-pi'),
+
+    'Product by Bit Apps' => __('Product by Bit Apps', 'bit-pi'),
+
+    'Recent Logs' => __('Recent Logs', 'bit-pi'),
+
+    'Flow Name' => __('Flow Name', 'bit-pi'),
+
+    'Execution Time' => __('Execution Time', 'bit-pi'),
+
+    'Status' => __('Status', 'bit-pi'),
+
+    'Top Executed Flows' => __('Top Executed Flows', 'bit-pi'),
+
+    'Total Executions' => __('Total Executions', 'bit-pi'),
+
+    'Settings updated successfully' => __('Settings updated successfully', 'bit-pi'),
+
+    'Notification of Failed Tasks' => __('Notification of Failed Tasks', 'bit-pi'),
+
+    'To receive notification of failed task, this email will be used.' => __('To receive notification of failed task, this email will be used.', 'bit-pi'),
+
+    'Notification Email' => __('Notification Email', 'bit-pi'),
+
+    'Preserve Flow Logs' => __('Preserve Flow Logs', 'bit-pi'),
+
+    'Enter the number of days to retain task logs. For example, entering 30 will remove task history older than 30 days.' => __('Enter the number of days to retain task logs. For example, entering 30 will remove task history older than 30 days.', 'bit-pi'),
+
+    'days' => __('days', 'bit-pi'),
+
+    'This feature is planned and will be available in the future.' => __('This feature is planned and will be available in the future.', 'bit-pi'),
+
+    'Cloud based cron runner' => __('Cloud based cron runner', 'bit-pi'),
+
+    'Pro Feature' => __('Pro Feature', 'bit-pi'),
+
+    'Enable this option to trigger cron jobs from the cloud, ensuring they run more accurately.' => __('Enable this option to trigger cron jobs from the cloud, ensuring they run more accurately.', 'bit-pi'),
+
+    'Go to Flow' => __('Go to Flow', 'bit-pi'),
+
+    'Are you sure to delete this webhook?' => __('Are you sure to delete this webhook?', 'bit-pi'),
+
+    'Delete the webhook' => __('Delete the webhook', 'bit-pi'),
+
+    'Enroll user in a course' => __('Enroll user in a course', 'bit-pi'),
+
+    'Unenroll user from a course' => __('Unenroll user from a course', 'bit-pi'),
+
+    'User enrolled in a course' => __('User enrolled in a course', 'bit-pi'),
+
+    'User attempted (submitted) a quiz' => __('User attempted (submitted) a quiz', 'bit-pi'),
+
+    'User completed a lesson' => __('User completed a lesson', 'bit-pi'),
+
+    'User completed a course' => __('User completed a course', 'bit-pi'),
+
+    'User achieved target percentage on a quiz' => __('User achieved target percentage on a quiz', 'bit-pi'),
+
+    'Courses' => __('Courses', 'bit-pi'),
+
+    'Select a course' => __('Select a course', 'bit-pi'),
+
+    'Listen Hook' => __('Listen Hook', 'bit-pi'),
+
+    'Quizs' => __('Quizs', 'bit-pi'),
+
+    'Select a quiz' => __('Select a quiz', 'bit-pi'),
+
+    'Select the course to enroll the user in' => __('Select the course to enroll the user in', 'bit-pi'),
+
+    'Select Course' => __('Select Course', 'bit-pi'),
+
+    'User Email' => __('User Email', 'bit-pi'),
+
+    'Enter user email' => __('Enter user email', 'bit-pi'),
+
+    'Lessons' => __('Lessons', 'bit-pi'),
+
+    'Select a Lesson' => __('Select a Lesson', 'bit-pi'),
+
+    'Create New Custom Post Type' => __('Create New Custom Post Type', 'bit-pi'),
+
+    'Get Post Type (All)' => __('Get Post Type (All)', 'bit-pi'),
+
+    'Want to see all post type? Just hit **Test Run** to fetch them.' => __('Want to see all post type? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Post Type (Single)' => __('Get Post Type (Single)', 'bit-pi'),
+
+    'Delete Post Type' => __('Delete Post Type', 'bit-pi'),
+
+    'Delete All Posts By Post Type' => __('Delete All Posts By Post Type', 'bit-pi'),
+
+    'Get Field Group (All)' => __('Get Field Group (All)', 'bit-pi'),
+
+    'Want to see all field group? Just hit **Test Run** to fetch them.' => __('Want to see all field group? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Field Group (By Id)' => __('Get Field Group (By Id)', 'bit-pi'),
+
+    'Get Field Group (By Name)' => __('Get Field Group (By Name)', 'bit-pi'),
+
+    'Get Field Group (By Meta Box)' => __('Get Field Group (By Meta Box)', 'bit-pi'),
+
+    'Delete Field Group (All)' => __('Delete Field Group (All)', 'bit-pi'),
+
+    'Want to delete all field group? Just hit **Test Run** to delete them.' => __('Want to delete all field group? Just hit **Test Run** to delete them.', 'bit-pi'),
+
+    'Delete Field Group (Single)' => __('Delete Field Group (Single)', 'bit-pi'),
+
+    'Get Meta Box (All)' => __('Get Meta Box (All)', 'bit-pi'),
+
+    'Get Meta Box (By Name)' => __('Get Meta Box (By Name)', 'bit-pi'),
+
+    'Get Meta Box (By Id)' => __('Get Meta Box (By Id)', 'bit-pi'),
+
+    'Delete Meta Box' => __('Delete Meta Box', 'bit-pi'),
+
+    'Get Meta Box Field (All Meta Box)' => __('Get Meta Box Field (All Meta Box)', 'bit-pi'),
+
+    'Want to see all meta field? Just hit **Test Run** to fetch them.' => __('Want to see all meta field? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Meta Box Field (Single Meta Box)' => __('Get Meta Box Field (Single Meta Box)', 'bit-pi'),
+
+    'Get Meta Box Field' => __('Get Meta Box Field', 'bit-pi'),
+
+    'Delete Meta Box Field' => __('Delete Meta Box Field', 'bit-pi'),
+
+    'Get All Associated Post Types And Taxonomies With Group' => __('Get All Associated Post Types And Taxonomies With Group', 'bit-pi'),
+
+    'Want to see Associated Post Types And Taxonomies? Just hit **Test Run** to fetch them.' => __('Want to see Associated Post Types And Taxonomies? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Register New Taxonomy' => __('Register New Taxonomy', 'bit-pi'),
+
+    'Get Taxonomy (All)' => __('Get Taxonomy (All)', 'bit-pi'),
+
+    'Want to see Taxonomies? Just hit **Test Run** to fetch them.' => __('Want to see Taxonomies? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Taxonomy (Single)' => __('Get Taxonomy (Single)', 'bit-pi'),
+
+    'Get Taxonomies Slug' => __('Get Taxonomies Slug', 'bit-pi'),
+
+    'Associate Post With Taxonomy' => __('Associate Post With Taxonomy', 'bit-pi'),
+
+    'Delete Post Associations With Taxonomies' => __('Delete Post Associations With Taxonomies', 'bit-pi'),
+
+    'Delete Taxonomy' => __('Delete Taxonomy', 'bit-pi'),
+
+    'Get Dynamic block (All)' => __('Get Dynamic block (All)', 'bit-pi'),
+
+    'Want to see Dynamic blocks? Just hit **Test Run** to fetch them.' => __('Want to see Dynamic blocks? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Dynamic block (By Id)' => __('Get Dynamic block (By Id)', 'bit-pi'),
+
+    'Get Dynamic block (By Name)' => __('Get Dynamic block (By Name)', 'bit-pi'),
+
+    'Get Dynamic blocks Controls Name' => __('Get Dynamic blocks Controls Name', 'bit-pi'),
+
+    'Delete Dynamic block' => __('Delete Dynamic block', 'bit-pi'),
+
+    'Get Form (All)' => __('Get Form (All)', 'bit-pi'),
+
+    'Want to see Forms? Just hit **Test Run** to fetch them.' => __('Want to see Forms? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Form (By Id)' => __('Get Form (By Id)', 'bit-pi'),
+
+    'Get Form (By Name)' => __('Get Form (By Name)', 'bit-pi'),
+
+    'Get Form Submissions' => __('Get Form Submissions', 'bit-pi'),
+
+    'Delete Form' => __('Delete Form', 'bit-pi'),
+
+    'Post Type Id' => __('Post Type Id', 'bit-pi'),
+
+    'Taxonomy Id' => __('Taxonomy Id', 'bit-pi'),
+
+    'The post name/slug must not exceed 20 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.' => __('The post name/slug must not exceed 20 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.', 'bit-pi'),
+
+    'Post Type Name or Slug' => __('Post Type Name or Slug', 'bit-pi'),
+
+    'Used when a singular label is needed.' => __('Used when a singular label is needed.', 'bit-pi'),
+
+    'Singular Label' => __('Singular Label', 'bit-pi'),
+
+    'Name of the post type shown in the menu. Usually plural.' => __('Name of the post type shown in the menu. Usually plural.', 'bit-pi'),
+
+    'Plural Label' => __('Plural Label', 'bit-pi'),
+
+    'Displayed on the sidebar of the admin panel. By default, it is \'dashicons-admin-site-alt3\'.' => __('Displayed on the sidebar of the admin panel. By default, it is \'dashicons-admin-site-alt3\'.', 'bit-pi'),
+
+    'Icon' => __('Icon', 'bit-pi'),
+
+    'Add support for various available post edit features.' => __('Add support for various available post edit features.', 'bit-pi'),
+
+    'Supports' => __('Supports', 'bit-pi'),
+
+    'Add Field' => __('Add Field', 'bit-pi'),
+
+    'Field' => __('Field', 'bit-pi'),
+
+    'Labels Field Map' => __('Labels Field Map', 'bit-pi'),
+
+    'Whether the post type is hierarchical (e.g. page).' => __('Whether the post type is hierarchical (e.g. page).', 'bit-pi'),
+
+    'Hierarchy' => __('Hierarchy', 'bit-pi'),
+
+    'Whether a post type is intended for use publicly either via the admin interface or by front-end users.' => __('Whether a post type is intended for use publicly either via the admin interface or by front-end users.', 'bit-pi'),
+
+    'Is Public' => __('Is Public', 'bit-pi'),
+
+    'Whether queries can be performed on the front end for the post type as part of parse_request().' => __('Whether queries can be performed on the front end for the post type as part of parse_request().', 'bit-pi'),
+
+    'Publicly Queryable' => __('Publicly Queryable', 'bit-pi'),
+
+    'Whether to generate and allow a UI for managing this post type in the admin.' => __('Whether to generate and allow a UI for managing this post type in the admin.', 'bit-pi'),
+
+    'Show UI' => __('Show UI', 'bit-pi'),
+
+    'Where to show the post type in the admin menu. To work, Show UI must be true. If true, the post type is shown in its own top level menu. If false, no menu is shown.' => __('Where to show the post type in the admin menu. To work, Show UI must be true. If true, the post type is shown in its own top level menu. If false, no menu is shown.', 'bit-pi'),
+
+    'Show In Menu' => __('Show In Menu', 'bit-pi'),
+
+    'Makes this post type available for selection in navigation menus.' => __('Makes this post type available for selection in navigation menus.', 'bit-pi'),
+
+    'Show In Nav Menu' => __('Show In Nav Menu', 'bit-pi'),
+
+    'Makes this post type available via the admin bar.' => __('Makes this post type available via the admin bar.', 'bit-pi'),
+
+    'Show In Admin Bar' => __('Show In Admin Bar', 'bit-pi'),
+
+    'The position in the menu order number the post type should appear. To work, Show In Menu must be true.' => __('The position in the menu order number the post type should appear. To work, Show In Menu must be true.', 'bit-pi'),
+
+    'Menu Position' => __('Menu Position', 'bit-pi'),
+
+    'Whether to include the post type in the REST API. Set this to true for the post type to be available in the block editor. SET TRUE TO ENABLE GUTENBERG EDITOR.' => __('Whether to include the post type in the REST API. Set this to true for the post type to be available in the block editor. SET TRUE TO ENABLE GUTENBERG EDITOR.', 'bit-pi'),
+
+    'Show in REST API' => __('Show in REST API', 'bit-pi'),
+
+    'To change the base url of REST API route. Default is $post_type.' => __('To change the base url of REST API route. Default is $post_type.', 'bit-pi'),
+
+    'REST API base slug' => __('REST API base slug', 'bit-pi'),
+
+    'The string to use to build the read, edit, and delete capabilities. May be passed as an array to allow for alternative plurals when using this argument as a base to construct the capabilities, e.g. array(\'story\', \'stories\'). Default \'post\'.' => __('The string to use to build the read, edit, and delete capabilities. May be passed as an array to allow for alternative plurals when using this argument as a base to construct the capabilities, e.g. array(\'story\', \'stories\'). Default \'post\'.', 'bit-pi'),
+
+    'Capability type' => __('Capability type', 'bit-pi'),
+
+    'Whether there should be post type archives, or if a string, the archive slug to use. Will generate the proper rewrite rules if $rewrite is enabled. Default false.' => __('Whether there should be post type archives, or if a string, the archive slug to use. Will generate the proper rewrite rules if $rewrite is enabled. Default false.', 'bit-pi'),
+
+    'Has archive' => __('Has archive', 'bit-pi'),
+
+    'Triggers the handling of rewrites for this post type. To prevent rewrite, set to false. Defaults to true, using $post_type as slug. To specify rewrite rules, an array can be passed with any of these keys:' => __('Triggers the handling of rewrites for this post type. To prevent rewrite, set to false. Defaults to true, using $post_type as slug. To specify rewrite rules, an array can be passed with any of these keys:', 'bit-pi'),
+
+    'Rewrite' => __('Rewrite', 'bit-pi'),
+
+    'Custom post type slug to use instead of default.' => __('Custom post type slug to use instead of default.', 'bit-pi'),
+
+    'Custom Rewrite Rules' => __('Custom Rewrite Rules', 'bit-pi'),
+
+    'Should the permalink structure be prepended with the front base. (example: if your permalink structure is /blog/, then your links will be: false->/news/, true->/blog/news/). Defaults to true' => __('Should the permalink structure be prepended with the front base. (example: if your permalink structure is /blog/, then your links will be: false->/news/, true->/blog/news/). Defaults to true', 'bit-pi'),
+
+    'With Front' => __('With Front', 'bit-pi'),
+
+    'Sets the query_var key for this post type. Defaults to key. If false, a post type cannot be loaded at ?{query_var}={post_slug}. If specified as a string, the query {post_slug} will be valid.' => __('Sets the query_var key for this post type. Defaults to key. If false, a post type cannot be loaded at ?{query_var}={post_slug}. If specified as a string, the query {post_slug} will be valid.', 'bit-pi'),
+
+    'Query Var' => __('Query Var', 'bit-pi'),
+
+    'Custom query var slug to use instead of default.' => __('Custom query var slug to use instead of default.', 'bit-pi'),
+
+    'Custom Query Var' => __('Custom Query Var', 'bit-pi'),
+
+    'Post Type Name' => __('Post Type Name', 'bit-pi'),
+
+    'Enable this option if you want to delete the posts along with its post type.' => __('Enable this option if you want to delete the posts along with its post type.', 'bit-pi'),
+
+    'Delete Posts' => __('Delete Posts', 'bit-pi'),
+
+    'Taxonomy Slug' => __('Taxonomy Slug', 'bit-pi'),
+
+    'Block Name' => __('Block Name', 'bit-pi'),
+
+    'Meta Box Name' => __('Meta Box Name', 'bit-pi'),
+
+    'Form Name' => __('Form Name', 'bit-pi'),
+
+    'Form Id' => __('Form Id', 'bit-pi'),
+
+    'Meta Field Name' => __('Meta Field Name', 'bit-pi'),
+
+    'Menu Name' => __('Menu Name', 'bit-pi'),
+
+    'All Items' => __('All Items', 'bit-pi'),
+
+    'Add New' => __('Add New', 'bit-pi'),
+
+    'Add New item' => __('Add New item', 'bit-pi'),
+
+    'Edit Item' => __('Edit Item', 'bit-pi'),
+
+    'New Item' => __('New Item', 'bit-pi'),
+
+    'View Item' => __('View Item', 'bit-pi'),
+
+    'View Items' => __('View Items', 'bit-pi'),
+
+    'Search Items' => __('Search Items', 'bit-pi'),
+
+    'Not Found' => __('Not Found', 'bit-pi'),
+
+    'Not Found In Trash' => __('Not Found In Trash', 'bit-pi'),
+
+    'Parent' => __('Parent', 'bit-pi'),
+
+    'Featured Image' => __('Featured Image', 'bit-pi'),
+
+    'Set Featured Image' => __('Set Featured Image', 'bit-pi'),
+
+    'Remove Featured Image' => __('Remove Featured Image', 'bit-pi'),
+
+    'Archives' => __('Archives', 'bit-pi'),
+
+    'Insert into item' => __('Insert into item', 'bit-pi'),
+
+    'Uploaded to this Item' => __('Uploaded to this Item', 'bit-pi'),
+
+    'Filter Items List' => __('Filter Items List', 'bit-pi'),
+
+    'Items List Navigation' => __('Items List Navigation', 'bit-pi'),
+
+    'Items List' => __('Items List', 'bit-pi'),
+
+    'Filter by date' => __('Filter by date', 'bit-pi'),
+
+    'Item published' => __('Item published', 'bit-pi'),
+
+    'Item published privately' => __('Item published privately', 'bit-pi'),
+
+    'Item reverted to draft' => __('Item reverted to draft', 'bit-pi'),
+
+    'Item scheduled' => __('Item scheduled', 'bit-pi'),
+
+    'Item updated' => __('Item updated', 'bit-pi'),
+
+    'Admin Appearance' => __('Admin Appearance', 'bit-pi'),
+
+    'Admin Collapse' => __('Admin Collapse', 'bit-pi'),
+
+    'Admin Comments' => __('Admin Comments', 'bit-pi'),
+
+    'Admin Customizer' => __('Admin Customizer', 'bit-pi'),
+
+    'Admin Generic' => __('Admin Generic', 'bit-pi'),
+
+    'Admin Home' => __('Admin Home', 'bit-pi'),
+
+    'Admin Links' => __('Admin Links', 'bit-pi'),
+
+    'Admin Media' => __('Admin Media', 'bit-pi'),
+
+    'Admin Multisite' => __('Admin Multisite', 'bit-pi'),
+
+    'Admin Network' => __('Admin Network', 'bit-pi'),
+
+    'Admin Page' => __('Admin Page', 'bit-pi'),
+
+    'Admin Plugins' => __('Admin Plugins', 'bit-pi'),
+
+    'Admin Post' => __('Admin Post', 'bit-pi'),
+
+    'Admin Settings' => __('Admin Settings', 'bit-pi'),
+
+    'Admin Site Alt' => __('Admin Site Alt', 'bit-pi'),
+
+    'Admin Site Alt2' => __('Admin Site Alt2', 'bit-pi'),
+
+    'Admin Site Alt3' => __('Admin Site Alt3', 'bit-pi'),
+
+    'Admin Site' => __('Admin Site', 'bit-pi'),
+
+    'Admin Tools' => __('Admin Tools', 'bit-pi'),
+
+    'Admin Users' => __('Admin Users', 'bit-pi'),
+
+    'Airplane' => __('Airplane', 'bit-pi'),
+
+    'Album' => __('Album', 'bit-pi'),
+
+    'Align Center' => __('Align Center', 'bit-pi'),
+
+    'Align Full Width' => __('Align Full Width', 'bit-pi'),
+
+    'Align Left' => __('Align Left', 'bit-pi'),
+
+    'Align None' => __('Align None', 'bit-pi'),
+
+    'Align Pull Left' => __('Align Pull Left', 'bit-pi'),
+
+    'Align Pull Right' => __('Align Pull Right', 'bit-pi'),
+
+    'Align Right' => __('Align Right', 'bit-pi'),
+
+    'Align Wide' => __('Align Wide', 'bit-pi'),
+
+    'Amazon' => __('Amazon', 'bit-pi'),
+
+    'Analytics' => __('Analytics', 'bit-pi'),
+
+    'Archive' => __('Archive', 'bit-pi'),
+
+    'Arrow Down Alt' => __('Arrow Down Alt', 'bit-pi'),
+
+    'Arrow Down Alt2' => __('Arrow Down Alt2', 'bit-pi'),
+
+    'Arrow Down' => __('Arrow Down', 'bit-pi'),
+
+    'Arrow Left Alt' => __('Arrow Left Alt', 'bit-pi'),
+
+    'Arrow Left Alt2' => __('Arrow Left Alt2', 'bit-pi'),
+
+    'Arrow Left' => __('Arrow Left', 'bit-pi'),
+
+    'Arrow Right Alt' => __('Arrow Right Alt', 'bit-pi'),
+
+    'Arrow Right Alt2' => __('Arrow Right Alt2', 'bit-pi'),
+
+    'Arrow Right' => __('Arrow Right', 'bit-pi'),
+
+    'Arrow Up Alt' => __('Arrow Up Alt', 'bit-pi'),
+
+    'Arrow Up Alt2' => __('Arrow Up Alt2', 'bit-pi'),
+
+    'Arrow Up Duplicate' => __('Arrow Up Duplicate', 'bit-pi'),
+
+    'Arrow Up' => __('Arrow Up', 'bit-pi'),
+
+    'Art' => __('Art', 'bit-pi'),
+
+    'Awards' => __('Awards', 'bit-pi'),
+
+    'Backup' => __('Backup', 'bit-pi'),
+
+    'Bank' => __('Bank', 'bit-pi'),
+
+    'Beer' => __('Beer', 'bit-pi'),
+
+    'Bell' => __('Bell', 'bit-pi'),
+
+    'Block Default' => __('Block Default', 'bit-pi'),
+
+    'Book Alt' => __('Book Alt', 'bit-pi'),
+
+    'Book' => __('Book', 'bit-pi'),
+
+    'Buddicons Activity' => __('Buddicons Activity', 'bit-pi'),
+
+    'Buddicons Bbpress Logo' => __('Buddicons Bbpress Logo', 'bit-pi'),
+
+    'Buddicons Buddypress Logo' => __('Buddicons Buddypress Logo', 'bit-pi'),
+
+    'Buddicons Community' => __('Buddicons Community', 'bit-pi'),
+
+    'Buddicons Forums' => __('Buddicons Forums', 'bit-pi'),
+
+    'Buddicons Friends' => __('Buddicons Friends', 'bit-pi'),
+
+    'Buddicons Groups' => __('Buddicons Groups', 'bit-pi'),
+
+    'Buddicons Pm' => __('Buddicons Pm', 'bit-pi'),
+
+    'Buddicons Replies' => __('Buddicons Replies', 'bit-pi'),
+
+    'Buddicons Topics' => __('Buddicons Topics', 'bit-pi'),
+
+    'Buddicons Tracking' => __('Buddicons Tracking', 'bit-pi'),
+
+    'Building' => __('Building', 'bit-pi'),
+
+    'Businessman' => __('Businessman', 'bit-pi'),
+
+    'Businessperson' => __('Businessperson', 'bit-pi'),
+
+    'Businesswoman' => __('Businesswoman', 'bit-pi'),
+
+    'Button' => __('Button', 'bit-pi'),
+
+    'Calculator' => __('Calculator', 'bit-pi'),
+
+    'Calendar Alt' => __('Calendar Alt', 'bit-pi'),
+
+    'Calendar' => __('Calendar', 'bit-pi'),
+
+    'Camera Alt' => __('Camera Alt', 'bit-pi'),
+
+    'Camera' => __('Camera', 'bit-pi'),
+
+    'Car' => __('Car', 'bit-pi'),
+
+    'Carrot' => __('Carrot', 'bit-pi'),
+
+    'Cart' => __('Cart', 'bit-pi'),
+
+    'Category' => __('Category', 'bit-pi'),
+
+    'Chart Area' => __('Chart Area', 'bit-pi'),
+
+    'Chart Bar' => __('Chart Bar', 'bit-pi'),
+
+    'Chart Line' => __('Chart Line', 'bit-pi'),
+
+    'Chart Pie' => __('Chart Pie', 'bit-pi'),
+
+    'Clipboard' => __('Clipboard', 'bit-pi'),
+
+    'Clock' => __('Clock', 'bit-pi'),
+
+    'Cloud Saved' => __('Cloud Saved', 'bit-pi'),
+
+    'Cloud Upload' => __('Cloud Upload', 'bit-pi'),
+
+    'Cloud' => __('Cloud', 'bit-pi'),
+
+    'Code Standards' => __('Code Standards', 'bit-pi'),
+
+    'Coffee' => __('Coffee', 'bit-pi'),
+
+    'Color Picker' => __('Color Picker', 'bit-pi'),
+
+    'Columns' => __('Columns', 'bit-pi'),
+
+    'Controls Back' => __('Controls Back', 'bit-pi'),
+
+    'Controls Forward' => __('Controls Forward', 'bit-pi'),
+
+    'Controls Pause' => __('Controls Pause', 'bit-pi'),
+
+    'Controls Play' => __('Controls Play', 'bit-pi'),
+
+    'Controls Repeat' => __('Controls Repeat', 'bit-pi'),
+
+    'Controls Skipback' => __('Controls Skipback', 'bit-pi'),
+
+    'Controls Skipforward' => __('Controls Skipforward', 'bit-pi'),
+
+    'Controls Volumeoff' => __('Controls Volumeoff', 'bit-pi'),
+
+    'Controls Volumeon' => __('Controls Volumeon', 'bit-pi'),
+
+    'Cover Image' => __('Cover Image', 'bit-pi'),
+
+    'Database Add' => __('Database Add', 'bit-pi'),
+
+    'Database Export' => __('Database Export', 'bit-pi'),
+
+    'Database Import' => __('Database Import', 'bit-pi'),
+
+    'Database Remove' => __('Database Remove', 'bit-pi'),
+
+    'Database View' => __('Database View', 'bit-pi'),
+
+    'Database' => __('Database', 'bit-pi'),
+
+    'Desktop' => __('Desktop', 'bit-pi'),
+
+    'Dismiss' => __('Dismiss', 'bit-pi'),
+
+    'Download' => __('Download', 'bit-pi'),
+
+    'Drumstick' => __('Drumstick', 'bit-pi'),
+
+    'Edit Large' => __('Edit Large', 'bit-pi'),
+
+    'Edit Page' => __('Edit Page', 'bit-pi'),
+
+    'Editor Aligncenter' => __('Editor Aligncenter', 'bit-pi'),
+
+    'Editor Alignleft' => __('Editor Alignleft', 'bit-pi'),
+
+    'Editor Alignright' => __('Editor Alignright', 'bit-pi'),
+
+    'Editor Bold' => __('Editor Bold', 'bit-pi'),
+
+    'Editor Break' => __('Editor Break', 'bit-pi'),
+
+    'Editor Code Duplicate' => __('Editor Code Duplicate', 'bit-pi'),
+
+    'Editor Code' => __('Editor Code', 'bit-pi'),
+
+    'Editor Contract' => __('Editor Contract', 'bit-pi'),
+
+    'Editor Customchar' => __('Editor Customchar', 'bit-pi'),
+
+    'Editor Expand' => __('Editor Expand', 'bit-pi'),
+
+    'Editor Help' => __('Editor Help', 'bit-pi'),
+
+    'Editor Indent' => __('Editor Indent', 'bit-pi'),
+
+    'Editor Insertmore' => __('Editor Insertmore', 'bit-pi'),
+
+    'Editor Italic' => __('Editor Italic', 'bit-pi'),
+
+    'Editor Justify' => __('Editor Justify', 'bit-pi'),
+
+    'Editor Kitchensink' => __('Editor Kitchensink', 'bit-pi'),
+
+    'Editor Ltr' => __('Editor Ltr', 'bit-pi'),
+
+    'Editor Ol Rtl' => __('Editor Ol Rtl', 'bit-pi'),
+
+    'Editor Ol' => __('Editor Ol', 'bit-pi'),
+
+    'Editor Outdent' => __('Editor Outdent', 'bit-pi'),
+
+    'Editor Paragraph' => __('Editor Paragraph', 'bit-pi'),
+
+    'Editor Paste Text' => __('Editor Paste Text', 'bit-pi'),
+
+    'Editor Paste Word' => __('Editor Paste Word', 'bit-pi'),
+
+    'Editor Quote' => __('Editor Quote', 'bit-pi'),
+
+    'Editor Removeformatting' => __('Editor Removeformatting', 'bit-pi'),
+
+    'Editor Rtl' => __('Editor Rtl', 'bit-pi'),
+
+    'Editor Spellcheck' => __('Editor Spellcheck', 'bit-pi'),
+
+    'Editor Strikethrough' => __('Editor Strikethrough', 'bit-pi'),
+
+    'Editor Table' => __('Editor Table', 'bit-pi'),
+
+    'Editor Textcolor' => __('Editor Textcolor', 'bit-pi'),
+
+    'Editor Ul' => __('Editor Ul', 'bit-pi'),
+
+    'Editor Underline' => __('Editor Underline', 'bit-pi'),
+
+    'Editor Unlink' => __('Editor Unlink', 'bit-pi'),
+
+    'Editor Video' => __('Editor Video', 'bit-pi'),
+
+    'Ellipsis' => __('Ellipsis', 'bit-pi'),
+
+    'Email Alt' => __('Email Alt', 'bit-pi'),
+
+    'Email Alt2' => __('Email Alt2', 'bit-pi'),
+
+    'Embed Audio' => __('Embed Audio', 'bit-pi'),
+
+    'Embed Generic' => __('Embed Generic', 'bit-pi'),
+
+    'Embed Photo' => __('Embed Photo', 'bit-pi'),
+
+    'Embed Post' => __('Embed Post', 'bit-pi'),
+
+    'Embed Video' => __('Embed Video', 'bit-pi'),
+
+    'Excerpt View' => __('Excerpt View', 'bit-pi'),
+
+    'Exit' => __('Exit', 'bit-pi'),
+
+    'External' => __('External', 'bit-pi'),
+
+    'Facebook Alt' => __('Facebook Alt', 'bit-pi'),
+
+    'Facebook' => __('Facebook', 'bit-pi'),
+
+    'Feedback' => __('Feedback', 'bit-pi'),
+
+    'Filter' => __('Filter', 'bit-pi'),
+
+    'Flag' => __('Flag', 'bit-pi'),
+
+    'Food' => __('Food', 'bit-pi'),
+
+    'Format Aside' => __('Format Aside', 'bit-pi'),
+
+    'Format Audio' => __('Format Audio', 'bit-pi'),
+
+    'Format Chat' => __('Format Chat', 'bit-pi'),
+
+    'Format Gallery' => __('Format Gallery', 'bit-pi'),
+
+    'Format Image' => __('Format Image', 'bit-pi'),
+
+    'Format Quote' => __('Format Quote', 'bit-pi'),
+
+    'Format Status' => __('Format Status', 'bit-pi'),
+
+    'Format Video' => __('Format Video', 'bit-pi'),
+
+    'Forms' => __('Forms', 'bit-pi'),
+
+    'Fullscreen Alt' => __('Fullscreen Alt', 'bit-pi'),
+
+    'Fullscreen Exit Alt' => __('Fullscreen Exit Alt', 'bit-pi'),
+
+    'Games' => __('Games', 'bit-pi'),
+
+    'Google' => __('Google', 'bit-pi'),
+
+    'Googleplus' => __('Googleplus', 'bit-pi'),
+
+    'Grid View' => __('Grid View', 'bit-pi'),
+
+    'Groups' => __('Groups', 'bit-pi'),
+
+    'Hammer' => __('Hammer', 'bit-pi'),
+
+    'Heading' => __('Heading', 'bit-pi'),
+
+    'Heart' => __('Heart', 'bit-pi'),
+
+    'Hidden' => __('Hidden', 'bit-pi'),
+
+    'Hourglass' => __('Hourglass', 'bit-pi'),
+
+    'Html' => __('Html', 'bit-pi'),
+
+    'Id Alt' => __('Id Alt', 'bit-pi'),
+
+    'Id' => __('Id', 'bit-pi'),
+
+    'Image Crop' => __('Image Crop', 'bit-pi'),
+
+    'Image Filter' => __('Image Filter', 'bit-pi'),
+
+    'Image Flip Horizontal' => __('Image Flip Horizontal', 'bit-pi'),
+
+    'Image Flip Vertical' => __('Image Flip Vertical', 'bit-pi'),
+
+    'Image Rotate Left' => __('Image Rotate Left', 'bit-pi'),
+
+    'Image Rotate Right' => __('Image Rotate Right', 'bit-pi'),
+
+    'Image Rotate' => __('Image Rotate', 'bit-pi'),
+
+    'Images Alt' => __('Images Alt', 'bit-pi'),
+
+    'Images Alt2' => __('Images Alt2', 'bit-pi'),
+
+    'Index Card' => __('Index Card', 'bit-pi'),
+
+    'Info Outline' => __('Info Outline', 'bit-pi'),
+
+    'Info' => __('Info', 'bit-pi'),
+
+    'Insert After' => __('Insert After', 'bit-pi'),
+
+    'Insert Before' => __('Insert Before', 'bit-pi'),
+
+    'Insert' => __('Insert', 'bit-pi'),
+
+    'Instagram' => __('Instagram', 'bit-pi'),
+
+    'Laptop' => __('Laptop', 'bit-pi'),
+
+    'Layout' => __('Layout', 'bit-pi'),
+
+    'Leftright' => __('Leftright', 'bit-pi'),
+
+    'Lightbulb' => __('Lightbulb', 'bit-pi'),
+
+    'Linkedin' => __('Linkedin', 'bit-pi'),
+
+    'List View' => __('List View', 'bit-pi'),
+
+    'Location Alt' => __('Location Alt', 'bit-pi'),
+
+    'Location' => __('Location', 'bit-pi'),
+
+    'Lock Duplicate' => __('Lock Duplicate', 'bit-pi'),
+
+    'Lock' => __('Lock', 'bit-pi'),
+
+    'Marker' => __('Marker', 'bit-pi'),
+
+    'Media Archive' => __('Media Archive', 'bit-pi'),
+
+    'Media Audio' => __('Media Audio', 'bit-pi'),
+
+    'Media Code' => __('Media Code', 'bit-pi'),
+
+    'Media Default' => __('Media Default', 'bit-pi'),
+
+    'Media Document' => __('Media Document', 'bit-pi'),
+
+    'Media Interactive' => __('Media Interactive', 'bit-pi'),
+
+    'Media Spreadsheet' => __('Media Spreadsheet', 'bit-pi'),
+
+    'Media Text' => __('Media Text', 'bit-pi'),
+
+    'Media Video' => __('Media Video', 'bit-pi'),
+
+    'Megaphone' => __('Megaphone', 'bit-pi'),
+
+    'Menu Alt' => __('Menu Alt', 'bit-pi'),
+
+    'Menu Alt2' => __('Menu Alt2', 'bit-pi'),
+
+    'Menu Alt3' => __('Menu Alt3', 'bit-pi'),
+
+    'Menu' => __('Menu', 'bit-pi'),
+
+    'Microphone' => __('Microphone', 'bit-pi'),
+
+    'Migrate' => __('Migrate', 'bit-pi'),
+
+    'Minus' => __('Minus', 'bit-pi'),
+
+    'Money Alt' => __('Money Alt', 'bit-pi'),
+
+    'Money' => __('Money', 'bit-pi'),
+
+    'Move' => __('Move', 'bit-pi'),
+
+    'Nametag' => __('Nametag', 'bit-pi'),
+
+    'Networking' => __('Networking', 'bit-pi'),
+
+    'No Alt' => __('No Alt', 'bit-pi'),
+
+    'Open Folder' => __('Open Folder', 'bit-pi'),
+
+    'Palmtree' => __('Palmtree', 'bit-pi'),
+
+    'Paperclip' => __('Paperclip', 'bit-pi'),
+
+    'Pdf' => __('Pdf', 'bit-pi'),
+
+    'Performance' => __('Performance', 'bit-pi'),
+
+    'Pets' => __('Pets', 'bit-pi'),
+
+    'Phone' => __('Phone', 'bit-pi'),
+
+    'Pinterest' => __('Pinterest', 'bit-pi'),
+
+    'Playlist Audio' => __('Playlist Audio', 'bit-pi'),
+
+    'Playlist Video' => __('Playlist Video', 'bit-pi'),
+
+    'Plugins Checked' => __('Plugins Checked', 'bit-pi'),
+
+    'Plus Alt' => __('Plus Alt', 'bit-pi'),
+
+    'Plus Alt2' => __('Plus Alt2', 'bit-pi'),
+
+    'Plus' => __('Plus', 'bit-pi'),
+
+    'Podio' => __('Podio', 'bit-pi'),
+
+    'Portfolio' => __('Portfolio', 'bit-pi'),
+
+    'Post Status' => __('Post Status', 'bit-pi'),
+
+    'Pressthis' => __('Pressthis', 'bit-pi'),
+
+    'Printer' => __('Printer', 'bit-pi'),
+
+    'Privacy' => __('Privacy', 'bit-pi'),
+
+    'Products' => __('Products', 'bit-pi'),
+
+    'Randomize' => __('Randomize', 'bit-pi'),
+
+    'Reddit' => __('Reddit', 'bit-pi'),
+
+    'Redo' => __('Redo', 'bit-pi'),
+
+    'Remove' => __('Remove', 'bit-pi'),
+
+    'Rest Api' => __('Rest Api', 'bit-pi'),
+
+    'Rss' => __('Rss', 'bit-pi'),
+
+    'Screenoptions' => __('Screenoptions', 'bit-pi'),
+
+    'Share Alt' => __('Share Alt', 'bit-pi'),
+
+    'Share Alt2' => __('Share Alt2', 'bit-pi'),
+
+    'Share' => __('Share', 'bit-pi'),
+
+    'Shield Alt' => __('Shield Alt', 'bit-pi'),
+
+    'Shield' => __('Shield', 'bit-pi'),
+
+    'Shortcode' => __('Shortcode', 'bit-pi'),
+
+    'Slides' => __('Slides', 'bit-pi'),
+
+    'Smartphone' => __('Smartphone', 'bit-pi'),
+
+    'Smiley' => __('Smiley', 'bit-pi'),
+
+    'Sort' => __('Sort', 'bit-pi'),
+
+    'Sos' => __('Sos', 'bit-pi'),
+
+    'Spotify' => __('Spotify', 'bit-pi'),
+
+    'Star Empty' => __('Star Empty', 'bit-pi'),
+
+    'Star Filled' => __('Star Filled', 'bit-pi'),
+
+    'Star Half' => __('Star Half', 'bit-pi'),
+
+    'Sticky' => __('Sticky', 'bit-pi'),
+
+    'Store' => __('Store', 'bit-pi'),
+
+    'Superhero Alt' => __('Superhero Alt', 'bit-pi'),
+
+    'Superhero' => __('Superhero', 'bit-pi'),
+
+    'Table Col After' => __('Table Col After', 'bit-pi'),
+
+    'Table Col Before' => __('Table Col Before', 'bit-pi'),
+
+    'Table Col Delete' => __('Table Col Delete', 'bit-pi'),
+
+    'Table Row After' => __('Table Row After', 'bit-pi'),
+
+    'Table Row Before' => __('Table Row Before', 'bit-pi'),
+
+    'Table Row Delete' => __('Table Row Delete', 'bit-pi'),
+
+    'Tablet' => __('Tablet', 'bit-pi'),
+
+    'Tag' => __('Tag', 'bit-pi'),
+
+    'Tagcloud' => __('Tagcloud', 'bit-pi'),
+
+    'Testimonial' => __('Testimonial', 'bit-pi'),
+
+    'Text Page' => __('Text Page', 'bit-pi'),
+
+    'Thumbs Down' => __('Thumbs Down', 'bit-pi'),
+
+    'Thumbs Up' => __('Thumbs Up', 'bit-pi'),
+
+    'Tickets Alt' => __('Tickets Alt', 'bit-pi'),
+
+    'Tickets' => __('Tickets', 'bit-pi'),
+
+    'Tide' => __('Tide', 'bit-pi'),
+
+    'Translation' => __('Translation', 'bit-pi'),
+
+    'Trash' => __('Trash', 'bit-pi'),
+
+    'Twitch' => __('Twitch', 'bit-pi'),
+
+    'Twitter Alt' => __('Twitter Alt', 'bit-pi'),
+
+    'Twitter' => __('Twitter', 'bit-pi'),
+
+    'Undo' => __('Undo', 'bit-pi'),
+
+    'Universal Access Alt' => __('Universal Access Alt', 'bit-pi'),
+
+    'Universal Access' => __('Universal Access', 'bit-pi'),
+
+    'Unlock' => __('Unlock', 'bit-pi'),
+
+    'Update Alt' => __('Update Alt', 'bit-pi'),
+
+    'Upload' => __('Upload', 'bit-pi'),
+
+    'Vault' => __('Vault', 'bit-pi'),
+
+    'Video Alt' => __('Video Alt', 'bit-pi'),
+
+    'Video Alt2' => __('Video Alt2', 'bit-pi'),
+
+    'Video Alt3' => __('Video Alt3', 'bit-pi'),
+
+    'Visibility' => __('Visibility', 'bit-pi'),
+
+    'Warning' => __('Warning', 'bit-pi'),
+
+    'Welcome Add Page' => __('Welcome Add Page', 'bit-pi'),
+
+    'Welcome Comments' => __('Welcome Comments', 'bit-pi'),
+
+    'Welcome Learn More' => __('Welcome Learn More', 'bit-pi'),
+
+    'Welcome View Site' => __('Welcome View Site', 'bit-pi'),
+
+    'Welcome Widgets Menus' => __('Welcome Widgets Menus', 'bit-pi'),
+
+    'Welcome Write Blog' => __('Welcome Write Blog', 'bit-pi'),
+
+    'Whatsapp' => __('Whatsapp', 'bit-pi'),
+
+    'Wordpress Alt' => __('Wordpress Alt', 'bit-pi'),
+
+    'Wordpress' => __('Wordpress', 'bit-pi'),
+
+    'Xing' => __('Xing', 'bit-pi'),
+
+    'Yes Alt' => __('Yes Alt', 'bit-pi'),
+
+    'Youtube' => __('Youtube', 'bit-pi'),
+
+    'Group Name' => __('Group Name', 'bit-pi'),
+
+    'The post name/slug. Used for various queries for taxonomy content.' => __('The post name/slug. Used for various queries for taxonomy content.', 'bit-pi'),
+
+    'Slug' => __('Slug', 'bit-pi'),
+
+    'Additional Labels Field Map' => __('Additional Labels Field Map', 'bit-pi'),
+
+    'Whether to list the taxonomy in the Tag Cloud Widget controls. If not set, the default is inherited from $show_ui.' => __('Whether to list the taxonomy in the Tag Cloud Widget controls. If not set, the default is inherited from $show_ui.', 'bit-pi'),
+
+    'Show Tagcloud' => __('Show Tagcloud', 'bit-pi'),
+
+    'Whether to show the taxonomy in the quick/bulk edit panel. It not set, the default is inherited from $show_ui.' => __('Whether to show the taxonomy in the quick/bulk edit panel. It not set, the default is inherited from $show_ui.', 'bit-pi'),
+
+    'Show In Quick Edit' => __('Show In Quick Edit', 'bit-pi'),
+
+    'Show Admin Column' => __('Show Admin Column', 'bit-pi'),
+
+    'REST API Base Slug' => __('REST API Base Slug', 'bit-pi'),
+
+    'REST API Controller class namespace.' => __('REST API Controller class namespace.', 'bit-pi'),
+
+    'REST Controller Namespace' => __('REST Controller Namespace', 'bit-pi'),
+
+    'REST API Controller class name. Default is \'WP_REST_Terms_Controller\'.' => __('REST API Controller class name. Default is \'WP_REST_Terms_Controller\'.', 'bit-pi'),
+
+    'REST Controller Class' => __('REST Controller Class', 'bit-pi'),
+
+    'The string to use to build the read, edit, and delete capabilities. May be passed as an array to allow for alternative plurals when using this argument as a base to construct the capabilities, e.g. \'manage_terms\', \'edit_terms\', \'delete_terms\', \'assign_terms\'.' => __('The string to use to build the read, edit, and delete capabilities. May be passed as an array to allow for alternative plurals when using this argument as a base to construct the capabilities, e.g. \'manage_terms\', \'edit_terms\', \'delete_terms\', \'assign_terms\'.', 'bit-pi'),
+
+    'Capabilities' => __('Capabilities', 'bit-pi'),
+
+    'Allowed keys: \'name\', name of default term.|\'slug\', Slug for default term.|\'description\', Description for default term.' => __('Allowed keys: \'name\', name of default term.|\'slug\', Slug for default term.|\'description\', Description for default term.', 'bit-pi'),
+
+    'Default Term' => __('Default Term', 'bit-pi'),
+
+    'Whether terms in this taxonomy should be sorted in the order they are provided to wp_set_object_terms(). Default null which equates to false.' => __('Whether terms in this taxonomy should be sorted in the order they are provided to wp_set_object_terms(). Default null which equates to false.', 'bit-pi'),
+
+    'Create a Contact' => __('Create a Contact', 'bit-pi'),
+
+    'Update a Contact' => __('Update a Contact', 'bit-pi'),
+
+    'Update a Contact by Email' => __('Update a Contact by Email', 'bit-pi'),
+
+    'Update a contact in ActiveCampaign using their email address. If the contact does not exist, it will be created.' => __('Update a contact in ActiveCampaign using their email address. If the contact does not exist, it will be created.', 'bit-pi'),
+
+    'Create an Account' => __('Create an Account', 'bit-pi'),
+
+    'Update an Account' => __('Update an Account', 'bit-pi'),
+
+    'Create Deal' => __('Create Deal', 'bit-pi'),
+
+    'Add or Remove Tag from Contact' => __('Add or Remove Tag from Contact', 'bit-pi'),
+
+    'Add or Remove Contact from Automation' => __('Add or Remove Contact from Automation', 'bit-pi'),
+
+    'Subscribe Or Unsubscribe Contact from List' => __('Subscribe Or Unsubscribe Contact from List', 'bit-pi'),
+
+    'Find User' => __('Find User', 'bit-pi'),
+
+    'Find account' => __('Find account', 'bit-pi'),
+
+    'Find Account by Name' => __('Find Account by Name', 'bit-pi'),
+
+    'Find contact' => __('Find contact', 'bit-pi'),
+
+    'Find Contact by Email' => __('Find Contact by Email', 'bit-pi'),
+
+    'Get all contact' => __('Get all contact', 'bit-pi'),
+
+    'Get all account' => __('Get all account', 'bit-pi'),
+
+    'Get all User' => __('Get all User', 'bit-pi'),
+
+    'Webhook Automation' => __('Webhook Automation', 'bit-pi'),
+
+    'Enter contact ID, for the automation' => __('Enter contact ID, for the automation', 'bit-pi'),
+
+    'Contact ID' => __('Contact ID', 'bit-pi'),
+
+    'Enter automation ID, of the automation' => __('Enter automation ID, of the automation', 'bit-pi'),
+
+    'Automation ID' => __('Automation ID', 'bit-pi'),
+
+    'Choose the action for the automation' => __('Choose the action for the automation', 'bit-pi'),
+
+    'Enter contact ID, of the contact' => __('Enter contact ID, of the contact', 'bit-pi'),
+
+    'Enter tag ID, for the contact' => __('Enter tag ID, for the contact', 'bit-pi'),
+
+    'Tag ID' => __('Tag ID', 'bit-pi'),
+
+    'Choose the action for the tag' => __('Choose the action for the tag', 'bit-pi'),
+
+    'Enter name of the account' => __('Enter name of the account', 'bit-pi'),
+
+    'Enter account-url of the account' => __('Enter account-url of the account', 'bit-pi'),
+
+    'Account Url' => __('Account Url', 'bit-pi'),
+
+    'Enter owner-id of the contact' => __('Enter owner-id of the contact', 'bit-pi'),
+
+    'Owner' => __('Owner', 'bit-pi'),
+
+    'Field Id' => __('Field Id', 'bit-pi'),
+
+    'Field Value' => __('Field Value', 'bit-pi'),
+
+    'Currency' => __('Currency', 'bit-pi'),
+
+    'Field #{COUNT}' => __('Field #{COUNT}', 'bit-pi'),
+
+    'Custom Fields' => __('Custom Fields', 'bit-pi'),
+
+    'Enter email address of the contact' => __('Enter email address of the contact', 'bit-pi'),
+
+    'Email Address' => __('Email Address', 'bit-pi'),
+
+    'Enter first name of the contact' => __('Enter first name of the contact', 'bit-pi'),
+
+    'Enter last name of the contact' => __('Enter last name of the contact', 'bit-pi'),
+
+    'Enter phone-number of the contact' => __('Enter phone-number of the contact', 'bit-pi'),
+
+    'Phone Number' => __('Phone Number', 'bit-pi'),
+
+    'Enter the title of the deal' => __('Enter the title of the deal', 'bit-pi'),
+
+    'Enter the description of the deal' => __('Enter the description of the deal', 'bit-pi'),
+
+    'Enter currency for the deal' => __('Enter currency for the deal', 'bit-pi'),
+
+    'Enter value for the deal' => __('Enter value for the deal', 'bit-pi'),
+
+    'Enter stage ID for the deal' => __('Enter stage ID for the deal', 'bit-pi'),
+
+    'Stage' => __('Stage', 'bit-pi'),
+
+    'Enter owner ID for the deal' => __('Enter owner ID for the deal', 'bit-pi'),
+
+    'Enter account ID for the deal' => __('Enter account ID for the deal', 'bit-pi'),
+
+    'Account ID' => __('Account ID', 'bit-pi'),
+
+    'Enter contact ID for the deal' => __('Enter contact ID for the deal', 'bit-pi'),
+
+    'Enter account ID, to find the account' => __('Enter account ID, to find the account', 'bit-pi'),
+
+    'Enter account name to find the account' => __('Enter account name to find the account', 'bit-pi'),
+
+    'Account Name' => __('Account Name', 'bit-pi'),
+
+    'Enter contact ID, to find the contact' => __('Enter contact ID, to find the contact', 'bit-pi'),
+
+    'Enter email address to find the contact' => __('Enter email address to find the contact', 'bit-pi'),
+
+    'Enter email address to find the user' => __('Enter email address to find the user', 'bit-pi'),
+
+    'This event will fetch all the account of the profile' => __('This event will fetch all the account of the profile', 'bit-pi'),
+
+    'This event will fetch all the contact of the profile' => __('This event will fetch all the contact of the profile', 'bit-pi'),
+
+    'This event will fetch all the user of the profile' => __('This event will fetch all the user of the profile', 'bit-pi'),
+
+    'Subscribe to List' => __('Subscribe to List', 'bit-pi'),
+
+    'Unsubscribe from List' => __('Unsubscribe from List', 'bit-pi'),
+
+    'Email Opened' => __('Email Opened', 'bit-pi'),
+
+    'Link Clicked' => __('Link Clicked', 'bit-pi'),
+
+    'Email Forwarded' => __('Email Forwarded', 'bit-pi'),
+
+    'Email Shared' => __('Email Shared', 'bit-pi'),
+
+    'Hard Bounce' => __('Hard Bounce', 'bit-pi'),
+
+    'Contact Updated' => __('Contact Updated', 'bit-pi'),
+
+    'New Contact Added' => __('New Contact Added', 'bit-pi'),
+
+    'Contact Note Added' => __('Contact Note Added', 'bit-pi'),
+
+    'Contact Tag Added' => __('Contact Tag Added', 'bit-pi'),
+
+    'Contact Tag Removed' => __('Contact Tag Removed', 'bit-pi'),
+
+    'Deal Added' => __('Deal Added', 'bit-pi'),
+
+    'Deal Updated' => __('Deal Updated', 'bit-pi'),
+
+    'Deal Deleted' => __('Deal Deleted', 'bit-pi'),
+
+    'Account Added' => __('Account Added', 'bit-pi'),
+
+    'Account Updated' => __('Account Updated', 'bit-pi'),
+
+    'Account Deleted' => __('Account Deleted', 'bit-pi'),
+
+    'You can get your API key in your activeCampaign settings tab, developer sections' => __('You can get your API key in your activeCampaign settings tab, developer sections', 'bit-pi'),
+
+    'Url' => __('Url', 'bit-pi'),
+
+    'Enter Url' => __('Enter Url', 'bit-pi'),
+
+    'Enter contact ID, to subscribe or unsubscribe from the contact list' => __('Enter contact ID, to subscribe or unsubscribe from the contact list', 'bit-pi'),
+
+    'Enter automation ID, to subscribe or unsubscribe from the contact list' => __('Enter automation ID, to subscribe or unsubscribe from the contact list', 'bit-pi'),
+
+    'List ID' => __('List ID', 'bit-pi'),
+
+    'Choose the action for subscribe or unsubscribe' => __('Choose the action for subscribe or unsubscribe', 'bit-pi'),
+
+    'Subscribe' => __('Subscribe', 'bit-pi'),
+
+    'Unsubscribe' => __('Unsubscribe', 'bit-pi'),
+
+    'Enter account ID for updates' => __('Enter account ID for updates', 'bit-pi'),
+
+    'Enter contact ID for updates' => __('Enter contact ID for updates', 'bit-pi'),
+
+    'Enter name of the webhook' => __('Enter name of the webhook', 'bit-pi'),
+
+    'Select an event, that will attach to the webhook. The webhook will be triggered when the selected event occurs in activeCampaign.' => __('Select an event, that will attach to the webhook. The webhook will be triggered when the selected event occurs in activeCampaign.', 'bit-pi'),
+
+    'Select an Event' => __('Select an Event', 'bit-pi'),
+
+    'Enter source for the webhook' => __('Enter source for the webhook', 'bit-pi'),
+
+    'Source' => __('Source', 'bit-pi'),
+
+    'Public' => __('Public', 'bit-pi'),
+
+    'Make A Request' => __('Make A Request', 'bit-pi'),
+
+    'Set Ad Status' => __('Set Ad Status', 'bit-pi'),
+
+    'Ad Status Changed' => __('Ad Status Changed', 'bit-pi'),
+
+    'Ad Status Set Draft to Pending' => __('Ad Status Set Draft to Pending', 'bit-pi'),
+
+    'Ad Status Set Draft to Publish' => __('Ad Status Set Draft to Publish', 'bit-pi'),
+
+    'Ad Status Set Draft to Expired' => __('Ad Status Set Draft to Expired', 'bit-pi'),
+
+    'Ad Status Set Pending to Draft' => __('Ad Status Set Pending to Draft', 'bit-pi'),
+
+    'Ad Status Set Pending to Publish' => __('Ad Status Set Pending to Publish', 'bit-pi'),
+
+    'Ad Status Set Pending to Expired' => __('Ad Status Set Pending to Expired', 'bit-pi'),
+
+    'Ad Status Set Publish to Pending' => __('Ad Status Set Publish to Pending', 'bit-pi'),
+
+    'Ad Status Set Publish to Draft' => __('Ad Status Set Publish to Draft', 'bit-pi'),
+
+    'Ad Status Set Publish to Expired' => __('Ad Status Set Publish to Expired', 'bit-pi'),
+
+    'Ad Status Set Expired to Pending' => __('Ad Status Set Expired to Pending', 'bit-pi'),
+
+    'Ad Status Set Expired to Publish' => __('Ad Status Set Expired to Publish', 'bit-pi'),
+
+    'Ad Status Set Expired to Draft' => __('Ad Status Set Expired to Draft', 'bit-pi'),
+
+    'Enter the Ad ID to update its status.' => __('Enter the Ad ID to update its status.', 'bit-pi'),
+
+    'Ad ID' => __('Ad ID', 'bit-pi'),
+
+    'Select the status you want to set for the ad.' => __('Select the status you want to set for the ad.', 'bit-pi'),
+
+    'Ad Status' => __('Ad Status', 'bit-pi'),
+
+    'Publish' => __('Publish', 'bit-pi'),
+
+    'Draft' => __('Draft', 'bit-pi'),
+
+    'Pending' => __('Pending', 'bit-pi'),
+
+    'Expired' => __('Expired', 'bit-pi'),
+
+    'Add Store Credit to User' => __('Add Store Credit to User', 'bit-pi'),
+
+    'Remove Store Credit from User' => __('Remove Store Credit from User', 'bit-pi'),
+
+    'User Credit Exceeds Specific Amount' => __('User Credit Exceeds Specific Amount', 'bit-pi'),
+
+    'User Lifetime Credit Exceeds Specific Amount' => __('User Lifetime Credit Exceeds Specific Amount', 'bit-pi'),
+
+    'User Receives Store Credit' => __('User Receives Store Credit', 'bit-pi'),
+
+    'User Spends Store Credit' => __('User Spends Store Credit', 'bit-pi'),
+
+    'Enter the user email address to add store credit.' => __('Enter the user email address to add store credit.', 'bit-pi'),
+
+    'Enter the store credit amount to add to the user.' => __('Enter the store credit amount to add to the user.', 'bit-pi'),
+
+    'Credit Amount' => __('Credit Amount', 'bit-pi'),
+
+    'Get Options Page Field Value' => __('Get Options Page Field Value', 'bit-pi'),
+
+    'Get Post Custom Field Value' => __('Get Post Custom Field Value', 'bit-pi'),
+
+    'Get User Custom Field Value' => __('Get User Custom Field Value', 'bit-pi'),
+
+    'Update Group Field Value' => __('Update Group Field Value', 'bit-pi'),
+
+    'Update Options Page Field Value' => __('Update Options Page Field Value', 'bit-pi'),
+
+    'Update Post Custom Field Value' => __('Update Post Custom Field Value', 'bit-pi'),
+
+    'Update Repeater Field Value' => __('Update Repeater Field Value', 'bit-pi'),
+
+    'Update User Custom Field Value' => __('Update User Custom Field Value', 'bit-pi'),
+
+    'Options Page Field is Updated' => __('Options Page Field is Updated', 'bit-pi'),
+
+    'Post Custom Field is Updated' => __('Post Custom Field is Updated', 'bit-pi'),
+
+    'User Custom Field is Updated' => __('User Custom Field is Updated', 'bit-pi'),
+
+    'Enter the ACF option field name.' => __('Enter the ACF option field name.', 'bit-pi'),
+
+    'Field Name' => __('Field Name', 'bit-pi'),
+
+    'Enter the ACF field name.' => __('Enter the ACF field name.', 'bit-pi'),
+
+    'Enter the post ID to get the ACF value from.' => __('Enter the post ID to get the ACF value from.', 'bit-pi'),
+
+    'Post ID' => __('Post ID', 'bit-pi'),
+
+    'Enter the user ID to get the ACF value from.' => __('Enter the user ID to get the ACF value from.', 'bit-pi'),
+
+    'User ID' => __('User ID', 'bit-pi'),
+
+    'Enter the post ID.' => __('Enter the post ID.', 'bit-pi'),
+
+    'Enter the group field name.' => __('Enter the group field name.', 'bit-pi'),
+
+    'Group Field Name' => __('Group Field Name', 'bit-pi'),
+
+    'Enter the sub-field name.' => __('Enter the sub-field name.', 'bit-pi'),
+
+    'Sub Field Name' => __('Sub Field Name', 'bit-pi'),
+
+    'Enter the field value.' => __('Enter the field value.', 'bit-pi'),
+
+    'Enter the post ID to update.' => __('Enter the post ID to update.', 'bit-pi'),
+
+    'Enter the repeater field name.' => __('Enter the repeater field name.', 'bit-pi'),
+
+    'Repeater Field Name' => __('Repeater Field Name', 'bit-pi'),
+
+    'Enter the row index (0-based).' => __('Enter the row index (0-based).', 'bit-pi'),
+
+    'Row Index' => __('Row Index', 'bit-pi'),
+
+    'Enter the user ID to update.' => __('Enter the user ID to update.', 'bit-pi'),
+
+    'New affiliate approved' => __('New affiliate approved', 'bit-pi'),
+
+    'User became an affiliate' => __('User became an affiliate', 'bit-pi'),
+
+    'On Form Submit' => __('On Form Submit', 'bit-pi'),
+
+    'records management' => __('records management', 'bit-pi'),
+
+    'Create Record' => __('Create Record', 'bit-pi'),
+
+    'Update Record' => __('Update Record', 'bit-pi'),
+
+    'Delete Record' => __('Delete Record', 'bit-pi'),
+
+    'records search' => __('records search', 'bit-pi'),
+
+    'Search Record' => __('Search Record', 'bit-pi'),
+
+    'Get All Records' => __('Get All Records', 'bit-pi'),
+
+    'Select your Airtable Base from the list.' => __('Select your Airtable Base from the list.', 'bit-pi'),
+
+    'Select Base' => __('Select Base', 'bit-pi'),
+
+    'Select the table where you want to create a record.' => __('Select the table where you want to create a record.', 'bit-pi'),
+
+    'Select Table' => __('Select Table', 'bit-pi'),
+
+    'Select Field' => __('Select Field', 'bit-pi'),
+
+    'Map the fields to create a record. Select field names and provide their values.' => __('Map the fields to create a record. Select field names and provide their values.', 'bit-pi'),
+
+    'Record Fields' => __('Record Fields', 'bit-pi'),
+
+    'Refetch Fields' => __('Refetch Fields', 'bit-pi'),
+
+    'Select the table where you want to delete a record.' => __('Select the table where you want to delete a record.', 'bit-pi'),
+
+    'Enter the Record ID that you want to delete.' => __('Enter the Record ID that you want to delete.', 'bit-pi'),
+
+    'Record ID' => __('Record ID', 'bit-pi'),
+
+    'Select the table where you want to get a record.' => __('Select the table where you want to get a record.', 'bit-pi'),
+
+    'You can find your API key from' => __('You can find your API key from', 'bit-pi'),
+
+    'Here' => __('Here', 'bit-pi'),
+
+    'Enter the Record ID that you want to retrieve.' => __('Enter the Record ID that you want to retrieve.', 'bit-pi'),
+
+    'Select the table where you want to update a record.' => __('Select the table where you want to update a record.', 'bit-pi'),
+
+    'Select or enter the record ID you want to update.' => __('Select or enter the record ID you want to update.', 'bit-pi'),
+
+    'Map the fields to update the record. Select field names and provide their new values.' => __('Map the fields to update the record. Select field names and provide their new values.', 'bit-pi'),
+
+    'Watch Submission' => __('Watch Submission', 'bit-pi'),
+
+    'New Appointment Added' => __('New Appointment Added', 'bit-pi'),
+
+    'Appointment Status Updated' => __('Appointment Status Updated', 'bit-pi'),
+
+    'Appointment Cancelled' => __('Appointment Cancelled', 'bit-pi'),
+
+    'Appointment Rejected' => __('Appointment Rejected', 'bit-pi'),
+
+    'New Booking Added' => __('New Booking Added', 'bit-pi'),
+
+    'Booking Cancelled' => __('Booking Cancelled', 'bit-pi'),
+
+    'Booking Rescheduled' => __('Booking Rescheduled', 'bit-pi'),
+
+    'New Event Added' => __('New Event Added', 'bit-pi'),
+
+    'Event Updated' => __('Event Updated', 'bit-pi'),
+
+    'Event Booking Added' => __('Event Booking Added', 'bit-pi'),
+
+    'Event Booking updated' => __('Event Booking updated', 'bit-pi'),
+
+    'Event Booking Deleted' => __('Event Booking Deleted', 'bit-pi'),
+
+    'Run Actor' => __('Run Actor', 'bit-pi'),
+
+    'Get Last Actor Run' => __('Get Last Actor Run', 'bit-pi'),
+
+    'Get list of Runs' => __('Get list of Runs', 'bit-pi'),
+
+    'Get User Runs List' => __('Get User Runs List', 'bit-pi'),
+
+    'Run Task' => __('Run Task', 'bit-pi'),
+
+    'Get Last Task' => __('Get Last Task', 'bit-pi'),
+
+    'Scrape Single URL' => __('Scrape Single URL', 'bit-pi'),
+
+    'Get Dataset Items' => __('Get Dataset Items', 'bit-pi'),
+
+    'Create key-value record' => __('Create key-value record', 'bit-pi'),
+
+    'Get Record (Key-Value Store)' => __('Get Record (Key-Value Store)', 'bit-pi'),
+
+    'Actor Run Finished' => __('Actor Run Finished', 'bit-pi'),
+
+    'Task Run Finished' => __('Task Run Finished', 'bit-pi'),
+
+    'Select whether to monitor an actor or a task.' => __('Select whether to monitor an actor or a task.', 'bit-pi'),
+
+    'Type' => __('Type', 'bit-pi'),
+
+    'Actor' => __('Actor', 'bit-pi'),
+
+    'Task' => __('Task', 'bit-pi'),
+
+    'Select type' => __('Select type', 'bit-pi'),
+
+    'Select an actor to run.' => __('Select an actor to run.', 'bit-pi'),
+
+    'Select an actor' => __('Select an actor', 'bit-pi'),
+
+    'Select a task to run.' => __('Select a task to run.', 'bit-pi'),
+
+    'Select a task' => __('Select a task', 'bit-pi'),
+
+    'Filter runs by status.' => __('Filter runs by status.', 'bit-pi'),
+
+    'SUCCEEDED' => __('SUCCEEDED', 'bit-pi'),
+
+    'ABORTED' => __('ABORTED', 'bit-pi'),
+
+    'FAILED' => __('FAILED', 'bit-pi'),
+
+    'TIMED OUT' => __('TIMED OUT', 'bit-pi'),
+
+    'CREATED' => __('CREATED', 'bit-pi'),
+
+    'RESURRECTED' => __('RESURRECTED', 'bit-pi'),
+
+    'Please select a connection' => __('Please select a connection', 'bit-pi'),
+
+    'Please select a type' => __('Please select a type', 'bit-pi'),
+
+    'Please select an Actor' => __('Please select an Actor', 'bit-pi'),
+
+    'Please select a Task' => __('Please select a Task', 'bit-pi'),
+
+    'Please select a Status' => __('Please select a Status', 'bit-pi'),
+
+    'Specify if you want to use a specific Key-Value Store ID' => __('Specify if you want to use a specific Key-Value Store ID', 'bit-pi'),
+
+    'Key-Value Store ID' => __('Key-Value Store ID', 'bit-pi'),
+
+    'Key of the record to create or update in the key-value store' => __('Key of the record to create or update in the key-value store', 'bit-pi'),
+
+    'Record Key' => __('Record Key', 'bit-pi'),
+
+    'Value of the record to be created or updated in the key-value store, e.g., {"name": "new-store-name"}.' => __('Value of the record to be created or updated in the key-value store, e.g., {"name": "new-store-name"}.', 'bit-pi'),
+
+    'Record Value' => __('Record Value', 'bit-pi'),
+
+    'Enter the dataset ID to retrieve items from' => __('Enter the dataset ID to retrieve items from', 'bit-pi'),
+
+    'Dataset ID' => __('Dataset ID', 'bit-pi'),
+
+    'Maximum number of items to return. By default there is no limit.' => __('Maximum number of items to return. By default there is no limit.', 'bit-pi'),
+
+    'Limit' => __('Limit', 'bit-pi'),
+
+    'Number of items that should be skipped at the start. The default value is 0.' => __('Number of items that should be skipped at the start. The default value is 0.', 'bit-pi'),
+
+    'Offset' => __('Offset', 'bit-pi'),
+
+    'Return clean items without metadata.' => __('Return clean items without metadata.', 'bit-pi'),
+
+    'Clean' => __('Clean', 'bit-pi'),
+
+    'Select an actor to get the last run.' => __('Select an actor to get the last run.', 'bit-pi'),
+
+    'Filter runs by their status' => __('Filter runs by their status', 'bit-pi'),
+
+    'ABORTING' => __('ABORTING', 'bit-pi'),
+
+    'READY' => __('READY', 'bit-pi'),
+
+    'RUNNING' => __('RUNNING', 'bit-pi'),
+
+    'TIMED-OUT' => __('TIMED-OUT', 'bit-pi'),
+
+    'TIMING-OUT' => __('TIMING-OUT', 'bit-pi'),
+
+    'Select an actor to get runs from.' => __('Select an actor to get runs from.', 'bit-pi'),
+
+    'Maximum number of array elements to return. The default value as well as the maximum is 1000.' => __('Maximum number of array elements to return. The default value as well as the maximum is 1000.', 'bit-pi'),
+
+    'Number of array elements that should be skipped at the start. The default value is 0.' => __('Number of array elements that should be skipped at the start. The default value is 0.', 'bit-pi'),
+
+    'Return runs in descending order based on their start time' => __('Return runs in descending order based on their start time', 'bit-pi'),
+
+    'Desc' => __('Desc', 'bit-pi'),
+
+    'ALL' => __('ALL', 'bit-pi'),
+
+    'You can get your API token from your Apify account settings at <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.apify.com/account/integrations">Apify Api Settings</a>' => __('You can get your API token from your Apify account settings at <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.apify.com/account/integrations">Apify Api Settings</a>', 'bit-pi'),
+
+    'API Token' => __('API Token', 'bit-pi'),
+
+    'We have attached the webhook to your Apify account.' => __('We have attached the webhook to your Apify account.', 'bit-pi'),
+
+    'Failed to create webhook. Please try again.' => __('Failed to create webhook. Please try again.', 'bit-pi'),
+
+    'Run the actor synchronously and wait for it to finish' => __('Run the actor synchronously and wait for it to finish', 'bit-pi'),
+
+    'Run Synchronously' => __('Run Synchronously', 'bit-pi'),
+
+    'Build version to run (e.g., "latest" or specific build number)' => __('Build version to run (e.g., "latest" or specific build number)', 'bit-pi'),
+
+    'Build' => __('Build', 'bit-pi'),
+
+    'Enter Timeout in seconds' => __('Enter Timeout in seconds', 'bit-pi'),
+
+    'Timeout (seconds)' => __('Timeout (seconds)', 'bit-pi'),
+
+    'Select memory size for the actor run' => __('Select memory size for the actor run', 'bit-pi'),
+
+    'Memory (MB)' => __('Memory (MB)', 'bit-pi'),
+
+    '128 MB' => __('128 MB', 'bit-pi'),
+
+    '256 MB' => __('256 MB', 'bit-pi'),
+
+    '512 MB' => __('512 MB', 'bit-pi'),
+
+    '1024 MB (1 GB)' => __('1024 MB (1 GB)', 'bit-pi'),
+
+    '2048 MB (2 GB)' => __('2048 MB (2 GB)', 'bit-pi'),
+
+    '4096 MB (4 GB)' => __('4096 MB (4 GB)', 'bit-pi'),
+
+    '8192 MB (8 GB)' => __('8192 MB (8 GB)', 'bit-pi'),
+
+    '16384 MB (16 GB)' => __('16384 MB (16 GB)', 'bit-pi'),
+
+    '32768 MB (32 GB)' => __('32768 MB (32 GB)', 'bit-pi'),
+
+    'Enter the URL to scrape' => __('Enter the URL to scrape', 'bit-pi'),
+
+    'URL' => __('URL', 'bit-pi'),
+
+    'Select the crawler type to use for scraping.' => __('Select the crawler type to use for scraping.', 'bit-pi'),
+
+    'Crawler Type' => __('Crawler Type', 'bit-pi'),
+
+    'Cheerio' => __('Cheerio', 'bit-pi'),
+
+    'JSDOM' => __('JSDOM', 'bit-pi'),
+
+    'Playwright Chrome' => __('Playwright Chrome', 'bit-pi'),
+
+    'New Appointment Booked' => __('New Appointment Booked', 'bit-pi'),
+
+    'Booking Status Updated' => __('Booking Status Updated', 'bit-pi'),
+
+    'Form Submission' => __('Form Submission', 'bit-pi'),
+
+    'Select a form' => __('Select a form', 'bit-pi'),
+
+    'User registered via ARMember form' => __('User registered via ARMember form', 'bit-pi'),
+
+    'User updated profile via ARMember form' => __('User updated profile via ARMember form', 'bit-pi'),
+
+    'Member added by admin' => __('Member added by admin', 'bit-pi'),
+
+    'User canceled subscription' => __('User canceled subscription', 'bit-pi'),
+
+    'Admin changed user subscription plan' => __('Admin changed user subscription plan', 'bit-pi'),
+
+    'Create Task' => __('Create Task', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://app.asana.com/0/my-apps" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://app.asana.com/0/my-apps" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Projects' => __('Projects', 'bit-pi'),
+
+    'Select a project' => __('Select a project', 'bit-pi'),
+
+    'Sections' => __('Sections', 'bit-pi'),
+
+    'Select a section' => __('Select a section', 'bit-pi'),
+
+    'Tasks' => __('Tasks', 'bit-pi'),
+
+    'Select a tag' => __('Select a tag', 'bit-pi'),
+
+    'Column' => __('Column', 'bit-pi'),
+
+    'Field Mapping' => __('Field Mapping', 'bit-pi'),
+
+    'Notes' => __('Notes', 'bit-pi'),
+
+    'Approval Status' => __('Approval Status', 'bit-pi'),
+
+    'Start At' => __('Start At', 'bit-pi'),
+
+    'Start On' => __('Start On', 'bit-pi'),
+
+    'Due At' => __('Due At', 'bit-pi'),
+
+    'Due On' => __('Due On', 'bit-pi'),
+
+    'Completed' => __('Completed', 'bit-pi'),
+
+    'User created a new topic in a forum' => __('User created a new topic in a forum', 'bit-pi'),
+
+    'User replied to a topic in a forum' => __('User replied to a topic in a forum', 'bit-pi'),
+
+    'Award Achievement to User' => __('Award Achievement to User', 'bit-pi'),
+
+    'Enter the user ID or email.' => __('Enter the user ID or email.', 'bit-pi'),
+
+    'Enter the achievement ID to award.' => __('Enter the achievement ID to award.', 'bit-pi'),
+
+    'Achievement ID' => __('Achievement ID', 'bit-pi'),
+
+    'Topic Created' => __('Topic Created', 'bit-pi'),
+
+    'Reply To Topic' => __('Reply To Topic', 'bit-pi'),
+
+    'Contact Form Submission' => __('Contact Form Submission', 'bit-pi'),
+
+    'Login Form Submission' => __('Login Form Submission', 'bit-pi'),
+
+    'Subscribe Form Submission' => __('Subscribe Form Submission', 'bit-pi'),
+
+    'Create Contact' => __('Create Contact', 'bit-pi'),
+
+    'Update Contact' => __('Update Contact', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://ui.benchmarkemail.com/Integrate#API">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://ui.benchmarkemail.com/Integrate#API">Here</a>', 'bit-pi'),
+
+    'Contact list' => __('Contact list', 'bit-pi'),
+
+    'Select a list' => __('Select a list', 'bit-pi'),
+
+    'Add Contact Field' => __('Add Contact Field', 'bit-pi'),
+
+    'Middle Name' => __('Middle Name', 'bit-pi'),
+
+    'Must need contact id for update existing contact' => __('Must need contact id for update existing contact', 'bit-pi'),
+
+    'Post Message to Chatroom' => __('Post Message to Chatroom', 'bit-pi'),
+
+    'Send Private Message' => __('Send Private Message', 'bit-pi'),
+
+    'New Message Received' => __('New Message Received', 'bit-pi'),
+
+    'Enter the email address of the user who will send the message.' => __('Enter the email address of the user who will send the message.', 'bit-pi'),
+
+    'Sender User Email' => __('Sender User Email', 'bit-pi'),
+
+    'Enter the chatroom ID where the message will be posted.' => __('Enter the chatroom ID where the message will be posted.', 'bit-pi'),
+
+    'Chatroom ID' => __('Chatroom ID', 'bit-pi'),
+
+    'Enter the subject of the message.' => __('Enter the subject of the message.', 'bit-pi'),
+
+    'Message Subject' => __('Message Subject', 'bit-pi'),
+
+    'Enter the content of the message.' => __('Enter the content of the message.', 'bit-pi'),
+
+    'Message Content' => __('Message Content', 'bit-pi'),
+
+    'Enter the email address of the user who will receive the message.' => __('Enter the email address of the user who will receive the message.', 'bit-pi'),
+
+    'Receiver User Email' => __('Receiver User Email', 'bit-pi'),
+
+    'Optional unique tag to identify the conversation thread.' => __('Optional unique tag to identify the conversation thread.', 'bit-pi'),
+
+    'Unique Tag' => __('Unique Tag', 'bit-pi'),
+
+    'Submit Success' => __('Submit Success', 'bit-pi'),
+
+    'Facebook Post Published' => __('Facebook Post Published', 'bit-pi'),
+
+    'LinkedIn Post Published' => __('LinkedIn Post Published', 'bit-pi'),
+
+    'Discord Post Published' => __('Discord Post Published', 'bit-pi'),
+
+    'Instagram Post Published' => __('Instagram Post Published', 'bit-pi'),
+
+    'Pinterest Post Published' => __('Pinterest Post Published', 'bit-pi'),
+
+    'Threads Post Published' => __('Threads Post Published', 'bit-pi'),
+
+    'Tumblr Post Published' => __('Tumblr Post Published', 'bit-pi'),
+
+    'X (Twitter) Post Published' => __('X (Twitter) Post Published', 'bit-pi'),
+
+    'Google Business Profile Post Published' => __('Google Business Profile Post Published', 'bit-pi'),
+
+    'TikTok Post Published' => __('TikTok Post Published', 'bit-pi'),
+
+    'Bluesky Post Published' => __('Bluesky Post Published', 'bit-pi'),
+
+    'Telegram Post Published' => __('Telegram Post Published', 'bit-pi'),
+
+    'Line Post Published' => __('Line Post Published', 'bit-pi'),
+
+    'Post Published From Any Platform' => __('Post Published From Any Platform', 'bit-pi'),
+
+    'Add Contacts To list' => __('Add Contacts To list', 'bit-pi'),
+
+    'Delete a Contact' => __('Delete a Contact', 'bit-pi'),
+
+    'Remove a contact from a list' => __('Remove a contact from a list', 'bit-pi'),
+
+    'Select the contact list to add contacts to.' => __('Select the contact list to add contacts to.', 'bit-pi'),
+
+    'Select a List' => __('Select a List', 'bit-pi'),
+
+    'Emails to add to a list. You can pass a maximum of 150 emails for addition in one request.' => __('Emails to add to a list. You can pass a maximum of 150 emails for addition in one request.', 'bit-pi'),
+
+    'Email #{COUNT}' => __('Email #{COUNT}', 'bit-pi'),
+
+    'Emails' => __('Emails', 'bit-pi'),
+
+    'Email address of the user. Mandatory if SMS field is not passed in Attributes.' => __('Email address of the user. Mandatory if SMS field is not passed in Attributes.', 'bit-pi'),
+
+    'Add Attributes' => __('Add Attributes', 'bit-pi'),
+
+    'Attribute #{COUNT}' => __('Attribute #{COUNT}', 'bit-pi'),
+
+    'Attribute Fields' => __('Attribute Fields', 'bit-pi'),
+
+    'Select the contact list to create contacts to.' => __('Select the contact list to create contacts to.', 'bit-pi'),
+
+    'Select Advance Feature' => __('Select Advance Feature', 'bit-pi'),
+
+    'Set this field to blacklist the contact for emails.' => __('Set this field to blacklist the contact for emails.', 'bit-pi'),
+
+    'Email blacklisted' => __('Email blacklisted', 'bit-pi'),
+
+    'Select Email For Blacklist' => __('Select Email For Blacklist', 'bit-pi'),
+
+    'Set this field to blacklist the contact for SMS.' => __('Set this field to blacklist the contact for SMS.', 'bit-pi'),
+
+    'SMS blacklisted' => __('SMS blacklisted', 'bit-pi'),
+
+    'Select SMS For Blacklist' => __('Select SMS For Blacklist', 'bit-pi'),
+
+    'Facilitate to update the existing contact in the same request (updateEnabled is true).' => __('Facilitate to update the existing contact in the same request (updateEnabled is true).', 'bit-pi'),
+
+    'Update Enabled' => __('Update Enabled', 'bit-pi'),
+
+    'Select For Update' => __('Select For Update', 'bit-pi'),
+
+    'Transactional email forbidden sender for contact. Use only for email Contact (updateEnabled is true).' => __('Transactional email forbidden sender for contact. Use only for email Contact (updateEnabled is true).', 'bit-pi'),
+
+    'SMTP Sender #{COUNT}' => __('SMTP Sender #{COUNT}', 'bit-pi'),
+
+    'SMTP blacklist sender' => __('SMTP blacklist sender', 'bit-pi'),
+
+    'Enter email address of the contact to delete.' => __('Enter email address of the contact to delete.', 'bit-pi'),
+
+    'Email address' => __('Email address', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.brevo.com/settings/keys/api">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.brevo.com/settings/keys/api">Here</a>', 'bit-pi'),
+
+    'Select the contact list to remove contacts from.' => __('Select the contact list to remove contacts from.', 'bit-pi'),
+
+    'Choose either yes or no here. Yes, to remove all existing contacts from a list.' => __('Choose either yes or no here. Yes, to remove all existing contacts from a list.', 'bit-pi'),
+
+    'Remove All?' => __('Remove All?', 'bit-pi'),
+
+    'Select to Remove All' => __('Select to Remove All', 'bit-pi'),
+
+    'Create Activity Post' => __('Create Activity Post', 'bit-pi'),
+
+    'Create Group Post' => __('Create Group Post', 'bit-pi'),
+
+    'Create User Activity Post' => __('Create User Activity Post', 'bit-pi'),
+
+    'Add User to Group' => __('Add User to Group', 'bit-pi'),
+
+    'Update Member Profile Type' => __('Update Member Profile Type', 'bit-pi'),
+
+    'Create Group' => __('Create Group', 'bit-pi'),
+
+    'Remove Friend Connection' => __('Remove Friend Connection', 'bit-pi'),
+
+    'Follow User' => __('Follow User', 'bit-pi'),
+
+    'Get Forum Subscribers' => __('Get Forum Subscribers', 'bit-pi'),
+
+    'Create Forum Topic Reply' => __('Create Forum Topic Reply', 'bit-pi'),
+
+    'Create Forum Topic' => __('Create Forum Topic', 'bit-pi'),
+
+    'Remove User from Group' => __('Remove User from Group', 'bit-pi'),
+
+    'Send Friend Request' => __('Send Friend Request', 'bit-pi'),
+
+    'Send Group Message' => __('Send Group Message', 'bit-pi'),
+
+    'Send Group Notification' => __('Send Group Notification', 'bit-pi'),
+
+    'Update Extended Profile' => __('Update Extended Profile', 'bit-pi'),
+
+    'Update User Status' => __('Update User Status', 'bit-pi'),
+
+    'Stop Following User' => __('Stop Following User', 'bit-pi'),
+
+    'Subscribe to Forum' => __('Subscribe to Forum', 'bit-pi'),
+
+    'Friend Request Accepted' => __('Friend Request Accepted', 'bit-pi'),
+
+    'Account Activated' => __('Account Activated', 'bit-pi'),
+
+    'Group Created' => __('Group Created', 'bit-pi'),
+
+    'New Follower Gained' => __('New Follower Gained', 'bit-pi'),
+
+    'Private Group Joined' => __('Private Group Joined', 'bit-pi'),
+
+    'Public Group Joined' => __('Public Group Joined', 'bit-pi'),
+
+    'Specific Group Type Joined' => __('Specific Group Type Joined', 'bit-pi'),
+
+    'Group Left' => __('Group Left', 'bit-pi'),
+
+    'Private Group Left' => __('Private Group Left', 'bit-pi'),
+
+    'Profile Type Changed' => __('Profile Type Changed', 'bit-pi'),
+
+    'Private Message Received' => __('Private Message Received', 'bit-pi'),
+
+    'Private Group Access Requested' => __('Private Group Access Requested', 'bit-pi'),
+
+    'Friend Request Sent' => __('Friend Request Sent', 'bit-pi'),
+
+    'Profile Updated' => __('Profile Updated', 'bit-pi'),
+
+    'Enter the email address of the user who will post the activity.' => __('Enter the email address of the user who will post the activity.', 'bit-pi'),
+
+    'Author Email' => __('Author Email', 'bit-pi'),
+
+    'Enter the content of the activity post.' => __('Enter the content of the activity post.', 'bit-pi'),
+
+    'Activity Content' => __('Activity Content', 'bit-pi'),
+
+    'Enter the action text for the activity (optional).' => __('Enter the action text for the activity (optional).', 'bit-pi'),
+
+    'Activity Action' => __('Activity Action', 'bit-pi'),
+
+    'Enter the primary link URL for the activity (optional).' => __('Enter the primary link URL for the activity (optional).', 'bit-pi'),
+
+    'Activity Action Link' => __('Activity Action Link', 'bit-pi'),
+
+    'Hide this activity from the sitewide activity feed.' => __('Hide this activity from the sitewide activity feed.', 'bit-pi'),
+
+    'Hide Sitewide' => __('Hide Sitewide', 'bit-pi'),
+
+    'Select the group where you want to add the post.' => __('Select the group where you want to add the post.', 'bit-pi'),
+
+    'Select Group' => __('Select Group', 'bit-pi'),
+
+    'Enter the user ID whose activity feed you want to post to.' => __('Enter the user ID whose activity feed you want to post to.', 'bit-pi'),
+
+    'User Activity ID' => __('User Activity ID', 'bit-pi'),
+
+    'Enter the email address of the user you want to add to the group.' => __('Enter the email address of the user you want to add to the group.', 'bit-pi'),
+
+    'Select the group(s) to which you want to add the user.' => __('Select the group(s) to which you want to add the user.', 'bit-pi'),
+
+    'Select Group(s)' => __('Select Group(s)', 'bit-pi'),
+
+    'Enter the email address of the user whose member type you want to change.' => __('Enter the email address of the user whose member type you want to change.', 'bit-pi'),
+
+    'Select the profile type to assign to the user.' => __('Select the profile type to assign to the user.', 'bit-pi'),
+
+    'Profile Type' => __('Profile Type', 'bit-pi'),
+
+    'Enter the name of the group you want to create.' => __('Enter the name of the group you want to create.', 'bit-pi'),
+
+    'Select the privacy status of the group.' => __('Select the privacy status of the group.', 'bit-pi'),
+
+    'Group Privacy Status' => __('Group Privacy Status', 'bit-pi'),
+
+    'Private' => __('Private', 'bit-pi'),
+
+    'Enter the email address of the user who will be the group creator.' => __('Enter the email address of the user who will be the group creator.', 'bit-pi'),
+
+    'Group Creator Email' => __('Group Creator Email', 'bit-pi'),
+
+    'Select the group type.' => __('Select the group type.', 'bit-pi'),
+
+    'Group Type' => __('Group Type', 'bit-pi'),
+
+    'Enter the email address of the user who will end the friendship.' => __('Enter the email address of the user who will end the friendship.', 'bit-pi'),
+
+    'Enter the email address of the friend to remove.' => __('Enter the email address of the friend to remove.', 'bit-pi'),
+
+    'Friend Email' => __('Friend Email', 'bit-pi'),
+
+    'Enter the email address of the user who will follow (follower).' => __('Enter the email address of the user who will follow (follower).', 'bit-pi'),
+
+    'Follower Email' => __('Follower Email', 'bit-pi'),
+
+    'Enter the email address of the user to be followed (leader).' => __('Enter the email address of the user to be followed (leader).', 'bit-pi'),
+
+    'User to Follow Email' => __('User to Follow Email', 'bit-pi'),
+
+    'Enter the ID of the forum to get subscribers from.' => __('Enter the ID of the forum to get subscribers from.', 'bit-pi'),
+
+    'Forum ID' => __('Forum ID', 'bit-pi'),
+
+    'Enter Forum ID' => __('Enter Forum ID', 'bit-pi'),
+
+    'Select the forum containing the topic.' => __('Select the forum containing the topic.', 'bit-pi'),
+
+    'Select Forum' => __('Select Forum', 'bit-pi'),
+
+    'Enter the topic ID to reply to.' => __('Enter the topic ID to reply to.', 'bit-pi'),
+
+    'Topic ID' => __('Topic ID', 'bit-pi'),
+
+    'Enter the title of the reply.' => __('Enter the title of the reply.', 'bit-pi'),
+
+    'Reply Title' => __('Reply Title', 'bit-pi'),
+
+    'Enter the content of the reply.' => __('Enter the content of the reply.', 'bit-pi'),
+
+    'Reply Content' => __('Reply Content', 'bit-pi'),
+
+    'Enter the email address of the user who will create the reply.' => __('Enter the email address of the user who will create the reply.', 'bit-pi'),
+
+    'Reply Author Email' => __('Reply Author Email', 'bit-pi'),
+
+    'Select the forum where you want to post the topic.' => __('Select the forum where you want to post the topic.', 'bit-pi'),
+
+    'Enter the title of the topic.' => __('Enter the title of the topic.', 'bit-pi'),
+
+    'Topic Title' => __('Topic Title', 'bit-pi'),
+
+    'Enter the content of the topic.' => __('Enter the content of the topic.', 'bit-pi'),
+
+    'Topic Content' => __('Topic Content', 'bit-pi'),
+
+    'Enter the email address of the user who will create the topic.' => __('Enter the email address of the user who will create the topic.', 'bit-pi'),
+
+    'Topic Creator Email' => __('Topic Creator Email', 'bit-pi'),
+
+    'Enter the email address of the user you want to remove from the group.' => __('Enter the email address of the user you want to remove from the group.', 'bit-pi'),
+
+    'Select the group(s) to remove the user from, or select "all" to remove from all groups.' => __('Select the group(s) to remove the user from, or select "all" to remove from all groups.', 'bit-pi'),
+
+    'Enter the email address of the user who will send the friendship request.' => __('Enter the email address of the user who will send the friendship request.', 'bit-pi'),
+
+    'Sender Email' => __('Sender Email', 'bit-pi'),
+
+    'Enter the email address of the user who will receive the friendship request.' => __('Enter the email address of the user who will receive the friendship request.', 'bit-pi'),
+
+    'Receiver Email' => __('Receiver Email', 'bit-pi'),
+
+    'Select the group whose members will receive the message.' => __('Select the group whose members will receive the message.', 'bit-pi'),
+
+    'Enter the email address(es) of the user(s) who will receive the message. Separate multiple emails with commas.' => __('Enter the email address(es) of the user(s) who will receive the message. Separate multiple emails with commas.', 'bit-pi'),
+
+    'Receiver Email(s)' => __('Receiver Email(s)', 'bit-pi'),
+
+    'Select the group whose members will receive the notification.' => __('Select the group whose members will receive the notification.', 'bit-pi'),
+
+    'Enter the content of the notification.' => __('Enter the content of the notification.', 'bit-pi'),
+
+    'Notification Content' => __('Notification Content', 'bit-pi'),
+
+    'Enter the link of the notification.' => __('Enter the link of the notification.', 'bit-pi'),
+
+    'Notification Link' => __('Notification Link', 'bit-pi'),
+
+    'Enter the email address of the user whose extended profile you want to update.' => __('Enter the email address of the user whose extended profile you want to update.', 'bit-pi'),
+
+    'Add Extended Profile Field' => __('Add Extended Profile Field', 'bit-pi'),
+
+    'Extended Profile Field Map' => __('Extended Profile Field Map', 'bit-pi'),
+
+    'Refetch Extended Profile Fields' => __('Refetch Extended Profile Fields', 'bit-pi'),
+
+    'Enter the email address of the user whose status you want to change.' => __('Enter the email address of the user whose status you want to change.', 'bit-pi'),
+
+    'Select the status to set for the user.' => __('Select the status to set for the user.', 'bit-pi'),
+
+    'Suspend' => __('Suspend', 'bit-pi'),
+
+    'Unsuspend' => __('Unsuspend', 'bit-pi'),
+
+    'Enter the email address of the user who will stop following (follower).' => __('Enter the email address of the user who will stop following (follower).', 'bit-pi'),
+
+    'Enter the email address of the user to stop following (leader).' => __('Enter the email address of the user to stop following (leader).', 'bit-pi'),
+
+    'User to Stop Following Email' => __('User to Stop Following Email', 'bit-pi'),
+
+    'Enter the email address of the user you want to subscribe to the forum.' => __('Enter the email address of the user you want to subscribe to the forum.', 'bit-pi'),
+
+    'Select the forum to subscribe the user to.' => __('Select the forum to subscribe the user to.', 'bit-pi'),
+
+    'WooCommerce Order Creation' => __('WooCommerce Order Creation', 'bit-pi'),
+
+    'Create a Completion' => __('Create a Completion', 'bit-pi'),
+
+    'Ask Claude' => __('Ask Claude', 'bit-pi'),
+
+    'Choose the claude model to use here.' => __('Choose the claude model to use here.', 'bit-pi'),
+
+    'Model' => __('Model', 'bit-pi'),
+
+    'Select a Model' => __('Select a Model', 'bit-pi'),
+
+    'Write the message' => __('Write the message', 'bit-pi'),
+
+    'Message' => __('Message', 'bit-pi'),
+
+    'Enter message' => __('Enter message', 'bit-pi'),
+
+    'Show Advance Feature' => __('Show Advance Feature', 'bit-pi'),
+
+    'Enter the maximum token limit, though models may stop before reaching it; varies across models.' => __('Enter the maximum token limit, though models may stop before reaching it; varies across models.', 'bit-pi'),
+
+    'Max Token' => __('Max Token', 'bit-pi'),
+
+    'Enter the token value' => __('Enter the token value', 'bit-pi'),
+
+    'Enter temperature to tune response randomness (0.0 to 1.0): 0.0 for analytical, 1.0 for creative tasks. Note: Full determinism is not guaranteed even at 0.0.' => __('Enter temperature to tune response randomness (0.0 to 1.0): 0.0 for analytical, 1.0 for creative tasks. Note: Full determinism is not guaranteed even at 0.0.', 'bit-pi'),
+
+    'Temperatures' => __('Temperatures', 'bit-pi'),
+
+    'Enter temperature value' => __('Enter temperature value', 'bit-pi'),
+
+    'Enter nucleus sampling with top_p for probability cutoff. Adjust temperature or top_p, not both. Temperature is usually sufficient, controlling randomness, while top_p manages content diversity, ideal for advanced scenarios like creative writing. E.g. 1.' => __('Enter nucleus sampling with top_p for probability cutoff. Adjust temperature or top_p, not both. Temperature is usually sufficient, controlling randomness, while top_p manages content diversity, ideal for advanced scenarios like creative writing. E.g. 1.', 'bit-pi'),
+
+    'topP Sampling Value' => __('topP Sampling Value', 'bit-pi'),
+
+    'Enter topP value' => __('Enter topP value', 'bit-pi'),
+
+    'Enter only a sample from the top K options for each subsequent token. Used to remove "long tail" low probability responses. Recommended for advanced use cases only. You usually only need to use temperature.' => __('Enter only a sample from the top K options for each subsequent token. Used to remove "long tail" low probability responses. Recommended for advanced use cases only. You usually only need to use temperature.', 'bit-pi'),
+
+    'topK Sampling Value' => __('topK Sampling Value', 'bit-pi'),
+
+    'Enter topK value' => __('Enter topK value', 'bit-pi'),
+
+    'Define custom stop sequences to interrupt the model\'s generation. By using the stop_sequences parameter, the model will halt when it encounters specified text strings, with the response stop_reason as "stop_sequence" and the matched sequence in stop_sequence value.' => __('Define custom stop sequences to interrupt the model\'s generation. By using the stop_sequences parameter, the model will halt when it encounters specified text strings, with the response stop_reason as "stop_sequence" and the matched sequence in stop_sequence value.', 'bit-pi'),
+
+    'Stop Sequence' => __('Stop Sequence', 'bit-pi'),
+
+    'Enter stop sequences' => __('Enter stop sequences', 'bit-pi'),
+
+    'Role' => __('Role', 'bit-pi'),
+
+    'User' => __('User', 'bit-pi'),
+
+    'Assistant' => __('Assistant', 'bit-pi'),
+
+    'Messages' => __('Messages', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.anthropic.com/settings/keys">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.anthropic.com/settings/keys">Here</a>', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://app.clickup.com/" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://app.clickup.com/" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Teams' => __('Teams', 'bit-pi'),
+
+    'Select a team' => __('Select a team', 'bit-pi'),
+
+    'Spaces' => __('Spaces', 'bit-pi'),
+
+    'Select a space' => __('Select a space', 'bit-pi'),
+
+    'Select this if the list is not inside a folder' => __('Select this if the list is not inside a folder', 'bit-pi'),
+
+    'FolderLess List' => __('FolderLess List', 'bit-pi'),
+
+    'Folders' => __('Folders', 'bit-pi'),
+
+    'Select a folder' => __('Select a folder', 'bit-pi'),
+
+    'Lists' => __('Lists', 'bit-pi'),
+
+    'FolderLess Lists' => __('FolderLess Lists', 'bit-pi'),
+
+    'Select a FolderLess list' => __('Select a FolderLess list', 'bit-pi'),
+
+    'Priority' => __('Priority', 'bit-pi'),
+
+    'Due Date' => __('Due Date', 'bit-pi'),
+
+    'Due Date Time' => __('Due Date Time', 'bit-pi'),
+
+    'Time Estimate' => __('Time Estimate', 'bit-pi'),
+
+    'Start Date' => __('Start Date', 'bit-pi'),
+
+    'Start Date Time' => __('Start Date Time', 'bit-pi'),
+
+    'Points' => __('Points', 'bit-pi'),
+
+    'Notify All' => __('Notify All', 'bit-pi'),
+
+    'Create Link' => __('Create Link', 'bit-pi'),
+
+    'Update Link' => __('Update Link', 'bit-pi'),
+
+    'Delete Link' => __('Delete Link', 'bit-pi'),
+
+    'Get Link Details' => __('Get Link Details', 'bit-pi'),
+
+    'Link Created' => __('Link Created', 'bit-pi'),
+
+    'Link Updated' => __('Link Updated', 'bit-pi'),
+
+    'Link Deleted' => __('Link Deleted', 'bit-pi'),
+
+    'Enter the ID of the link to retrieve details for.' => __('Enter the ID of the link to retrieve details for.', 'bit-pi'),
+
+    'Link ID' => __('Link ID', 'bit-pi'),
+
+    'Enter the title for the link.' => __('Enter the title for the link.', 'bit-pi'),
+
+    'Link Title' => __('Link Title', 'bit-pi'),
+
+    'Enter the destination URL.' => __('Enter the destination URL.', 'bit-pi'),
+
+    'Destination URL' => __('Destination URL', 'bit-pi'),
+
+    'Enter a custom slug for the short link (optional).' => __('Enter a custom slug for the short link (optional).', 'bit-pi'),
+
+    'Enter a description for the link (optional).' => __('Enter a description for the link (optional).', 'bit-pi'),
+
+    'Enter the ID of the link to update.' => __('Enter the ID of the link to update.', 'bit-pi'),
+
+    'Enter the new title for the link (optional).' => __('Enter the new title for the link (optional).', 'bit-pi'),
+
+    'Enter the new destination URL (optional).' => __('Enter the new destination URL (optional).', 'bit-pi'),
+
+    'Enter a new slug for the short link (optional).' => __('Enter a new slug for the short link (optional).', 'bit-pi'),
+
+    'Enter a new description for the link (optional).' => __('Enter a new description for the link (optional).', 'bit-pi'),
+
+    'Connection (optional)' => __('Connection (optional)', 'bit-pi'),
+
+    'Method' => __('Method', 'bit-pi'),
+
+    'Raw Body' => __('Raw Body', 'bit-pi'),
+
+    'Create Chat Completion' => __('Create Chat Completion', 'bit-pi'),
+
+    'List Models' => __('List Models', 'bit-pi'),
+
+    'Get User Balance' => __('Get User Balance', 'bit-pi'),
+
+    'Choose the deepseek model to use here. E.g. Deepseek Chat.' => __('Choose the deepseek model to use here. E.g. Deepseek Chat.', 'bit-pi'),
+
+    'Enter the maximum number of tokens that can be generated in the chat completion here. E.g. 2048.' => __('Enter the maximum number of tokens that can be generated in the chat completion here. E.g. 2048.', 'bit-pi'),
+
+    'Max Tokens' => __('Max Tokens', 'bit-pi'),
+
+    'Enter the temperature <= 2 here. E.g. 1.' => __('Enter the temperature <= 2 here. E.g. 1.', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://platform.deepseek.com/api_keys">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://platform.deepseek.com/api_keys">Here</a>', 'bit-pi'),
+
+    'Register an event' => __('Register an event', 'bit-pi'),
+
+    'Get Event' => __('Get Event', 'bit-pi'),
+
+    'Get Session' => __('Get Session', 'bit-pi'),
+
+    'Info of an Event' => __('Info of an Event', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://my.demio.com/manage/settings/api-details">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://my.demio.com/manage/settings/api-details">Here</a>', 'bit-pi'),
+
+    'Event' => __('Event', 'bit-pi'),
+
+    'Select an event' => __('Select an event', 'bit-pi'),
+
+    'Company' => __('Company', 'bit-pi'),
+
+    'Website' => __('Website', 'bit-pi'),
+
+    'GDPR' => __('GDPR', 'bit-pi'),
+
+    'Event Registration page URL' => __('Event Registration page URL', 'bit-pi'),
+
+    'Active Status' => __('Active Status', 'bit-pi'),
+
+    'Return only active dates in series' => __('Return only active dates in series', 'bit-pi'),
+
+    'Session' => __('Session', 'bit-pi'),
+
+    'Create a Channel' => __('Create a Channel', 'bit-pi'),
+
+    'Update a Channel' => __('Update a Channel', 'bit-pi'),
+
+    'Get Channel By Name' => __('Get Channel By Name', 'bit-pi'),
+
+    'Send Channel Message' => __('Send Channel Message', 'bit-pi'),
+
+    'Find Channel' => __('Find Channel', 'bit-pi'),
+
+    'Create a Channel Invite' => __('Create a Channel Invite', 'bit-pi'),
+
+    'Send Direct Message' => __('Send Direct Message', 'bit-pi'),
+
+    'Delete a Message' => __('Delete a Message', 'bit-pi'),
+
+    'Get a Message' => __('Get a Message', 'bit-pi'),
+
+    'Get Many Messages' => __('Get Many Messages', 'bit-pi'),
+
+    'React with an Emoji to a Message' => __('React with an Emoji to a Message', 'bit-pi'),
+
+    'Get Many Members' => __('Get Many Members', 'bit-pi'),
+
+    'Add a Role to a Member' => __('Add a Role to a Member', 'bit-pi'),
+
+    'Remove a Role from a Member' => __('Remove a Role from a Member', 'bit-pi'),
+
+    'Create New Forum Post' => __('Create New Forum Post', 'bit-pi'),
+
+    'Select the member to add the role to.' => __('Select the member to add the role to.', 'bit-pi'),
+
+    'Select Member' => __('Select Member', 'bit-pi'),
+
+    'Select the role to add to the member.( Note: The person or bot assigning the role must have a highest role that is higher in the role hierarchy to add the role to the member.)' => __('Select the role to add to the member.( Note: The person or bot assigning the role must have a highest role that is higher in the role hierarchy to add the role to the member.)', 'bit-pi'),
+
+    'Select Role' => __('Select Role', 'bit-pi'),
+
+    'Enter the name for the new channel.' => __('Enter the name for the new channel.', 'bit-pi'),
+
+    'Channel Name' => __('Channel Name', 'bit-pi'),
+
+    'Select the type of channel to create.' => __('Select the type of channel to create.', 'bit-pi'),
+
+    'Channel Type' => __('Channel Type', 'bit-pi'),
+
+    'Text Channel' => __('Text Channel', 'bit-pi'),
+
+    'Voice Channel' => __('Voice Channel', 'bit-pi'),
+
+    'Enter the topic or description for the channel (optional).' => __('Enter the topic or description for the channel (optional).', 'bit-pi'),
+
+    'Channel Topic' => __('Channel Topic', 'bit-pi'),
+
+    'Select the channel for which you want to create an invite.' => __('Select the channel for which you want to create an invite.', 'bit-pi'),
+
+    'Select Channel' => __('Select Channel', 'bit-pi'),
+
+    'Duration of invite in seconds before expiry (0 for never).' => __('Duration of invite in seconds before expiry (0 for never).', 'bit-pi'),
+
+    'Max Age (seconds)' => __('Max Age (seconds)', 'bit-pi'),
+
+    'Max number of uses or 0 for unlimited.' => __('Max number of uses or 0 for unlimited.', 'bit-pi'),
+
+    'Max Uses' => __('Max Uses', 'bit-pi'),
+
+    'Select the forum channel where you want to create a new post.' => __('Select the forum channel where you want to create a new post.', 'bit-pi'),
+
+    'Select Forum Channel' => __('Select Forum Channel', 'bit-pi'),
+
+    'Enter the title for the new forum post.' => __('Enter the title for the new forum post.', 'bit-pi'),
+
+    'Post Title' => __('Post Title', 'bit-pi'),
+
+    'Enter the content for the first message in the forum post.' => __('Enter the content for the first message in the forum post.', 'bit-pi'),
+
+    'Select the channel where the message is located.' => __('Select the channel where the message is located.', 'bit-pi'),
+
+    'Enter the ID of the message you want to delete.' => __('Enter the ID of the message you want to delete.', 'bit-pi'),
+
+    'Message ID' => __('Message ID', 'bit-pi'),
+
+    'Enter the channel name or ID to search for.' => __('Enter the channel name or ID to search for.', 'bit-pi'),
+
+    'Search Query' => __('Search Query', 'bit-pi'),
+
+    'Select the type of channel to filter by (optional).' => __('Select the type of channel to filter by (optional).', 'bit-pi'),
+
+    'All Types' => __('All Types', 'bit-pi'),
+
+    'Announcement Channel' => __('Announcement Channel', 'bit-pi'),
+
+    'Stage Channel' => __('Stage Channel', 'bit-pi'),
+
+    'Forum Channel' => __('Forum Channel', 'bit-pi'),
+
+    'Enter the username or user ID to search for.' => __('Enter the username or user ID to search for.', 'bit-pi'),
+
+    'Username or User ID' => __('Username or User ID', 'bit-pi'),
+
+    'Enter the name of the channel you want to find.' => __('Enter the name of the channel you want to find.', 'bit-pi'),
+
+    'Enter the number of members to retrieve (max 1000).' => __('Enter the number of members to retrieve (max 1000).', 'bit-pi'),
+
+    'Member Limit' => __('Member Limit', 'bit-pi'),
+
+    'Select the channel to retrieve messages from.' => __('Select the channel to retrieve messages from.', 'bit-pi'),
+
+    'Enter the number of messages to retrieve (max 100).' => __('Enter the number of messages to retrieve (max 100).', 'bit-pi'),
+
+    'Message Limit' => __('Message Limit', 'bit-pi'),
+
+    'Enter the ID of the message you want to retrieve.' => __('Enter the ID of the message you want to retrieve.', 'bit-pi'),
+
+    'You can create an OAuth2 application and get credentials from' => __('You can create an OAuth2 application and get credentials from', 'bit-pi'),
+
+    'Discord Developer Portal' => __('Discord Developer Portal', 'bit-pi'),
+
+    'Bot Token' => __('Bot Token', 'bit-pi'),
+
+    'Enter Bot Token' => __('Enter Bot Token', 'bit-pi'),
+
+    'Enter the ID of the message to react to.' => __('Enter the ID of the message to react to.', 'bit-pi'),
+
+    'Enter the emoji to react with (e.g., 👍 or custom:emoji_name:emoji_id).' => __('Enter the emoji to react with (e.g., 👍 or custom:emoji_name:emoji_id).', 'bit-pi'),
+
+    'Emoji' => __('Emoji', 'bit-pi'),
+
+    'Select the member to remove the role from.' => __('Select the member to remove the role from.', 'bit-pi'),
+
+    'Select the role to remove from the member.' => __('Select the role to remove from the member.', 'bit-pi'),
+
+    'Select the channel where you want to send the message.' => __('Select the channel where you want to send the message.', 'bit-pi'),
+
+    'Enter the message content you want to send.' => __('Enter the message content you want to send.', 'bit-pi'),
+
+    'Select the user you want to send a direct message to.' => __('Select the user you want to send a direct message to.', 'bit-pi'),
+
+    'Select User' => __('Select User', 'bit-pi'),
+
+    'Select the channel you want to update.' => __('Select the channel you want to update.', 'bit-pi'),
+
+    'Enter the new name for the channel (optional).' => __('Enter the new name for the channel (optional).', 'bit-pi'),
+
+    'New Channel Name' => __('New Channel Name', 'bit-pi'),
+
+    'Enter the new topic for the channel (optional).' => __('Enter the new topic for the channel (optional).', 'bit-pi'),
+
+    'New Channel Topic' => __('New Channel Topic', 'bit-pi'),
+
+    'New vendor added' => __('New vendor added', 'bit-pi'),
+
+    'User became a vendor or registered as a vendor' => __('User became a vendor or registered as a vendor', 'bit-pi'),
+
+    'Vendor updated' => __('Vendor updated', 'bit-pi'),
+
+    'Vendor deleted' => __('Vendor deleted', 'bit-pi'),
+
+    'New refund request' => __('New refund request', 'bit-pi'),
+
+    'Refund approved' => __('Refund approved', 'bit-pi'),
+
+    'Refund canceled' => __('Refund canceled', 'bit-pi'),
+
+    'New withdrawal request' => __('New withdrawal request', 'bit-pi'),
+
+    'Create or Update Contact' => __('Create or Update Contact', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.getdrip.com/user/edit">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.getdrip.com/user/edit">Here</a>', 'bit-pi'),
+
+    'Account list' => __('Account list', 'bit-pi'),
+
+    'Select a Account list' => __('Select a Account list', 'bit-pi'),
+
+    'Subscriber Status' => __('Subscriber Status', 'bit-pi'),
+
+    'Active' => __('Active', 'bit-pi'),
+
+    'Unsubscribed' => __('Unsubscribed', 'bit-pi'),
+
+    'Select a Status' => __('Select a Status', 'bit-pi'),
+
+    'Add Tags' => __('Add Tags', 'bit-pi'),
+
+    'Remove Tags' => __('Remove Tags', 'bit-pi'),
+
+    'First name' => __('First name', 'bit-pi'),
+
+    'Last name' => __('Last name', 'bit-pi'),
+
+    'Address 1' => __('Address 1', 'bit-pi'),
+
+    'Address 2' => __('Address 2', 'bit-pi'),
+
+    'City' => __('City', 'bit-pi'),
+
+    'State' => __('State', 'bit-pi'),
+
+    'Zip' => __('Zip', 'bit-pi'),
+
+    'Country' => __('Country', 'bit-pi'),
+
+    'Time zone' => __('Time zone', 'bit-pi'),
+
+    'IP address' => __('IP address', 'bit-pi'),
+
+    'Upload File' => __('Upload File', 'bit-pi'),
+
+    'Download File' => __('Download File', 'bit-pi'),
+
+    'Delete File' => __('Delete File', 'bit-pi'),
+
+    'Move File' => __('Move File', 'bit-pi'),
+
+    'Copy File' => __('Copy File', 'bit-pi'),
+
+    'Create Folder' => __('Create Folder', 'bit-pi'),
+
+    'Delete Folder' => __('Delete Folder', 'bit-pi'),
+
+    'Move Folder' => __('Move Folder', 'bit-pi'),
+
+    'Copy Folder' => __('Copy Folder', 'bit-pi'),
+
+    'List Folder Contents' => __('List Folder Contents', 'bit-pi'),
+
+    'Search Files and Folders' => __('Search Files and Folders', 'bit-pi'),
+
+    'Enter the source path of the file to copy (e.g., /Documents/file.txt).' => __('Enter the source path of the file to copy (e.g., /Documents/file.txt).', 'bit-pi'),
+
+    'From Path' => __('From Path', 'bit-pi'),
+
+    'Enter the destination path where the file should be copied (e.g., /Backup/file.txt).' => __('Enter the destination path where the file should be copied (e.g., /Backup/file.txt).', 'bit-pi'),
+
+    'To Path' => __('To Path', 'bit-pi'),
+
+    'If enabled, automatically rename the file if a file with the same name already exists at the destination.' => __('If enabled, automatically rename the file if a file with the same name already exists at the destination.', 'bit-pi'),
+
+    'Auto Rename' => __('Auto Rename', 'bit-pi'),
+
+    'Enter the source path of the folder to copy (e.g., /Documents/MyFolder).' => __('Enter the source path of the folder to copy (e.g., /Documents/MyFolder).', 'bit-pi'),
+
+    'Enter the destination path where the folder should be copied (e.g., /Backup/MyFolder).' => __('Enter the destination path where the folder should be copied (e.g., /Backup/MyFolder).', 'bit-pi'),
+
+    'If enabled, automatically rename the folder if a folder with the same name already exists at the destination.' => __('If enabled, automatically rename the folder if a folder with the same name already exists at the destination.', 'bit-pi'),
+
+    'Enter the path where the folder should be created (e.g., /Documents/NewFolder).' => __('Enter the path where the folder should be created (e.g., /Documents/NewFolder).', 'bit-pi'),
+
+    'Folder Path' => __('Folder Path', 'bit-pi'),
+
+    'If enabled, automatically rename the folder if a folder with the same name already exists.' => __('If enabled, automatically rename the folder if a folder with the same name already exists.', 'bit-pi'),
+
+    'Enter the path of the file to delete (e.g., /Documents/file.txt).' => __('Enter the path of the file to delete (e.g., /Documents/file.txt).', 'bit-pi'),
+
+    'File Path' => __('File Path', 'bit-pi'),
+
+    'Enter the path of the folder to delete (e.g., /Documents/OldFolder).' => __('Enter the path of the folder to delete (e.g., /Documents/OldFolder).', 'bit-pi'),
+
+    'Enter the path of the file to download (e.g., /Documents/file.txt).' => __('Enter the path of the file to download (e.g., /Documents/file.txt).', 'bit-pi'),
+
+    'You can find credentials from' => __('You can find credentials from', 'bit-pi'),
+
+    'Enter the path of the folder to list contents (e.g., /Documents). Leave empty for root folder.' => __('Enter the path of the folder to list contents (e.g., /Documents). Leave empty for root folder.', 'bit-pi'),
+
+    'If enabled, list all files and folders recursively.' => __('If enabled, list all files and folders recursively.', 'bit-pi'),
+
+    'Recursive' => __('Recursive', 'bit-pi'),
+
+    'If enabled, include media information for files.' => __('If enabled, include media information for files.', 'bit-pi'),
+
+    'Include Media Info' => __('Include Media Info', 'bit-pi'),
+
+    'If enabled, include deleted files in the results.' => __('If enabled, include deleted files in the results.', 'bit-pi'),
+
+    'Include Deleted' => __('Include Deleted', 'bit-pi'),
+
+    'Enter the source path of the file to move (e.g., /Documents/file.txt).' => __('Enter the source path of the file to move (e.g., /Documents/file.txt).', 'bit-pi'),
+
+    'Enter the destination path where the file should be moved (e.g., /Archive/file.txt).' => __('Enter the destination path where the file should be moved (e.g., /Archive/file.txt).', 'bit-pi'),
+
+    'Enter the source path of the folder to move (e.g., /Documents/OldFolder).' => __('Enter the source path of the folder to move (e.g., /Documents/OldFolder).', 'bit-pi'),
+
+    'Enter the destination path where the folder should be moved (e.g., /Archive/OldFolder).' => __('Enter the destination path where the folder should be moved (e.g., /Archive/OldFolder).', 'bit-pi'),
+
+    'Enter the search query to find files and folders.' => __('Enter the search query to find files and folders.', 'bit-pi'),
+
+    'Enter the path to search within (e.g., /Documents). Leave empty to search all files.' => __('Enter the path to search within (e.g., /Documents). Leave empty to search all files.', 'bit-pi'),
+
+    'Search Path' => __('Search Path', 'bit-pi'),
+
+    'Select the search mode.' => __('Select the search mode.', 'bit-pi'),
+
+    'Search Mode' => __('Search Mode', 'bit-pi'),
+
+    'Filename Only' => __('Filename Only', 'bit-pi'),
+
+    'Filename and Content' => __('Filename and Content', 'bit-pi'),
+
+    'Deleted Filename' => __('Deleted Filename', 'bit-pi'),
+
+    'Enter the maximum number of results to return (default: 100).' => __('Enter the maximum number of results to return (default: 100).', 'bit-pi'),
+
+    'Max Results' => __('Max Results', 'bit-pi'),
+
+    'Enter the destination path where the file should be uploaded (e.g., /Documents/file.txt).' => __('Enter the destination path where the file should be uploaded (e.g., /Documents/file.txt).', 'bit-pi'),
+
+    'Enter the file content or URL to upload.' => __('Enter the file content or URL to upload.', 'bit-pi'),
+
+    'File Content' => __('File Content', 'bit-pi'),
+
+    'Select how to handle existing files.' => __('Select how to handle existing files.', 'bit-pi'),
+
+    'Upload Mode' => __('Upload Mode', 'bit-pi'),
+
+    'Overwrite' => __('Overwrite', 'bit-pi'),
+
+    'Enter the revision (rev) of the file to update. Required when Upload Mode is set to Update.' => __('Enter the revision (rev) of the file to update. Required when Upload Mode is set to Update.', 'bit-pi'),
+
+    'File Revision' => __('File Revision', 'bit-pi'),
+
+    'If enabled, automatically rename the file if a file with the same name already exists.' => __('If enabled, automatically rename the file if a file with the same name already exists.', 'bit-pi'),
+
+    'User Created' => __('User Created', 'bit-pi'),
+
+    'User Updated' => __('User Updated', 'bit-pi'),
+
+    'Attribute Created' => __('Attribute Created', 'bit-pi'),
+
+    'Add To Cart' => __('Add To Cart', 'bit-pi'),
+
+    'Cart Updated' => __('Cart Updated', 'bit-pi'),
+
+    'Product Remove from Cart' => __('Product Remove from Cart', 'bit-pi'),
+
+    'Cart Cleared' => __('Cart Cleared', 'bit-pi'),
+
+    'Set Shipping Method In The Checkout Page' => __('Set Shipping Method In The Checkout Page', 'bit-pi'),
+
+    'Coupon Applied' => __('Coupon Applied', 'bit-pi'),
+
+    'Coupon Removed From Checkout Page' => __('Coupon Removed From Checkout Page', 'bit-pi'),
+
+    'Coupon Status Updated (Bulk)' => __('Coupon Status Updated (Bulk)', 'bit-pi'),
+
+    'Coupon Deleted (Bulk)' => __('Coupon Deleted (Bulk)', 'bit-pi'),
+
+    'Order Created' => __('Order Created', 'bit-pi'),
+
+    'Order Status Updated' => __('Order Status Updated', 'bit-pi'),
+
+    'Order Refunded' => __('Order Refunded', 'bit-pi'),
+
+    'Email To The Customer' => __('Email To The Customer', 'bit-pi'),
+
+    'Set Order Status To Processing' => __('Set Order Status To Processing', 'bit-pi'),
+
+    'Set Order Status To Completed' => __('Set Order Status To Completed', 'bit-pi'),
+
+    'Set Order Status To Pending' => __('Set Order Status To Pending', 'bit-pi'),
+
+    'Set Order Status To Refunded' => __('Set Order Status To Refunded', 'bit-pi'),
+
+    'Set Order Status To On Hold' => __('Set Order Status To On Hold', 'bit-pi'),
+
+    'Set Order Status To Cancelled' => __('Set Order Status To Cancelled', 'bit-pi'),
+
+    'Product Created' => __('Product Created', 'bit-pi'),
+
+    'Product Updated' => __('Product Updated', 'bit-pi'),
+
+    'Product Deleted' => __('Product Deleted', 'bit-pi'),
+
+    'Product Status Updated (Bulk)' => __('Product Status Updated (Bulk)', 'bit-pi'),
+
+    'Set Product Status To Live (Bulk)' => __('Set Product Status To Live (Bulk)', 'bit-pi'),
+
+    'Set Product Status To Draft (Bulk)' => __('Set Product Status To Draft (Bulk)', 'bit-pi'),
+
+    'Set Product Status To Trash (Bulk)' => __('Set Product Status To Trash (Bulk)', 'bit-pi'),
+
+    'Abandoned Cart Deleted' => __('Abandoned Cart Deleted', 'bit-pi'),
+
+    'Abandoned Cart Reminder Sent' => __('Abandoned Cart Reminder Sent', 'bit-pi'),
+
+    'User purchased a product' => __('User purchased a product', 'bit-pi'),
+
+    '**When Trigger**: A user purchases a product. This trigger is fired when a user completes a purchase.' => __('**When Trigger**: A user purchases a product. This trigger is fired when a user completes a purchase.', 'bit-pi'),
+
+    'Product purchased with a discount code' => __('Product purchased with a discount code', 'bit-pi'),
+
+    '**When Trigger**: A user purchases a product with a discount code. This trigger is fired when a user completes a purchase with a discount code.' => __('**When Trigger**: A user purchases a product with a discount code. This trigger is fired when a user completes a purchase with a discount code.', 'bit-pi'),
+
+    'User order refunded via Stripe gateway' => __('User order refunded via Stripe gateway', 'bit-pi'),
+
+    '**When Trigger**: A user order is refunded via the Stripe gateway. This trigger is fired when an order is refunded via the Stripe gateway.' => __('**When Trigger**: A user order is refunded via the Stripe gateway. This trigger is fired when an order is refunded via the Stripe gateway.', 'bit-pi'),
+
+    'User Subscription Renewed' => __('User Subscription Renewed', 'bit-pi'),
+
+    '**When Trigger**: A subscription is renewed.' => __('**When Trigger**: A subscription is renewed.', 'bit-pi'),
+
+    'User License Key Create' => __('User License Key Create', 'bit-pi'),
+
+    '**When Trigger**: A new license is created.' => __('**When Trigger**: A new license is created.', 'bit-pi'),
+
+    'User License Key Activated' => __('User License Key Activated', 'bit-pi'),
+
+    '**When Trigger**: A license key is activated .' => __('**When Trigger**: A license key is activated .', 'bit-pi'),
+
+    'User License Key Deactivated' => __('User License Key Deactivated', 'bit-pi'),
+
+    '**When Trigger**: A license key is deactivated.' => __('**When Trigger**: A license key is deactivated.', 'bit-pi'),
+
+    'User License Key Status Change To Active' => __('User License Key Status Change To Active', 'bit-pi'),
+
+    '**When Trigger**: A license key status is changed from inactive / disabled to active.' => __('**When Trigger**: A license key status is changed from inactive / disabled to active.', 'bit-pi'),
+
+    'User License Key Status Change To Inactive' => __('User License Key Status Change To Inactive', 'bit-pi'),
+
+    '**When Trigger**: A license key status is changed from active / disabled to inactive.' => __('**When Trigger**: A license key status is changed from active / disabled to inactive.', 'bit-pi'),
+
+    'User License Key Status Change To Disabled' => __('User License Key Status Change To Disabled', 'bit-pi'),
+
+    '**When Trigger**: A license key status is changed from active / inactive to disabled.' => __('**When Trigger**: A license key status is changed from active / inactive to disabled.', 'bit-pi'),
+
+    'User License Key Status Change To Expired' => __('User License Key Status Change To Expired', 'bit-pi'),
+
+    '**When Trigger**: A license key status is changed from active / disabled to expired.' => __('**When Trigger**: A license key status is changed from active / disabled to expired.', 'bit-pi'),
+
+    'Select a product' => __('Select a product', 'bit-pi'),
+
+    'Discounts' => __('Discounts', 'bit-pi'),
+
+    'Select a discount' => __('Select a discount', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://app.elasticemail.com/marketing/settings/new" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://app.elasticemail.com/marketing/settings/new" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Contact Lists' => __('Contact Lists', 'bit-pi'),
+
+    'Select Lists' => __('Select Lists', 'bit-pi'),
+
+    'Contact Status' => __('Contact Status', 'bit-pi'),
+
+    'Transactional' => __('Transactional', 'bit-pi'),
+
+    'Engaged' => __('Engaged', 'bit-pi'),
+
+    'Bounced' => __('Bounced', 'bit-pi'),
+
+    'Abuse' => __('Abuse', 'bit-pi'),
+
+    'Inactive' => __('Inactive', 'bit-pi'),
+
+    'Stale' => __('Stale', 'bit-pi'),
+
+    'NotConfirmed' => __('NotConfirmed', 'bit-pi'),
+
+    'Select Status' => __('Select Status', 'bit-pi'),
+
+    'Add Column' => __('Add Column', 'bit-pi'),
+
+    'Elastic Email Field' => __('Elastic Email Field', 'bit-pi'),
+
+    'FirstName' => __('FirstName', 'bit-pi'),
+
+    'LastName' => __('LastName', 'bit-pi'),
+
+    'Custom Field' => __('Custom Field', 'bit-pi'),
+
+    'Custom Field Mapping' => __('Custom Field Mapping', 'bit-pi'),
+
+    'Forms New Record' => __('Forms New Record', 'bit-pi'),
+
+    'Send Email' => __('Send Email', 'bit-pi'),
+
+    'Create an Audience' => __('Create an Audience', 'bit-pi'),
+
+    'Subscribe to Audience' => __('Subscribe to Audience', 'bit-pi'),
+
+    'Enter a name for your audience (e.g., Newsletter Subscribers)' => __('Enter a name for your audience (e.g., Newsletter Subscribers)', 'bit-pi'),
+
+    'Audience Name' => __('Audience Name', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://emailit.com/api">Emailit API Settings</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://emailit.com/api">Emailit API Settings</a>', 'bit-pi'),
+
+    'From email address. Example: Name <test@emailit.com> or test@emailit.com' => __('From email address. Example: Name <test@emailit.com> or test@emailit.com', 'bit-pi'),
+
+    'From Email Address' => __('From Email Address', 'bit-pi'),
+
+    'Enter the recipient email address. Example: recipient@example.com.' => __('Enter the recipient email address. Example: recipient@example.com.', 'bit-pi'),
+
+    'To Email Address' => __('To Email Address', 'bit-pi'),
+
+    'Enter the email subject. Example: Welcome to Our Service or Order Confirmation #12345' => __('Enter the email subject. Example: Welcome to Our Service or Order Confirmation #12345', 'bit-pi'),
+
+    'Subject' => __('Subject', 'bit-pi'),
+
+    'Enter the reply-to email address. Example: support@gmail.com' => __('Enter the reply-to email address. Example: support@gmail.com', 'bit-pi'),
+
+    'Reply To' => __('Reply To', 'bit-pi'),
+
+    'Enter the body content of the email.' => __('Enter the body content of the email.', 'bit-pi'),
+
+    'Is this email in HTML format?' => __('Is this email in HTML format?', 'bit-pi'),
+
+    'Enter the token ID here. To obtain your Token ID, go to “Audiences” → “Subscribe URL” and use the value after the last slash in the URL (for example, in http://api.emailit.com/v1/audiences/subscribe/718b79........., the Token ID is 718b79.........).' => __('Enter the token ID here. To obtain your Token ID, go to “Audiences” → “Subscribe URL” and use the value after the last slash in the URL (for example, in http://api.emailit.com/v1/audiences/subscribe/718b79........., the Token ID is 718b79.........).', 'bit-pi'),
+
+    'Audience Token ID' => __('Audience Token ID', 'bit-pi'),
+
+    'Enter the subscriber\'s email address.' => __('Enter the subscriber\'s email address.', 'bit-pi'),
+
+    'Enter the subscriber\'s first name.' => __('Enter the subscriber\'s first name.', 'bit-pi'),
+
+    'Enter the subscriber\'s last name.' => __('Enter the subscriber\'s last name.', 'bit-pi'),
+
+    'Add Contact' => __('Add Contact', 'bit-pi'),
+
+    'You can get your API key from' => __('You can get your API key from', 'bit-pi'),
+
+    'List' => __('List', 'bit-pi'),
+
+    'Add Item' => __('Add Item', 'bit-pi'),
+
+    'Field Map' => __('Field Map', 'bit-pi'),
+
+    'Refetch Fields & Tags' => __('Refetch Fields & Tags', 'bit-pi'),
+
+    'Select Tags to attach with the contact.' => __('Select Tags to attach with the contact.', 'bit-pi'),
+
+    'Subscribed' => __('Subscribed', 'bit-pi'),
+
+    'Override the existing contact info by responses.' => __('Override the existing contact info by responses.', 'bit-pi'),
+
+    'Override Existing' => __('Override Existing', 'bit-pi'),
+
+    'Failed to fetch lists' => __('Failed to fetch lists', 'bit-pi'),
+
+    'Failed to fetch tags' => __('Failed to fetch tags', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.encharge.io/account/info">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.encharge.io/account/info">Here</a>', 'bit-pi'),
+
+    'Write and hit Enter for separate tag' => __('Write and hit Enter for separate tag', 'bit-pi'),
+
+    'User Login' => __('User Login', 'bit-pi'),
+
+    'User Registration' => __('User Registration', 'bit-pi'),
+
+    'Event Created' => __('Event Created', 'bit-pi'),
+
+    'Event Deleted' => __('Event Deleted', 'bit-pi'),
+
+    'Speaker or Organizer Created' => __('Speaker or Organizer Created', 'bit-pi'),
+
+    'Speaker or Organizer Updated' => __('Speaker or Organizer Updated', 'bit-pi'),
+
+    'Speaker or Organizer Deleted' => __('Speaker or Organizer Deleted', 'bit-pi'),
+
+    'Attendee Updated' => __('Attendee Updated', 'bit-pi'),
+
+    'Attendee Deleted' => __('Attendee Deleted', 'bit-pi'),
+
+    'Order created or Ticket purchased' => __('Order created or Ticket purchased', 'bit-pi'),
+
+    'Order Deleted' => __('Order Deleted', 'bit-pi'),
+
+    'Schedule Deleted' => __('Schedule Deleted', 'bit-pi'),
+
+    'User attended an event' => __('User attended an event', 'bit-pi'),
+
+    'Attendee registered for an event' => __('Attendee registered for an event', 'bit-pi'),
+
+    'New attendee registered' => __('New attendee registered', 'bit-pi'),
+
+    'Attendee registered via WooCommerce' => __('Attendee registered via WooCommerce', 'bit-pi'),
+
+    'Events' => __('Events', 'bit-pi'),
+
+    'Select a event' => __('Select a event', 'bit-pi'),
+
+    'Create Account Type' => __('Create Account Type', 'bit-pi'),
+
+    'Update Account Type' => __('Update Account Type', 'bit-pi'),
+
+    'Get Account Type' => __('Get Account Type', 'bit-pi'),
+
+    'List Account Types' => __('List Account Types', 'bit-pi'),
+
+    'Delete Account Type' => __('Delete Account Type', 'bit-pi'),
+
+    'Create Calendar' => __('Create Calendar', 'bit-pi'),
+
+    'Update Calendar' => __('Update Calendar', 'bit-pi'),
+
+    'Get Calendar' => __('Get Calendar', 'bit-pi'),
+
+    'List Calendars' => __('List Calendars', 'bit-pi'),
+
+    'Delete Calendar' => __('Delete Calendar', 'bit-pi'),
+
+    'Create Opportunity Source' => __('Create Opportunity Source', 'bit-pi'),
+
+    'Update Opportunity Source' => __('Update Opportunity Source', 'bit-pi'),
+
+    'Get Opportunity Source' => __('Get Opportunity Source', 'bit-pi'),
+
+    'List Opportunity Sources' => __('List Opportunity Sources', 'bit-pi'),
+
+    'Delete Opportunity Source' => __('Delete Opportunity Source', 'bit-pi'),
+
+    'Create Opportunity Stage' => __('Create Opportunity Stage', 'bit-pi'),
+
+    'Update Opportunity Stage' => __('Update Opportunity Stage', 'bit-pi'),
+
+    'Get Opportunity Stage' => __('Get Opportunity Stage', 'bit-pi'),
+
+    'List Opportunity Stages' => __('List Opportunity Stages', 'bit-pi'),
+
+    'Delete Opportunity Stage' => __('Delete Opportunity Stage', 'bit-pi'),
+
+    'Create Pipeline' => __('Create Pipeline', 'bit-pi'),
+
+    'Update Pipeline' => __('Update Pipeline', 'bit-pi'),
+
+    'Get Pipeline' => __('Get Pipeline', 'bit-pi'),
+
+    'List Pipelines' => __('List Pipelines', 'bit-pi'),
+
+    'Delete Pipeline' => __('Delete Pipeline', 'bit-pi'),
+
+    'Update Task' => __('Update Task', 'bit-pi'),
+
+    'Get Task' => __('Get Task', 'bit-pi'),
+
+    'List Tasks' => __('List Tasks', 'bit-pi'),
+
+    'Delete Task' => __('Delete Task', 'bit-pi'),
+
+    'Create Opportunity' => __('Create Opportunity', 'bit-pi'),
+
+    'Update Opportunity' => __('Update Opportunity', 'bit-pi'),
+
+    'Get Opportunity' => __('Get Opportunity', 'bit-pi'),
+
+    'List Opportunities' => __('List Opportunities', 'bit-pi'),
+
+    'Delete Opportunity' => __('Delete Opportunity', 'bit-pi'),
+
+    'Create Account' => __('Create Account', 'bit-pi'),
+
+    'Update Account' => __('Update Account', 'bit-pi'),
+
+    'Get Account' => __('Get Account', 'bit-pi'),
+
+    'List Accounts' => __('List Accounts', 'bit-pi'),
+
+    'Delete Account' => __('Delete Account', 'bit-pi'),
+
+    'Select the account type.' => __('Select the account type.', 'bit-pi'),
+
+    'Account Type' => __('Account Type', 'bit-pi'),
+
+    'Organization' => __('Organization', 'bit-pi'),
+
+    'Contact' => __('Contact', 'bit-pi'),
+
+    'Enter the company name.' => __('Enter the company name.', 'bit-pi'),
+
+    'Company Name' => __('Company Name', 'bit-pi'),
+
+    'Enter the first name of the contact.' => __('Enter the first name of the contact.', 'bit-pi'),
+
+    'Enter the last name of the contact.' => __('Enter the last name of the contact.', 'bit-pi'),
+
+    'Enter the email address of the account.' => __('Enter the email address of the account.', 'bit-pi'),
+
+    'Enter the phone number of the account.' => __('Enter the phone number of the account.', 'bit-pi'),
+
+    'Enter the position/title of the contact.' => __('Enter the position/title of the contact.', 'bit-pi'),
+
+    'Position' => __('Position', 'bit-pi'),
+
+    'Enter the name of the account type.' => __('Enter the name of the account type.', 'bit-pi'),
+
+    'Account Type Name' => __('Account Type Name', 'bit-pi'),
+
+    'Enter the name of the calendar.' => __('Enter the name of the calendar.', 'bit-pi'),
+
+    'Calendar Name' => __('Calendar Name', 'bit-pi'),
+
+    'Enter the name of the opportunity.' => __('Enter the name of the opportunity.', 'bit-pi'),
+
+    'Opportunity Name' => __('Opportunity Name', 'bit-pi'),
+
+    'Select the company for this opportunity.' => __('Select the company for this opportunity.', 'bit-pi'),
+
+    'Select Company' => __('Select Company', 'bit-pi'),
+
+    'Select the contact for this opportunity.' => __('Select the contact for this opportunity.', 'bit-pi'),
+
+    'Select Contact' => __('Select Contact', 'bit-pi'),
+
+    'Select the stage for this opportunity.' => __('Select the stage for this opportunity.', 'bit-pi'),
+
+    'Select Stage' => __('Select Stage', 'bit-pi'),
+
+    'Enter the amount/value of the opportunity.' => __('Enter the amount/value of the opportunity.', 'bit-pi'),
+
+    'Amount' => __('Amount', 'bit-pi'),
+
+    'Enter the description of the opportunity.' => __('Enter the description of the opportunity.', 'bit-pi'),
+
+    'Enter the name of the opportunity source.' => __('Enter the name of the opportunity source.', 'bit-pi'),
+
+    'Opportunity Source Name' => __('Opportunity Source Name', 'bit-pi'),
+
+    'Enter the name of the opportunity stage.' => __('Enter the name of the opportunity stage.', 'bit-pi'),
+
+    'Opportunity Stage Name' => __('Opportunity Stage Name', 'bit-pi'),
+
+    'Enter the name of the pipeline.' => __('Enter the name of the pipeline.', 'bit-pi'),
+
+    'Pipeline Name' => __('Pipeline Name', 'bit-pi'),
+
+    'Select the parent task.' => __('Select the parent task.', 'bit-pi'),
+
+    'Select Parent Task' => __('Select Parent Task', 'bit-pi'),
+
+    'Enter the name of the task.' => __('Enter the name of the task.', 'bit-pi'),
+
+    'Task Name' => __('Task Name', 'bit-pi'),
+
+    'Enter the description of the task.' => __('Enter the description of the task.', 'bit-pi'),
+
+    'Task Description' => __('Task Description', 'bit-pi'),
+
+    'Enter the due date for the task (YYYY-MM-DD format).' => __('Enter the due date for the task (YYYY-MM-DD format).', 'bit-pi'),
+
+    'Enter the account ID to delete.' => __('Enter the account ID to delete.', 'bit-pi'),
+
+    'Enter the account type ID to delete.' => __('Enter the account type ID to delete.', 'bit-pi'),
+
+    'Account Type ID' => __('Account Type ID', 'bit-pi'),
+
+    'Enter the calendar ID to delete.' => __('Enter the calendar ID to delete.', 'bit-pi'),
+
+    'Calendar ID' => __('Calendar ID', 'bit-pi'),
+
+    'Enter the opportunity ID to delete.' => __('Enter the opportunity ID to delete.', 'bit-pi'),
+
+    'Opportunity ID' => __('Opportunity ID', 'bit-pi'),
+
+    'Enter the opportunity source ID to delete.' => __('Enter the opportunity source ID to delete.', 'bit-pi'),
+
+    'Opportunity Source ID' => __('Opportunity Source ID', 'bit-pi'),
+
+    'Enter the opportunity stage ID to delete.' => __('Enter the opportunity stage ID to delete.', 'bit-pi'),
+
+    'Opportunity Stage ID' => __('Opportunity Stage ID', 'bit-pi'),
+
+    'Enter the pipeline ID to delete.' => __('Enter the pipeline ID to delete.', 'bit-pi'),
+
+    'Pipeline ID' => __('Pipeline ID', 'bit-pi'),
+
+    'Enter the task ID to delete.' => __('Enter the task ID to delete.', 'bit-pi'),
+
+    'Task ID' => __('Task ID', 'bit-pi'),
+
+    'Enter the account ID to retrieve.' => __('Enter the account ID to retrieve.', 'bit-pi'),
+
+    'Enter the account type ID to retrieve.' => __('Enter the account type ID to retrieve.', 'bit-pi'),
+
+    'Enter the calendar ID to retrieve.' => __('Enter the calendar ID to retrieve.', 'bit-pi'),
+
+    'Enter the opportunity ID to retrieve.' => __('Enter the opportunity ID to retrieve.', 'bit-pi'),
+
+    'Enter the opportunity source ID to retrieve.' => __('Enter the opportunity source ID to retrieve.', 'bit-pi'),
+
+    'Enter the opportunity stage ID to retrieve.' => __('Enter the opportunity stage ID to retrieve.', 'bit-pi'),
+
+    'Enter the pipeline ID to retrieve.' => __('Enter the pipeline ID to retrieve.', 'bit-pi'),
+
+    'Enter the task ID to retrieve.' => __('Enter the task ID to retrieve.', 'bit-pi'),
+
+    'Flowlu API Documentation' => __('Flowlu API Documentation', 'bit-pi'),
+
+    'Enter only the subdomain part. If your URL is https://yourcompany.flowlu.com, enter "yourcompany"' => __('Enter only the subdomain part. If your URL is https://yourcompany.flowlu.com, enter "yourcompany"', 'bit-pi'),
+
+    'Domain' => __('Domain', 'bit-pi'),
+
+    'Enter your company domain (e.g., yourcompany)' => __('Enter your company domain (e.g., yourcompany)', 'bit-pi'),
+
+    'Enter the account ID to update.' => __('Enter the account ID to update.', 'bit-pi'),
+
+    'Enter the account type ID to update.' => __('Enter the account type ID to update.', 'bit-pi'),
+
+    'Enter the new name for the account type.' => __('Enter the new name for the account type.', 'bit-pi'),
+
+    'Enter the calendar ID to update.' => __('Enter the calendar ID to update.', 'bit-pi'),
+
+    'Enter the new name for the calendar.' => __('Enter the new name for the calendar.', 'bit-pi'),
+
+    'Enter the opportunity ID to update.' => __('Enter the opportunity ID to update.', 'bit-pi'),
+
+    'Enter the opportunity source ID to update.' => __('Enter the opportunity source ID to update.', 'bit-pi'),
+
+    'Enter the new name for the opportunity source.' => __('Enter the new name for the opportunity source.', 'bit-pi'),
+
+    'Enter the opportunity stage ID to update.' => __('Enter the opportunity stage ID to update.', 'bit-pi'),
+
+    'Enter the new name for the opportunity stage.' => __('Enter the new name for the opportunity stage.', 'bit-pi'),
+
+    'Enter the pipeline ID to update.' => __('Enter the pipeline ID to update.', 'bit-pi'),
+
+    'Enter the new name for the pipeline.' => __('Enter the new name for the pipeline.', 'bit-pi'),
+
+    'Select the task.' => __('Select the task.', 'bit-pi'),
+
+    'Select Task' => __('Select Task', 'bit-pi'),
+
+    'Affiliate Created' => __('Affiliate Created', 'bit-pi'),
+
+    'Affiliate Updated' => __('Affiliate Updated', 'bit-pi'),
+
+    'Affiliate Approved Or Activated' => __('Affiliate Approved Or Activated', 'bit-pi'),
+
+    'Affiliate Pending' => __('Affiliate Pending', 'bit-pi'),
+
+    'Affiliate Inactivate Or Deactivated' => __('Affiliate Inactivate Or Deactivated', 'bit-pi'),
+
+    'Affiliate Deleted' => __('Affiliate Deleted', 'bit-pi'),
+
+    'Referral Created' => __('Referral Created', 'bit-pi'),
+
+    'Referral Deleted' => __('Referral Deleted', 'bit-pi'),
+
+    'List All Boards' => __('List All Boards', 'bit-pi'),
+
+    'Get a Single Board' => __('Get a Single Board', 'bit-pi'),
+
+    'Create a Board' => __('Create a Board', 'bit-pi'),
+
+    'Update a Board' => __('Update a Board', 'bit-pi'),
+
+    'Delete a Board' => __('Delete a Board', 'bit-pi'),
+
+    'Archive a Board' => __('Archive a Board', 'bit-pi'),
+
+    'Restore a Board' => __('Restore a Board', 'bit-pi'),
+
+    'Duplicate a Board' => __('Duplicate a Board', 'bit-pi'),
+
+    'Get Board Members' => __('Get Board Members', 'bit-pi'),
+
+    'Get Board Activities' => __('Get Board Activities', 'bit-pi'),
+
+    'List All Tasks' => __('List All Tasks', 'bit-pi'),
+
+    'Get a Single Task' => __('Get a Single Task', 'bit-pi'),
+
+    'Create a Task' => __('Create a Task', 'bit-pi'),
+
+    'Delete a Task' => __('Delete a Task', 'bit-pi'),
+
+    'Move a Task to a Different Stage' => __('Move a Task to a Different Stage', 'bit-pi'),
+
+    'Clone a Task' => __('Clone a Task', 'bit-pi'),
+
+    'Get Task Comments' => __('Get Task Comments', 'bit-pi'),
+
+    'Get Task Activities' => __('Get Task Activities', 'bit-pi'),
+
+    'Create a Stage' => __('Create a Stage', 'bit-pi'),
+
+    'Archive a Stage' => __('Archive a Stage', 'bit-pi'),
+
+    'Restore a Stage' => __('Restore a Stage', 'bit-pi'),
+
+    'Archive All Tasks in Stage' => __('Archive All Tasks in Stage', 'bit-pi'),
+
+    'Archive all tasks within a specific stage. This will set the position to 0 and mark all tasks as archived with a timestamp.' => __('Archive all tasks within a specific stage. This will set the position to 0 and mark all tasks as archived with a timestamp.', 'bit-pi'),
+
+    'Get Archived Stages' => __('Get Archived Stages', 'bit-pi'),
+
+    'Get Stage Task Available Positions' => __('Get Stage Task Available Positions', 'bit-pi'),
+
+    'Get available positions for tasks within a stage.' => __('Get available positions for tasks within a stage.', 'bit-pi'),
+
+    'List All Labels' => __('List All Labels', 'bit-pi'),
+
+    'Create a Label' => __('Create a Label', 'bit-pi'),
+
+    'Update a Label' => __('Update a Label', 'bit-pi'),
+
+    'Delete a Label' => __('Delete a Label', 'bit-pi'),
+
+    'Get Labels Used in Tasks' => __('Get Labels Used in Tasks', 'bit-pi'),
+
+    'Retrieve labels that are currently assigned to tasks.' => __('Retrieve labels that are currently assigned to tasks.', 'bit-pi'),
+
+    'Get Task Labels' => __('Get Task Labels', 'bit-pi'),
+
+    'Retrieve all labels assigned to a specific task.' => __('Retrieve all labels assigned to a specific task.', 'bit-pi'),
+
+    'Assign Labels to Task' => __('Assign Labels to Task', 'bit-pi'),
+
+    'Remove Label from Task' => __('Remove Label from Task', 'bit-pi'),
+
+    'List Task Comments' => __('List Task Comments', 'bit-pi'),
+
+    'Create a Comment' => __('Create a Comment', 'bit-pi'),
+
+    'Delete a Comment' => __('Delete a Comment', 'bit-pi'),
+
+    'List Subtasks' => __('List Subtasks', 'bit-pi'),
+
+    'Retrieve all subtasks for a parent task, organized by groups.' => __('Retrieve all subtasks for a parent task, organized by groups.', 'bit-pi'),
+
+    'Create a Subtask' => __('Create a Subtask', 'bit-pi'),
+
+    'Create a Subtask Group' => __('Create a Subtask Group', 'bit-pi'),
+
+    'Delete a Subtask' => __('Delete a Subtask', 'bit-pi'),
+
+    'Clone a Subtask' => __('Clone a Subtask', 'bit-pi'),
+
+    'List Folders' => __('List Folders', 'bit-pi'),
+
+    'Retrieve all folders available in FluentBoards.' => __('Retrieve all folders available in FluentBoards.', 'bit-pi'),
+
+    'Create a Folder' => __('Create a Folder', 'bit-pi'),
+
+    'Create a new folder to organize boards.' => __('Create a new folder to organize boards.', 'bit-pi'),
+
+    'Update a Folder' => __('Update a Folder', 'bit-pi'),
+
+    'Delete a Folder' => __('Delete a Folder', 'bit-pi'),
+
+    'Add Boards to Folder' => __('Add Boards to Folder', 'bit-pi'),
+
+    'Remove Board from Folder' => __('Remove Board from Folder', 'bit-pi'),
+
+    'List All Users' => __('List All Users', 'bit-pi'),
+
+    'Search Users' => __('Search Users', 'bit-pi'),
+
+    'Search for users by display name. Returns users who are members of boards and match the search criteria.' => __('Search for users by display name. Returns users who are members of boards and match the search criteria.', 'bit-pi'),
+
+    'Get Project Members' => __('Get Project Members', 'bit-pi'),
+
+    'Add Members to Project' => __('Add Members to Project', 'bit-pi'),
+
+    'Add a single user to a project. The user can be added as a regular member or as a viewer only.' => __('Add a single user to a project. The user can be added as a regular member or as a viewer only.', 'bit-pi'),
+
+    'Remove User from Project' => __('Remove User from Project', 'bit-pi'),
+
+    'Make User Manager' => __('Make User Manager', 'bit-pi'),
+
+    'Promote a user to manager role in a project. This gives the user administrative privileges for the specific board.' => __('Promote a user to manager role in a project. This gives the user administrative privileges for the specific board.', 'bit-pi'),
+
+    '**Note:** The user must already be a member of the board before they can be promoted to manager.' => __('**Note:** The user must already be a member of the board before they can be promoted to manager.', 'bit-pi'),
+
+    'Remove Manager Role' => __('Remove Manager Role', 'bit-pi'),
+
+    'Remove manager role from a user.' => __('Remove manager role from a user.', 'bit-pi'),
+
+    'Make User Member' => __('Make User Member', 'bit-pi'),
+
+    'Set a user\'s role to member in a project. This endpoint can convert admins to regular members (removing admin privileges) or upgrade viewers to members (increasing permissions). Members have full access to tasks and boards.' => __('Set a user\'s role to member in a project. This endpoint can convert admins to regular members (removing admin privileges) or upgrade viewers to members (increasing permissions). Members have full access to tasks and boards.', 'bit-pi'),
+
+    '**Note:** The user must already be a board viewer or manager before they can be converted to a member.' => __('**Note:** The user must already be a board viewer or manager before they can be converted to a member.', 'bit-pi'),
+
+    'Make User Viewer' => __('Make User Viewer', 'bit-pi'),
+
+    'Set a user\'s role to viewer in a project. This endpoint can convert admins or members to viewers (reducing permissions). Viewers have read-only access to tasks and boards.' => __('Set a user\'s role to viewer in a project. This endpoint can convert admins or members to viewers (reducing permissions). Viewers have read-only access to tasks and boards.', 'bit-pi'),
+
+    '**Note:** The user must already be a board member or manager before they can be converted to a viewer.' => __('**Note:** The user must already be a board member or manager before they can be converted to a viewer.', 'bit-pi'),
+
+    'Remove User from Board' => __('Remove User from Board', 'bit-pi'),
+
+    'Get Project Assignees' => __('Get Project Assignees', 'bit-pi'),
+
+    'Get all users who can be assigned to tasks in a project.' => __('Get all users who can be assigned to tasks in a project.', 'bit-pi'),
+
+    'Board Created' => __('Board Created', 'bit-pi'),
+
+    'Triggers when a board is created.' => __('Triggers when a board is created.', 'bit-pi'),
+
+    'Board Updated' => __('Board Updated', 'bit-pi'),
+
+    'Triggers when a board is updated.' => __('Triggers when a board is updated.', 'bit-pi'),
+
+    'Board Archived' => __('Board Archived', 'bit-pi'),
+
+    'Triggers when a board is archived.' => __('Triggers when a board is archived.', 'bit-pi'),
+
+    'Board Restored' => __('Board Restored', 'bit-pi'),
+
+    'Triggers when a board is restored.' => __('Triggers when a board is restored.', 'bit-pi'),
+
+    'Board Deleted' => __('Board Deleted', 'bit-pi'),
+
+    'Triggers when a board is deleted.' => __('Triggers when a board is deleted.', 'bit-pi'),
+
+    'Board Member Added' => __('Board Member Added', 'bit-pi'),
+
+    'Triggers when a member is added to a board.' => __('Triggers when a member is added to a board.', 'bit-pi'),
+
+    'Board Viewer Added' => __('Board Viewer Added', 'bit-pi'),
+
+    'Triggers when a viewer is added to a board.' => __('Triggers when a viewer is added to a board.', 'bit-pi'),
+
+    'Task Created' => __('Task Created', 'bit-pi'),
+
+    'Triggers when a task is created.' => __('Triggers when a task is created.', 'bit-pi'),
+
+    'Task Updated' => __('Task Updated', 'bit-pi'),
+
+    'Triggers when a task is updated.' => __('Triggers when a task is updated.', 'bit-pi'),
+
+    'Task Stage Updated' => __('Task Stage Updated', 'bit-pi'),
+
+    'Triggers when a task stage is updated.' => __('Triggers when a task stage is updated.', 'bit-pi'),
+
+    'Task Content Updated' => __('Task Content Updated', 'bit-pi'),
+
+    'Triggers when a task content is updated.' => __('Triggers when a task content is updated.', 'bit-pi'),
+
+    'Task Archived' => __('Task Archived', 'bit-pi'),
+
+    'Triggers when a task is archived.' => __('Triggers when a task is archived.', 'bit-pi'),
+
+    'Task Assignee Added' => __('Task Assignee Added', 'bit-pi'),
+
+    'Triggers when an assignee is added to a task.' => __('Triggers when an assignee is added to a task.', 'bit-pi'),
+
+    'Task Assignee Removed' => __('Task Assignee Removed', 'bit-pi'),
+
+    'Triggers when an assignee is removed from a task.' => __('Triggers when an assignee is removed from a task.', 'bit-pi'),
+
+    'Task Priority Updated' => __('Task Priority Updated', 'bit-pi'),
+
+    'Triggers when a task priority is updated.' => __('Triggers when a task priority is updated.', 'bit-pi'),
+
+    'Task Moved Between Boards' => __('Task Moved Between Boards', 'bit-pi'),
+
+    'Triggers when a task is moved between boards.' => __('Triggers when a task is moved between boards.', 'bit-pi'),
+
+    'Task Cloned' => __('Task Cloned', 'bit-pi'),
+
+    'Triggers when a task is cloned.' => __('Triggers when a task is cloned.', 'bit-pi'),
+
+    'Task Deleted' => __('Task Deleted', 'bit-pi'),
+
+    'Triggers when a task is deleted.' => __('Triggers when a task is deleted.', 'bit-pi'),
+
+    'Task Start Date Updated' => __('Task Start Date Updated', 'bit-pi'),
+
+    'Triggers when a task start date is updated.' => __('Triggers when a task start date is updated.', 'bit-pi'),
+
+    'Task Due Date Updated' => __('Task Due Date Updated', 'bit-pi'),
+
+    'Triggers when a task due date is updated.' => __('Triggers when a task due date is updated.', 'bit-pi'),
+
+    'Task Due Date Removed' => __('Task Due Date Removed', 'bit-pi'),
+
+    'Triggers when a task due date is removed.' => __('Triggers when a task due date is removed.', 'bit-pi'),
+
+    'Task Label Added' => __('Task Label Added', 'bit-pi'),
+
+    'Triggers when a task label is added.' => __('Triggers when a task label is added.', 'bit-pi'),
+
+    'Task Label Removed' => __('Task Label Removed', 'bit-pi'),
+
+    'Triggers when a task label is removed.' => __('Triggers when a task label is removed.', 'bit-pi'),
+
+    'Board Label Created' => __('Board Label Created', 'bit-pi'),
+
+    'Triggers when a board label is created.' => __('Triggers when a board label is created.', 'bit-pi'),
+
+    'Board Label Updated' => __('Board Label Updated', 'bit-pi'),
+
+    'Triggers when a board label is updated.' => __('Triggers when a board label is updated.', 'bit-pi'),
+
+    'Board Label Deleted' => __('Board Label Deleted', 'bit-pi'),
+
+    'Triggers when a board label is deleted.' => __('Triggers when a board label is deleted.', 'bit-pi'),
+
+    'Board Stage Updated' => __('Board Stage Updated', 'bit-pi'),
+
+    'Triggers when a board stage is updated.' => __('Triggers when a board stage is updated.', 'bit-pi'),
+
+    'Board Stage Archived' => __('Board Stage Archived', 'bit-pi'),
+
+    'Triggers when a board stage is archived.' => __('Triggers when a board stage is archived.', 'bit-pi'),
+
+    'Board Stage Restored' => __('Board Stage Restored', 'bit-pi'),
+
+    'Triggers when a board stage is restored.' => __('Triggers when a board stage is restored.', 'bit-pi'),
+
+    'Subtask Added' => __('Subtask Added', 'bit-pi'),
+
+    'Triggers when a subtask is added.' => __('Triggers when a subtask is added.', 'bit-pi'),
+
+    'Subtask Deleted' => __('Subtask Deleted', 'bit-pi'),
+
+    'Triggers when a subtask is deleted.' => __('Triggers when a subtask is deleted.', 'bit-pi'),
+
+    'Attachment Added' => __('Attachment Added', 'bit-pi'),
+
+    'Triggers when an attachment is added.' => __('Triggers when an attachment is added.', 'bit-pi'),
+
+    'Attachment Deleted' => __('Attachment Deleted', 'bit-pi'),
+
+    'Triggers when an attachment is deleted.' => __('Triggers when an attachment is deleted.', 'bit-pi'),
+
+    'Folder ID' => __('Folder ID', 'bit-pi'),
+
+    'Enter the folder ID' => __('Enter the folder ID', 'bit-pi'),
+
+    'Example: 123,456,789' => __('Example: 123,456,789', 'bit-pi'),
+
+    'Board IDs' => __('Board IDs', 'bit-pi'),
+
+    'Enter the board IDs (comma separated)' => __('Enter the board IDs (comma separated)', 'bit-pi'),
+
+    'Board ID' => __('Board ID', 'bit-pi'),
+
+    'Enter the Board ID' => __('Enter the Board ID', 'bit-pi'),
+
+    'Member ID' => __('Member ID', 'bit-pi'),
+
+    'Enter the Member ID' => __('Enter the Member ID', 'bit-pi'),
+
+    'Switch ON to add as viewer only' => __('Switch ON to add as viewer only', 'bit-pi'),
+
+    'Is Viewer Only' => __('Is Viewer Only', 'bit-pi'),
+
+    'Per Page' => __('Per Page', 'bit-pi'),
+
+    'Enter the number of items per page (default is 10)' => __('Enter the number of items per page (default is 10)', 'bit-pi'),
+
+    'Enter the page number (default is 1)' => __('Enter the page number (default is 1)', 'bit-pi'),
+
+    'Enter the Task ID' => __('Enter the Task ID', 'bit-pi'),
+
+    'Label ID' => __('Label ID', 'bit-pi'),
+
+    'Enter the Label ID' => __('Enter the Label ID', 'bit-pi'),
+
+    'Stage ID' => __('Stage ID', 'bit-pi'),
+
+    'Enter the Stage ID' => __('Enter the Stage ID', 'bit-pi'),
+
+    'Subtask ID' => __('Subtask ID', 'bit-pi'),
+
+    'Enter the Subtask ID' => __('Enter the Subtask ID', 'bit-pi'),
+
+    'Enter the User ID' => __('Enter the User ID', 'bit-pi'),
+
+    'Board Title' => __('Board Title', 'bit-pi'),
+
+    'Enter the board title' => __('Enter the board title', 'bit-pi'),
+
+    'Board Description' => __('Board Description', 'bit-pi'),
+
+    'Enter the board description' => __('Enter the board description', 'bit-pi'),
+
+    'Board Type' => __('Board Type', 'bit-pi'),
+
+    'Todo' => __('Todo', 'bit-pi'),
+
+    'Roadmap' => __('Roadmap', 'bit-pi'),
+
+    'Enter the board ID' => __('Enter the board ID', 'bit-pi'),
+
+    'Enter the task ID' => __('Enter the task ID', 'bit-pi'),
+
+    'Comment' => __('Comment', 'bit-pi'),
+
+    'Enter the comment content' => __('Enter the comment content', 'bit-pi'),
+
+    'Enter the title (max 50 chars)' => __('Enter the title (max 50 chars)', 'bit-pi'),
+
+    'Label Title' => __('Label Title', 'bit-pi'),
+
+    'Enter the label title' => __('Enter the label title', 'bit-pi'),
+
+    'Label Color (hex code)' => __('Label Color (hex code)', 'bit-pi'),
+
+    'Enter the label color (hex code)' => __('Enter the label color (hex code)', 'bit-pi'),
+
+    'Label Background Color (hex code)' => __('Label Background Color (hex code)', 'bit-pi'),
+
+    'Enter the label background color (hex code)' => __('Enter the label background color (hex code)', 'bit-pi'),
+
+    'Stage Title' => __('Stage Title', 'bit-pi'),
+
+    'Enter the stage title' => __('Enter the stage title', 'bit-pi'),
+
+    'Stage Position' => __('Stage Position', 'bit-pi'),
+
+    'Enter the Position within the board' => __('Enter the Position within the board', 'bit-pi'),
+
+    'Open' => __('Open', 'bit-pi'),
+
+    'Closed' => __('Closed', 'bit-pi'),
+
+    'Group ID' => __('Group ID', 'bit-pi'),
+
+    'Enter the ID of the subtask group' => __('Enter the ID of the subtask group', 'bit-pi'),
+
+    'Enter the title of the subtask' => __('Enter the title of the subtask', 'bit-pi'),
+
+    'Due date-time (in ISO 8601 format)' => __('Due date-time (in ISO 8601 format)', 'bit-pi'),
+
+    'Enter the due date-time of the subtask' => __('Enter the due date-time of the subtask', 'bit-pi'),
+
+    'If true, adds the subtask at the top of the group (default: false)' => __('If true, adds the subtask at the top of the group (default: false)', 'bit-pi'),
+
+    'Add to Top' => __('Add to Top', 'bit-pi'),
+
+    'Enter the board id' => __('Enter the board id', 'bit-pi'),
+
+    'Enter the stage id' => __('Enter the stage id', 'bit-pi'),
+
+    'Task Title' => __('Task Title', 'bit-pi'),
+
+    'Enter the task title' => __('Enter the task title', 'bit-pi'),
+
+    'Task Priority' => __('Task Priority', 'bit-pi'),
+
+    'Low' => __('Low', 'bit-pi'),
+
+    'Medium' => __('Medium', 'bit-pi'),
+
+    'High' => __('High', 'bit-pi'),
+
+    'Specify if the task is a template' => __('Specify if the task is a template', 'bit-pi'),
+
+    'Is Template' => __('Is Template', 'bit-pi'),
+
+    'Comment ID' => __('Comment ID', 'bit-pi'),
+
+    'Enter the Comment ID' => __('Enter the Comment ID', 'bit-pi'),
+
+    'Note' => __('Note', 'bit-pi'),
+
+    '**Username**: Your WordPress username' => __('**Username**: Your WordPress username', 'bit-pi'),
+
+    '## Create New Application Password :' => __('## Create New Application Password :', 'bit-pi'),
+
+    '1. Log in to your WordPress admin dashboard' => __('1. Log in to your WordPress admin dashboard', 'bit-pi'),
+
+    '2. Navigate to the **Users** > **Profile**.' => __('2. Navigate to the **Users** > **Profile**.', 'bit-pi'),
+
+    '3. Scroll down to the **Application Passwords** section.' => __('3. Scroll down to the **Application Passwords** section.', 'bit-pi'),
+
+    '4. In the **Application Passwords** section, enter a name for your application (e.g., **Fluent Boards API**).' => __('4. In the **Application Passwords** section, enter a name for your application (e.g., **Fluent Boards API**).', 'bit-pi'),
+
+    '5. Click **Add New Application Password**.' => __('5. Click **Add New Application Password**.', 'bit-pi'),
+
+    'New Stage ID' => __('New Stage ID', 'bit-pi'),
+
+    'Enter the New Stage ID' => __('Enter the New Stage ID', 'bit-pi'),
+
+    'New Index' => __('New Index', 'bit-pi'),
+
+    'Enter the New Index' => __('Enter the New Index', 'bit-pi'),
+
+    'New Board ID' => __('New Board ID', 'bit-pi'),
+
+    'Enter the New Board ID' => __('Enter the New Board ID', 'bit-pi'),
+
+    'Display Name' => __('Display Name', 'bit-pi'),
+
+    'Enter the display name to search' => __('Enter the display name to search', 'bit-pi'),
+
+    'Enter the label ID' => __('Enter the label ID', 'bit-pi'),
+
+    'Booking Scheduled' => __('Booking Scheduled', 'bit-pi'),
+
+    'Booking Completed' => __('Booking Completed', 'bit-pi'),
+
+    'Get Order (All)' => __('Get Order (All)', 'bit-pi'),
+
+    'Fetches all orders.' => __('Fetches all orders.', 'bit-pi'),
+
+    'Get Order (Single)' => __('Get Order (Single)', 'bit-pi'),
+
+    'Fetches a single order.' => __('Fetches a single order.', 'bit-pi'),
+
+    'Get Total Paid Amount' => __('Get Total Paid Amount', 'bit-pi'),
+
+    'Fetches the total paid amount in cents of an order.' => __('Fetches the total paid amount in cents of an order.', 'bit-pi'),
+
+    'Get Total Refund Amount' => __('Get Total Refund Amount', 'bit-pi'),
+
+    'Fetches the total refund amount in cents of an order.' => __('Fetches the total refund amount in cents of an order.', 'bit-pi'),
+
+    'Get Latest Transaction' => __('Get Latest Transaction', 'bit-pi'),
+
+    'Fetches the latest transaction of an order.' => __('Fetches the latest transaction of an order.', 'bit-pi'),
+
+    'Get Current Subscription' => __('Get Current Subscription', 'bit-pi'),
+
+    'Fetches the current subscription of an order.' => __('Fetches the current subscription of an order.', 'bit-pi'),
+
+    'Generate Receipt Number' => __('Generate Receipt Number', 'bit-pi'),
+
+    'Generates a receipt number for an order.' => __('Generates a receipt number for an order.', 'bit-pi'),
+
+    'Get Receipt URL' => __('Get Receipt URL', 'bit-pi'),
+
+    'Fetches the receipt URL for an order.' => __('Fetches the receipt URL for an order.', 'bit-pi'),
+
+    'Get Order Transactions' => __('Get Order Transactions', 'bit-pi'),
+
+    'Fetches the transactions of a given order.' => __('Fetches the transactions of a given order.', 'bit-pi'),
+
+    'Get Order Subscriptions' => __('Get Order Subscriptions', 'bit-pi'),
+
+    'Fetches the subscriptions of a given order.' => __('Fetches the subscriptions of a given order.', 'bit-pi'),
+
+    'Get Order Items' => __('Get Order Items', 'bit-pi'),
+
+    'Fetches the items of a given order.' => __('Fetches the items of a given order.', 'bit-pi'),
+
+    'Get Order Customer' => __('Get Order Customer', 'bit-pi'),
+
+    'Fetches the customer of a given order.' => __('Fetches the customer of a given order.', 'bit-pi'),
+
+    'Get Order Metadata (All)' => __('Get Order Metadata (All)', 'bit-pi'),
+
+    'Fetches the metadata of a given order.' => __('Fetches the metadata of a given order.', 'bit-pi'),
+
+    'Get Order Metadata (Single)' => __('Get Order Metadata (Single)', 'bit-pi'),
+
+    'Fetches a single metadata entry of a given order.' => __('Fetches a single metadata entry of a given order.', 'bit-pi'),
+
+    'Update Order Metadata' => __('Update Order Metadata', 'bit-pi'),
+
+    'Updates a single metadata entry of a given order.' => __('Updates a single metadata entry of a given order.', 'bit-pi'),
+
+    'Delete Order Metadata' => __('Delete Order Metadata', 'bit-pi'),
+
+    'Deletes a single metadata entry of a given order.' => __('Deletes a single metadata entry of a given order.', 'bit-pi'),
+
+    'Get Order Coupons' => __('Get Order Coupons', 'bit-pi'),
+
+    'Fetches the applied and used coupons of a given order.' => __('Fetches the applied and used coupons of a given order.', 'bit-pi'),
+
+    'Get Order Shipping Address' => __('Get Order Shipping Address', 'bit-pi'),
+
+    'Fetches the shipping address of a given order.' => __('Fetches the shipping address of a given order.', 'bit-pi'),
+
+    'Get Order Billing Address' => __('Get Order Billing Address', 'bit-pi'),
+
+    'Fetches the billing address of a given order.' => __('Fetches the billing address of a given order.', 'bit-pi'),
+
+    'Get Order Addresses' => __('Get Order Addresses', 'bit-pi'),
+
+    'Fetches the billing and shipping addresses of a given order.' => __('Fetches the billing and shipping addresses of a given order.', 'bit-pi'),
+
+    'Get Order Licenses' => __('Get Order Licenses', 'bit-pi'),
+
+    'Fetches the licenses of a given order.' => __('Fetches the licenses of a given order.', 'bit-pi'),
+
+    'Get Order Labels' => __('Get Order Labels', 'bit-pi'),
+
+    'Fetches the labels of a given order.' => __('Fetches the labels of a given order.', 'bit-pi'),
+
+    'Get Order Renewals' => __('Get Order Renewals', 'bit-pi'),
+
+    'Fetches the renewals of a given order.' => __('Fetches the renewals of a given order.', 'bit-pi'),
+
+    'Get Order Tax Rates' => __('Get Order Tax Rates', 'bit-pi'),
+
+    'Fetches the tax rates of a given order.' => __('Fetches the tax rates of a given order.', 'bit-pi'),
+
+    'Update Order Status' => __('Update Order Status', 'bit-pi'),
+
+    'Updates the status of a given order.' => __('Updates the status of a given order.', 'bit-pi'),
+
+    'Update Payment Status' => __('Update Payment Status', 'bit-pi'),
+
+    'Updates the payment status of a given order.' => __('Updates the payment status of a given order.', 'bit-pi'),
+
+    'Update Shipping Status' => __('Update Shipping Status', 'bit-pi'),
+
+    'Updates the shipping status of a given order.' => __('Updates the shipping status of a given order.', 'bit-pi'),
+
+    'Create Order' => __('Create Order', 'bit-pi'),
+
+    '**Note:** Price in dollars. Example: 399.98 for $399.98. Will be automatically converted to cents for storage.' => __('**Note:** Price in dollars. Example: 399.98 for $399.98. Will be automatically converted to cents for storage.', 'bit-pi'),
+
+    'Update Order' => __('Update Order', 'bit-pi'),
+
+    'Delete Order' => __('Delete Order', 'bit-pi'),
+
+    'Deletes an order.' => __('Deletes an order.', 'bit-pi'),
+
+    'Get Transaction (All)' => __('Get Transaction (All)', 'bit-pi'),
+
+    'Fetches all transactions.' => __('Fetches all transactions.', 'bit-pi'),
+
+    'Get Transaction (Single)' => __('Get Transaction (Single)', 'bit-pi'),
+
+    'Fetches a single transaction.' => __('Fetches a single transaction.', 'bit-pi'),
+
+    'Get Refund Transactions' => __('Get Refund Transactions', 'bit-pi'),
+
+    'Fetches all refund transactions.' => __('Fetches all refund transactions.', 'bit-pi'),
+
+    'Get Subscription Transactions' => __('Get Subscription Transactions', 'bit-pi'),
+
+    'Fetches all subscription transactions.' => __('Fetches all subscription transactions.', 'bit-pi'),
+
+    'Get Customer (All)' => __('Get Customer (All)', 'bit-pi'),
+
+    'Fetches all customers.' => __('Fetches all customers.', 'bit-pi'),
+
+    'Get Customer (Single)' => __('Get Customer (Single)', 'bit-pi'),
+
+    'Fetches a single customer.' => __('Fetches a single customer.', 'bit-pi'),
+
+    'Get Customer Orders' => __('Get Customer Orders', 'bit-pi'),
+
+    'Fetches all orders for a single customer.' => __('Fetches all orders for a single customer.', 'bit-pi'),
+
+    'Get Customer Subscriptions' => __('Get Customer Subscriptions', 'bit-pi'),
+
+    'Fetches all subscriptions for a single customer.' => __('Fetches all subscriptions for a single customer.', 'bit-pi'),
+
+    'Get Customer Shipping Address' => __('Get Customer Shipping Address', 'bit-pi'),
+
+    'Fetches the shipping address for a single customer.' => __('Fetches the shipping address for a single customer.', 'bit-pi'),
+
+    'Get Customer Billing Address' => __('Get Customer Billing Address', 'bit-pi'),
+
+    'Fetches the billing address for a single customer.' => __('Fetches the billing address for a single customer.', 'bit-pi'),
+
+    'Get Customer Primary Shipping Address' => __('Get Customer Primary Shipping Address', 'bit-pi'),
+
+    'Fetches the primary shipping address for a single customer.' => __('Fetches the primary shipping address for a single customer.', 'bit-pi'),
+
+    'Get Customer Primary Billing Address' => __('Get Customer Primary Billing Address', 'bit-pi'),
+
+    'Fetches the primary billing address for a single customer.' => __('Fetches the primary billing address for a single customer.', 'bit-pi'),
+
+    'Get Customer Metadata' => __('Get Customer Metadata', 'bit-pi'),
+
+    'Fetches the metadata for a single customer.' => __('Fetches the metadata for a single customer.', 'bit-pi'),
+
+    'Get Customer Labels' => __('Get Customer Labels', 'bit-pi'),
+
+    'Fetches the labels for a single customer.' => __('Fetches the labels for a single customer.', 'bit-pi'),
+
+    'Create New Customer' => __('Create New Customer', 'bit-pi'),
+
+    'Creates a single customer.' => __('Creates a single customer.', 'bit-pi'),
+
+    'Update Customer' => __('Update Customer', 'bit-pi'),
+
+    'Updates a single customer.' => __('Updates a single customer.', 'bit-pi'),
+
+    'Delete Customer' => __('Delete Customer', 'bit-pi'),
+
+    'Deletes a single customer.' => __('Deletes a single customer.', 'bit-pi'),
+
+    'Get Product (All)' => __('Get Product (All)', 'bit-pi'),
+
+    'Fetches all products.' => __('Fetches all products.', 'bit-pi'),
+
+    'Get Product (Single)' => __('Get Product (Single)', 'bit-pi'),
+
+    'Fetches a single product.' => __('Fetches a single product.', 'bit-pi'),
+
+    'Get Product Variants' => __('Get Product Variants', 'bit-pi'),
+
+    'Fetches the variants for a single product.' => __('Fetches the variants for a single product.', 'bit-pi'),
+
+    'Create Product' => __('Create Product', 'bit-pi'),
+
+    'Creates a single product.' => __('Creates a single product.', 'bit-pi'),
+
+    'Delete Product' => __('Delete Product', 'bit-pi'),
+
+    'Deletes a single product.' => __('Deletes a single product.', 'bit-pi'),
+
+    'Get Coupon (All)' => __('Get Coupon (All)', 'bit-pi'),
+
+    'Fetches all coupons.' => __('Fetches all coupons.', 'bit-pi'),
+
+    'Get Coupon (Single)' => __('Get Coupon (Single)', 'bit-pi'),
+
+    'Fetches a single coupon.' => __('Fetches a single coupon.', 'bit-pi'),
+
+    'Create Coupon' => __('Create Coupon', 'bit-pi'),
+
+    'Creates a single coupon.' => __('Creates a single coupon.', 'bit-pi'),
+
+    'Delete Coupon' => __('Delete Coupon', 'bit-pi'),
+
+    'Deletes a single coupon.' => __('Deletes a single coupon.', 'bit-pi'),
+
+    'Get License (All)' => __('Get License (All)', 'bit-pi'),
+
+    'Fetches all licenses.' => __('Fetches all licenses.', 'bit-pi'),
+
+    'Get License (Single)' => __('Get License (Single)', 'bit-pi'),
+
+    'Fetches a single license.' => __('Fetches a single license.', 'bit-pi'),
+
+    'Product Purchased' => __('Product Purchased', 'bit-pi'),
+
+    'Triggers when a product is purchased.' => __('Triggers when a product is purchased.', 'bit-pi'),
+
+    'Triggers when a product is updated.' => __('Triggers when a product is updated.', 'bit-pi'),
+
+    'Product Stock Updated' => __('Product Stock Updated', 'bit-pi'),
+
+    'Triggers when a product stock is updated.' => __('Triggers when a product stock is updated.', 'bit-pi'),
+
+    'Coupon Created' => __('Coupon Created', 'bit-pi'),
+
+    'Triggers when a coupon is created.' => __('Triggers when a coupon is created.', 'bit-pi'),
+
+    'Coupon Updated' => __('Coupon Updated', 'bit-pi'),
+
+    'Triggers when a coupon is updated.' => __('Triggers when a coupon is updated.', 'bit-pi'),
+
+    'Cart Item Added' => __('Cart Item Added', 'bit-pi'),
+
+    'Triggers when a cart item is added.' => __('Triggers when a cart item is added.', 'bit-pi'),
+
+    'Cart Item Removed' => __('Cart Item Removed', 'bit-pi'),
+
+    'Triggers when a cart item is removed.' => __('Triggers when a cart item is removed.', 'bit-pi'),
+
+    'Cart Items Updated' => __('Cart Items Updated', 'bit-pi'),
+
+    'Triggers when the cart items are updated.' => __('Triggers when the cart items are updated.', 'bit-pi'),
+
+    'Cart Amount Updated' => __('Cart Amount Updated', 'bit-pi'),
+
+    'Triggers when the cart amount is updated.' => __('Triggers when the cart amount is updated.', 'bit-pi'),
+
+    'Cart Completed' => __('Cart Completed', 'bit-pi'),
+
+    'Triggers when the cart is completed.' => __('Triggers when the cart is completed.', 'bit-pi'),
+
+    'Order Receipt Rendered' => __('Order Receipt Rendered', 'bit-pi'),
+
+    'Triggers when the order receipt is rendered on the thank you page.' => __('Triggers when the order receipt is rendered on the thank you page.', 'bit-pi'),
+
+    'Triggers when a new order is created in the database, before any payment processing occurs.' => __('Triggers when a new order is created in the database, before any payment processing occurs.', 'bit-pi'),
+
+    'Order Updated' => __('Order Updated', 'bit-pi'),
+
+    'Triggers when an order\'s data is modified and saved to the database.' => __('Triggers when an order\'s data is modified and saved to the database.', 'bit-pi'),
+
+    'Triggers before an order is permanently deleted from the database.' => __('Triggers before an order is permanently deleted from the database.', 'bit-pi'),
+
+    'Order Refunded (Full or Partial)' => __('Order Refunded (Full or Partial)', 'bit-pi'),
+
+    'Triggers when an order is refunded.' => __('Triggers when an order is refunded.', 'bit-pi'),
+
+    'Order Refunded (Partial)' => __('Order Refunded (Partial)', 'bit-pi'),
+
+    'Triggers when an order is partially refunded.' => __('Triggers when an order is partially refunded.', 'bit-pi'),
+
+    'Order Refunded (Full)' => __('Order Refunded (Full)', 'bit-pi'),
+
+    'Triggers when an order is fully refunded.' => __('Triggers when an order is fully refunded.', 'bit-pi'),
+
+    'Order Cancelled' => __('Order Cancelled', 'bit-pi'),
+
+    'Triggers when an order is cancelled.' => __('Triggers when an order is cancelled.', 'bit-pi'),
+
+    'Order Status Changed' => __('Order Status Changed', 'bit-pi'),
+
+    'Triggers when an order status is changed.' => __('Triggers when an order status is changed.', 'bit-pi'),
+
+    'Order Status Updated To Processing' => __('Order Status Updated To Processing', 'bit-pi'),
+
+    'Triggers when an order status is updated to processing.' => __('Triggers when an order status is updated to processing.', 'bit-pi'),
+
+    'Order Status Updated To Completed' => __('Order Status Updated To Completed', 'bit-pi'),
+
+    'Triggers when an order status is updated to completed.' => __('Triggers when an order status is updated to completed.', 'bit-pi'),
+
+    'Order Status Updated To On-Hold' => __('Order Status Updated To On-Hold', 'bit-pi'),
+
+    'Triggers when an order status is updated to on-hold.' => __('Triggers when an order status is updated to on-hold.', 'bit-pi'),
+
+    'Order Shipping Status Changed' => __('Order Shipping Status Changed', 'bit-pi'),
+
+    'Triggers when an order shipping status is changed.' => __('Triggers when an order shipping status is changed.', 'bit-pi'),
+
+    'Order Shipped' => __('Order Shipped', 'bit-pi'),
+
+    'Triggers when the shipping status is updated to shipped.' => __('Triggers when the shipping status is updated to shipped.', 'bit-pi'),
+
+    'Order Unshipped' => __('Order Unshipped', 'bit-pi'),
+
+    'Triggers when the shipping status is updated to unshipped.' => __('Triggers when the shipping status is updated to unshipped.', 'bit-pi'),
+
+    'Order Unshippable' => __('Order Unshippable', 'bit-pi'),
+
+    'Triggers when the shipping status is updated to unshippable.' => __('Triggers when the shipping status is updated to unshippable.', 'bit-pi'),
+
+    'Order Delivered' => __('Order Delivered', 'bit-pi'),
+
+    'Triggers when the shipping status is updated to delivered.' => __('Triggers when the shipping status is updated to delivered.', 'bit-pi'),
+
+    'Order Marked As Paid' => __('Order Marked As Paid', 'bit-pi'),
+
+    'Triggers when an order\'s payment status changes to \'paid\', after payment processing is complete.' => __('Triggers when an order\'s payment status changes to \'paid\', after payment processing is complete.', 'bit-pi'),
+
+    'Order Customer Changed' => __('Order Customer Changed', 'bit-pi'),
+
+    'Triggers when an order\'s customer information is changed.' => __('Triggers when an order\'s customer information is changed.', 'bit-pi'),
+
+    'Customer Created' => __('Customer Created', 'bit-pi'),
+
+    'Triggers when a new user is successfully registered.' => __('Triggers when a new user is successfully registered.', 'bit-pi'),
+
+    'Coupon ID' => __('Coupon ID', 'bit-pi'),
+
+    'Customer ID' => __('Customer ID', 'bit-pi'),
+
+    'License ID' => __('License ID', 'bit-pi'),
+
+    'Order ID' => __('Order ID', 'bit-pi'),
+
+    'Meta Key' => __('Meta Key', 'bit-pi'),
+
+    'Product ID' => __('Product ID', 'bit-pi'),
+
+    'Order Transaction ID' => __('Order Transaction ID', 'bit-pi'),
+
+    'Coupon Code' => __('Coupon Code', 'bit-pi'),
+
+    'Enter coupon code (e.g., SAVE10)' => __('Enter coupon code (e.g., SAVE10)', 'bit-pi'),
+
+    'Coupon Title' => __('Coupon Title', 'bit-pi'),
+
+    'Enter coupon title (e.g., Save 10%)' => __('Enter coupon title (e.g., Save 10%)', 'bit-pi'),
+
+    'Discount Type' => __('Discount Type', 'bit-pi'),
+
+    'Percentage' => __('Percentage', 'bit-pi'),
+
+    'Fixed Amount' => __('Fixed Amount', 'bit-pi'),
+
+    'Select discount type' => __('Select discount type', 'bit-pi'),
+
+    'Discount Amount' => __('Discount Amount', 'bit-pi'),
+
+    'Enter discount amount (e.g., 10)' => __('Enter discount amount (e.g., 10)', 'bit-pi'),
+
+    'Customer Field' => __('Customer Field', 'bit-pi'),
+
+    'Select a customer field' => __('Select a customer field', 'bit-pi'),
+
+    'Enter a value' => __('Enter a value', 'bit-pi'),
+
+    'Customer Fields Mapping' => __('Customer Fields Mapping', 'bit-pi'),
+
+    'Add Product' => __('Add Product', 'bit-pi'),
+
+    'Product' => __('Product', 'bit-pi'),
+
+    'Quantity' => __('Quantity', 'bit-pi'),
+
+    'e.g., 1' => __('e.g., 1', 'bit-pi'),
+
+    'Unit Price' => __('Unit Price', 'bit-pi'),
+
+    'e.g., 0.00' => __('e.g., 0.00', 'bit-pi'),
+
+    'Refetch Products' => __('Refetch Products', 'bit-pi'),
+
+    'Customer' => __('Customer', 'bit-pi'),
+
+    'Select a customer' => __('Select a customer', 'bit-pi'),
+
+    'Order Status' => __('Order Status', 'bit-pi'),
+
+    'Processing' => __('Processing', 'bit-pi'),
+
+    'On Hold' => __('On Hold', 'bit-pi'),
+
+    'Cancelled' => __('Cancelled', 'bit-pi'),
+
+    'Archived' => __('Archived', 'bit-pi'),
+
+    'Refunded' => __('Refunded', 'bit-pi'),
+
+    'Failed' => __('Failed', 'bit-pi'),
+
+    'Select an order status' => __('Select an order status', 'bit-pi'),
+
+    'Shipping Status' => __('Shipping Status', 'bit-pi'),
+
+    'Unshipped' => __('Unshipped', 'bit-pi'),
+
+    'Shipped' => __('Shipped', 'bit-pi'),
+
+    'Delivered' => __('Delivered', 'bit-pi'),
+
+    'Unshippable' => __('Unshippable', 'bit-pi'),
+
+    'Select a shipping status' => __('Select a shipping status', 'bit-pi'),
+
+    'Fulfillment Type' => __('Fulfillment Type', 'bit-pi'),
+
+    'Physical' => __('Physical', 'bit-pi'),
+
+    'Digital' => __('Digital', 'bit-pi'),
+
+    'Select a fulfillment type' => __('Select a fulfillment type', 'bit-pi'),
+
+    'Order Type' => __('Order Type', 'bit-pi'),
+
+    'Payment' => __('Payment', 'bit-pi'),
+
+    'Refund' => __('Refund', 'bit-pi'),
+
+    'Select an order type' => __('Select an order type', 'bit-pi'),
+
+    'Order Mode' => __('Order Mode', 'bit-pi'),
+
+    'Live' => __('Live', 'bit-pi'),
+
+    'Test' => __('Test', 'bit-pi'),
+
+    'Select order mode' => __('Select order mode', 'bit-pi'),
+
+    'Payment Method' => __('Payment Method', 'bit-pi'),
+
+    'Enter payment method' => __('Enter payment method', 'bit-pi'),
+
+    'Payment Method Title' => __('Payment Method Title', 'bit-pi'),
+
+    'Enter payment method title' => __('Enter payment method title', 'bit-pi'),
+
+    'Payment Status' => __('Payment Status', 'bit-pi'),
+
+    'Paid' => __('Paid', 'bit-pi'),
+
+    'Partially Paid' => __('Partially Paid', 'bit-pi'),
+
+    'Authorized' => __('Authorized', 'bit-pi'),
+
+    'Partially Refunded' => __('Partially Refunded', 'bit-pi'),
+
+    'Select a payment status' => __('Select a payment status', 'bit-pi'),
+
+    'Currency Code' => __('Currency Code', 'bit-pi'),
+
+    'e.g., USD' => __('e.g., USD', 'bit-pi'),
+
+    'Subtotal' => __('Subtotal', 'bit-pi'),
+
+    'Discount Tax' => __('Discount Tax', 'bit-pi'),
+
+    'Manual Discount Total' => __('Manual Discount Total', 'bit-pi'),
+
+    'Coupon Discount Total' => __('Coupon Discount Total', 'bit-pi'),
+
+    'Shipping Tax' => __('Shipping Tax', 'bit-pi'),
+
+    'Shipping Total' => __('Shipping Total', 'bit-pi'),
+
+    'Tax Total' => __('Tax Total', 'bit-pi'),
+
+    'Total Amount' => __('Total Amount', 'bit-pi'),
+
+    'Exchange Rate' => __('Exchange Rate', 'bit-pi'),
+
+    'Tax Behavior' => __('Tax Behavior', 'bit-pi'),
+
+    'e.g., 0 = no_tax, 1 = exclusive, 2 = inclusive' => __('e.g., 0 = no_tax, 1 = exclusive, 2 = inclusive', 'bit-pi'),
+
+    'Order Note' => __('Order Note', 'bit-pi'),
+
+    'Enter a note for the order' => __('Enter a note for the order', 'bit-pi'),
+
+    'Product Type' => __('Product Type', 'bit-pi'),
+
+    'Physical Product' => __('Physical Product', 'bit-pi'),
+
+    'Digital Product' => __('Digital Product', 'bit-pi'),
+
+    'Select a product type' => __('Select a product type', 'bit-pi'),
+
+    'Enable Downloadable Management' => __('Enable Downloadable Management', 'bit-pi'),
+
+    'Product Status' => __('Product Status', 'bit-pi'),
+
+    'Select a product status' => __('Select a product status', 'bit-pi'),
+
+    'Product Categories' => __('Product Categories', 'bit-pi'),
+
+    'Select a product category' => __('Select a product category', 'bit-pi'),
+
+    'Product Brands' => __('Product Brands', 'bit-pi'),
+
+    'Select a product brand' => __('Select a product brand', 'bit-pi'),
+
+    'Shipping Class' => __('Shipping Class', 'bit-pi'),
+
+    'Select a shipping class' => __('Select a shipping class', 'bit-pi'),
+
+    'Product Field' => __('Product Field', 'bit-pi'),
+
+    'Select a product field' => __('Select a product field', 'bit-pi'),
+
+    'Fields Mapping' => __('Fields Mapping', 'bit-pi'),
+
+    'Featured Media ID' => __('Featured Media ID', 'bit-pi'),
+
+    'Enter a featured media ID' => __('Enter a featured media ID', 'bit-pi'),
+
+    'Gallery Image IDs' => __('Gallery Image IDs', 'bit-pi'),
+
+    'Enter comma separated IDs. Example: 23,45,67' => __('Enter comma separated IDs. Example: 23,45,67', 'bit-pi'),
+
+    'Postcode' => __('Postcode', 'bit-pi'),
+
+    'Product Title' => __('Product Title', 'bit-pi'),
+
+    'Product Slug' => __('Product Slug', 'bit-pi'),
+
+    'Short Description' => __('Short Description', 'bit-pi'),
+
+    'Long Description' => __('Long Description', 'bit-pi'),
+
+    'Product Price' => __('Product Price', 'bit-pi'),
+
+    'Stock Quantity' => __('Stock Quantity', 'bit-pi'),
+
+    'Compare Price' => __('Compare Price', 'bit-pi'),
+
+    'Stock Status' => __('Stock Status', 'bit-pi'),
+
+    'Enter customer ID' => __('Enter customer ID', 'bit-pi'),
+
+    'Enter order ID' => __('Enter order ID', 'bit-pi'),
+
+    'Meta Value' => __('Meta Value', 'bit-pi'),
+
+    'Fluent Community' => __('Fluent Community', 'bit-pi'),
+
+    'Add User To Space' => __('Add User To Space', 'bit-pi'),
+
+    'Remove User From Space' => __('Remove User From Space', 'bit-pi'),
+
+    'Get User Space IDs' => __('Get User Space IDs', 'bit-pi'),
+
+    'Get All Spaces List' => __('Get All Spaces List', 'bit-pi'),
+
+    'Get Space Users List' => __('Get Space Users List', 'bit-pi'),
+
+    'Add User To Course' => __('Add User To Course', 'bit-pi'),
+
+    'Remove User From Course' => __('Remove User From Course', 'bit-pi'),
+
+    'Add User To Multiple Courses' => __('Add User To Multiple Courses', 'bit-pi'),
+
+    'Remove User From Multiple Courses' => __('Remove User From Multiple Courses', 'bit-pi'),
+
+    'Get User Courses List' => __('Get User Courses List', 'bit-pi'),
+
+    'Get All Courses List' => __('Get All Courses List', 'bit-pi'),
+
+    'Create New Post In Feed' => __('Create New Post In Feed', 'bit-pi'),
+
+    'Create New Poll In Feed' => __('Create New Poll In Feed', 'bit-pi'),
+
+    'Get User Community Profile' => __('Get User Community Profile', 'bit-pi'),
+
+    'Verify User Profile' => __('Verify User Profile', 'bit-pi'),
+
+    'Change Member Status' => __('Change Member Status', 'bit-pi'),
+
+    'User Joins Space' => __('User Joins Space', 'bit-pi'),
+
+    'User Requests Space Join' => __('User Requests Space Join', 'bit-pi'),
+
+    'User Leaves Space' => __('User Leaves Space', 'bit-pi'),
+
+    'New Space Created' => __('New Space Created', 'bit-pi'),
+
+    'After Space Deleted' => __('After Space Deleted', 'bit-pi'),
+
+    'After Space Updated' => __('After Space Updated', 'bit-pi'),
+
+    'New Feed Created' => __('New Feed Created', 'bit-pi'),
+
+    'New Space Feed Created' => __('New Space Feed Created', 'bit-pi'),
+
+    'Feed Updated' => __('Feed Updated', 'bit-pi'),
+
+    'Feed Mentions User' => __('Feed Mentions User', 'bit-pi'),
+
+    'Before Feed Deleted' => __('Before Feed Deleted', 'bit-pi'),
+
+    'After Feed Deleted' => __('After Feed Deleted', 'bit-pi'),
+
+    'Feed Reaction Added' => __('Feed Reaction Added', 'bit-pi'),
+
+    'New Comment Added' => __('New Comment Added', 'bit-pi'),
+
+    'Comment Updated' => __('Comment Updated', 'bit-pi'),
+
+    'Comment Deleted' => __('Comment Deleted', 'bit-pi'),
+
+    'User Enrolls In Course' => __('User Enrolls In Course', 'bit-pi'),
+
+    'User Unenrolls From Course' => __('User Unenrolls From Course', 'bit-pi'),
+
+    'User Completes Course' => __('User Completes Course', 'bit-pi'),
+
+    'User Completes Lesson' => __('User Completes Lesson', 'bit-pi'),
+
+    'Course Created' => __('Course Created', 'bit-pi'),
+
+    'Course Updated' => __('Course Updated', 'bit-pi'),
+
+    'Course Published' => __('Course Published', 'bit-pi'),
+
+    'Course Deleted' => __('Course Deleted', 'bit-pi'),
+
+    'Lesson Updated' => __('Lesson Updated', 'bit-pi'),
+
+    'User Leveled Up' => __('User Leveled Up', 'bit-pi'),
+
+    'Enter the WordPress user ID to enroll in the course' => __('Enter the WordPress user ID to enroll in the course', 'bit-pi'),
+
+    'Enter user ID' => __('Enter user ID', 'bit-pi'),
+
+    'Enter the course ID to enroll the user in' => __('Enter the course ID to enroll the user in', 'bit-pi'),
+
+    'Course ID' => __('Course ID', 'bit-pi'),
+
+    'Enter course ID' => __('Enter course ID', 'bit-pi'),
+
+    'Enter the WordPress user ID to enroll in multiple courses' => __('Enter the WordPress user ID to enroll in multiple courses', 'bit-pi'),
+
+    'Enter comma-separated course IDs (e.g., 1,2,3)' => __('Enter comma-separated course IDs (e.g., 1,2,3)', 'bit-pi'),
+
+    'Course IDs' => __('Course IDs', 'bit-pi'),
+
+    'Enter course IDs separated by commas' => __('Enter course IDs separated by commas', 'bit-pi'),
+
+    'Enter the WordPress user ID to add to the space' => __('Enter the WordPress user ID to add to the space', 'bit-pi'),
+
+    'Enter the space ID where the user will be added' => __('Enter the space ID where the user will be added', 'bit-pi'),
+
+    'Space ID' => __('Space ID', 'bit-pi'),
+
+    'Enter space ID' => __('Enter space ID', 'bit-pi'),
+
+    'Select the role for the user in the space' => __('Select the role for the user in the space', 'bit-pi'),
+
+    'Member' => __('Member', 'bit-pi'),
+
+    'Moderator' => __('Moderator', 'bit-pi'),
+
+    'Admin' => __('Admin', 'bit-pi'),
+
+    'Student' => __('Student', 'bit-pi'),
+
+    'Select a role' => __('Select a role', 'bit-pi'),
+
+    'Enter the WordPress user ID to change member status' => __('Enter the WordPress user ID to change member status', 'bit-pi'),
+
+    'Select the new member status' => __('Select the new member status', 'bit-pi'),
+
+    'Member Status' => __('Member Status', 'bit-pi'),
+
+    'Banned' => __('Banned', 'bit-pi'),
+
+    'Select new status' => __('Select new status', 'bit-pi'),
+
+    'Enter the title of the poll' => __('Enter the title of the poll', 'bit-pi'),
+
+    'Poll Title' => __('Poll Title', 'bit-pi'),
+
+    'Enter poll title' => __('Enter poll title', 'bit-pi'),
+
+    'Enter the poll question' => __('Enter the poll question', 'bit-pi'),
+
+    'Poll Question' => __('Poll Question', 'bit-pi'),
+
+    'Enter poll question' => __('Enter poll question', 'bit-pi'),
+
+    'Enter poll options separated by commas (e.g., Option 1, Option 2, Option 3)' => __('Enter poll options separated by commas (e.g., Option 1, Option 2, Option 3)', 'bit-pi'),
+
+    'Poll Options' => __('Poll Options', 'bit-pi'),
+
+    'Enter poll options separated by commas' => __('Enter poll options separated by commas', 'bit-pi'),
+
+    'Enter the space ID where the poll will be created' => __('Enter the space ID where the poll will be created', 'bit-pi'),
+
+    'Enter the user ID who will create the poll' => __('Enter the user ID who will create the poll', 'bit-pi'),
+
+    'Enter the title of the post' => __('Enter the title of the post', 'bit-pi'),
+
+    'Enter post title' => __('Enter post title', 'bit-pi'),
+
+    'Enter the content/message for the post' => __('Enter the content/message for the post', 'bit-pi'),
+
+    'Post Content' => __('Post Content', 'bit-pi'),
+
+    'Enter post content' => __('Enter post content', 'bit-pi'),
+
+    'Enter the space ID where the post will be created' => __('Enter the space ID where the post will be created', 'bit-pi'),
+
+    'Enter the user ID who will create the post' => __('Enter the user ID who will create the post', 'bit-pi'),
+
+    'Enter the media URL (image, video, etc.)' => __('Enter the media URL (image, video, etc.)', 'bit-pi'),
+
+    'Media URL' => __('Media URL', 'bit-pi'),
+
+    'Enter media URL' => __('Enter media URL', 'bit-pi'),
+
+    'Select the type of embedded content' => __('Select the type of embedded content', 'bit-pi'),
+
+    'Embed Content Type' => __('Embed Content Type', 'bit-pi'),
+
+    'Image' => __('Image', 'bit-pi'),
+
+    'Video' => __('Video', 'bit-pi'),
+
+    'Giphy' => __('Giphy', 'bit-pi'),
+
+    'Iframe HTML' => __('Iframe HTML', 'bit-pi'),
+
+    'Enter iframe HTML code (only if embed content type is iframe_html)' => __('Enter iframe HTML code (only if embed content type is iframe_html)', 'bit-pi'),
+
+    'Enter iframe HTML code' => __('Enter iframe HTML code', 'bit-pi'),
+
+    'Send announcement email to space members' => __('Send announcement email to space members', 'bit-pi'),
+
+    'Send Announcement Email' => __('Send Announcement Email', 'bit-pi'),
+
+    'Enter topic IDs (comma-separated)' => __('Enter topic IDs (comma-separated)', 'bit-pi'),
+
+    'Topic IDs' => __('Topic IDs', 'bit-pi'),
+
+    'Enter topic IDs' => __('Enter topic IDs', 'bit-pi'),
+
+    'Enter scheduled date/time (YYYY-MM-DD HH:MM:SS)' => __('Enter scheduled date/time (YYYY-MM-DD HH:MM:SS)', 'bit-pi'),
+
+    'Schedule Post Date/Time' => __('Schedule Post Date/Time', 'bit-pi'),
+
+    'YYYY-MM-DD HH:MM:SS' => __('YYYY-MM-DD HH:MM:SS', 'bit-pi'),
+
+    'This action will fetch all courses from Fluent Community.' => __('This action will fetch all courses from Fluent Community.', 'bit-pi'),
+
+    'This action will fetch all spaces from Fluent Community.' => __('This action will fetch all spaces from Fluent Community.', 'bit-pi'),
+
+    'This action retrieves all spaces from the community.' => __('This action retrieves all spaces from the community.', 'bit-pi'),
+
+    'Enter the space ID to get users list' => __('Enter the space ID to get users list', 'bit-pi'),
+
+    'Enter the WordPress user ID to get community profile' => __('Enter the WordPress user ID to get community profile', 'bit-pi'),
+
+    'Enter the WordPress user ID to get their course list' => __('Enter the WordPress user ID to get their course list', 'bit-pi'),
+
+    'Enter the WordPress user ID to get their space IDs (returns only IDs, not full space objects)' => __('Enter the WordPress user ID to get their space IDs (returns only IDs, not full space objects)', 'bit-pi'),
+
+    'Enter the WordPress user ID to remove from the course' => __('Enter the WordPress user ID to remove from the course', 'bit-pi'),
+
+    'Enter the course ID to remove the user from' => __('Enter the course ID to remove the user from', 'bit-pi'),
+
+    'Enter the WordPress user ID to remove from multiple courses' => __('Enter the WordPress user ID to remove from multiple courses', 'bit-pi'),
+
+    'Enter the WordPress user ID to remove from the space' => __('Enter the WordPress user ID to remove from the space', 'bit-pi'),
+
+    'Enter the space ID where the user will be removed from' => __('Enter the space ID where the user will be removed from', 'bit-pi'),
+
+    'Enter the WordPress user ID to verify profile' => __('Enter the WordPress user ID to verify profile', 'bit-pi'),
+
+    'Get Contact (All)' => __('Get Contact (All)', 'bit-pi'),
+
+    'Want to see contacts? Just hit **Test Run** to fetch them.' => __('Want to see contacts? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Contact (By Id)' => __('Get Contact (By Id)', 'bit-pi'),
+
+    'Get Contact (By Email)' => __('Get Contact (By Email)', 'bit-pi'),
+
+    'Get Contact (By User Id)' => __('Get Contact (By User Id)', 'bit-pi'),
+
+    'Get Contact (By Tag Ids)' => __('Get Contact (By Tag Ids)', 'bit-pi'),
+
+    'Get Contact (By List Ids)' => __('Get Contact (By List Ids)', 'bit-pi'),
+
+    'Get Contact (By Status)' => __('Get Contact (By Status)', 'bit-pi'),
+
+    'Get Current Contact' => __('Get Current Contact', 'bit-pi'),
+
+    'Get Current Contact based on the current userID or contact from the cookie value' => __('Get Current Contact based on the current userID or contact from the cookie value', 'bit-pi'),
+
+    'Get Tag (All)' => __('Get Tag (All)', 'bit-pi'),
+
+    'Want to see tags? Just hit **Test Run** to fetch them.' => __('Want to see tags? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Create or Update Tag' => __('Create or Update Tag', 'bit-pi'),
+
+    'Add Tag To Contact' => __('Add Tag To Contact', 'bit-pi'),
+
+    'Remove Tag From Contact' => __('Remove Tag From Contact', 'bit-pi'),
+
+    'Get List (All)' => __('Get List (All)', 'bit-pi'),
+
+    'Want to see lists? Just hit **Test Run** to fetch them.' => __('Want to see lists? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Create or Update List' => __('Create or Update List', 'bit-pi'),
+
+    'Add List To Contact' => __('Add List To Contact', 'bit-pi'),
+
+    'Remove List From Contact' => __('Remove List From Contact', 'bit-pi'),
+
+    'Get Company (All)' => __('Get Company (All)', 'bit-pi'),
+
+    'Want to see companies? Just hit **Test Run** to fetch them.' => __('Want to see companies? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Company (By Id)' => __('Get Company (By Id)', 'bit-pi'),
+
+    'Create or Update Company' => __('Create or Update Company', 'bit-pi'),
+
+    'Add Company To Contact' => __('Add Company To Contact', 'bit-pi'),
+
+    'Remove Company From Contact' => __('Remove Company From Contact', 'bit-pi'),
+
+    'Add Event Tracking' => __('Add Event Tracking', 'bit-pi'),
+
+    'Add Note' => __('Add Note', 'bit-pi'),
+
+    'Get Campaign (All)' => __('Get Campaign (All)', 'bit-pi'),
+
+    'Want to see campaigns? Just hit **Test Run** to fetch them.' => __('Want to see campaigns? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Campaign (Single)' => __('Get Campaign (Single)', 'bit-pi'),
+
+    'Create Campaign' => __('Create Campaign', 'bit-pi'),
+
+    'A tag is added to contact' => __('A tag is added to contact', 'bit-pi'),
+
+    'A tag is removed from contact' => __('A tag is removed from contact', 'bit-pi'),
+
+    'A contact is added to a list' => __('A contact is added to a list', 'bit-pi'),
+
+    'A contact is remove from a list' => __('A contact is remove from a list', 'bit-pi'),
+
+    'A contact is create' => __('A contact is create', 'bit-pi'),
+
+    'Contact status updated' => __('Contact status updated', 'bit-pi'),
+
+    'Contact Id' => __('Contact Id', 'bit-pi'),
+
+    'Select a company' => __('Select a company', 'bit-pi'),
+
+    'Contact Email' => __('Contact Email', 'bit-pi'),
+
+    'Event Tracking key' => __('Event Tracking key', 'bit-pi'),
+
+    'Event Tracking Title' => __('Event Tracking Title', 'bit-pi'),
+
+    'Event value' => __('Event value', 'bit-pi'),
+
+    'Provider' => __('Provider', 'bit-pi'),
+
+    'Campaign Title' => __('Campaign Title', 'bit-pi'),
+
+    'Custom Field Map' => __('Custom Field Map', 'bit-pi'),
+
+    'Refetch Custom Fields' => __('Refetch Custom Fields', 'bit-pi'),
+
+    'Primary Company' => __('Primary Company', 'bit-pi'),
+
+    'Select a status' => __('Select a status', 'bit-pi'),
+
+    'Campaign ID' => __('Campaign ID', 'bit-pi'),
+
+    'Contact Email Address' => __('Contact Email Address', 'bit-pi'),
+
+    'Provide one or more list id as a comma-separated list or array.' => __('Provide one or more list id as a comma-separated list or array.', 'bit-pi'),
+
+    'List Ids' => __('List Ids', 'bit-pi'),
+
+    'Provide one or more tag id as a comma-separated list or array.' => __('Provide one or more tag id as a comma-separated list or array.', 'bit-pi'),
+
+    'Tag Ids' => __('Tag Ids', 'bit-pi'),
+
+    'User Id' => __('User Id', 'bit-pi'),
+
+    'Submission Inserted' => __('Submission Inserted', 'bit-pi'),
+
+    'Email was sent successfully' => __('Email was sent successfully', 'bit-pi'),
+
+    'Failed to send email' => __('Failed to send email', 'bit-pi'),
+
+    'Form Submitted' => __('Form Submitted', 'bit-pi'),
+
+    'Form Created' => __('Form Created', 'bit-pi'),
+
+    'Form Title Updated' => __('Form Title Updated', 'bit-pi'),
+
+    'Form Status Updated' => __('Form Status Updated', 'bit-pi'),
+
+    'Form Duplicated' => __('Form Duplicated', 'bit-pi'),
+
+    'Form Deleted' => __('Form Deleted', 'bit-pi'),
+
+    'Form Responses Deleted' => __('Form Responses Deleted', 'bit-pi'),
+
+    'Form Response Starred' => __('Form Response Starred', 'bit-pi'),
+
+    'Form Response Read Or Unread' => __('Form Response Read Or Unread', 'bit-pi'),
+
+    'View Quiz Result' => __('View Quiz Result', 'bit-pi'),
+
+    'Poll Submission' => __('Poll Submission', 'bit-pi'),
+
+    'Quiz Submission' => __('Quiz Submission', 'bit-pi'),
+
+    'Polls' => __('Polls', 'bit-pi'),
+
+    'Select a poll' => __('Select a poll', 'bit-pi'),
+
+    'Quizzes' => __('Quizzes', 'bit-pi'),
+
+    'Add Contact to Lists' => __('Add Contact to Lists', 'bit-pi'),
+
+    'Add Tags to Contact' => __('Add Tags to Contact', 'bit-pi'),
+
+    'Remove Contact from Lists' => __('Remove Contact from Lists', 'bit-pi'),
+
+    'Remove Tags from Contact' => __('Remove Tags from Contact', 'bit-pi'),
+
+    'Contact Added to List' => __('Contact Added to List', 'bit-pi'),
+
+    'Contact Removed from List' => __('Contact Removed from List', 'bit-pi'),
+
+    'Tag Added to Contact' => __('Tag Added to Contact', 'bit-pi'),
+
+    'Tag Removed from Contact' => __('Tag Removed from Contact', 'bit-pi'),
+
+    'Enter the email address of the contact.' => __('Enter the email address of the contact.', 'bit-pi'),
+
+    'Select the list(s) to add the contact to.' => __('Select the list(s) to add the contact to.', 'bit-pi'),
+
+    'Select List(s)' => __('Select List(s)', 'bit-pi'),
+
+    'Select the tag(s) to add to the contact.' => __('Select the tag(s) to add to the contact.', 'bit-pi'),
+
+    'Select Tag(s)' => __('Select Tag(s)', 'bit-pi'),
+
+    'A user earns a rank' => __('A user earns a rank', 'bit-pi'),
+
+    'A user gains an achievement' => __('A user gains an achievement', 'bit-pi'),
+
+    'A user earns a specific achievement type' => __('A user earns a specific achievement type', 'bit-pi'),
+
+    'User achievement was revoked.' => __('User achievement was revoked.', 'bit-pi'),
+
+    'A user earns points' => __('A user earns points', 'bit-pi'),
+
+    'Achievement types' => __('Achievement types', 'bit-pi'),
+
+    'Select a achievement-type' => __('Select a achievement-type', 'bit-pi'),
+
+    'Achievement' => __('Achievement', 'bit-pi'),
+
+    'any achievement' => __('any achievement', 'bit-pi'),
+
+    'Achievement Types' => __('Achievement Types', 'bit-pi'),
+
+    'Select a achievement type' => __('Select a achievement type', 'bit-pi'),
+
+    'Rank Type' => __('Rank Type', 'bit-pi'),
+
+    'Select a rank type' => __('Select a rank type', 'bit-pi'),
+
+    'Ranks' => __('Ranks', 'bit-pi'),
+
+    'any rank' => __('any rank', 'bit-pi'),
+
+    'Ask Gemini' => __('Ask Gemini', 'bit-pi'),
+
+    'Generate Image' => __('Generate Image', 'bit-pi'),
+
+    'Choose the gemini model to use here.' => __('Choose the gemini model to use here.', 'bit-pi'),
+
+    'Enter the The maximum number of tokens to include in an output. Default is 1024.' => __('Enter the The maximum number of tokens to include in an output. Default is 1024.', 'bit-pi'),
+
+    'Controls the randomness of the output. Values can range from [0.0,1.0], inclusive. A value closer to 1.0 will produce responses that are more varied and creative, while a value closer to 0.0 will typically result in more straightforward responses from the model.' => __('Controls the randomness of the output. Values can range from [0.0,1.0], inclusive. A value closer to 1.0 will produce responses that are more varied and creative, while a value closer to 0.0 will typically result in more straightforward responses from the model.', 'bit-pi'),
+
+    'The maximum cumulative probability of tokens to consider when sampling. Enter the sampling value between 0.0 to 1.0' => __('The maximum cumulative probability of tokens to consider when sampling. Enter the sampling value between 0.0 to 1.0', 'bit-pi'),
+
+    'The maximum number of tokens to consider when sampling. Enter the sampling value between 1 to 100' => __('The maximum number of tokens to consider when sampling. Enter the sampling value between 1 to 100', 'bit-pi'),
+
+    'The set of character sequence that will stop output generation. If specified, the API will stop at the first appearance of a stop sequence.' => __('The set of character sequence that will stop output generation. If specified, the API will stop at the first appearance of a stop sequence.', 'bit-pi'),
+
+    'Select the Gemini model to use for image generation.' => __('Select the Gemini model to use for image generation.', 'bit-pi'),
+
+    'Select Model' => __('Select Model', 'bit-pi'),
+
+    'Nano Banana' => __('Nano Banana', 'bit-pi'),
+
+    'Nano Banana Pro' => __('Nano Banana Pro', 'bit-pi'),
+
+    'Imagen 4 Preview' => __('Imagen 4 Preview', 'bit-pi'),
+
+    'Imagen 4 Ultra Preview' => __('Imagen 4 Ultra Preview', 'bit-pi'),
+
+    'Imagen 4.0 Fast' => __('Imagen 4.0 Fast', 'bit-pi'),
+
+    'The prompt describing the image you want to generate.' => __('The prompt describing the image you want to generate.', 'bit-pi'),
+
+    'Prompt' => __('Prompt', 'bit-pi'),
+
+    'Select the aspect ratio for the generated image.' => __('Select the aspect ratio for the generated image.', 'bit-pi'),
+
+    'Aspect Ratio' => __('Aspect Ratio', 'bit-pi'),
+
+    '1:1 (Square)' => __('1:1 (Square)', 'bit-pi'),
+
+    '16:9 (Landscape)' => __('16:9 (Landscape)', 'bit-pi'),
+
+    '9:16 (Portrait)' => __('9:16 (Portrait)', 'bit-pi'),
+
+    '4:3 (Standard)' => __('4:3 (Standard)', 'bit-pi'),
+
+    '3:4 (Portrait Standard)' => __('3:4 (Portrait Standard)', 'bit-pi'),
+
+    'Select Aspect Ratio' => __('Select Aspect Ratio', 'bit-pi'),
+
+    'URL of reference image(s) to guide the generation.' => __('URL of reference image(s) to guide the generation.', 'bit-pi'),
+
+    'Reference Images URL' => __('Reference Images URL', 'bit-pi'),
+
+    'Controls randomness. Lower values make output more deterministic. Range: 0.0 to 2.0' => __('Controls randomness. Lower values make output more deterministic. Range: 0.0 to 2.0', 'bit-pi'),
+
+    'Temperature' => __('Temperature', 'bit-pi'),
+
+    'Limits the next token selection to the K most probable tokens. Range: 1 to 100' => __('Limits the next token selection to the K most probable tokens. Range: 1 to 100', 'bit-pi'),
+
+    'Top K' => __('Top K', 'bit-pi'),
+
+    'Cumulative probability cutoff for token selection. Range: 0.0 to 1.0' => __('Cumulative probability cutoff for token selection. Range: 0.0 to 1.0', 'bit-pi'),
+
+    'Top P' => __('Top P', 'bit-pi'),
+
+    'Seed for reproducible results. Use the same seed to get consistent outputs.' => __('Seed for reproducible results. Use the same seed to get consistent outputs.', 'bit-pi'),
+
+    'Seed' => __('Seed', 'bit-pi'),
+
+    'Add Safety Setting' => __('Add Safety Setting', 'bit-pi'),
+
+    'Harm Category' => __('Harm Category', 'bit-pi'),
+
+    'Harassment' => __('Harassment', 'bit-pi'),
+
+    'Hate Speech' => __('Hate Speech', 'bit-pi'),
+
+    'Dangerous Content' => __('Dangerous Content', 'bit-pi'),
+
+    'Sexually Explicit' => __('Sexually Explicit', 'bit-pi'),
+
+    'Select Harm Category' => __('Select Harm Category', 'bit-pi'),
+
+    'Threshold' => __('Threshold', 'bit-pi'),
+
+    'Block Low' => __('Block Low', 'bit-pi'),
+
+    'Block Medium' => __('Block Medium', 'bit-pi'),
+
+    'Block High' => __('Block High', 'bit-pi'),
+
+    'Select Threshold' => __('Select Threshold', 'bit-pi'),
+
+    'Configure safety settings to control content filtering by harm category and threshold level.' => __('Configure safety settings to control content filtering by harm category and threshold level.', 'bit-pi'),
+
+    'Safety Settings' => __('Safety Settings', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://aistudio.google.com/app/apikey">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://aistudio.google.com/app/apikey">Here</a>', 'bit-pi'),
+
+    'New Place Listing Added' => __('New Place Listing Added', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://app.getgist.com/projects/_/settings/api-key" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://app.getgist.com/projects/_/settings/api-key" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Gender' => __('Gender', 'bit-pi'),
+
+    'Industry' => __('Industry', 'bit-pi'),
+
+    'Job Title' => __('Job Title', 'bit-pi'),
+
+    'Postal Code' => __('Postal Code', 'bit-pi'),
+
+    'Override the existing lead info by responses.' => __('Override the existing lead info by responses.', 'bit-pi'),
+
+    'Select a option' => __('Select a option', 'bit-pi'),
+
+    'Autoresponder Day' => __('Autoresponder Day', 'bit-pi'),
+
+    'Input number of day(s) for autoresponder cycle.' => __('Input number of day(s) for autoresponder cycle.', 'bit-pi'),
+
+    'No tags found or failed to fetch tags' => __('No tags found or failed to fetch tags', 'bit-pi'),
+
+    'Create a Gist' => __('Create a Gist', 'bit-pi'),
+
+    'Create an Issue' => __('Create an Issue', 'bit-pi'),
+
+    'Create an Issue Comment' => __('Create an Issue Comment', 'bit-pi'),
+
+    'Get an User' => __('Get an User', 'bit-pi'),
+
+    'Get a Repository' => __('Get a Repository', 'bit-pi'),
+
+    'Write the filename to create the gist' => __('Write the filename to create the gist', 'bit-pi'),
+
+    'Gist Filename' => __('Gist Filename', 'bit-pi'),
+
+    'Enter filename' => __('Enter filename', 'bit-pi'),
+
+    'Write the content of the gist' => __('Write the content of the gist', 'bit-pi'),
+
+    'Content Of The Gist' => __('Content Of The Gist', 'bit-pi'),
+
+    'Enter content of gist' => __('Enter content of gist', 'bit-pi'),
+
+    'Enter a short description of your gist' => __('Enter a short description of your gist', 'bit-pi'),
+
+    'Enter description of gist' => __('Enter description of gist', 'bit-pi'),
+
+    'Chose the visibility' => __('Chose the visibility', 'bit-pi'),
+
+    'Make Gist Public' => __('Make Gist Public', 'bit-pi'),
+
+    'Select the owner of the issue' => __('Select the owner of the issue', 'bit-pi'),
+
+    'Select  Owner' => __('Select  Owner', 'bit-pi'),
+
+    'Select a repository of the issue' => __('Select a repository of the issue', 'bit-pi'),
+
+    'Repository' => __('Repository', 'bit-pi'),
+
+    'Select a Repository' => __('Select a Repository', 'bit-pi'),
+
+    'Write the title of the issue' => __('Write the title of the issue', 'bit-pi'),
+
+    'Enter Title' => __('Enter Title', 'bit-pi'),
+
+    'Write the body content of the issue' => __('Write the body content of the issue', 'bit-pi'),
+
+    'Enter Body' => __('Enter Body', 'bit-pi'),
+
+    'Select an assignee of the issue' => __('Select an assignee of the issue', 'bit-pi'),
+
+    'Assignee' => __('Assignee', 'bit-pi'),
+
+    'Select Assignee' => __('Select Assignee', 'bit-pi'),
+
+    'Select the label of the issue' => __('Select the label of the issue', 'bit-pi'),
+
+    'Select Label' => __('Select Label', 'bit-pi'),
+
+    'Select the owner of the comment' => __('Select the owner of the comment', 'bit-pi'),
+
+    'Select a repository of the comment' => __('Select a repository of the comment', 'bit-pi'),
+
+    'Enter the comment body' => __('Enter the comment body', 'bit-pi'),
+
+    'Comment Body' => __('Comment Body', 'bit-pi'),
+
+    'Select an issue to be commented' => __('Select an issue to be commented', 'bit-pi'),
+
+    'Issue' => __('Issue', 'bit-pi'),
+
+    'Select Issue' => __('Select Issue', 'bit-pi'),
+
+    'Select owner to get the repository' => __('Select owner to get the repository', 'bit-pi'),
+
+    'Select Owner' => __('Select Owner', 'bit-pi'),
+
+    'Select the repository to get' => __('Select the repository to get', 'bit-pi'),
+
+    'Enter the login username' => __('Enter the login username', 'bit-pi'),
+
+    'Username (Login)' => __('Username (Login)', 'bit-pi'),
+
+    'Enter username' => __('Enter username', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://github.com/settings/tokens">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://github.com/settings/tokens">Here</a>', 'bit-pi'),
+
+    'User made a donation via form' => __('User made a donation via form', 'bit-pi'),
+
+    'Donation-forms' => __('Donation-forms', 'bit-pi'),
+
+    'Select a donation-form' => __('Select a donation-form', 'bit-pi'),
+
+    'Send an Email' => __('Send an Email', 'bit-pi'),
+
+    'Find Email' => __('Find Email', 'bit-pi'),
+
+    'Create a Draft Email' => __('Create a Draft Email', 'bit-pi'),
+
+    'Delete an Email' => __('Delete an Email', 'bit-pi'),
+
+    'Get an Email Details' => __('Get an Email Details', 'bit-pi'),
+
+    'Get all Labels' => __('Get all Labels', 'bit-pi'),
+
+    'Add Label to Email' => __('Add Label to Email', 'bit-pi'),
+
+    'Remove Label to Email' => __('Remove Label to Email', 'bit-pi'),
+
+    'Send Draft' => __('Send Draft', 'bit-pi'),
+
+    'Reply To Email' => __('Reply To Email', 'bit-pi'),
+
+    'Select the label to add it on the email.' => __('Select the label to add it on the email.', 'bit-pi'),
+
+    'Select a label' => __('Select a label', 'bit-pi'),
+
+    'Enter the message ID, for the label.' => __('Enter the message ID, for the label.', 'bit-pi'),
+
+    'Email To' => __('Email To', 'bit-pi'),
+
+    'CC Email' => __('CC Email', 'bit-pi'),
+
+    'BCC Email' => __('BCC Email', 'bit-pi'),
+
+    'Enter the subject for the email.' => __('Enter the subject for the email.', 'bit-pi'),
+
+    'Enter content of the email.' => __('Enter content of the email.', 'bit-pi'),
+
+    'Select the content type of the email' => __('Select the content type of the email', 'bit-pi'),
+
+    'Body Type' => __('Body Type', 'bit-pi'),
+
+    'Plain' => __('Plain', 'bit-pi'),
+
+    'Enter the label of the email' => __('Enter the label of the email', 'bit-pi'),
+
+    'Enter a from email-address, default is the primary email address of the user.' => __('Enter a from email-address, default is the primary email address of the user.', 'bit-pi'),
+
+    'From Email' => __('From Email', 'bit-pi'),
+
+    'Enter the name of the sender.' => __('Enter the name of the sender.', 'bit-pi'),
+
+    'From Name' => __('From Name', 'bit-pi'),
+
+    'Enter a reply email-address, which will be different from user own, and from email-address.' => __('Enter a reply email-address, which will be different from user own, and from email-address.', 'bit-pi'),
+
+    'Attachment #{COUNT}' => __('Attachment #{COUNT}', 'bit-pi'),
+
+    'Attachment' => __('Attachment', 'bit-pi'),
+
+    'Enter the message ID, to delete the email.' => __('Enter the message ID, to delete the email.', 'bit-pi'),
+
+    'Select Yes if you want to permanently delete the email.' => __('Select Yes if you want to permanently delete the email.', 'bit-pi'),
+
+    'Permanently Delete' => __('Permanently Delete', 'bit-pi'),
+
+    'Enter the search query to find the email.' => __('Enter the search query to find the email.', 'bit-pi'),
+
+    'Enter the message ID, to get details.' => __('Enter the message ID, to get details.', 'bit-pi'),
+
+    'This event will fetch all the labels of your Gmail account.' => __('This event will fetch all the labels of your Gmail account.', 'bit-pi'),
+
+    'Select the label to remove it from the email.' => __('Select the label to remove it from the email.', 'bit-pi'),
+
+    'Enter the message ID to remove the label.' => __('Enter the message ID to remove the label.', 'bit-pi'),
+
+    'Enter the thread-id, for the email.' => __('Enter the thread-id, for the email.', 'bit-pi'),
+
+    'Thread ID' => __('Thread ID', 'bit-pi'),
+
+    'Enter draft ID, to send the draft.' => __('Enter draft ID, to send the draft.', 'bit-pi'),
+
+    'Draft ID' => __('Draft ID', 'bit-pi'),
+
+    'Add Contact to Campaign' => __('Add Contact to Campaign', 'bit-pi'),
+
+    'Add Note to Contact' => __('Add Note to Contact', 'bit-pi'),
+
+    'Search Contacts' => __('Search Contacts', 'bit-pi'),
+
+    'Add Task' => __('Add Task', 'bit-pi'),
+
+    'Add Opportunity' => __('Add Opportunity', 'bit-pi'),
+
+    'Add Contact to Workflow' => __('Add Contact to Workflow', 'bit-pi'),
+
+    'Choose from pre-existing tags or add new tags by writing and pressing Enter.' => __('Choose from pre-existing tags or add new tags by writing and pressing Enter.', 'bit-pi'),
+
+    'Select contact(s) to add to campaign.' => __('Select contact(s) to add to campaign.', 'bit-pi'),
+
+    'Select Contacts' => __('Select Contacts', 'bit-pi'),
+
+    'Select the campaign to add contacts to.' => __('Select the campaign to add contacts to.', 'bit-pi'),
+
+    'Select Campaign' => __('Select Campaign', 'bit-pi'),
+
+    'Select the contact to add to the workflow.' => __('Select the contact to add to the workflow.', 'bit-pi'),
+
+    'Select the workflow to add the contact to.' => __('Select the workflow to add the contact to.', 'bit-pi'),
+
+    'Select Workflow' => __('Select Workflow', 'bit-pi'),
+
+    'Select the contact to add a note to.' => __('Select the contact to add a note to.', 'bit-pi'),
+
+    'Select the user adding the note.' => __('Select the user adding the note.', 'bit-pi'),
+
+    'Enter the note to add to the contact.' => __('Enter the note to add to the contact.', 'bit-pi'),
+
+    'Select the pipeline to use.' => __('Select the pipeline to use.', 'bit-pi'),
+
+    'Pipeline' => __('Pipeline', 'bit-pi'),
+
+    'Select the stage of the pipeline to use.' => __('Select the stage of the pipeline to use.', 'bit-pi'),
+
+    'Enter the title of the opportunity.' => __('Enter the title of the opportunity.', 'bit-pi'),
+
+    'Select the contact to associate with the opportunity.' => __('Select the contact to associate with the opportunity.', 'bit-pi'),
+
+    'Select the status of the opportunity.' => __('Select the status of the opportunity.', 'bit-pi'),
+
+    'Won' => __('Won', 'bit-pi'),
+
+    'Lost' => __('Lost', 'bit-pi'),
+
+    'Abandoned' => __('Abandoned', 'bit-pi'),
+
+    'Select the user to assign the opportunity to.' => __('Select the user to assign the opportunity to.', 'bit-pi'),
+
+    'Assigned To' => __('Assigned To', 'bit-pi'),
+
+    'Enter the monetary value of the opportunity.' => __('Enter the monetary value of the opportunity.', 'bit-pi'),
+
+    'Monetary Value' => __('Monetary Value', 'bit-pi'),
+
+    'Select the contact to associate this task with.' => __('Select the contact to associate this task with.', 'bit-pi'),
+
+    'Enter the title of the task.' => __('Enter the title of the task.', 'bit-pi'),
+
+    'Enter the due date and time in ISO 8601 format (e.g., 2026-01-08T23:59:59+06:00).' => __('Enter the due date and time in ISO 8601 format (e.g., 2026-01-08T23:59:59+06:00).', 'bit-pi'),
+
+    'Enter the description or body of the task.' => __('Enter the description or body of the task.', 'bit-pi'),
+
+    'Enter the ID of the user to whom the task is assigned.' => __('Enter the ID of the user to whom the task is assigned.', 'bit-pi'),
+
+    'Select whether the task is completed or pending.' => __('Select whether the task is completed or pending.', 'bit-pi'),
+
+    'You can create an OAuth2 app and get credentials from' => __('You can create an OAuth2 app and get credentials from', 'bit-pi'),
+
+    'GoHighLevel Marketplace' => __('GoHighLevel Marketplace', 'bit-pi'),
+
+    'Full Name' => __('Full Name', 'bit-pi'),
+
+    'Date of Birth' => __('Date of Birth', 'bit-pi'),
+
+    'postalCode' => __('postalCode', 'bit-pi'),
+
+    'DND (Do Not Disturb)' => __('DND (Do Not Disturb)', 'bit-pi'),
+
+    'Failed to fetch contacts' => __('Failed to fetch contacts', 'bit-pi'),
+
+    'Enter the value you want to search for.' => __('Enter the value you want to search for.', 'bit-pi'),
+
+    'Select a contact' => __('Select a contact', 'bit-pi'),
+
+    'Select pipeline to filter opportunities.' => __('Select pipeline to filter opportunities.', 'bit-pi'),
+
+    'Select Pipeline' => __('Select Pipeline', 'bit-pi'),
+
+    'Select opportunity to update.' => __('Select opportunity to update.', 'bit-pi'),
+
+    'Select Opportunity' => __('Select Opportunity', 'bit-pi'),
+
+    'Select the task you want to update.' => __('Select the task you want to update.', 'bit-pi'),
+
+    'Enter the due date and time in ISO 8601 format (e.g., 2024-12-31T23:59:59Z).' => __('Enter the due date and time in ISO 8601 format (e.g., 2024-12-31T23:59:59Z).', 'bit-pi'),
+
+    'Clear Calendar' => __('Clear Calendar', 'bit-pi'),
+
+    'Create Event' => __('Create Event', 'bit-pi'),
+
+    'Get Many Events' => __('Get Many Events', 'bit-pi'),
+
+    'Update Event' => __('Update Event', 'bit-pi'),
+
+    'Duplicate Event' => __('Duplicate Event', 'bit-pi'),
+
+    'Delete Event' => __('Delete Event', 'bit-pi'),
+
+    'Add Attendees to Event' => __('Add Attendees to Event', 'bit-pi'),
+
+    'Remove Attendees from Event' => __('Remove Attendees from Event', 'bit-pi'),
+
+    'Create Access Control Rule' => __('Create Access Control Rule', 'bit-pi'),
+
+    'List Access Control Rules' => __('List Access Control Rules', 'bit-pi'),
+
+    'Get Access Control Rule' => __('Get Access Control Rule', 'bit-pi'),
+
+    'Delete Access Control Rule' => __('Delete Access Control Rule', 'bit-pi'),
+
+    'Find Availability' => __('Find Availability', 'bit-pi'),
+
+    'Select the calendar containing the event.' => __('Select the calendar containing the event.', 'bit-pi'),
+
+    'Select Calendar' => __('Select Calendar', 'bit-pi'),
+
+    'Select an event from the calendar.' => __('Select an event from the calendar.', 'bit-pi'),
+
+    'Enter attendee email addresses separated by commas.' => __('Enter attendee email addresses separated by commas.', 'bit-pi'),
+
+    'Attendee Emails' => __('Attendee Emails', 'bit-pi'),
+
+    'Whether to send notifications about the event update.' => __('Whether to send notifications about the event update.', 'bit-pi'),
+
+    'Send Notifications' => __('Send Notifications', 'bit-pi'),
+
+    'Turn on to select any calendar from the list.' => __('Turn on to select any calendar from the list.', 'bit-pi'),
+
+    'Select calendar from a list' => __('Select calendar from a list', 'bit-pi'),
+
+    'Enter the calendar ID to clear.' => __('Enter the calendar ID to clear.', 'bit-pi'),
+
+    'Select a calendar to clear.' => __('Select a calendar to clear.', 'bit-pi'),
+
+    'Select the calendar for the access control rule.' => __('Select the calendar for the access control rule.', 'bit-pi'),
+
+    'Select the role for the access control rule.' => __('Select the role for the access control rule.', 'bit-pi'),
+
+    'Free Busy Reader' => __('Free Busy Reader', 'bit-pi'),
+
+    'Reader' => __('Reader', 'bit-pi'),
+
+    'Writer' => __('Writer', 'bit-pi'),
+
+    'Select the scope type for the access control rule.' => __('Select the scope type for the access control rule.', 'bit-pi'),
+
+    'Scope Type' => __('Scope Type', 'bit-pi'),
+
+    'Default' => __('Default', 'bit-pi'),
+
+    'Group' => __('Group', 'bit-pi'),
+
+    'Enter the email address or domain value based on the scope type.' => __('Enter the email address or domain value based on the scope type.', 'bit-pi'),
+
+    'Enter a description for the calendar.' => __('Enter a description for the calendar.', 'bit-pi'),
+
+    'Select the calendar where you want to create the event.' => __('Select the calendar where you want to create the event.', 'bit-pi'),
+
+    'Enter the event title or subject.' => __('Enter the event title or subject.', 'bit-pi'),
+
+    'Summary' => __('Summary', 'bit-pi'),
+
+    'Enter a description for the event.' => __('Enter a description for the event.', 'bit-pi'),
+
+    'Enter the event start date. You can enter date and time together, e.g., 2025-12-20 07:30' => __('Enter the event start date. You can enter date and time together, e.g., 2025-12-20 07:30', 'bit-pi'),
+
+    'Enter the event end date. You can enter date and time together, e.g., 2025-12-20 08:30' => __('Enter the event end date. You can enter date and time together, e.g., 2025-12-20 08:30', 'bit-pi'),
+
+    'End Date' => __('End Date', 'bit-pi'),
+
+    'Enter the location of the event.' => __('Enter the location of the event.', 'bit-pi'),
+
+    'Attendee Email' => __('Attendee Email', 'bit-pi'),
+
+    'Enter attendee email addresses.' => __('Enter attendee email addresses.', 'bit-pi'),
+
+    'Attendee #{COUNT}' => __('Attendee #{COUNT}', 'bit-pi'),
+
+    'Attendees' => __('Attendees', 'bit-pi'),
+
+    'Select the visibility of the event.' => __('Select the visibility of the event.', 'bit-pi'),
+
+    'Whether to send notifications about the creation of the event.' => __('Whether to send notifications about the creation of the event.', 'bit-pi'),
+
+    'Whether attendees other than the organizer can modify the event.' => __('Whether attendees other than the organizer can modify the event.', 'bit-pi'),
+
+    'Guests Can Modify' => __('Guests Can Modify', 'bit-pi'),
+
+    'Select the calendar to delete the access control rule from.' => __('Select the calendar to delete the access control rule from.', 'bit-pi'),
+
+    'Select the access control rule to delete.' => __('Select the access control rule to delete.', 'bit-pi'),
+
+    'Select Access Control Rule' => __('Select Access Control Rule', 'bit-pi'),
+
+    'Select a calendar to delete.' => __('Select a calendar to delete.', 'bit-pi'),
+
+    'Select the calendar containing the event to delete.' => __('Select the calendar containing the event to delete.', 'bit-pi'),
+
+    'Enter the event ID to delete.' => __('Enter the event ID to delete.', 'bit-pi'),
+
+    'Event ID' => __('Event ID', 'bit-pi'),
+
+    'Whether to send notifications about the deletion of the event.' => __('Whether to send notifications about the deletion of the event.', 'bit-pi'),
+
+    'Select the calendar containing the event to duplicate.' => __('Select the calendar containing the event to duplicate.', 'bit-pi'),
+
+    'Enter the event ID to duplicate.' => __('Enter the event ID to duplicate.', 'bit-pi'),
+
+    'Enter the new title for the duplicated event.' => __('Enter the new title for the duplicated event.', 'bit-pi'),
+
+    'New Title' => __('New Title', 'bit-pi'),
+
+    'Enter the start date for the duplicated event. You can enter date and time together, e.g., 2025-12-20 07:30' => __('Enter the start date for the duplicated event. You can enter date and time together, e.g., 2025-12-20 07:30', 'bit-pi'),
+
+    'Enter the end date for the duplicated event. You can enter date and time together, e.g., 2025-12-20 08:30' => __('Enter the end date for the duplicated event. You can enter date and time together, e.g., 2025-12-20 08:30', 'bit-pi'),
+
+    'Select the calendar to check availability for.' => __('Select the calendar to check availability for.', 'bit-pi'),
+
+    'Enter the start time for the availability check (e.g., 2025-12-20 00:00).' => __('Enter the start time for the availability check (e.g., 2025-12-20 00:00).', 'bit-pi'),
+
+    'Enter the end time for the availability check (e.g., 2025-12-20 23:59).' => __('Enter the end time for the availability check (e.g., 2025-12-20 23:59).', 'bit-pi'),
+
+    'Select the calendar to get the access control rule from.' => __('Select the calendar to get the access control rule from.', 'bit-pi'),
+
+    'Select the access control rule to get.' => __('Select the access control rule to get.', 'bit-pi'),
+
+    'Select the calendar you want to retrieve events from. Only events from this calendar will be listed.' => __('Select the calendar you want to retrieve events from. Only events from this calendar will be listed.', 'bit-pi'),
+
+    'Turn on to select any event from the calendar.' => __('Turn on to select any event from the calendar.', 'bit-pi'),
+
+    'Turn on to select any event from it' => __('Turn on to select any event from it', 'bit-pi'),
+
+    'Enter the event ID to retrieve.' => __('Enter the event ID to retrieve.', 'bit-pi'),
+
+    'If enabled, returns all events from all calendars. Other filters will be ignored.' => __('If enabled, returns all events from all calendars. Other filters will be ignored.', 'bit-pi'),
+
+    'Return All' => __('Return All', 'bit-pi'),
+
+    'Select the calendar to retrieve events from.' => __('Select the calendar to retrieve events from.', 'bit-pi'),
+
+    'Enter the start time for the time range (e.g., 2025-01-14T07:09:50.000Z). Leave empty to use current time.' => __('Enter the start time for the time range (e.g., 2025-01-14T07:09:50.000Z). Leave empty to use current time.', 'bit-pi'),
+
+    'Start Time (After)' => __('Start Time (After)', 'bit-pi'),
+
+    'Enter the end time for the time range (e.g., 2025-01-20T07:09:50.000Z). Leave empty to use one week from now.' => __('Enter the end time for the time range (e.g., 2025-01-20T07:09:50.000Z). Leave empty to use one week from now.', 'bit-pi'),
+
+    'End Time (Before)' => __('End Time (Before)', 'bit-pi'),
+
+    'Enter the maximum number of results to return.' => __('Enter the maximum number of results to return.', 'bit-pi'),
+
+    'Whether to expand recurring events into instances and only return single one-off events.' => __('Whether to expand recurring events into instances and only return single one-off events.', 'bit-pi'),
+
+    'Single Events' => __('Single Events', 'bit-pi'),
+
+    'You can find your OAuth credentials in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.developers.google.com/apis/credentials">Google Cloud Console</a>' => __('You can find your OAuth credentials in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.developers.google.com/apis/credentials">Google Cloud Console</a>', 'bit-pi'),
+
+    'Untitled Event' => __('Untitled Event', 'bit-pi'),
+
+    'Select the calendar to list access control rules for.' => __('Select the calendar to list access control rules for.', 'bit-pi'),
+
+    'Enter the maximum number of calendars to return.' => __('Enter the maximum number of calendars to return.', 'bit-pi'),
+
+    'Enter attendee email addresses separated by commas to remove.' => __('Enter attendee email addresses separated by commas to remove.', 'bit-pi'),
+
+    'Turn on to select any calendar from it' => __('Turn on to select any calendar from it', 'bit-pi'),
+
+    'Select a calendar to update.' => __('Select a calendar to update.', 'bit-pi'),
+
+    'Create Document' => __('Create Document', 'bit-pi'),
+
+    'Create Document from Template' => __('Create Document from Template', 'bit-pi'),
+
+    'Append Text' => __('Append Text', 'bit-pi'),
+
+    'Find Document' => __('Find Document', 'bit-pi'),
+
+    'Get Document Content' => __('Get Document Content', 'bit-pi'),
+
+    'Insert Image' => __('Insert Image', 'bit-pi'),
+
+    'List Documents' => __('List Documents', 'bit-pi'),
+
+    'Delete Document' => __('Delete Document', 'bit-pi'),
+
+    'Select the drive where the document is located.' => __('Select the drive where the document is located.', 'bit-pi'),
+
+    'Drive' => __('Drive', 'bit-pi'),
+
+    'Select the folder where the document is located.' => __('Select the folder where the document is located.', 'bit-pi'),
+
+    'Folder' => __('Folder', 'bit-pi'),
+
+    'Select the Google Doc to append text to.' => __('Select the Google Doc to append text to.', 'bit-pi'),
+
+    'Document' => __('Document', 'bit-pi'),
+
+    'Enter the text to append.' => __('Enter the text to append.', 'bit-pi'),
+
+    'Text to Append' => __('Text to Append', 'bit-pi'),
+
+    'Select the drive where the document will be saved.' => __('Select the drive where the document will be saved.', 'bit-pi'),
+
+    'Select the folder where the document will be saved.' => __('Select the folder where the document will be saved.', 'bit-pi'),
+
+    'Enter the document title.' => __('Enter the document title.', 'bit-pi'),
+
+    'Document Title' => __('Document Title', 'bit-pi'),
+
+    'Enter the content to add to the document.' => __('Enter the content to add to the document.', 'bit-pi'),
+
+    'Document Content' => __('Document Content', 'bit-pi'),
+
+    'Select the drive where the template is located.' => __('Select the drive where the template is located.', 'bit-pi'),
+
+    'Select the folder containing the template.' => __('Select the folder containing the template.', 'bit-pi'),
+
+    'Select the document to use as a template.' => __('Select the document to use as a template.', 'bit-pi'),
+
+    'Template Document' => __('Template Document', 'bit-pi'),
+
+    'Enter the name for the new document.' => __('Enter the name for the new document.', 'bit-pi'),
+
+    'New Document Name' => __('New Document Name', 'bit-pi'),
+
+    'Select the folder where the new document will be saved.' => __('Select the folder where the new document will be saved.', 'bit-pi'),
+
+    'Destination Folder' => __('Destination Folder', 'bit-pi'),
+
+    'Select the drive where you want to search for the document.' => __('Select the drive where you want to search for the document.', 'bit-pi'),
+
+    'Select Drive' => __('Select Drive', 'bit-pi'),
+
+    'Select the folder where you want to search for the document.' => __('Select the folder where you want to search for the document.', 'bit-pi'),
+
+    'Select Folder' => __('Select Folder', 'bit-pi'),
+
+    'Enter the document name to search for.' => __('Enter the document name to search for.', 'bit-pi'),
+
+    'Document Name' => __('Document Name', 'bit-pi'),
+
+    'Select the drive to access documents from.' => __('Select the drive to access documents from.', 'bit-pi'),
+
+    'Select the folder containing the document.' => __('Select the folder containing the document.', 'bit-pi'),
+
+    'Select the document to get content from.' => __('Select the document to get content from.', 'bit-pi'),
+
+    '/ (Root folder)' => __('/ (Root folder)', 'bit-pi'),
+
+    'My Drive' => __('My Drive', 'bit-pi'),
+
+    'Select the document to insert the image into.' => __('Select the document to insert the image into.', 'bit-pi'),
+
+    'URL of the image to insert.' => __('URL of the image to insert.', 'bit-pi'),
+
+    'Position index where the image should be inserted.' => __('Position index where the image should be inserted.', 'bit-pi'),
+
+    'Insert position (Index)' => __('Insert position (Index)', 'bit-pi'),
+
+    'Width of the image in points.' => __('Width of the image in points.', 'bit-pi'),
+
+    'Width (points)' => __('Width (points)', 'bit-pi'),
+
+    'Height of the image in points.' => __('Height of the image in points.', 'bit-pi'),
+
+    'Height (points)' => __('Height (points)', 'bit-pi'),
+
+    'Segment ID for the image insertion.' => __('Segment ID for the image insertion.', 'bit-pi'),
+
+    'Segment ID' => __('Segment ID', 'bit-pi'),
+
+    'Tab ID for the image insertion.' => __('Tab ID for the image insertion.', 'bit-pi'),
+
+    'Tab ID' => __('Tab ID', 'bit-pi'),
+
+    'Select the drive to list documents from.' => __('Select the drive to list documents from.', 'bit-pi'),
+
+    'Select the folder to filter documents.' => __('Select the folder to filter documents.', 'bit-pi'),
+
+    'Max number of results to return.' => __('Max number of results to return.', 'bit-pi'),
+
+    'Get File' => __('Get File', 'bit-pi'),
+
+    'Update File' => __('Update File', 'bit-pi'),
+
+    'Share File' => __('Share File', 'bit-pi'),
+
+    'Create File From Text' => __('Create File From Text', 'bit-pi'),
+
+    'Share Folder' => __('Share Folder', 'bit-pi'),
+
+    'Create Shared Drive' => __('Create Shared Drive', 'bit-pi'),
+
+    'Get Shared Drive' => __('Get Shared Drive', 'bit-pi'),
+
+    'List Shared Drives' => __('List Shared Drives', 'bit-pi'),
+
+    'Update Shared Drive' => __('Update Shared Drive', 'bit-pi'),
+
+    'Delete Shared Drive' => __('Delete Shared Drive', 'bit-pi'),
+
+    'Select the file to copy.' => __('Select the file to copy.', 'bit-pi'),
+
+    'File' => __('File', 'bit-pi'),
+
+    'The name of the new file. If not set, "Copy of {original file name}" will be used.' => __('The name of the new file. If not set, "Copy of {original file name}" will be used.', 'bit-pi'),
+
+    'File Name' => __('File Name', 'bit-pi'),
+
+    'Whether to copy the file in the same folder as the original file.' => __('Whether to copy the file in the same folder as the original file.', 'bit-pi'),
+
+    'Copy In The Same Folder' => __('Copy In The Same Folder', 'bit-pi'),
+
+    'Select the drive where to save the copied file.' => __('Select the drive where to save the copied file.', 'bit-pi'),
+
+    'Parent Drive' => __('Parent Drive', 'bit-pi'),
+
+    'Select the folder where to save the copied file.' => __('Select the folder where to save the copied file.', 'bit-pi'),
+
+    'Parent Folder' => __('Parent Folder', 'bit-pi'),
+
+    'The name of the shared drive to create.' => __('The name of the shared drive to create.', 'bit-pi'),
+
+    'The text to create the file with.' => __('The text to create the file with.', 'bit-pi'),
+
+    'The name of the file you want to create.' => __('The name of the file you want to create.', 'bit-pi'),
+
+    'Select the drive where to create the new file.' => __('Select the drive where to create the new file.', 'bit-pi'),
+
+    'Select the folder where to create the new file.' => __('Select the folder where to create the new file.', 'bit-pi'),
+
+    'Whether to create a Google Document (instead of the .txt default format).' => __('Whether to create a Google Document (instead of the .txt default format).', 'bit-pi'),
+
+    'Convert to Google Document' => __('Convert to Google Document', 'bit-pi'),
+
+    'The name of the new folder. If not set, \'Untitled\' will be used.' => __('The name of the new folder. If not set, \'Untitled\' will be used.', 'bit-pi'),
+
+    'Folder Name' => __('Folder Name', 'bit-pi'),
+
+    'Select the drive where to create the new folder.' => __('Select the drive where to create the new folder.', 'bit-pi'),
+
+    'Select the parent folder where to create the new folder.' => __('Select the parent folder where to create the new folder.', 'bit-pi'),
+
+    'Select the shared drive to delete.' => __('Select the shared drive to delete.', 'bit-pi'),
+
+    'Shared Drive' => __('Shared Drive', 'bit-pi'),
+
+    'Select the file to delete.' => __('Select the file to delete.', 'bit-pi'),
+
+    'Whether to delete the file immediately. If false, the file will be moved to the trash.' => __('Whether to delete the file immediately. If false, the file will be moved to the trash.', 'bit-pi'),
+
+    'Delete Permanently' => __('Delete Permanently', 'bit-pi'),
+
+    'Select the folder to delete.' => __('Select the folder to delete.', 'bit-pi'),
+
+    'Whether to delete the folder immediately. If false, the folder will be moved to the trash.' => __('Whether to delete the folder immediately. If false, the folder will be moved to the trash.', 'bit-pi'),
+
+    'Select the file to download.' => __('Select the file to download.', 'bit-pi'),
+
+    'MIME type for Google Docs conversion. For Google Docs use: text/html, application/pdf, etc.' => __('MIME type for Google Docs conversion. For Google Docs use: text/html, application/pdf, etc.', 'bit-pi'),
+
+    'MIME Type' => __('MIME Type', 'bit-pi'),
+
+    'Select the shared drive to get.' => __('Select the shared drive to get.', 'bit-pi'),
+
+    'Select the file to get.' => __('Select the file to get.', 'bit-pi'),
+
+    'The fields to return. Leave empty to return all fields. Use comma-separated values like: id, name, mimeType' => __('The fields to return. Leave empty to return all fields. Use comma-separated values like: id, name, mimeType', 'bit-pi'),
+
+    'Fields' => __('Fields', 'bit-pi'),
+
+    'Whether to return all results or only up to a given limit.' => __('Whether to return all results or only up to a given limit.', 'bit-pi'),
+
+    'Query string for searching shared drives. See the Google Drive API documentation for supported syntax.' => __('Query string for searching shared drives. See the Google Drive API documentation for supported syntax.', 'bit-pi'),
+
+    'Query' => __('Query', 'bit-pi'),
+
+    'Select the file to move.' => __('Select the file to move.', 'bit-pi'),
+
+    'Select the drive where to move the file.' => __('Select the drive where to move the file.', 'bit-pi'),
+
+    'Select the folder where to move the file.' => __('Select the folder where to move the file.', 'bit-pi'),
+
+    'Choose the search method.' => __('Choose the search method.', 'bit-pi'),
+
+    'Search Method' => __('Search Method', 'bit-pi'),
+
+    'Search File/Folder Name' => __('Search File/Folder Name', 'bit-pi'),
+
+    'Advanced Search' => __('Advanced Search', 'bit-pi'),
+
+    'The name of the file or folder to search for. Returns also files and folders whose names partially match this search term.' => __('The name of the file or folder to search for. Returns also files and folders whose names partially match this search term.', 'bit-pi'),
+
+    'Use the Google query strings syntax to search for a specific set of files or folders.' => __('Use the Google query strings syntax to search for a specific set of files or folders.', 'bit-pi'),
+
+    'Query String' => __('Query String', 'bit-pi'),
+
+    'Select the drive you want to search in.' => __('Select the drive you want to search in.', 'bit-pi'),
+
+    'Filter by Drive' => __('Filter by Drive', 'bit-pi'),
+
+    'Select the folder you want to search in. By default, the root folder of the drive is used.' => __('Select the folder you want to search in. By default, the root folder of the drive is used.', 'bit-pi'),
+
+    'Filter by Folder' => __('Filter by Folder', 'bit-pi'),
+
+    'Whether to include trashed files and folders in the search results.' => __('Whether to include trashed files and folders in the search results.', 'bit-pi'),
+
+    'Include Trashed' => __('Include Trashed', 'bit-pi'),
+
+    'Select the file to share.' => __('Select the file to share.', 'bit-pi'),
+
+    'Defines what users can do with the file.' => __('Defines what users can do with the file.', 'bit-pi'),
+
+    'Commenter' => __('Commenter', 'bit-pi'),
+
+    'File Organizer' => __('File Organizer', 'bit-pi'),
+
+    'Organizer' => __('Organizer', 'bit-pi'),
+
+    'The scope of the permission. A permission with type=user applies to a specific user whereas a permission with type=domain applies to everyone in a specific domain.' => __('The scope of the permission. A permission with type=user applies to a specific user whereas a permission with type=domain applies to everyone in a specific domain.', 'bit-pi'),
+
+    'Anyone' => __('Anyone', 'bit-pi'),
+
+    'The email address of the user or group to which this permission refers.' => __('The email address of the user or group to which this permission refers.', 'bit-pi'),
+
+    'The domain to which this permission refers.' => __('The domain to which this permission refers.', 'bit-pi'),
+
+    'Whether to allow the file to be discovered through search.' => __('Whether to allow the file to be discovered through search.', 'bit-pi'),
+
+    'Allow File Discovery' => __('Allow File Discovery', 'bit-pi'),
+
+    'A plain text custom message to include in the notification email.' => __('A plain text custom message to include in the notification email.', 'bit-pi'),
+
+    'Email Message' => __('Email Message', 'bit-pi'),
+
+    'Whether to send a notification email when sharing to users or groups.' => __('Whether to send a notification email when sharing to users or groups.', 'bit-pi'),
+
+    'Send Notification Email' => __('Send Notification Email', 'bit-pi'),
+
+    'Whether the request should be treated as if it was issued by a domain administrator. If set to true, then the requester will be granted access if they are an administrator of the domain to which the file belongs.' => __('Whether the request should be treated as if it was issued by a domain administrator. If set to true, then the requester will be granted access if they are an administrator of the domain to which the file belongs.', 'bit-pi'),
+
+    'Use Domain Admin Access' => __('Use Domain Admin Access', 'bit-pi'),
+
+    'Select the folder to share.' => __('Select the folder to share.', 'bit-pi'),
+
+    'Defines what users can do with the folder.' => __('Defines what users can do with the folder.', 'bit-pi'),
+
+    'Whether to allow the file or folder to be discovered through search.' => __('Whether to allow the file or folder to be discovered through search.', 'bit-pi'),
+
+    'Whether the request should be treated as if it was issued by a domain administrator. If set to true, then the requester will be granted access if they are an administrator of the domain to which the folder belongs.' => __('Whether the request should be treated as if it was issued by a domain administrator. If set to true, then the requester will be granted access if they are an administrator of the domain to which the folder belongs.', 'bit-pi'),
+
+    'Select the shared drive to update.' => __('Select the shared drive to update.', 'bit-pi'),
+
+    'The updated name of the shared drive.' => __('The updated name of the shared drive.', 'bit-pi'),
+
+    'Select the file to update.' => __('Select the file to update.', 'bit-pi'),
+
+    'File to Update' => __('File to Update', 'bit-pi'),
+
+    'If not specified, the file name will not be changed.' => __('If not specified, the file name will not be changed.', 'bit-pi'),
+
+    'New Updated File Name' => __('New Updated File Name', 'bit-pi'),
+
+    'Select the file you want to upload to Google Drive.' => __('Select the file you want to upload to Google Drive.', 'bit-pi'),
+
+    'Enter the name for the uploaded file. If not specified, the original file name will be used.' => __('Enter the name for the uploaded file. If not specified, the original file name will be used.', 'bit-pi'),
+
+    'Select the drive where to upload the file.' => __('Select the drive where to upload the file.', 'bit-pi'),
+
+    'Select the folder where to upload the file.' => __('Select the folder where to upload the file.', 'bit-pi'),
+
+    'Create Meeting' => __('Create Meeting', 'bit-pi'),
+
+    'Select the calendar where you want to create the meeting.' => __('Select the calendar where you want to create the meeting.', 'bit-pi'),
+
+    'Enter the meeting title or subject.' => __('Enter the meeting title or subject.', 'bit-pi'),
+
+    'Enter a description for the meeting.' => __('Enter a description for the meeting.', 'bit-pi'),
+
+    'Meeting Description' => __('Meeting Description', 'bit-pi'),
+
+    'Enter the meeting start time in HH:MM format (24-hour). You can also enter date and time together, e.g., 2025-12-20 07:30' => __('Enter the meeting start time in HH:MM format (24-hour). You can also enter date and time together, e.g., 2025-12-20 07:30', 'bit-pi'),
+
+    'Start Time' => __('Start Time', 'bit-pi'),
+
+    'Enter the meeting end time in HH:MM format (24-hour). You can also enter date and time together, e.g., 2025-12-20 07:30' => __('Enter the meeting end time in HH:MM format (24-hour). You can also enter date and time together, e.g., 2025-12-20 07:30', 'bit-pi'),
+
+    'End Time' => __('End Time', 'bit-pi'),
+
+    'Add a new row to the sheet' => __('Add a new row to the sheet', 'bit-pi'),
+
+    'Add Row' => __('Add Row', 'bit-pi'),
+
+    'Append or update a row by its value' => __('Append or update a row by its value', 'bit-pi'),
+
+    'Append or Update Row (by value)' => __('Append or Update Row (by value)', 'bit-pi'),
+
+    'On Row Added' => __('On Row Added', 'bit-pi'),
+
+    'Spreadsheet' => __('Spreadsheet', 'bit-pi'),
+
+    'Select a spreadsheet' => __('Select a spreadsheet', 'bit-pi'),
+
+    'Sheet' => __('Sheet', 'bit-pi'),
+
+    'Select a sheet' => __('Select a sheet', 'bit-pi'),
+
+    'Refetch Columns' => __('Refetch Columns', 'bit-pi'),
+
+    'Show Advanced Settings' => __('Show Advanced Settings', 'bit-pi'),
+
+    'Choose how new data is added relative to existing sheet content. \'Overwrite\' updates empty columns without affecting existing data; \'Insert Rows\' always adds new rows.' => __('Choose how new data is added relative to existing sheet content. \'Overwrite\' updates empty columns without affecting existing data; \'Insert Rows\' always adds new rows.', 'bit-pi'),
+
+    'Insert Data Option' => __('Insert Data Option', 'bit-pi'),
+
+    'Insert Rows' => __('Insert Rows', 'bit-pi'),
+
+    'Specifies how input data is interpreted: store as-is (RAW) or parse like user input in Sheets (USER_ENTERED).' => __('Specifies how input data is interpreted: store as-is (RAW) or parse like user input in Sheets (USER_ENTERED).', 'bit-pi'),
+
+    'Value Input Option' => __('Value Input Option', 'bit-pi'),
+
+    'User Entered' => __('User Entered', 'bit-pi'),
+
+    'Raw' => __('Raw', 'bit-pi'),
+
+    'Worksheet contains header row' => __('Worksheet contains header row', 'bit-pi'),
+
+    'Select a column to match with mapped data, if selected column matches with the value in the mapped data, then the row will be updated otherwise a new row will be appended.' => __('Select a column to match with mapped data, if selected column matches with the value in the mapped data, then the row will be updated otherwise a new row will be appended.', 'bit-pi'),
+
+    'Column to match on' => __('Column to match on', 'bit-pi'),
+
+    'Select a column to match on' => __('Select a column to match on', 'bit-pi'),
+
+    'Select the task list where you want to create the task.' => __('Select the task list where you want to create the task.', 'bit-pi'),
+
+    'Select Task List' => __('Select Task List', 'bit-pi'),
+
+    'Enter the task title.' => __('Enter the task title.', 'bit-pi'),
+
+    'Enter notes for the task.' => __('Enter notes for the task.', 'bit-pi'),
+
+    'Enter the due date for the task (RFC 3339 timestamp).' => __('Enter the due date for the task (RFC 3339 timestamp).', 'bit-pi'),
+
+    'Select the status of the task.' => __('Select the status of the task.', 'bit-pi'),
+
+    'Needs Action' => __('Needs Action', 'bit-pi'),
+
+    'Select the task list where the task is located.' => __('Select the task list where the task is located.', 'bit-pi'),
+
+    'Select the task to delete.' => __('Select the task to delete.', 'bit-pi'),
+
+    'Select the task to get.' => __('Select the task to get.', 'bit-pi'),
+
+    'Untitled Task' => __('Untitled Task', 'bit-pi'),
+
+    'Select the task list to list tasks from.' => __('Select the task list to list tasks from.', 'bit-pi'),
+
+    'Whether to show completed tasks.' => __('Whether to show completed tasks.', 'bit-pi'),
+
+    'Show Completed' => __('Show Completed', 'bit-pi'),
+
+    'Whether to show deleted tasks.' => __('Whether to show deleted tasks.', 'bit-pi'),
+
+    'Show Deleted' => __('Show Deleted', 'bit-pi'),
+
+    'Whether to show hidden tasks.' => __('Whether to show hidden tasks.', 'bit-pi'),
+
+    'Show Hidden' => __('Show Hidden', 'bit-pi'),
+
+    'Select the task to update.' => __('Select the task to update.', 'bit-pi'),
+
+    'Enter the new task title.' => __('Enter the new task title.', 'bit-pi'),
+
+    'Enter new notes for the task.' => __('Enter new notes for the task.', 'bit-pi'),
+
+    'Select the new status of the task.' => __('Select the new status of the task.', 'bit-pi'),
+
+    'Form Entry Approved' => __('Form Entry Approved', 'bit-pi'),
+
+    'Form Entry Rejected' => __('Form Entry Rejected', 'bit-pi'),
+
+    'Choose the Groq vision model to use here. E.g. llama-3.2-11b-vision-preview.' => __('Choose the Groq vision model to use here. E.g. llama-3.2-11b-vision-preview.', 'bit-pi'),
+
+    'Enter the URL of the image you want to analyze.' => __('Enter the URL of the image you want to analyze.', 'bit-pi'),
+
+    'Enter the prompt to guide the image analysis.' => __('Enter the prompt to guide the image analysis.', 'bit-pi'),
+
+    'The maximum number of tokens that can be generated in the response.' => __('The maximum number of tokens that can be generated in the response.', 'bit-pi'),
+
+    'Max Tokens Returned' => __('Max Tokens Returned', 'bit-pi'),
+
+    'Controls randomness in the response. Range: 0-2, Default: 1.' => __('Controls randomness in the response. Range: 0-2, Default: 1.', 'bit-pi'),
+
+    'An alternative to temperature for controlling randomness. Range: 0-1, Default: 1.' => __('An alternative to temperature for controlling randomness. Range: 0-1, Default: 1.', 'bit-pi'),
+
+    'Positive values penalize tokens based on their frequency so far. Range: -2.0 to 2.0, Default: 0.' => __('Positive values penalize tokens based on their frequency so far. Range: -2.0 to 2.0, Default: 0.', 'bit-pi'),
+
+    'Frequency Penalty' => __('Frequency Penalty', 'bit-pi'),
+
+    'If specified, the system will attempt to sample deterministically.' => __('If specified, the system will attempt to sample deterministically.', 'bit-pi'),
+
+    'Choose the Groq model to use here. E.g. llama-3.3-70b-versatile.' => __('Choose the Groq model to use here. E.g. llama-3.3-70b-versatile.', 'bit-pi'),
+
+    'The maximum number of tokens that can be generated in the chat completion. If empty, the limit of the model will be used.' => __('The maximum number of tokens that can be generated in the chat completion. If empty, the limit of the model will be used.', 'bit-pi'),
+
+    'Toggle the switch to reveal the Memory Key input field. This crucial setting allows the system to store Groq\'s output responses directly into your database,' => __('Toggle the switch to reveal the Memory Key input field. This crucial setting allows the system to store Groq\'s output responses directly into your database,', 'bit-pi'),
+
+    'Get Unique Response' => __('Get Unique Response', 'bit-pi'),
+
+    'Enter a unique identifier here (e.g., \'John Doe\'). This Memory Key links Groq\'s responses to your specified database entry' => __('Enter a unique identifier here (e.g., \'John Doe\'). This Memory Key links Groq\'s responses to your specified database entry', 'bit-pi'),
+
+    'Memory Key' => __('Memory Key', 'bit-pi'),
+
+    'How many recent responses should I remember? (e.g., 5)' => __('How many recent responses should I remember? (e.g., 5)', 'bit-pi'),
+
+    'Context Length' => __('Context Length', 'bit-pi'),
+
+    'Add Message' => __('Add Message', 'bit-pi'),
+
+    'Message #{COUNT}' => __('Message #{COUNT}', 'bit-pi'),
+
+    'Controls randomness in the response. Higher values (e.g., 0.8) make output more random and creative. Lower values (e.g., 0.2) make it more focused and deterministic. Range: 0-2, Default: 1.' => __('Controls randomness in the response. Higher values (e.g., 0.8) make output more random and creative. Lower values (e.g., 0.2) make it more focused and deterministic. Range: 0-2, Default: 1.', 'bit-pi'),
+
+    'Specifies the format of the response. Messages\' must contain the word \'json\' in some form, to use \'response_format\' of type \'json_object\'.' => __('Specifies the format of the response. Messages\' must contain the word \'json\' in some form, to use \'response_format\' of type \'json_object\'.', 'bit-pi'),
+
+    'Response Format' => __('Response Format', 'bit-pi'),
+
+    'An alternative to temperature for controlling randomness. Top-p sampling considers only the top tokens whose cumulative probability mass is p. For example, 0.1 means only tokens in the top 10% probability are considered. Range: 0-1, Default: 1.' => __('An alternative to temperature for controlling randomness. Top-p sampling considers only the top tokens whose cumulative probability mass is p. For example, 0.1 means only tokens in the top 10% probability are considered. Range: 0-1, Default: 1.', 'bit-pi'),
+
+    'Positive values penalize tokens based on their frequency in the text so far, decreasing the likelihood of repeated phrases. Range: -2.0 to 2.0, Default: 0.' => __('Positive values penalize tokens based on their frequency in the text so far, decreasing the likelihood of repeated phrases. Range: -2.0 to 2.0, Default: 0.', 'bit-pi'),
+
+    'If specified, the system will attempt to sample deterministically such that repeated requests with the same seed and parameters return the same result. Useful for reproducibility.' => __('If specified, the system will attempt to sample deterministically such that repeated requests with the same seed and parameters return the same result. Useful for reproducibility.', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.groq.com/keys">Groq Console API Keys</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://console.groq.com/keys">Groq Console API Keys</a>', 'bit-pi'),
+
+    'Api Key' => __('Api Key', 'bit-pi'),
+
+    'Choose the Groq model to use for transcription.' => __('Choose the Groq model to use for transcription.', 'bit-pi'),
+
+    'whisper-large-v3' => __('whisper-large-v3', 'bit-pi'),
+
+    'distil-whisper-large-v2-en' => __('distil-whisper-large-v2-en', 'bit-pi'),
+
+    'The audio file to transcribe. Supported formats: flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, webm.' => __('The audio file to transcribe. Supported formats: flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, webm.', 'bit-pi'),
+
+    'Audio File' => __('Audio File', 'bit-pi'),
+
+    'The language of the input audio in ISO-639-1 format (e.g., "en" for English).' => __('The language of the input audio in ISO-639-1 format (e.g., "en" for English).', 'bit-pi'),
+
+    'Language' => __('Language', 'bit-pi'),
+
+    'An optional text to guide the model\'s style or continue a previous audio segment.' => __('An optional text to guide the model\'s style or continue a previous audio segment.', 'bit-pi'),
+
+    'The sampling temperature, between 0 and 1. Default is 0.' => __('The sampling temperature, between 0 and 1. Default is 0.', 'bit-pi'),
+
+    'The format of the transcript output.' => __('The format of the transcript output.', 'bit-pi'),
+
+    'JSON' => __('JSON', 'bit-pi'),
+
+    'Verbose JSON' => __('Verbose JSON', 'bit-pi'),
+
+    'Choose the Groq model to use for translation.' => __('Choose the Groq model to use for translation.', 'bit-pi'),
+
+    'The audio file to translate. Supported formats: flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, webm.' => __('The audio file to translate. Supported formats: flac, mp3, mp4, mpeg, mpga, m4a, ogg, wav, webm.', 'bit-pi'),
+
+    'An optional text in English to guide the model\'s style or continue a previous audio segment.' => __('An optional text in English to guide the model\'s style or continue a previous audio segment.', 'bit-pi'),
+
+    'The format of the translation output.' => __('The format of the translation output.', 'bit-pi'),
+
+    'Contact created' => __('Contact created', 'bit-pi'),
+
+    'Tag added to contact' => __('Tag added to contact', 'bit-pi'),
+
+    'Tag removed from contact' => __('Tag removed from contact', 'bit-pi'),
+
+    'Make a request to an API endpoint' => __('Make a request to an API endpoint', 'bit-pi'),
+
+    'Create or Update Deal' => __('Create or Update Deal', 'bit-pi'),
+
+    'Add Contacts To List' => __('Add Contacts To List', 'bit-pi'),
+
+    'Remove Contacts From List' => __('Remove Contacts From List', 'bit-pi'),
+
+    'Enable to update a company if it exists, or add a new one if it does not.' => __('Enable to update a company if it exists, or add a new one if it does not.', 'bit-pi'),
+
+    'Update Company If Exists' => __('Update Company If Exists', 'bit-pi'),
+
+    'Companies' => __('Companies', 'bit-pi'),
+
+    'Select a Company' => __('Select a Company', 'bit-pi'),
+
+    'Lead Status' => __('Lead Status', 'bit-pi'),
+
+    'Select a Lead Status' => __('Select a Lead Status', 'bit-pi'),
+
+    'Lifecycle Stage' => __('Lifecycle Stage', 'bit-pi'),
+
+    'Select a Lifecycle Stage' => __('Select a Lifecycle Stage', 'bit-pi'),
+
+    'Types' => __('Types', 'bit-pi'),
+
+    'Select a Type' => __('Select a Type', 'bit-pi'),
+
+    'Add Company Fields' => __('Add Company Fields', 'bit-pi'),
+
+    'Company Fields' => __('Company Fields', 'bit-pi'),
+
+    'Enable to update a contact if it exists, or add a new one if it does not.' => __('Enable to update a contact if it exists, or add a new one if it does not.', 'bit-pi'),
+
+    'Employment Role' => __('Employment Role', 'bit-pi'),
+
+    'Select a Employment Role' => __('Select a Employment Role', 'bit-pi'),
+
+    'Employment Seniority' => __('Employment Seniority', 'bit-pi'),
+
+    'Select a Employment Seniority' => __('Select a Employment Seniority', 'bit-pi'),
+
+    'Employment Sub Role' => __('Employment Sub Role', 'bit-pi'),
+
+    'Select a Employment Sub Role' => __('Select a Employment Sub Role', 'bit-pi'),
+
+    'Number Of Employees' => __('Number Of Employees', 'bit-pi'),
+
+    'Select Number Of Employees' => __('Select Number Of Employees', 'bit-pi'),
+
+    'Add Contact Fields' => __('Add Contact Fields', 'bit-pi'),
+
+    'Contact Fields' => __('Contact Fields', 'bit-pi'),
+
+    'Enable to update a deal if it exists, or add a new one if it does not.' => __('Enable to update a deal if it exists, or add a new one if it does not.', 'bit-pi'),
+
+    'Update Deal' => __('Update Deal', 'bit-pi'),
+
+    'Deals' => __('Deals', 'bit-pi'),
+
+    'Select a Deal' => __('Select a Deal', 'bit-pi'),
+
+    'A name for this deal.' => __('A name for this deal.', 'bit-pi'),
+
+    'Deal Name' => __('Deal Name', 'bit-pi'),
+
+    'Sales Pipeline' => __('Sales Pipeline', 'bit-pi'),
+
+    'Select a Pipeline' => __('Select a Pipeline', 'bit-pi'),
+
+    'Deal Stage' => __('Deal Stage', 'bit-pi'),
+
+    'Select a Deal Stage' => __('Select a Deal Stage', 'bit-pi'),
+
+    'Deal Owner' => __('Deal Owner', 'bit-pi'),
+
+    'Select a Owner' => __('Select a Owner', 'bit-pi'),
+
+    'Deal Type' => __('Deal Type', 'bit-pi'),
+
+    'New Business' => __('New Business', 'bit-pi'),
+
+    'Existing Business' => __('Existing Business', 'bit-pi'),
+
+    'Select a Deal Type' => __('Select a Deal Type', 'bit-pi'),
+
+    'Select a Priority' => __('Select a Priority', 'bit-pi'),
+
+    'Forecast Category' => __('Forecast Category', 'bit-pi'),
+
+    'Not forecasted' => __('Not forecasted', 'bit-pi'),
+
+    'Best case' => __('Best case', 'bit-pi'),
+
+    'Commit' => __('Commit', 'bit-pi'),
+
+    'Closed won' => __('Closed won', 'bit-pi'),
+
+    'Select a Forecast Category' => __('Select a Forecast Category', 'bit-pi'),
+
+    'Original Traffic Source' => __('Original Traffic Source', 'bit-pi'),
+
+    'Organic Search' => __('Organic Search', 'bit-pi'),
+
+    'Paid Search' => __('Paid Search', 'bit-pi'),
+
+    'Email Marketing' => __('Email Marketing', 'bit-pi'),
+
+    'Organic Social' => __('Organic Social', 'bit-pi'),
+
+    'Referrals' => __('Referrals', 'bit-pi'),
+
+    'Other Campaigns' => __('Other Campaigns', 'bit-pi'),
+
+    'Direct Traffic' => __('Direct Traffic', 'bit-pi'),
+
+    'Offline Sources' => __('Offline Sources', 'bit-pi'),
+
+    'Paid Social' => __('Paid Social', 'bit-pi'),
+
+    'Select a Traffic Source' => __('Select a Traffic Source', 'bit-pi'),
+
+    'Deal Fields' => __('Deal Fields', 'bit-pi'),
+
+    'Attributed Reporting Team' => __('Attributed Reporting Team', 'bit-pi'),
+
+    'Close Date' => __('Close Date', 'bit-pi'),
+
+    'Closed Lost Reason' => __('Closed Lost Reason', 'bit-pi'),
+
+    'Create Date' => __('Create Date', 'bit-pi'),
+
+    'Deal Description' => __('Deal Description', 'bit-pi'),
+
+    'Forecast Probability' => __('Forecast Probability', 'bit-pi'),
+
+    'Deal Probability' => __('Deal Probability', 'bit-pi'),
+
+    'Next Step' => __('Next Step', 'bit-pi'),
+
+    'Shared Teams' => __('Shared Teams', 'bit-pi'),
+
+    'Shared Users' => __('Shared Users', 'bit-pi'),
+
+    'Exchange rate' => __('Exchange rate', 'bit-pi'),
+
+    'New' => __('New', 'bit-pi'),
+
+    'In Progress' => __('In Progress', 'bit-pi'),
+
+    'Open Deal' => __('Open Deal', 'bit-pi'),
+
+    'Unqualified' => __('Unqualified', 'bit-pi'),
+
+    'Attempted to Contact' => __('Attempted to Contact', 'bit-pi'),
+
+    'Connected' => __('Connected', 'bit-pi'),
+
+    'Bad Timing' => __('Bad Timing', 'bit-pi'),
+
+    'Subscriber' => __('Subscriber', 'bit-pi'),
+
+    'Lead' => __('Lead', 'bit-pi'),
+
+    'Marketing Qualified Lead' => __('Marketing Qualified Lead', 'bit-pi'),
+
+    'Sales Qualified Lead' => __('Sales Qualified Lead', 'bit-pi'),
+
+    'Opportunity' => __('Opportunity', 'bit-pi'),
+
+    'Evangelist' => __('Evangelist', 'bit-pi'),
+
+    'Other' => __('Other', 'bit-pi'),
+
+    'Partner' => __('Partner', 'bit-pi'),
+
+    'Prospect' => __('Prospect', 'bit-pi'),
+
+    'Vendor' => __('Vendor', 'bit-pi'),
+
+    'Reseller' => __('Reseller', 'bit-pi'),
+
+    'Accounting' => __('Accounting', 'bit-pi'),
+
+    'Administrative' => __('Administrative', 'bit-pi'),
+
+    'Business Development' => __('Business Development', 'bit-pi'),
+
+    'Communications' => __('Communications', 'bit-pi'),
+
+    'Customer Service' => __('Customer Service', 'bit-pi'),
+
+    'Consulting' => __('Consulting', 'bit-pi'),
+
+    'Design' => __('Design', 'bit-pi'),
+
+    'Education' => __('Education', 'bit-pi'),
+
+    'Engineering' => __('Engineering', 'bit-pi'),
+
+    'Entrepreneurship' => __('Entrepreneurship', 'bit-pi'),
+
+    'Finance' => __('Finance', 'bit-pi'),
+
+    'Health Professional' => __('Health Professional', 'bit-pi'),
+
+    'Human Resources' => __('Human Resources', 'bit-pi'),
+
+    'Information Technology' => __('Information Technology', 'bit-pi'),
+
+    'Legal' => __('Legal', 'bit-pi'),
+
+    'Marketing' => __('Marketing', 'bit-pi'),
+
+    'Operations' => __('Operations', 'bit-pi'),
+
+    'Project Management' => __('Project Management', 'bit-pi'),
+
+    'Public Relations' => __('Public Relations', 'bit-pi'),
+
+    'Quality Assurance' => __('Quality Assurance', 'bit-pi'),
+
+    'Real Estate' => __('Real Estate', 'bit-pi'),
+
+    'Recruiting' => __('Recruiting', 'bit-pi'),
+
+    'Research' => __('Research', 'bit-pi'),
+
+    'Sales' => __('Sales', 'bit-pi'),
+
+    'Retired' => __('Retired', 'bit-pi'),
+
+    'VP' => __('VP', 'bit-pi'),
+
+    'Director' => __('Director', 'bit-pi'),
+
+    'Entry' => __('Entry', 'bit-pi'),
+
+    'Executive' => __('Executive', 'bit-pi'),
+
+    'Manager' => __('Manager', 'bit-pi'),
+
+    'Senior' => __('Senior', 'bit-pi'),
+
+    'Employee' => __('Employee', 'bit-pi'),
+
+    'Account Executive' => __('Account Executive', 'bit-pi'),
+
+    'Account Manager' => __('Account Manager', 'bit-pi'),
+
+    'Accountant' => __('Accountant', 'bit-pi'),
+
+    'Accounting Manager' => __('Accounting Manager', 'bit-pi'),
+
+    'Administrative Assistant' => __('Administrative Assistant', 'bit-pi'),
+
+    'Appraisal' => __('Appraisal', 'bit-pi'),
+
+    'Architect IT' => __('Architect IT', 'bit-pi'),
+
+    'Attorney' => __('Attorney', 'bit-pi'),
+
+    'Auditor' => __('Auditor', 'bit-pi'),
+
+    'Brand Marketing' => __('Brand Marketing', 'bit-pi'),
+
+    'Business Analyst' => __('Business Analyst', 'bit-pi'),
+
+    'Business Consultant' => __('Business Consultant', 'bit-pi'),
+
+    'Business Manager' => __('Business Manager', 'bit-pi'),
+
+    'Chief Financial Officer' => __('Chief Financial Officer', 'bit-pi'),
+
+    'Communications Manager' => __('Communications Manager', 'bit-pi'),
+
+    'Community' => __('Community', 'bit-pi'),
+
+    'Content Marketing' => __('Content Marketing', 'bit-pi'),
+
+    'Contracts' => __('Contracts', 'bit-pi'),
+
+    'Creative' => __('Creative', 'bit-pi'),
+
+    'Customer Service Specialist' => __('Customer Service Specialist', 'bit-pi'),
+
+    'Customer Success' => __('Customer Success', 'bit-pi'),
+
+    'Data IT' => __('Data IT', 'bit-pi'),
+
+    'Data Science Engineer' => __('Data Science Engineer', 'bit-pi'),
+
+    'Database Administrator' => __('Database Administrator', 'bit-pi'),
+
+    'Design Engineer' => __('Design Engineer', 'bit-pi'),
+
+    'Development Specialist' => __('Development Specialist', 'bit-pi'),
+
+    'Devops Engineer' => __('Devops Engineer', 'bit-pi'),
+
+    'Digital Marketing' => __('Digital Marketing', 'bit-pi'),
+
+    'Director of Development' => __('Director of Development', 'bit-pi'),
+
+    'Editorial' => __('Editorial', 'bit-pi'),
+
+    'Electrical Engineer' => __('Electrical Engineer', 'bit-pi'),
+
+    'Engineering Manager' => __('Engineering Manager', 'bit-pi'),
+
+    'Executive Assistant' => __('Executive Assistant', 'bit-pi'),
+
+    'Facilities' => __('Facilities', 'bit-pi'),
+
+    'Fashion Design' => __('Fashion Design', 'bit-pi'),
+
+    'Field Marketing' => __('Field Marketing', 'bit-pi'),
+
+    'Financial Analyst' => __('Financial Analyst', 'bit-pi'),
+
+    'Financial Controller' => __('Financial Controller', 'bit-pi'),
+
+    'Fitness' => __('Fitness', 'bit-pi'),
+
+    'Founder' => __('Founder', 'bit-pi'),
+
+    'General Counsel' => __('General Counsel', 'bit-pi'),
+
+    'General Manager' => __('General Manager', 'bit-pi'),
+
+    'General Partner' => __('General Partner', 'bit-pi'),
+
+    'Graphic Design' => __('Graphic Design', 'bit-pi'),
+
+    'Human Resources Specialist' => __('Human Resources Specialist', 'bit-pi'),
+
+    'Information Technology Specialist' => __('Information Technology Specialist', 'bit-pi'),
+
+    'Investment' => __('Investment', 'bit-pi'),
+
+    'Investment Banker' => __('Investment Banker', 'bit-pi'),
+
+    'Journalist' => __('Journalist', 'bit-pi'),
+
+    'Key Account Manager' => __('Key Account Manager', 'bit-pi'),
+
+    'Law Enforcement' => __('Law Enforcement', 'bit-pi'),
+
+    'Lawyer' => __('Lawyer', 'bit-pi'),
+
+    'Logistics Manager' => __('Logistics Manager', 'bit-pi'),
+
+    'Management' => __('Management', 'bit-pi'),
+
+    'Marketing Specialist' => __('Marketing Specialist', 'bit-pi'),
+
+    'Mechanical Engineer' => __('Mechanical Engineer', 'bit-pi'),
+
+    'Medical Doctor' => __('Medical Doctor', 'bit-pi'),
+
+    'Network Engineer' => __('Network Engineer', 'bit-pi'),
+
+    'Nurse' => __('Nurse', 'bit-pi'),
+
+    'Office Management' => __('Office Management', 'bit-pi'),
+
+    'Office Manager' => __('Office Manager', 'bit-pi'),
+
+    'Operational Specialist' => __('Operational Specialist', 'bit-pi'),
+
+    'Paralegal' => __('Paralegal', 'bit-pi'),
+
+    'Principal' => __('Principal', 'bit-pi'),
+
+    'Product Design' => __('Product Design', 'bit-pi'),
+
+    'Product Manager' => __('Product Manager', 'bit-pi'),
+
+    'Product Marketing' => __('Product Marketing', 'bit-pi'),
+
+    'Production Manager' => __('Production Manager', 'bit-pi'),
+
+    'Professor' => __('Professor', 'bit-pi'),
+
+    'Program Coordinator' => __('Program Coordinator', 'bit-pi'),
+
+    'Program Manager' => __('Program Manager', 'bit-pi'),
+
+    'Project Engineer' => __('Project Engineer', 'bit-pi'),
+
+    'Project Manager' => __('Project Manager', 'bit-pi'),
+
+    'Property Manager' => __('Property Manager', 'bit-pi'),
+
+    'QA engineer' => __('QA engineer', 'bit-pi'),
+
+    'QA IT' => __('QA IT', 'bit-pi'),
+
+    'Quality Assurance Manager' => __('Quality Assurance Manager', 'bit-pi'),
+
+    'Quality Assurance Specialist' => __('Quality Assurance Specialist', 'bit-pi'),
+
+    'Realtor' => __('Realtor', 'bit-pi'),
+
+    'Recruiter' => __('Recruiter', 'bit-pi'),
+
+    'Relationship Manager' => __('Relationship Manager', 'bit-pi'),
+
+    'Research Analyst' => __('Research Analyst', 'bit-pi'),
+
+    'Risk Compliance' => __('Risk Compliance', 'bit-pi'),
+
+    'Sales Executive' => __('Sales Executive', 'bit-pi'),
+
+    'Sales Operations' => __('Sales Operations', 'bit-pi'),
+
+    'Sales Specialist' => __('Sales Specialist', 'bit-pi'),
+
+    'Salesperson' => __('Salesperson', 'bit-pi'),
+
+    'Secretary' => __('Secretary', 'bit-pi'),
+
+    'Social Marketing' => __('Social Marketing', 'bit-pi'),
+
+    'Software Engineer' => __('Software Engineer', 'bit-pi'),
+
+    'Strategy' => __('Strategy', 'bit-pi'),
+
+    'Support Specialist' => __('Support Specialist', 'bit-pi'),
+
+    'System Administrator' => __('System Administrator', 'bit-pi'),
+
+    'System Analyst' => __('System Analyst', 'bit-pi'),
+
+    'Systems Engineer' => __('Systems Engineer', 'bit-pi'),
+
+    'Talent' => __('Talent', 'bit-pi'),
+
+    'Tax Audit' => __('Tax Audit', 'bit-pi'),
+
+    'Teacher' => __('Teacher', 'bit-pi'),
+
+    'Technical Manager' => __('Technical Manager', 'bit-pi'),
+
+    'Technical Support Specialist' => __('Technical Support Specialist', 'bit-pi'),
+
+    'Therapist' => __('Therapist', 'bit-pi'),
+
+    'Training' => __('Training', 'bit-pi'),
+
+    'Web Developer' => __('Web Developer', 'bit-pi'),
+
+    'Chief Executive Officer' => __('Chief Executive Officer', 'bit-pi'),
+
+    'Chief Operating Officer' => __('Chief Operating Officer', 'bit-pi'),
+
+    'Chief Marketing Officer' => __('Chief Marketing Officer', 'bit-pi'),
+
+    'Chief Technology Officer' => __('Chief Technology Officer', 'bit-pi'),
+
+    'Chief Information Officer' => __('Chief Information Officer', 'bit-pi'),
+
+    'Chief Human Resources officer' => __('Chief Human Resources officer', 'bit-pi'),
+
+    'Chief Compliance Officer' => __('Chief Compliance Officer', 'bit-pi'),
+
+    'Chief Risk Officer' => __('Chief Risk Officer', 'bit-pi'),
+
+    'Chief Data Officer' => __('Chief Data Officer', 'bit-pi'),
+
+    'Chief Product Officer' => __('Chief Product Officer', 'bit-pi'),
+
+    'Chief Revenue Officer' => __('Chief Revenue Officer', 'bit-pi'),
+
+    'Chief Sustainability Officer' => __('Chief Sustainability Officer', 'bit-pi'),
+
+    'Chief Legal Officer' => __('Chief Legal Officer', 'bit-pi'),
+
+    'Chief Security Officer' => __('Chief Security Officer', 'bit-pi'),
+
+    'Chief Experience Officer' => __('Chief Experience Officer', 'bit-pi'),
+
+    'Chief Innovation Officer' => __('Chief Innovation Officer', 'bit-pi'),
+
+    'Retail' => __('Retail', 'bit-pi'),
+
+    '1-5' => __('1-5', 'bit-pi'),
+
+    '5-25' => __('5-25', 'bit-pi'),
+
+    '25-50' => __('25-50', 'bit-pi'),
+
+    '50-100' => __('50-100', 'bit-pi'),
+
+    '100-500' => __('100-500', 'bit-pi'),
+
+    '500-1000' => __('500-1000', 'bit-pi'),
+
+    '1000+' => __('1000+', 'bit-pi'),
+
+    'You can find API guides <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.hubspot.com/docs/guides/api/overview">Here</a>' => __('You can find API guides <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.hubspot.com/docs/guides/api/overview">Here</a>', 'bit-pi'),
+
+    'Create Custom Content Type Item' => __('Create Custom Content Type Item', 'bit-pi'),
+
+    'Create a new item in a Custom Content Type (CCT).' => __('Create a new item in a Custom Content Type (CCT).', 'bit-pi'),
+
+    'Update Custom Content Type Item' => __('Update Custom Content Type Item', 'bit-pi'),
+
+    'Update an existing item in a Custom Content Type (CCT).' => __('Update an existing item in a Custom Content Type (CCT).', 'bit-pi'),
+
+    'Add Repeater Item to Custom Content Type' => __('Add Repeater Item to Custom Content Type', 'bit-pi'),
+
+    'Add a new item to a repeater field in a CCT.' => __('Add a new item to a repeater field in a CCT.', 'bit-pi'),
+
+    'Get All Custom Content Types (CCT)' => __('Get All Custom Content Types (CCT)', 'bit-pi'),
+
+    'Get all available content types in JetEngine.' => __('Get all available content types in JetEngine.', 'bit-pi'),
+
+    'Get Items By Custom Content Type (CCT)' => __('Get Items By Custom Content Type (CCT)', 'bit-pi'),
+
+    'Get items of a Custom Content Type (CCT) by specifying the content type.' => __('Get items of a Custom Content Type (CCT) by specifying the content type.', 'bit-pi'),
+
+    'Get Custom Content Types (CCT) Item By Id' => __('Get Custom Content Types (CCT) Item By Id', 'bit-pi'),
+
+    'Get a specific content type in JetEngine by its ID.' => __('Get a specific content type in JetEngine by its ID.', 'bit-pi'),
+
+    'Get Custom Content Type Records by Field' => __('Get Custom Content Type Records by Field', 'bit-pi'),
+
+    'Get Custom Content Type records filtered by a specific field value.' => __('Get Custom Content Type records filtered by a specific field value.', 'bit-pi'),
+
+    'Create Post' => __('Create Post', 'bit-pi'),
+
+    'Create a new post in a specified post type.' => __('Create a new post in a specified post type.', 'bit-pi'),
+
+    'Update Post' => __('Update Post', 'bit-pi'),
+
+    'Update an existing post in a specified post type.' => __('Update an existing post in a specified post type.', 'bit-pi'),
+
+    'Update Post Meta Fields' => __('Update Post Meta Fields', 'bit-pi'),
+
+    'Update meta fields of a specific post type.' => __('Update meta fields of a specific post type.', 'bit-pi'),
+
+    'Update Field by ID' => __('Update Field by ID', 'bit-pi'),
+
+    'Update a specific JetEngine field in a post.' => __('Update a specific JetEngine field in a post.', 'bit-pi'),
+
+    'Add Repeater Item to Custom Post Type' => __('Add Repeater Item to Custom Post Type', 'bit-pi'),
+
+    'Add a new item to a repeater field in a custom post type.' => __('Add a new item to a repeater field in a custom post type.', 'bit-pi'),
+
+    'Get Posts By Post Type' => __('Get Posts By Post Type', 'bit-pi'),
+
+    'Get posts along with their meta fields by providing the post type.' => __('Get posts along with their meta fields by providing the post type.', 'bit-pi'),
+
+    'Get Post By Id' => __('Get Post By Id', 'bit-pi'),
+
+    'Get a post along with its meta fields by providing the post ID.' => __('Get a post along with its meta fields by providing the post ID.', 'bit-pi'),
+
+    'Get All Post Types (CPT)' => __('Get All Post Types (CPT)', 'bit-pi'),
+
+    'Get all available post types in JetEngine.' => __('Get all available post types in JetEngine.', 'bit-pi'),
+
+    'Update Option Page Field' => __('Update Option Page Field', 'bit-pi'),
+
+    'Update a field in a JetEngine option page.' => __('Update a field in a JetEngine option page.', 'bit-pi'),
+
+    'Get All Option Pages' => __('Get All Option Pages', 'bit-pi'),
+
+    'Get all available option pages in JetEngine.' => __('Get all available option pages in JetEngine.', 'bit-pi'),
+
+    'Get Option Page By Slug' => __('Get Option Page By Slug', 'bit-pi'),
+
+    'Get a specific option page in JetEngine by its slug.' => __('Get a specific option page in JetEngine by its slug.', 'bit-pi'),
+
+    'Get Option Field Value' => __('Get Option Field Value', 'bit-pi'),
+
+    'Get the value of a field in a JetEngine option page.' => __('Get the value of a field in a JetEngine option page.', 'bit-pi'),
+
+    'Custom Content Type (CCT) Item Created' => __('Custom Content Type (CCT) Item Created', 'bit-pi'),
+
+    'Triggers when a new item is created in a Custom Content Type (CCT).' => __('Triggers when a new item is created in a Custom Content Type (CCT).', 'bit-pi'),
+
+    'Custom Content Type (CCT) Item Updated' => __('Custom Content Type (CCT) Item Updated', 'bit-pi'),
+
+    'Triggers when an item in a Custom Content Type (CCT) is updated.' => __('Triggers when an item in a Custom Content Type (CCT) is updated.', 'bit-pi'),
+
+    'Updated JetEngine field on post type' => __('Updated JetEngine field on post type', 'bit-pi'),
+
+    'Listing Template Created' => __('Listing Template Created', 'bit-pi'),
+
+    'Triggers after creating a new Listing Item in JetEngine.' => __('Triggers after creating a new Listing Item in JetEngine.', 'bit-pi'),
+
+    'Post Type Deleted' => __('Post Type Deleted', 'bit-pi'),
+
+    'Triggers when a post type is deleted in JetEngine.' => __('Triggers when a post type is deleted in JetEngine.', 'bit-pi'),
+
+    'Post Type Slug Updated' => __('Post Type Slug Updated', 'bit-pi'),
+
+    'Triggers when a post type slug is updated in JetEngine.' => __('Triggers when a post type slug is updated in JetEngine.', 'bit-pi'),
+
+    'Option Page Field Updated' => __('Option Page Field Updated', 'bit-pi'),
+
+    'Triggers when a field in a JetEngine option page is updated.' => __('Triggers when a field in a JetEngine option page is updated.', 'bit-pi'),
+
+    'Custom Content Type (CCT)' => __('Custom Content Type (CCT)', 'bit-pi'),
+
+    'Select content type' => __('Select content type', 'bit-pi'),
+
+    'Enter the ID of the CCT item you want to update.' => __('Enter the ID of the CCT item you want to update.', 'bit-pi'),
+
+    'CCT Item ID' => __('CCT Item ID', 'bit-pi'),
+
+    'Enter CCT item ID' => __('Enter CCT item ID', 'bit-pi'),
+
+    'Add Repeater Field' => __('Add Repeater Field', 'bit-pi'),
+
+    'Repeater Field Name (Slug)' => __('Repeater Field Name (Slug)', 'bit-pi'),
+
+    'Enter repeater field slug' => __('Enter repeater field slug', 'bit-pi'),
+
+    'Field Item Name (Slug)' => __('Field Item Name (Slug)', 'bit-pi'),
+
+    'Enter field item slug' => __('Enter field item slug', 'bit-pi'),
+
+    'Field Item Value' => __('Field Item Value', 'bit-pi'),
+
+    'Enter field item value' => __('Enter field item value', 'bit-pi'),
+
+    'Repeater Fields' => __('Repeater Fields', 'bit-pi'),
+
+    'Post Type' => __('Post Type', 'bit-pi'),
+
+    'Select post type' => __('Select post type', 'bit-pi'),
+
+    'Enter the ID of the post you want to update.' => __('Enter the ID of the post you want to update.', 'bit-pi'),
+
+    'Enter post ID' => __('Enter post ID', 'bit-pi'),
+
+    'Select a content type' => __('Select a content type', 'bit-pi'),
+
+    'CCT Field' => __('CCT Field', 'bit-pi'),
+
+    'Select field name' => __('Select field name', 'bit-pi'),
+
+    'Enter field value' => __('Enter field value', 'bit-pi'),
+
+    'CCT Fields' => __('CCT Fields', 'bit-pi'),
+
+    'Refetch CCT Fields' => __('Refetch CCT Fields', 'bit-pi'),
+
+    'Select a post type' => __('Select a post type', 'bit-pi'),
+
+    'Select post status' => __('Select post status', 'bit-pi'),
+
+    'Post Author (User ID)' => __('Post Author (User ID)', 'bit-pi'),
+
+    'Enter user ID or leave empty for current user' => __('Enter user ID or leave empty for current user', 'bit-pi'),
+
+    'Add Meta Field' => __('Add Meta Field', 'bit-pi'),
+
+    'Meta Field' => __('Meta Field', 'bit-pi'),
+
+    'Select meta field' => __('Select meta field', 'bit-pi'),
+
+    'Enter value' => __('Enter value', 'bit-pi'),
+
+    'Meta Fields' => __('Meta Fields', 'bit-pi'),
+
+    'JetEngine Forms' => __('JetEngine Forms', 'bit-pi'),
+
+    'Enter the name of the field to filter by.' => __('Enter the name of the field to filter by.', 'bit-pi'),
+
+    'Enter field name' => __('Enter field name', 'bit-pi'),
+
+    'Enter the value to match. Leave empty for operators like "Is Empty".' => __('Enter the value to match. Leave empty for operators like "Is Empty".', 'bit-pi'),
+
+    'Operator' => __('Operator', 'bit-pi'),
+
+    'Equals' => __('Equals', 'bit-pi'),
+
+    'Not Equals' => __('Not Equals', 'bit-pi'),
+
+    'Greater Than' => __('Greater Than', 'bit-pi'),
+
+    'Less Than' => __('Less Than', 'bit-pi'),
+
+    'Is Empty' => __('Is Empty', 'bit-pi'),
+
+    'Is Not Empty' => __('Is Not Empty', 'bit-pi'),
+
+    'Is True' => __('Is True', 'bit-pi'),
+
+    'Is False' => __('Is False', 'bit-pi'),
+
+    'Select operator' => __('Select operator', 'bit-pi'),
+
+    'Maximum number of records to retrieve (0 for all).' => __('Maximum number of records to retrieve (0 for all).', 'bit-pi'),
+
+    'Enter limit (0 for all)' => __('Enter limit (0 for all)', 'bit-pi'),
+
+    'Number of records to skip.' => __('Number of records to skip.', 'bit-pi'),
+
+    'Enter offset' => __('Enter offset', 'bit-pi'),
+
+    'Option Page' => __('Option Page', 'bit-pi'),
+
+    'Select option page' => __('Select option page', 'bit-pi'),
+
+    'Enter field name(s) separated by comma. Leave empty to get all fields.' => __('Enter field name(s) separated by comma. Leave empty to get all fields.', 'bit-pi'),
+
+    'Field Name(s)' => __('Field Name(s)', 'bit-pi'),
+
+    'Enter field names separated by comma' => __('Enter field names separated by comma', 'bit-pi'),
+
+    'Enter the slug of the option page you want to retrieve.' => __('Enter the slug of the option page you want to retrieve.', 'bit-pi'),
+
+    'Option Page Slug' => __('Option Page Slug', 'bit-pi'),
+
+    'Enter option page slug' => __('Enter option page slug', 'bit-pi'),
+
+    'Enter the ID of the post to retrieve fields from.' => __('Enter the ID of the post to retrieve fields from.', 'bit-pi'),
+
+    'Select an option page' => __('Select an option page', 'bit-pi'),
+
+    'Post-types' => __('Post-types', 'bit-pi'),
+
+    'Select a post-type' => __('Select a post-type', 'bit-pi'),
+
+    'Enter the slug of the custom field you want to update.' => __('Enter the slug of the custom field you want to update.', 'bit-pi'),
+
+    'Field Name (Slug)' => __('Field Name (Slug)', 'bit-pi'),
+
+    'Enter the name (slug) of the field you want to update.' => __('Enter the name (slug) of the field you want to update.', 'bit-pi'),
+
+    'Enter the new value for the field.' => __('Enter the new value for the field.', 'bit-pi'),
+
+    'Enter new post title (leave empty to keep current)' => __('Enter new post title (leave empty to keep current)', 'bit-pi'),
+
+    'Enter new post content (leave empty to keep current)' => __('Enter new post content (leave empty to keep current)', 'bit-pi'),
+
+    'Keep Current' => __('Keep Current', 'bit-pi'),
+
+    'Enter user ID (leave empty to keep current)' => __('Enter user ID (leave empty to keep current)', 'bit-pi'),
+
+    'Meta Fields to Update' => __('Meta Fields to Update', 'bit-pi'),
+
+    'Update Contact Status' => __('Update Contact Status', 'bit-pi'),
+
+    'Delete Contact' => __('Delete Contact', 'bit-pi'),
+
+    'Want to see transactions? Just hit **Test Run** to fetch them.' => __('Want to see transactions? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Transaction (By Id)' => __('Get Transaction (By Id)', 'bit-pi'),
+
+    'Create or Update Invoice' => __('Create or Update Invoice', 'bit-pi'),
+
+    'Get Invoice (All)' => __('Get Invoice (All)', 'bit-pi'),
+
+    'Want to see invoices? Just hit **Test Run** to fetch them.' => __('Want to see invoices? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Invoice (By Id)' => __('Get Invoice (By Id)', 'bit-pi'),
+
+    'Create or Update Quote' => __('Create or Update Quote', 'bit-pi'),
+
+    'Get Quote (All)' => __('Get Quote (All)', 'bit-pi'),
+
+    'Want to see quotes? Just hit **Test Run** to fetch them.' => __('Want to see quotes? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Quote (By Id)' => __('Get Quote (By Id)', 'bit-pi'),
+
+    'Contact Created' => __('Contact Created', 'bit-pi'),
+
+    'Contact Deleted' => __('Contact Deleted', 'bit-pi'),
+
+    'Company Created' => __('Company Created', 'bit-pi'),
+
+    'Transaction Created' => __('Transaction Created', 'bit-pi'),
+
+    'Invoice Created' => __('Invoice Created', 'bit-pi'),
+
+    'Quote Created' => __('Quote Created', 'bit-pi'),
+
+    'Quote Accepted' => __('Quote Accepted', 'bit-pi'),
+
+    'Enter the Contact ID' => __('Enter the Contact ID', 'bit-pi'),
+
+    'Select tags' => __('Select tags', 'bit-pi'),
+
+    'Company ID' => __('Company ID', 'bit-pi'),
+
+    'Enter the Company ID' => __('Enter the Company ID', 'bit-pi'),
+
+    'Invoice ID' => __('Invoice ID', 'bit-pi'),
+
+    'Enter the Invoice ID' => __('Enter the Invoice ID', 'bit-pi'),
+
+    'Quote ID' => __('Quote ID', 'bit-pi'),
+
+    'Enter the Quote ID' => __('Enter the Quote ID', 'bit-pi'),
+
+    'Transaction ID' => __('Transaction ID', 'bit-pi'),
+
+    'Enter the Transaction ID' => __('Enter the Transaction ID', 'bit-pi'),
+
+    'Enter the Contact Email' => __('Enter the Contact Email', 'bit-pi'),
+
+    'Address Line 1' => __('Address Line 1', 'bit-pi'),
+
+    'Address Line 2' => __('Address Line 2', 'bit-pi'),
+
+    'County' => __('County', 'bit-pi'),
+
+    'Mobile Phone' => __('Mobile Phone', 'bit-pi'),
+
+    'Home Phone' => __('Home Phone', 'bit-pi'),
+
+    'Work Phone' => __('Work Phone', 'bit-pi'),
+
+    'Prefix' => __('Prefix', 'bit-pi'),
+
+    'Main Contact' => __('Main Contact', 'bit-pi'),
+
+    'Tax Number' => __('Tax Number', 'bit-pi'),
+
+    'ID Number' => __('ID Number', 'bit-pi'),
+
+    'Status Label' => __('Status Label', 'bit-pi'),
+
+    'Hash' => __('Hash', 'bit-pi'),
+
+    'PDF Template' => __('PDF Template', 'bit-pi'),
+
+    'Portal Template' => __('Portal Template', 'bit-pi'),
+
+    'Email Template' => __('Email Template', 'bit-pi'),
+
+    'Invoice Frequency' => __('Invoice Frequency', 'bit-pi'),
+
+    'Pay Via' => __('Pay Via', 'bit-pi'),
+
+    'Logo URL' => __('Logo URL', 'bit-pi'),
+
+    'Addressed From' => __('Addressed From', 'bit-pi'),
+
+    'Addressed To' => __('Addressed To', 'bit-pi'),
+
+    'Allow Partial' => __('Allow Partial', 'bit-pi'),
+
+    'Allow Tip' => __('Allow Tip', 'bit-pi'),
+
+    'Send Attachments' => __('Send Attachments', 'bit-pi'),
+
+    'Hours or Quantity' => __('Hours or Quantity', 'bit-pi'),
+
+    'Date (Formatted)' => __('Date (Formatted)', 'bit-pi'),
+
+    'Due Date (Formatted)' => __('Due Date (Formatted)', 'bit-pi'),
+
+    'Paid Date (Formatted)' => __('Paid Date (Formatted)', 'bit-pi'),
+
+    'Portal Viewed' => __('Portal Viewed', 'bit-pi'),
+
+    'Portal Viewed Date' => __('Portal Viewed Date', 'bit-pi'),
+
+    'Portal Viewed Count' => __('Portal Viewed Count', 'bit-pi'),
+
+    'Net' => __('Net', 'bit-pi'),
+
+    'Discount' => __('Discount', 'bit-pi'),
+
+    'Shipping' => __('Shipping', 'bit-pi'),
+
+    'Shipping Taxes' => __('Shipping Taxes', 'bit-pi'),
+
+    'Taxes' => __('Taxes', 'bit-pi'),
+
+    'Tax' => __('Tax', 'bit-pi'),
+
+    'Total' => __('Total', 'bit-pi'),
+
+    'Template' => __('Template', 'bit-pi'),
+
+    'Accepted' => __('Accepted', 'bit-pi'),
+
+    'Accepted Date' => __('Accepted Date', 'bit-pi'),
+
+    'Accepted Signed' => __('Accepted Signed', 'bit-pi'),
+
+    'Refused' => __('Refused', 'bit-pi'),
+
+    'Cancelled by Customer' => __('Cancelled by Customer', 'bit-pi'),
+
+    'Cancelled by Us (Pre-Quote)' => __('Cancelled by Us (Pre-Quote)', 'bit-pi'),
+
+    'Cancelled by Us (Post-Quote)' => __('Cancelled by Us (Post-Quote)', 'bit-pi'),
+
+    'Create Form' => __('Create Form', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://www.jotform.com/myaccount/api" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://www.jotform.com/myaccount/api" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Form' => __('Form', 'bit-pi'),
+
+    'Address' => __('Address', 'bit-pi'),
+
+    'Date Picker' => __('Date Picker', 'bit-pi'),
+
+    'Signature' => __('Signature', 'bit-pi'),
+
+    'Short Text' => __('Short Text', 'bit-pi'),
+
+    'Long Text' => __('Long Text', 'bit-pi'),
+
+    'Dropdown' => __('Dropdown', 'bit-pi'),
+
+    'Single Choice' => __('Single Choice', 'bit-pi'),
+
+    'Multiple Choice' => __('Multiple Choice', 'bit-pi'),
+
+    'File Upload' => __('File Upload', 'bit-pi'),
+
+    'Time' => __('Time', 'bit-pi'),
+
+    'Captcha' => __('Captcha', 'bit-pi'),
+
+    'Spinner' => __('Spinner', 'bit-pi'),
+
+    'Submit' => __('Submit', 'bit-pi'),
+
+    'Order' => __('Order', 'bit-pi'),
+
+    'Question #{COUNT}' => __('Question #{COUNT}', 'bit-pi'),
+
+    'Questions' => __('Questions', 'bit-pi'),
+
+    'Form Height' => __('Form Height', 'bit-pi'),
+
+    'Select Form' => __('Select Form', 'bit-pi'),
+
+    '**Note**: You must have Advanced KDP enabled to use this endpoint.' => __('**Note**: You must have Advanced KDP enabled to use this endpoint.', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    'Please refer to the [Klaviyo Webhooks API Overview](%s) for more information.' => __('Please refer to the [Klaviyo Webhooks API Overview](%s) for more information.', 'bit-pi'),
+
+    'Create a Profile' => __('Create a Profile', 'bit-pi'),
+
+    'Create a List' => __('Create a List', 'bit-pi'),
+
+    'Create an Event' => __('Create an Event', 'bit-pi'),
+
+    'Update List' => __('Update List', 'bit-pi'),
+
+    'Add profiles to a List' => __('Add profiles to a List', 'bit-pi'),
+
+    'Watch Email Opened' => __('Watch Email Opened', 'bit-pi'),
+
+    'SMS Sent' => __('SMS Sent', 'bit-pi'),
+
+    'SMS Received' => __('SMS Received', 'bit-pi'),
+
+    'Select the list to which you want to add profiles.' => __('Select the list to which you want to add profiles.', 'bit-pi'),
+
+    'Add Profiles' => __('Add Profiles', 'bit-pi'),
+
+    'Select the type of entity to add (Profile).' => __('Select the type of entity to add (Profile).', 'bit-pi'),
+
+    'Profile' => __('Profile', 'bit-pi'),
+
+    'Enter the Profile ID to add to the list.' => __('Enter the Profile ID to add to the list.', 'bit-pi'),
+
+    'Enter Profile ID' => __('Enter Profile ID', 'bit-pi'),
+
+    'Add one or more profile IDs to the selected list.' => __('Add one or more profile IDs to the selected list.', 'bit-pi'),
+
+    'Profile #{COUNT}' => __('Profile #{COUNT}', 'bit-pi'),
+
+    'Profile ID Fields' => __('Profile ID Fields', 'bit-pi'),
+
+    'Enter Email address of the profile to associate with the event.' => __('Enter Email address of the profile to associate with the event.', 'bit-pi'),
+
+    'Enter Name of the metric/event to track.' => __('Enter Name of the metric/event to track.', 'bit-pi'),
+
+    'Metric Name' => __('Metric Name', 'bit-pi'),
+
+    'Add Properties' => __('Add Properties', 'bit-pi'),
+
+    'Property key name.' => __('Property key name.', 'bit-pi'),
+
+    'Property value.' => __('Property value.', 'bit-pi'),
+
+    'Add custom properties to the event. Properties must required for created events.' => __('Add custom properties to the event. Properties must required for created events.', 'bit-pi'),
+
+    'Properties #{COUNT}' => __('Properties #{COUNT}', 'bit-pi'),
+
+    'Properties' => __('Properties', 'bit-pi'),
+
+    'Enter Timestamp of the event (ISO 8601 format), e.g. 2025-11-08T00:00:00+00:00.' => __('Enter Timestamp of the event (ISO 8601 format), e.g. 2025-11-08T00:00:00+00:00.', 'bit-pi'),
+
+    'Enter Numeric value associated with the event.' => __('Enter Numeric value associated with the event.', 'bit-pi'),
+
+    'Enter a name for your list (e.g., Contact List)' => __('Enter a name for your list (e.g., Contact List)', 'bit-pi'),
+
+    'This field is required if a Phone or External ID is not provided.' => __('This field is required if a Phone or External ID is not provided.', 'bit-pi'),
+
+    'Enter the phone number here. E.g. +15008551006. This field is required if a External ID or Email is not provided.' => __('Enter the phone number here. E.g. +15008551006. This field is required if a External ID or Email is not provided.', 'bit-pi'),
+
+    'Enter the external ID here. E.g. 63f64a2b-c6bf-40c7-b81f-bed08162edbe. This field is required if a Phone or Email is not provided.' => __('Enter the external ID here. E.g. 63f64a2b-c6bf-40c7-b81f-bed08162edbe. This field is required if a Phone or Email is not provided.', 'bit-pi'),
+
+    'External ID' => __('External ID', 'bit-pi'),
+
+    'Enter First name of the profile.' => __('Enter First name of the profile.', 'bit-pi'),
+
+    'Enter Last name of the profile.' => __('Enter Last name of the profile.', 'bit-pi'),
+
+    'Enter Organization name associated with the profile.' => __('Enter Organization name associated with the profile.', 'bit-pi'),
+
+    'Enter Title or role of the profile.' => __('Enter Title or role of the profile.', 'bit-pi'),
+
+    'Enter Image URL for the profile.' => __('Enter Image URL for the profile.', 'bit-pi'),
+
+    'Add Location Fields' => __('Add Location Fields', 'bit-pi'),
+
+    'Select a location field.' => __('Select a location field.', 'bit-pi'),
+
+    'Enter the value for the selected location field.' => __('Enter the value for the selected location field.', 'bit-pi'),
+
+    'Add location-related fields to the profile.' => __('Add location-related fields to the profile.', 'bit-pi'),
+
+    'Add custom properties to the profile.' => __('Add custom properties to the profile.', 'bit-pi'),
+
+    'Enable this option to display the list selector and choose a specific list to add the profile.' => __('Enable this option to display the list selector and choose a specific list to add the profile.', 'bit-pi'),
+
+    'Enable to add to a specific list' => __('Enable to add to a specific list', 'bit-pi'),
+
+    'Select the list to add the profile to.' => __('Select the list to add the profile to.', 'bit-pi'),
+
+    'Latitude' => __('Latitude', 'bit-pi'),
+
+    'Longitude' => __('Longitude', 'bit-pi'),
+
+    'State/Region' => __('State/Region', 'bit-pi'),
+
+    'ZIP/Postal Code' => __('ZIP/Postal Code', 'bit-pi'),
+
+    'Timezone' => __('Timezone', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.klaviyo.com/settings/account/api-keys">Klaviyo Api Settings</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.klaviyo.com/settings/account/api-keys">Klaviyo Api Settings</a>', 'bit-pi'),
+
+    'Klaviyo API' => __('Klaviyo API', 'bit-pi'),
+
+    'Select the list you want to update.' => __('Select the list you want to update.', 'bit-pi'),
+
+    'Enter the new name for the selected list.' => __('Enter the new name for the selected list.', 'bit-pi'),
+
+    'Webhook Name' => __('Webhook Name', 'bit-pi'),
+
+    'Select Klaviyo topics to attach to this webhook.' => __('Select Klaviyo topics to attach to this webhook.', 'bit-pi'),
+
+    'Select Topics' => __('Select Topics', 'bit-pi'),
+
+    'Create booking' => __('Create booking', 'bit-pi'),
+
+    'Update booking' => __('Update booking', 'bit-pi'),
+
+    'Cancel booking' => __('Cancel booking', 'bit-pi'),
+
+    'Find booking by ID' => __('Find booking by ID', 'bit-pi'),
+
+    'Create agent' => __('Create agent', 'bit-pi'),
+
+    'Create customer' => __('Create customer', 'bit-pi'),
+
+    'Find agent by email' => __('Find agent by email', 'bit-pi'),
+
+    'Find customer by email' => __('Find customer by email', 'bit-pi'),
+
+    'Create bundle order' => __('Create bundle order', 'bit-pi'),
+
+    'List bundles' => __('List bundles', 'bit-pi'),
+
+    'Note: To use this action, you need to have bundles created in your LatePoint account.' => __('Note: To use this action, you need to have bundles created in your LatePoint account.', 'bit-pi'),
+
+    'Create coupon' => __('Create coupon', 'bit-pi'),
+
+    'Update coupon' => __('Update coupon', 'bit-pi'),
+
+    'Booking Created' => __('Booking Created', 'bit-pi'),
+
+    'Booking Updated' => __('Booking Updated', 'bit-pi'),
+
+    'Customer Updated' => __('Customer Updated', 'bit-pi'),
+
+    'Booking ID' => __('Booking ID', 'bit-pi'),
+
+    'Enter the booking ID to cancel' => __('Enter the booking ID to cancel', 'bit-pi'),
+
+    'example@domain.com' => __('example@domain.com', 'bit-pi'),
+
+    'Display name' => __('Display name', 'bit-pi'),
+
+    'active / inactive' => __('active / inactive', 'bit-pi'),
+
+    'Optional WordPress user ID to link with the agent.' => __('Optional WordPress user ID to link with the agent.', 'bit-pi'),
+
+    'WP User ID' => __('WP User ID', 'bit-pi'),
+
+    'Comma separated LatePoint service IDs.' => __('Comma separated LatePoint service IDs.', 'bit-pi'),
+
+    'Service IDs' => __('Service IDs', 'bit-pi'),
+
+    '12,15,20' => __('12,15,20', 'bit-pi'),
+
+    'Comma separated list.' => __('Comma separated list.', 'bit-pi'),
+
+    'Extra emails' => __('Extra emails', 'bit-pi'),
+
+    'Extra phones' => __('Extra phones', 'bit-pi'),
+
+    'Title / Designation' => __('Title / Designation', 'bit-pi'),
+
+    'Bio' => __('Bio', 'bit-pi'),
+
+    'Service ID' => __('Service ID', 'bit-pi'),
+
+    'Enter the LatePoint service ID' => __('Enter the LatePoint service ID', 'bit-pi'),
+
+    'Agent ID' => __('Agent ID', 'bit-pi'),
+
+    'Enter the LatePoint agent ID' => __('Enter the LatePoint agent ID', 'bit-pi'),
+
+    'Location ID' => __('Location ID', 'bit-pi'),
+
+    'Optional location ID' => __('Optional location ID', 'bit-pi'),
+
+    'Use YYYY-MM-DD format in site timezone.' => __('Use YYYY-MM-DD format in site timezone.', 'bit-pi'),
+
+    'Start date' => __('Start date', 'bit-pi'),
+
+    '2025-01-15' => __('2025-01-15', 'bit-pi'),
+
+    'Use 24h HH:MM format (e.g. 09:30).' => __('Use 24h HH:MM format (e.g. 09:30).', 'bit-pi'),
+
+    'Start time' => __('Start time', 'bit-pi'),
+
+    '09:30' => __('09:30', 'bit-pi'),
+
+    'Optional end time in HH:MM format.' => __('Optional end time in HH:MM format.', 'bit-pi'),
+
+    'End time' => __('End time', 'bit-pi'),
+
+    '10:30' => __('10:30', 'bit-pi'),
+
+    'Total attendees' => __('Total attendees', 'bit-pi'),
+
+    'Defaults to 1' => __('Defaults to 1', 'bit-pi'),
+
+    'Booking status' => __('Booking status', 'bit-pi'),
+
+    'Payment status' => __('Payment status', 'bit-pi'),
+
+    'Order status' => __('Order status', 'bit-pi'),
+
+    'Fulfillment status' => __('Fulfillment status', 'bit-pi'),
+
+    'Buffer before (minutes)' => __('Buffer before (minutes)', 'bit-pi'),
+
+    'Buffer after (minutes)' => __('Buffer after (minutes)', 'bit-pi'),
+
+    'Customer type' => __('Customer type', 'bit-pi'),
+
+    'Provide an existing LatePoint customer ID.' => __('Provide an existing LatePoint customer ID.', 'bit-pi'),
+
+    'Existing customer ID' => __('Existing customer ID', 'bit-pi'),
+
+    'Customer first name' => __('Customer first name', 'bit-pi'),
+
+    'Only for new customers' => __('Only for new customers', 'bit-pi'),
+
+    'Customer last name' => __('Customer last name', 'bit-pi'),
+
+    'Customer email' => __('Customer email', 'bit-pi'),
+
+    'Customer phone' => __('Customer phone', 'bit-pi'),
+
+    'Customer notes' => __('Customer notes', 'bit-pi'),
+
+    'Comment left by the customer during booking.' => __('Comment left by the customer during booking.', 'bit-pi'),
+
+    'Customer Comment' => __('Customer Comment', 'bit-pi'),
+
+    'Coupon code' => __('Coupon code', 'bit-pi'),
+
+    'Coupon name' => __('Coupon name', 'bit-pi'),
+
+    'Discount value' => __('Discount value', 'bit-pi'),
+
+    'Numeric value' => __('Numeric value', 'bit-pi'),
+
+    'Discount type' => __('Discount type', 'bit-pi'),
+
+    'Limit per customer' => __('Limit per customer', 'bit-pi'),
+
+    'Global redemption limit' => __('Global redemption limit', 'bit-pi'),
+
+    'Apply for orders greater than' => __('Apply for orders greater than', 'bit-pi'),
+
+    'Apply for orders less than' => __('Apply for orders less than', 'bit-pi'),
+
+    'Comma separated LatePoint agent IDs.' => __('Comma separated LatePoint agent IDs.', 'bit-pi'),
+
+    'Allowed agents' => __('Allowed agents', 'bit-pi'),
+
+    'Comma separated LatePoint customer IDs.' => __('Comma separated LatePoint customer IDs.', 'bit-pi'),
+
+    'Allowed customers' => __('Allowed customers', 'bit-pi'),
+
+    'Allowed services' => __('Allowed services', 'bit-pi'),
+
+    'Coupon status' => __('Coupon status', 'bit-pi'),
+
+    'Admin notes' => __('Admin notes', 'bit-pi'),
+
+    'Bundle ID' => __('Bundle ID', 'bit-pi'),
+
+    'LatePoint bundle ID' => __('LatePoint bundle ID', 'bit-pi'),
+
+    'Only for existing customers' => __('Only for existing customers', 'bit-pi'),
+
+    'Provide the booking ID to search' => __('Provide the booking ID to search', 'bit-pi'),
+
+    'Create new customer' => __('Create new customer', 'bit-pi'),
+
+    'Use existing customer ID' => __('Use existing customer ID', 'bit-pi'),
+
+    'Flat amount' => __('Flat amount', 'bit-pi'),
+
+    'Not paid' => __('Not paid', 'bit-pi'),
+
+    'Approved' => __('Approved', 'bit-pi'),
+
+    'No show' => __('No show', 'bit-pi'),
+
+    'Not Fulfilled' => __('Not Fulfilled', 'bit-pi'),
+
+    'Fulfilled' => __('Fulfilled', 'bit-pi'),
+
+    'Partially Fulfilled' => __('Partially Fulfilled', 'bit-pi'),
+
+    'Existing booking ID' => __('Existing booking ID', 'bit-pi'),
+
+    'Existing LatePoint coupon ID' => __('Existing LatePoint coupon ID', 'bit-pi'),
+
+    'Enroll User to Course' => __('Enroll User to Course', 'bit-pi'),
+
+    'Remove User from Course' => __('Remove User from Course', 'bit-pi'),
+
+    'Mark Course Complete for User' => __('Mark Course Complete for User', 'bit-pi'),
+
+    'Mark Lesson Complete for User' => __('Mark Lesson Complete for User', 'bit-pi'),
+
+    'Mark Topic Complete for User' => __('Mark Topic Complete for User', 'bit-pi'),
+
+    'Mark Quiz Complete for User' => __('Mark Quiz Complete for User', 'bit-pi'),
+
+    'Make User Group Leader' => __('Make User Group Leader', 'bit-pi'),
+
+    'Remove User from Group Leader' => __('Remove User from Group Leader', 'bit-pi'),
+
+    'Reset User Course Progress' => __('Reset User Course Progress', 'bit-pi'),
+
+    'Get User Enrolled Courses' => __('Get User Enrolled Courses', 'bit-pi'),
+
+    'Get User Groups' => __('Get User Groups', 'bit-pi'),
+
+    'Get Course Taxonomies' => __('Get Course Taxonomies', 'bit-pi'),
+
+    'A user is enrolled in a course' => __('A user is enrolled in a course', 'bit-pi'),
+
+    'A user is unenrolled from a course' => __('A user is unenrolled from a course', 'bit-pi'),
+
+    'User completes a lesson' => __('User completes a lesson', 'bit-pi'),
+
+    'User completes a topic' => __('User completes a topic', 'bit-pi'),
+
+    'User attempts (pass/fail) a quiz' => __('User attempts (pass/fail) a quiz', 'bit-pi'),
+
+    'A user is added to a group' => __('A user is added to a group', 'bit-pi'),
+
+    'A user is removed from a group' => __('A user is removed from a group', 'bit-pi'),
+
+    'A user submits an assignments for a lesson' => __('A user submits an assignments for a lesson', 'bit-pi'),
+
+    'Enter the ID of the user to enroll.' => __('Enter the ID of the user to enroll.', 'bit-pi'),
+
+    'Select the course to enroll the user in.' => __('Select the course to enroll the user in.', 'bit-pi'),
+
+    'Enter the ID of the user.' => __('Enter the ID of the user.', 'bit-pi'),
+
+    'Select the course to get taxonomies for.' => __('Select the course to get taxonomies for.', 'bit-pi'),
+
+    'Enter the taxonomy name (e.g., ld_course_category, ld_course_tag).' => __('Enter the taxonomy name (e.g., ld_course_category, ld_course_tag).', 'bit-pi'),
+
+    'Taxonomy Name' => __('Taxonomy Name', 'bit-pi'),
+
+    'Select a group' => __('Select a group', 'bit-pi'),
+
+    'Enter the ID of the user to mark lesson complete.' => __('Enter the ID of the user to mark lesson complete.', 'bit-pi'),
+
+    'Select the course.' => __('Select the course.', 'bit-pi'),
+
+    'Select the lesson to mark as complete.' => __('Select the lesson to mark as complete.', 'bit-pi'),
+
+    'Select Lesson' => __('Select Lesson', 'bit-pi'),
+
+    'Enter the ID of the user to mark quiz complete.' => __('Enter the ID of the user to mark quiz complete.', 'bit-pi'),
+
+    'Select the quiz to mark as complete.' => __('Select the quiz to mark as complete.', 'bit-pi'),
+
+    'Select Quiz' => __('Select Quiz', 'bit-pi'),
+
+    'Enter the ID of the user to mark topic complete.' => __('Enter the ID of the user to mark topic complete.', 'bit-pi'),
+
+    'Select the lesson.' => __('Select the lesson.', 'bit-pi'),
+
+    'Select the topic to mark as complete.' => __('Select the topic to mark as complete.', 'bit-pi'),
+
+    'Select Topic' => __('Select Topic', 'bit-pi'),
+
+    'Topics' => __('Topics', 'bit-pi'),
+
+    'Select a Topic' => __('Select a Topic', 'bit-pi'),
+
+    'Enter the email address of the user.' => __('Enter the email address of the user.', 'bit-pi'),
+
+    'Select the achievement to award.' => __('Select the achievement to award.', 'bit-pi'),
+
+    'Select Achievement' => __('Select Achievement', 'bit-pi'),
+
+    'Unenroll User from Course' => __('Unenroll User from Course', 'bit-pi'),
+
+    'User Enrolled in Course' => __('User Enrolled in Course', 'bit-pi'),
+
+    'User Completed a Course' => __('User Completed a Course', 'bit-pi'),
+
+    'User Completed a Lesson' => __('User Completed a Lesson', 'bit-pi'),
+
+    'Enter the Course ID to enroll the user in.' => __('Enter the Course ID to enroll the user in.', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api.lemlist.com/teams/tea_beEpCu2irsJfn3PJr/settings/integrations#api">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api.lemlist.com/teams/tea_beEpCu2irsJfn3PJr/settings/integrations#api">Here</a>', 'bit-pi'),
+
+    'Basic auth' => __('Basic auth', 'bit-pi'),
+
+    'Campaigns list' => __('Campaigns list', 'bit-pi'),
+
+    'Phone number' => __('Phone number', 'bit-pi'),
+
+    'Linkedin Url' => __('Linkedin Url', 'bit-pi'),
+
+    'Ice Breaker' => __('Ice Breaker', 'bit-pi'),
+
+    'Campaigns list not found.' => __('Campaigns list not found.', 'bit-pi'),
+
+    'Attempted a quiz' => __('Attempted a quiz', 'bit-pi'),
+
+    'Passed a quiz' => __('Passed a quiz', 'bit-pi'),
+
+    'Failed a quiz' => __('Failed a quiz', 'bit-pi'),
+
+    'Completed a lesson' => __('Completed a lesson', 'bit-pi'),
+
+    'Completed a course' => __('Completed a course', 'bit-pi'),
+
+    'Enrolled in a course' => __('Enrolled in a course', 'bit-pi'),
+
+    'Unenrolled from a course' => __('Unenrolled from a course', 'bit-pi'),
+
+    'Canceled a membership' => __('Canceled a membership', 'bit-pi'),
+
+    'Select a lesson' => __('Select a lesson', 'bit-pi'),
+
+    'Memberships' => __('Memberships', 'bit-pi'),
+
+    'Select a membership' => __('Select a membership', 'bit-pi'),
+
+    'A verified LINE account is required to retrieve a member\'s ID or profile from a group/room.' => __('A verified LINE account is required to retrieve a member\'s ID or profile from a group/room.', 'bit-pi'),
+
+    'Send a Push Message' => __('Send a Push Message', 'bit-pi'),
+
+    'Send a Reply Message' => __('Send a Reply Message', 'bit-pi'),
+
+    'Send Broadcast Message' => __('Send Broadcast Message', 'bit-pi'),
+
+    'Get a Number of Followers' => __('Get a Number of Followers', 'bit-pi'),
+
+    'List of Group/Room Members' => __('List of Group/Room Members', 'bit-pi'),
+
+    'Get a Group/Room Member Profile' => __('Get a Group/Room Member Profile', 'bit-pi'),
+
+    'Watch Events' => __('Watch Events', 'bit-pi'),
+
+    'Chose Group Or Room' => __('Chose Group Or Room', 'bit-pi'),
+
+    'Room' => __('Room', 'bit-pi'),
+
+    'Select a Group or Room' => __('Select a Group or Room', 'bit-pi'),
+
+    'Enter Group ID from which to fetch members profile' => __('Enter Group ID from which to fetch members profile', 'bit-pi'),
+
+    'Enter Room ID from which to fetch members profile' => __('Enter Room ID from which to fetch members profile', 'bit-pi'),
+
+    'Room ID' => __('Room ID', 'bit-pi'),
+
+    'Enter the specific User ID to fetch the user\'s profile.' => __('Enter the specific User ID to fetch the user\'s profile.', 'bit-pi'),
+
+    'Enter the date in YYYYMMDD format (e.g., 20250618 for June 18, 2025). The date must be in the past—using today or a future date may not return correct results.' => __('Enter the date in YYYYMMDD format (e.g., 20250618 for June 18, 2025). The date must be in the past—using today or a future date may not return correct results.', 'bit-pi'),
+
+    'Date' => __('Date', 'bit-pi'),
+
+    'To get access Token, Please Visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.line.biz/console/">Line Console</a>' => __('To get access Token, Please Visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.line.biz/console/">Line Console</a>', 'bit-pi'),
+
+    'Add Emojis' => __('Add Emojis', 'bit-pi'),
+
+    'Index of Emojis' => __('Index of Emojis', 'bit-pi'),
+
+    'Product ID of Emojis' => __('Product ID of Emojis', 'bit-pi'),
+
+    'Emojis ID' => __('Emojis ID', 'bit-pi'),
+
+    'Emoji #{COUNT}' => __('Emoji #{COUNT}', 'bit-pi'),
+
+    'Emoji Field Mapping' => __('Emoji Field Mapping', 'bit-pi'),
+
+    'Add Stickers' => __('Add Stickers', 'bit-pi'),
+
+    'Stickers\'s Package ID' => __('Stickers\'s Package ID', 'bit-pi'),
+
+    'Sticker ID' => __('Sticker ID', 'bit-pi'),
+
+    'Sticker #{COUNT}' => __('Sticker #{COUNT}', 'bit-pi'),
+
+    'Sticker Field Mapping' => __('Sticker Field Mapping', 'bit-pi'),
+
+    'Add Images' => __('Add Images', 'bit-pi'),
+
+    'Image\'s Original Content URL' => __('Image\'s Original Content URL', 'bit-pi'),
+
+    'Image\'s Preview Image URL' => __('Image\'s Preview Image URL', 'bit-pi'),
+
+    'Image #{COUNT}' => __('Image #{COUNT}', 'bit-pi'),
+
+    'Image Field Mapping' => __('Image Field Mapping', 'bit-pi'),
+
+    'Add Audios' => __('Add Audios', 'bit-pi'),
+
+    'Audio\'s Original Content URL' => __('Audio\'s Original Content URL', 'bit-pi'),
+
+    'Audio\'s Duration' => __('Audio\'s Duration', 'bit-pi'),
+
+    'Audio #{COUNT}' => __('Audio #{COUNT}', 'bit-pi'),
+
+    'Audio Field Mapping' => __('Audio Field Mapping', 'bit-pi'),
+
+    'Add Videos' => __('Add Videos', 'bit-pi'),
+
+    'Original Content URL' => __('Original Content URL', 'bit-pi'),
+
+    'Preview Image URL' => __('Preview Image URL', 'bit-pi'),
+
+    'Tracking ID' => __('Tracking ID', 'bit-pi'),
+
+    'Video #{COUNT}' => __('Video #{COUNT}', 'bit-pi'),
+
+    'Video Field Mapping' => __('Video Field Mapping', 'bit-pi'),
+
+    'Add Locations' => __('Add Locations', 'bit-pi'),
+
+    'Address Line\'s' => __('Address Line\'s', 'bit-pi'),
+
+    'Location #{COUNT}' => __('Location #{COUNT}', 'bit-pi'),
+
+    'Location Field Mapping' => __('Location Field Mapping', 'bit-pi'),
+
+    'Enter Group ID from which want to fetch members' => __('Enter Group ID from which want to fetch members', 'bit-pi'),
+
+    'Enter Room ID from which want to fetch members' => __('Enter Room ID from which want to fetch members', 'bit-pi'),
+
+    'Switch Yes to disabled the notification' => __('Switch Yes to disabled the notification', 'bit-pi'),
+
+    'Disabled Notification?' => __('Disabled Notification?', 'bit-pi'),
+
+    'To add LINE emojis, insert $ where you want the emoji in your message, then define its index, length, productId, and emojiId in the emojis field mapping.' => __('To add LINE emojis, insert $ where you want the emoji in your message, then define its index, length, productId, and emojiId in the emojis field mapping.', 'bit-pi'),
+
+    'Enable to Send Message with Multiple Emojis with index ID, Product ID of Emoji & Emojis ID' => __('Enable to Send Message with Multiple Emojis with index ID, Product ID of Emoji & Emojis ID', 'bit-pi'),
+
+    'Send Emojis?' => __('Send Emojis?', 'bit-pi'),
+
+    'Enable to Send Multiple Sticker with Stickers\'s Package ID &  Sticker ID' => __('Enable to Send Multiple Sticker with Stickers\'s Package ID &  Sticker ID', 'bit-pi'),
+
+    'Send Sticker?' => __('Send Sticker?', 'bit-pi'),
+
+    'Enable to Send Multiple Image with Image\'s Original Content URL & Image\'s Preview Image URL' => __('Enable to Send Multiple Image with Image\'s Original Content URL & Image\'s Preview Image URL', 'bit-pi'),
+
+    'Send Image?' => __('Send Image?', 'bit-pi'),
+
+    'Enable to Send Multiple Audio with Audio\'s Original Content URL & Audio\'s Duration. Duration must be in milliseconds.' => __('Enable to Send Multiple Audio with Audio\'s Original Content URL & Audio\'s Duration. Duration must be in milliseconds.', 'bit-pi'),
+
+    'Send Audio?' => __('Send Audio?', 'bit-pi'),
+
+    'Enable to Send Multiple Video with Original Content URL, Preview Image URL & Tracking ID' => __('Enable to Send Multiple Video with Original Content URL, Preview Image URL & Tracking ID', 'bit-pi'),
+
+    'Send Video?' => __('Send Video?', 'bit-pi'),
+
+    'Enable to Send Multiple Location with Title, Address Line\'s, Latitude & Longitude' => __('Enable to Send Multiple Location with Title, Address Line\'s, Latitude & Longitude', 'bit-pi'),
+
+    'Send Location?' => __('Send Location?', 'bit-pi'),
+
+    'Recipient ID' => __('Recipient ID', 'bit-pi'),
+
+    'Reply Token' => __('Reply Token', 'bit-pi'),
+
+    '*Send Email through your website*.' => __('*Send Email through your website*.', 'bit-pi'),
+
+    'This action allows you to send emails using your site\'s **SMTP or mail configuration**.' => __('This action allows you to send emails using your site\'s **SMTP or mail configuration**.', 'bit-pi'),
+
+    'Email address that will be used to send the email.' => __('Email address that will be used to send the email.', 'bit-pi'),
+
+    'Name that will be used to send the email.' => __('Name that will be used to send the email.', 'bit-pi'),
+
+    'Email address to which the email will be sent. You can use multiple emails separated by commas.' => __('Email address to which the email will be sent. You can use multiple emails separated by commas.', 'bit-pi'),
+
+    'To' => __('To', 'bit-pi'),
+
+    'Email address to which a copy of the email will be sent. You can use multiple emails separated by commas.' => __('Email address to which a copy of the email will be sent. You can use multiple emails separated by commas.', 'bit-pi'),
+
+    'CC' => __('CC', 'bit-pi'),
+
+    'Email address to which a blind copy of the email will be sent. You can use multiple emails separated by commas.' => __('Email address to which a blind copy of the email will be sent. You can use multiple emails separated by commas.', 'bit-pi'),
+
+    'BCC' => __('BCC', 'bit-pi'),
+
+    'Email address to which replies will be sent. Make sure it is not same as the from email. If it is same, skip this field.' => __('Email address to which replies will be sent. Make sure it is not same as the from email. If it is same, skip this field.', 'bit-pi'),
+
+    'Subject of the email.' => __('Subject of the email.', 'bit-pi'),
+
+    'Content of the email. You can map an HTML field here. If you map an HTML field, you must set the "Is this email in HTML format?" option to true.' => __('Content of the email. You can map an HTML field here. If you map an HTML field, you must set the "Is this email in HTML format?" option to true.', 'bit-pi'),
+
+    'Attachments to be included in the email.' => __('Attachments to be included in the email.', 'bit-pi'),
+
+    'Attachments' => __('Attachments', 'bit-pi'),
+
+    'Add Lead' => __('Add Lead', 'bit-pi'),
+
+    'To generate the API key, you need to go to your Brand > Settings > API Keys then click Create' => __('To generate the API key, you need to go to your Brand > Settings > API Keys then click Create', 'bit-pi'),
+
+    'Subscription Status' => __('Subscription Status', 'bit-pi'),
+
+    'Add Double Opt-In to the lead.' => __('Add Double Opt-In to the lead.', 'bit-pi'),
+
+    'Add Double Opt-In' => __('Add Double Opt-In', 'bit-pi'),
+
+    'Write and hit enter to attach tags.' => __('Write and hit enter to attach tags.', 'bit-pi'),
+
+    'IP Address' => __('IP Address', 'bit-pi'),
+
+    'This event is deprecated. It is recommended to use the updated events instead.' => __('This event is deprecated. It is recommended to use the updated events instead.', 'bit-pi'),
+
+    'Create Subscriber (Deprecated Event)' => __('Create Subscriber (Deprecated Event)', 'bit-pi'),
+
+    'Add or Update a Member To List' => __('Add or Update a Member To List', 'bit-pi'),
+
+    'Add/Remove Member Tag' => __('Add/Remove Member Tag', 'bit-pi'),
+
+    'Add Member Note' => __('Add Member Note', 'bit-pi'),
+
+    'Delete Member From List' => __('Delete Member From List', 'bit-pi'),
+
+    'Get a Member From List' => __('Get a Member From List', 'bit-pi'),
+
+    'Get Members From List' => __('Get Members From List', 'bit-pi'),
+
+    'Watch Subscribe' => __('Watch Subscribe', 'bit-pi'),
+
+    'Watch Unsubscribe' => __('Watch Unsubscribe', 'bit-pi'),
+
+    'Watch Campaign' => __('Watch Campaign', 'bit-pi'),
+
+    'Watch Cleaned' => __('Watch Cleaned', 'bit-pi'),
+
+    'Watch Profile' => __('Watch Profile', 'bit-pi'),
+
+    'Watch Upemail' => __('Watch Upemail', 'bit-pi'),
+
+    'Choose the list from which you want to add a note to a member.' => __('Choose the list from which you want to add a note to a member.', 'bit-pi'),
+
+    'Select Audience List' => __('Select Audience List', 'bit-pi'),
+
+    'Enter the member\'s email where you want to add the note.' => __('Enter the member\'s email where you want to add the note.', 'bit-pi'),
+
+    'Member Email' => __('Member Email', 'bit-pi'),
+
+    'Enter the content of the note. Note length is limited to 1,000 characters' => __('Enter the content of the note. Note length is limited to 1,000 characters', 'bit-pi'),
+
+    'Note Content' => __('Note Content', 'bit-pi'),
+
+    'Choose the list from which you want to remove the member tag.' => __('Choose the list from which you want to remove the member tag.', 'bit-pi'),
+
+    'Enter the member\'s email from which you want to Add or Remove the tag.' => __('Enter the member\'s email from which you want to Add or Remove the tag.', 'bit-pi'),
+
+    'Tag Name' => __('Tag Name', 'bit-pi'),
+
+    'Tag #{COUNT}' => __('Tag #{COUNT}', 'bit-pi'),
+
+    'Tag Field Map' => __('Tag Field Map', 'bit-pi'),
+
+    'Enable the switch to update an existing member.' => __('Enable the switch to update an existing member.', 'bit-pi'),
+
+    'Update Existing Member' => __('Update Existing Member', 'bit-pi'),
+
+    'Choose the list from which you want to add or update a member. After selecting the list, other fields will appear.' => __('Choose the list from which you want to add or update a member. After selecting the list, other fields will appear.', 'bit-pi'),
+
+    'Merge Field Map' => __('Merge Field Map', 'bit-pi'),
+
+    'Select the status you want to assign to your member.' => __('Select the status you want to assign to your member.', 'bit-pi'),
+
+    'Cleaned' => __('Cleaned', 'bit-pi'),
+
+    'Enable the switch to assign VIP status to the member.' => __('Enable the switch to assign VIP status to the member.', 'bit-pi'),
+
+    'VIP' => __('VIP', 'bit-pi'),
+
+    'Enable the switch to map address fields with their values.' => __('Enable the switch to map address fields with their values.', 'bit-pi'),
+
+    'Address Field' => __('Address Field', 'bit-pi'),
+
+    'Address #{COUNT}' => __('Address #{COUNT}', 'bit-pi'),
+
+    'Address Field Map' => __('Address Field Map', 'bit-pi'),
+
+    'Select Module' => __('Select Module', 'bit-pi'),
+
+    'Add a member to an audience' => __('Add a member to an audience', 'bit-pi'),
+
+    'Add tag to a member' => __('Add tag to a member', 'bit-pi'),
+
+    'Remove tag from a member' => __('Remove tag from a member', 'bit-pi'),
+
+    'Select Audience' => __('Select Audience', 'bit-pi'),
+
+    'Select Tag' => __('Select Tag', 'bit-pi'),
+
+    'Add Address Field' => __('Add Address Field', 'bit-pi'),
+
+    'Add Double Opt-in' => __('Add Double Opt-in', 'bit-pi'),
+
+    'Double Opt-in' => __('Double Opt-in', 'bit-pi'),
+
+    'Update Responses if the Subscriber is exist?' => __('Update Responses if the Subscriber is exist?', 'bit-pi'),
+
+    'Update Subscriber' => __('Update Subscriber', 'bit-pi'),
+
+    'Choose the list from which you want to delete a member.' => __('Choose the list from which you want to delete a member.', 'bit-pi'),
+
+    'Enter the member\'s email you want to delete from the list.' => __('Enter the member\'s email you want to delete from the list.', 'bit-pi'),
+
+    'Choose the list from which you want to get a member\'s information.' => __('Choose the list from which you want to get a member\'s information.', 'bit-pi'),
+
+    'Enter the member\'s email whose information you want.' => __('Enter the member\'s email whose information you want.', 'bit-pi'),
+
+    'Choose the list from which you want to get member\'s information. After selecting the List, Status and Count field will appear.' => __('Choose the list from which you want to get member\'s information. After selecting the List, Status and Count field will appear.', 'bit-pi'),
+
+    'Select a status to filter members by their subscription state (e.g., Subscribed, Unsubscribed).' => __('Select a status to filter members by their subscription state (e.g., Subscribed, Unsubscribed).', 'bit-pi'),
+
+    'Enter the count value to specify the number of members to retrieve.' => __('Enter the count value to specify the number of members to retrieve.', 'bit-pi'),
+
+    'Count' => __('Count', 'bit-pi'),
+
+    'Choose the list to which you want to add a webhook.' => __('Choose the list to which you want to add a webhook.', 'bit-pi'),
+
+    'Select the type of Mailchimp Event that should trigger the webhook.' => __('Select the type of Mailchimp Event that should trigger the webhook.', 'bit-pi'),
+
+    'Select Webhook Event' => __('Select Webhook Event', 'bit-pi'),
+
+    'SUBSCRIBE' => __('SUBSCRIBE', 'bit-pi'),
+
+    'UNSUBSCRIBE' => __('UNSUBSCRIBE', 'bit-pi'),
+
+    'PROFILE UPDATE' => __('PROFILE UPDATE', 'bit-pi'),
+
+    'CLEANED' => __('CLEANED', 'bit-pi'),
+
+    'EMAIL_UPDATE' => __('EMAIL_UPDATE', 'bit-pi'),
+
+    'CAMPAIGN' => __('CAMPAIGN', 'bit-pi'),
+
+    'Select the Source of the event that should trigger the webhook.' => __('Select the Source of the event that should trigger the webhook.', 'bit-pi'),
+
+    'Select Webhook Source' => __('Select Webhook Source', 'bit-pi'),
+
+    'USER' => __('USER', 'bit-pi'),
+
+    'ADMIN' => __('ADMIN', 'bit-pi'),
+
+    'API' => __('API', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://app.mailercloud.com/account/api-integrations" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://app.mailercloud.com/account/api-integrations" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Create Subscriber' => __('Create Subscriber', 'bit-pi'),
+
+    'You can get your API Token from <a class="text-blue-600 underline" href="https://dashboard.mailerlite.com/integrations/api" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API Token from <a class="text-blue-600 underline" href="https://dashboard.mailerlite.com/integrations/api" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Add subscriber to groups.' => __('Add subscriber to groups.', 'bit-pi'),
+
+    'Add Group' => __('Add Group', 'bit-pi'),
+
+    'Subscription Type' => __('Subscription Type', 'bit-pi'),
+
+    'Spam Complaints' => __('Spam Complaints', 'bit-pi'),
+
+    'Unconfirmed' => __('Unconfirmed', 'bit-pi'),
+
+    'Creates a new contact or updates if email exists.' => __('Creates a new contact or updates if email exists.', 'bit-pi'),
+
+    'Get Contact by Email' => __('Get Contact by Email', 'bit-pi'),
+
+    'Retrieves a contact by email address.' => __('Retrieves a contact by email address.', 'bit-pi'),
+
+    'Deletes a contact by email address.' => __('Deletes a contact by email address.', 'bit-pi'),
+
+    'Add Tag to Contact' => __('Add Tag to Contact', 'bit-pi'),
+
+    'Adds tags to a contact.' => __('Adds tags to a contact.', 'bit-pi'),
+
+    'Remove Tag from Contact' => __('Remove Tag from Contact', 'bit-pi'),
+
+    'Removes tags from a contact.' => __('Removes tags from a contact.', 'bit-pi'),
+
+    'Add Contact to List' => __('Add Contact to List', 'bit-pi'),
+
+    'Adds a contact to lists.' => __('Adds a contact to lists.', 'bit-pi'),
+
+    'Remove Contact from List' => __('Remove Contact from List', 'bit-pi'),
+
+    'Removes a contact from lists.' => __('Removes a contact from lists.', 'bit-pi'),
+
+    'Get All Lists' => __('Get All Lists', 'bit-pi'),
+
+    'Get All Tags' => __('Get All Tags', 'bit-pi'),
+
+    'Create List' => __('Create List', 'bit-pi'),
+
+    'Delete List' => __('Delete List', 'bit-pi'),
+
+    'Delete Tag' => __('Delete Tag', 'bit-pi'),
+
+    'Get Contacts by Tag' => __('Get Contacts by Tag', 'bit-pi'),
+
+    'Retrieves all contacts that have a specific tag.' => __('Retrieves all contacts that have a specific tag.', 'bit-pi'),
+
+    'Get Contacts by List' => __('Get Contacts by List', 'bit-pi'),
+
+    'Retrieves all contacts in a specific list.' => __('Retrieves all contacts in a specific list.', 'bit-pi'),
+
+    'Get All Segments' => __('Get All Segments', 'bit-pi'),
+
+    'Get Contacts by Segment' => __('Get Contacts by Segment', 'bit-pi'),
+
+    'Retrieves all contacts that match a segment\'s conditions.' => __('Retrieves all contacts that match a segment\'s conditions.', 'bit-pi'),
+
+    'Contact Unsubscribed' => __('Contact Unsubscribed', 'bit-pi'),
+
+    'Campaign Created' => __('Campaign Created', 'bit-pi'),
+
+    'List Created' => __('List Created', 'bit-pi'),
+
+    'Tag Created' => __('Tag Created', 'bit-pi'),
+
+    'Enter contact email' => __('Enter contact email', 'bit-pi'),
+
+    'Select lists to add contact to' => __('Select lists to add contact to', 'bit-pi'),
+
+    'Select tags to add' => __('Select tags to add', 'bit-pi'),
+
+    'List Name' => __('List Name', 'bit-pi'),
+
+    'Enter list name' => __('Enter list name', 'bit-pi'),
+
+    'Enter list description' => __('Enter list description', 'bit-pi'),
+
+    'Enter first name' => __('Enter first name', 'bit-pi'),
+
+    'Enter last name' => __('Enter last name', 'bit-pi'),
+
+    'Select status' => __('Select status', 'bit-pi'),
+
+    'Add to Lists' => __('Add to Lists', 'bit-pi'),
+
+    'Select lists' => __('Select lists', 'bit-pi'),
+
+    'Enter tag name' => __('Enter tag name', 'bit-pi'),
+
+    'Enter contact email to delete' => __('Enter contact email to delete', 'bit-pi'),
+
+    'Enter list ID' => __('Enter list ID', 'bit-pi'),
+
+    'Enter tag ID' => __('Enter tag ID', 'bit-pi'),
+
+    'Select list' => __('Select list', 'bit-pi'),
+
+    'Enter segment ID' => __('Enter segment ID', 'bit-pi'),
+
+    'Select tag' => __('Select tag', 'bit-pi'),
+
+    'Select lists to remove contact from' => __('Select lists to remove contact from', 'bit-pi'),
+
+    'Select tags to remove' => __('Select tags to remove', 'bit-pi'),
+
+    'Get all lists from Mail Mint.' => __('Get all lists from Mail Mint.', 'bit-pi'),
+
+    'Get List (Single)' => __('Get List (Single)', 'bit-pi'),
+
+    'Get a single list from Mail Mint.' => __('Get a single list from Mail Mint.', 'bit-pi'),
+
+    'Create New List' => __('Create New List', 'bit-pi'),
+
+    'Create a new list in Mail Mint.' => __('Create a new list in Mail Mint.', 'bit-pi'),
+
+    'Update a list in Mail Mint.' => __('Update a list in Mail Mint.', 'bit-pi'),
+
+    'Delete a list from Mail Mint.' => __('Delete a list from Mail Mint.', 'bit-pi'),
+
+    'Get all tags from Mail Mint.' => __('Get all tags from Mail Mint.', 'bit-pi'),
+
+    'Get Tag (Single)' => __('Get Tag (Single)', 'bit-pi'),
+
+    'Get a single tag from Mail Mint.' => __('Get a single tag from Mail Mint.', 'bit-pi'),
+
+    'Create New Tag' => __('Create New Tag', 'bit-pi'),
+
+    'Create a new tag in Mail Mint.' => __('Create a new tag in Mail Mint.', 'bit-pi'),
+
+    'Update Tag' => __('Update Tag', 'bit-pi'),
+
+    'Update a tag in Mail Mint.' => __('Update a tag in Mail Mint.', 'bit-pi'),
+
+    'Delete a tag from Mail Mint.' => __('Delete a tag from Mail Mint.', 'bit-pi'),
+
+    'Get all campaigns from Mail Mint.' => __('Get all campaigns from Mail Mint.', 'bit-pi'),
+
+    'Get a single campaign from Mail Mint.' => __('Get a single campaign from Mail Mint.', 'bit-pi'),
+
+    'Get Campaign Emails' => __('Get Campaign Emails', 'bit-pi'),
+
+    'Get all emails data associated with a campaign from Mail Mint.' => __('Get all emails data associated with a campaign from Mail Mint.', 'bit-pi'),
+
+    'Add Recipients to Campaign' => __('Add Recipients to Campaign', 'bit-pi'),
+
+    'Add recipients to a campaign in Mail Mint.' => __('Add recipients to a campaign in Mail Mint.', 'bit-pi'),
+
+    'Delete Campaign' => __('Delete Campaign', 'bit-pi'),
+
+    'Delete a campaign from Mail Mint.' => __('Delete a campaign from Mail Mint.', 'bit-pi'),
+
+    'Get all contacts from Mail Mint.' => __('Get all contacts from Mail Mint.', 'bit-pi'),
+
+    'Get Contact (Single)' => __('Get Contact (Single)', 'bit-pi'),
+
+    'Get a single contact from Mail Mint.' => __('Get a single contact from Mail Mint.', 'bit-pi'),
+
+    'Add Lists To Contact' => __('Add Lists To Contact', 'bit-pi'),
+
+    'Add lists to a contact in Mail Mint.' => __('Add lists to a contact in Mail Mint.', 'bit-pi'),
+
+    'Remove Lists From Contact' => __('Remove Lists From Contact', 'bit-pi'),
+
+    'Remove lists from a contact in Mail Mint.' => __('Remove lists from a contact in Mail Mint.', 'bit-pi'),
+
+    'Add Tags To Contact' => __('Add Tags To Contact', 'bit-pi'),
+
+    'Add tags to a contact in Mail Mint.' => __('Add tags to a contact in Mail Mint.', 'bit-pi'),
+
+    'Remove Tags From Contact' => __('Remove Tags From Contact', 'bit-pi'),
+
+    'Remove tags from a contact in Mail Mint.' => __('Remove tags from a contact in Mail Mint.', 'bit-pi'),
+
+    'Create a new contact in Mail Mint.' => __('Create a new contact in Mail Mint.', 'bit-pi'),
+
+    'Delete a contact from Mail Mint.' => __('Delete a contact from Mail Mint.', 'bit-pi'),
+
+    'Get Contact Notes information' => __('Get Contact Notes information', 'bit-pi'),
+
+    'Get all notes for a contact in Mail Mint.' => __('Get all notes for a contact in Mail Mint.', 'bit-pi'),
+
+    'Add Contact Note' => __('Add Contact Note', 'bit-pi'),
+
+    'Add a note to a contact in Mail Mint.' => __('Add a note to a contact in Mail Mint.', 'bit-pi'),
+
+    'Delete Note' => __('Delete Note', 'bit-pi'),
+
+    'Delete a note from a contact in Mail Mint.' => __('Delete a note from a contact in Mail Mint.', 'bit-pi'),
+
+    'Triggers when a form is submitted in Mail Mint.' => __('Triggers when a form is submitted in Mail Mint.', 'bit-pi'),
+
+    'Triggers when a contact is created in Mail Mint.' => __('Triggers when a contact is created in Mail Mint.', 'bit-pi'),
+
+    'Triggers when a contact is deleted in Mail Mint.' => __('Triggers when a contact is deleted in Mail Mint.', 'bit-pi'),
+
+    'Tags Added To Contact' => __('Tags Added To Contact', 'bit-pi'),
+
+    'Triggers when tags are added to a contact in Mail Mint.' => __('Triggers when tags are added to a contact in Mail Mint.', 'bit-pi'),
+
+    'Lists Added To Contact' => __('Lists Added To Contact', 'bit-pi'),
+
+    'Triggers when lists are added to a contact in Mail Mint.' => __('Triggers when lists are added to a contact in Mail Mint.', 'bit-pi'),
+
+    'Triggers when a campaign is created in Mail Mint.' => __('Triggers when a campaign is created in Mail Mint.', 'bit-pi'),
+
+    'Campaign Email Sent Out' => __('Campaign Email Sent Out', 'bit-pi'),
+
+    'Triggers when a campaign email is sent out in Mail Mint.' => __('Triggers when a campaign email is sent out in Mail Mint.', 'bit-pi'),
+
+    'The ID of the contact to add the note to.' => __('The ID of the contact to add the note to.', 'bit-pi'),
+
+    'The note to add to the contact.' => __('The note to add to the contact.', 'bit-pi'),
+
+    'The ID of the campaign to add recipients to.' => __('The ID of the campaign to add recipients to.', 'bit-pi'),
+
+    'Select one or more lists to add recipients from.' => __('Select one or more lists to add recipients from.', 'bit-pi'),
+
+    'Select one or more tags to add recipients from.' => __('Select one or more tags to add recipients from.', 'bit-pi'),
+
+    'Select Tags' => __('Select Tags', 'bit-pi'),
+
+    'The ID of the contact to add the list to.' => __('The ID of the contact to add the list to.', 'bit-pi'),
+
+    'Select one or more lists to add the contact to.' => __('Select one or more lists to add the contact to.', 'bit-pi'),
+
+    'Select one or more tags to add the contact to.' => __('Select one or more tags to add the contact to.', 'bit-pi'),
+
+    'Campaign Id' => __('Campaign Id', 'bit-pi'),
+
+    'List Id' => __('List Id', 'bit-pi'),
+
+    'Tag Id' => __('Tag Id', 'bit-pi'),
+
+    'The email address of the contact to create.' => __('The email address of the contact to create.', 'bit-pi'),
+
+    'The status of the contact.' => __('The status of the contact.', 'bit-pi'),
+
+    'subscribed' => __('subscribed', 'bit-pi'),
+
+    'unsubscribed' => __('unsubscribed', 'bit-pi'),
+
+    'Complained' => __('Complained', 'bit-pi'),
+
+    'pending' => __('pending', 'bit-pi'),
+
+    'The first name of the contact to create.' => __('The first name of the contact to create.', 'bit-pi'),
+
+    'The last name of the contact to create.' => __('The last name of the contact to create.', 'bit-pi'),
+
+    'The phone number of the contact.' => __('The phone number of the contact.', 'bit-pi'),
+
+    'The date of birth of the contact.' => __('The date of birth of the contact.', 'bit-pi'),
+
+    'The timezone of the contact.' => __('The timezone of the contact.', 'bit-pi'),
+
+    'Address Line 1 of the contact.' => __('Address Line 1 of the contact.', 'bit-pi'),
+
+    'Address Line 2 of the contact.' => __('Address Line 2 of the contact.', 'bit-pi'),
+
+    'City of the contact.' => __('City of the contact.', 'bit-pi'),
+
+    'State of the contact.' => __('State of the contact.', 'bit-pi'),
+
+    'State / Province' => __('State / Province', 'bit-pi'),
+
+    'Country of the contact.' => __('Country of the contact.', 'bit-pi'),
+
+    'Postal code of the contact.' => __('Postal code of the contact.', 'bit-pi'),
+
+    'Postal / Zip Code' => __('Postal / Zip Code', 'bit-pi'),
+
+    'Company name of the contact.' => __('Company name of the contact.', 'bit-pi'),
+
+    'List Title' => __('List Title', 'bit-pi'),
+
+    'List Description' => __('List Description', 'bit-pi'),
+
+    'Tag Title' => __('Tag Title', 'bit-pi'),
+
+    'Tag Description' => __('Tag Description', 'bit-pi'),
+
+    'Note Id' => __('Note Id', 'bit-pi'),
+
+    'This event provides functionality for creating a new list.' => __('This event provides functionality for creating a new list.', 'bit-pi'),
+
+    'This event provides functionality for updating an existing list.' => __('This event provides functionality for updating an existing list.', 'bit-pi'),
+
+    'This event provides functionality for deleting an existing list.' => __('This event provides functionality for deleting an existing list.', 'bit-pi'),
+
+    'Get All List' => __('Get All List', 'bit-pi'),
+
+    'This action allows you a subscriber to be created, adds them into lists, and handles confirmation email and admin notification email sending and welcome email scheduling.' => __('This action allows you a subscriber to be created, adds them into lists, and handles confirmation email and admin notification email sending and welcome email scheduling.', 'bit-pi'),
+
+    'This action allows you a subscriber to be updated, If the subscriber is a WordPress user, the method does not allow updating email, first_name and last_name. It needs to be updated in the wp_users and MailPoet will synchronise the new values.' => __('This action allows you a subscriber to be updated, If the subscriber is a WordPress user, the method does not allow updating email, first_name and last_name. It needs to be updated in the wp_users and MailPoet will synchronise the new values.', 'bit-pi'),
+
+    'Get Subscriber (All)' => __('Get Subscriber (All)', 'bit-pi'),
+
+    'Want to see subscribers? Just hit **Test Run** to fetch them.' => __('Want to see subscribers? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Subscriber (Single)' => __('Get Subscriber (Single)', 'bit-pi'),
+
+    'Want to see subscriber? Just hit **Test Run** to fetch them.' => __('Want to see subscriber? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Subscriber (By List)' => __('Get Subscriber (By List)', 'bit-pi'),
+
+    'Get Subscriber (By Status)' => __('Get Subscriber (By Status)', 'bit-pi'),
+
+    'Get Subscriber Count' => __('Get Subscriber Count', 'bit-pi'),
+
+    'Want to see subscriber count? Just hit **Test Run** to fetch it.' => __('Want to see subscriber count? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Subscribe To Lists' => __('Subscribe To Lists', 'bit-pi'),
+
+    'This action allows you to adds a subscriber to given lists.' => __('This action allows you to adds a subscriber to given lists.', 'bit-pi'),
+
+    'Unsubscribe Globally' => __('Unsubscribe Globally', 'bit-pi'),
+
+    'This action allows you to removes a subscriber from all lists and updates its status to \'unsubscribed\'.' => __('This action allows you to removes a subscriber from all lists and updates its status to \'unsubscribed\'.', 'bit-pi'),
+
+    'Unsubscribe From Lists' => __('Unsubscribe From Lists', 'bit-pi'),
+
+    'This action allows you to removes a subscriber from given lists.' => __('This action allows you to removes a subscriber from given lists.', 'bit-pi'),
+
+    'Subscribers may see this name when managing their subscriptions.' => __('Subscribers may see this name when managing their subscriptions.', 'bit-pi'),
+
+    'Public list name' => __('Public list name', 'bit-pi'),
+
+    'This text box is for your own use and is never shown to your subscribers.' => __('This text box is for your own use and is never shown to your subscribers.', 'bit-pi'),
+
+    'An array containing list ids into which subscriber will be added. In case that the list is empty a subscriber will be created; but sending a confirmation email, notification email and scheduling welcome email will be skipped.' => __('An array containing list ids into which subscriber will be added. In case that the list is empty a subscriber will be created; but sending a confirmation email, notification email and scheduling welcome email will be skipped.', 'bit-pi'),
+
+    'Can be used to disable confirmation email. Otherwise, a confirmation email is sent as described above.' => __('Can be used to disable confirmation email. Otherwise, a confirmation email is sent as described above.', 'bit-pi'),
+
+    'Send Confirmation Email' => __('Send Confirmation Email', 'bit-pi'),
+
+    'Can be used to disable welcome email. Otherwise, a welcome email is scheduled as described above.' => __('Can be used to disable welcome email. Otherwise, a welcome email is scheduled as described above.', 'bit-pi'),
+
+    'Schedule Welcome Email' => __('Schedule Welcome Email', 'bit-pi'),
+
+    'Can be used to disable an admin notification email. Otherwise, an admin notification email is sent as described above.' => __('Can be used to disable an admin notification email. Otherwise, an admin notification email is sent as described above.', 'bit-pi'),
+
+    'Skip Subscriber Notification' => __('Skip Subscriber Notification', 'bit-pi'),
+
+    'Subscriber ID' => __('Subscriber ID', 'bit-pi'),
+
+    'If you want to get subscriber count of a specific list, provide the list id.' => __('If you want to get subscriber count of a specific list, provide the list id.', 'bit-pi'),
+
+    'Select the status of subscribers you want to count.' => __('Select the status of subscribers you want to count.', 'bit-pi'),
+
+    'Subscriber Id' => __('Subscriber Id', 'bit-pi'),
+
+    'Select one or more lists to which the subscriber will be added.' => __('Select one or more lists to which the subscriber will be added.', 'bit-pi'),
+
+    'Select one or more lists to which the subscriber will be removed.' => __('Select one or more lists to which the subscriber will be removed.', 'bit-pi'),
+
+    'The ID of the list you want to update.' => __('The ID of the list you want to update.', 'bit-pi'),
+
+    'Subscriber subscribed' => __('Subscriber subscribed', 'bit-pi'),
+
+    'Course Completed' => __('Course Completed', 'bit-pi'),
+
+    'Lesson Completed' => __('Lesson Completed', 'bit-pi'),
+
+    'Quiz Passed' => __('Quiz Passed', 'bit-pi'),
+
+    'Quiz Failed' => __('Quiz Failed', 'bit-pi'),
+
+    'A user purchases a one-time subscription membership' => __('A user purchases a one-time subscription membership', 'bit-pi'),
+
+    'A user purchases a recurring subscription membership' => __('A user purchases a recurring subscription membership', 'bit-pi'),
+
+    'A user cancels a membership' => __('A user cancels a membership', 'bit-pi'),
+
+    'A user’s subscription membership expires' => __('A user’s subscription membership expires', 'bit-pi'),
+
+    'A user’s subscription membership is paused' => __('A user’s subscription membership is paused', 'bit-pi'),
+
+    'Onetime-memberships' => __('Onetime-memberships', 'bit-pi'),
+
+    'Select a onetime-membership' => __('Select a onetime-membership', 'bit-pi'),
+
+    'Recurring-memberships' => __('Recurring-memberships', 'bit-pi'),
+
+    'Select a recurring-membership' => __('Select a recurring-membership', 'bit-pi'),
+
+    'Complete Course' => __('Complete Course', 'bit-pi'),
+
+    'Complete Lesson' => __('Complete Lesson', 'bit-pi'),
+
+    'Reset User Progress' => __('Reset User Progress', 'bit-pi'),
+
+    'Section Completed' => __('Section Completed', 'bit-pi'),
+
+    'Enter the user ID.' => __('Enter the user ID.', 'bit-pi'),
+
+    'Enter the course ID.' => __('Enter the course ID.', 'bit-pi'),
+
+    'Enter the lesson ID.' => __('Enter the lesson ID.', 'bit-pi'),
+
+    'Lesson ID' => __('Lesson ID', 'bit-pi'),
+
+    'Enter the user ID to reset progress for.' => __('Enter the user ID to reset progress for.', 'bit-pi'),
+
+    'Enter the course ID to reset progress for.' => __('Enter the course ID to reset progress for.', 'bit-pi'),
+
+    'Create Table' => __('Create Table', 'bit-pi'),
+
+    'Delete Table' => __('Delete Table', 'bit-pi'),
+
+    'Get All Worksheets' => __('Get All Worksheets', 'bit-pi'),
+
+    'List Worksheet Rows' => __('List Worksheet Rows', 'bit-pi'),
+
+    'Add Worksheet to Workbook' => __('Add Worksheet to Workbook', 'bit-pi'),
+
+    'Add a Worksheet Row' => __('Add a Worksheet Row', 'bit-pi'),
+
+    'Update a Worksheet Row' => __('Update a Worksheet Row', 'bit-pi'),
+
+    'Clear Worksheet' => __('Clear Worksheet', 'bit-pi'),
+
+    'Delete Worksheet' => __('Delete Worksheet', 'bit-pi'),
+
+    'Select the folder where the workbook is located. Leave empty for root folder.' => __('Select the folder where the workbook is located. Leave empty for root folder.', 'bit-pi'),
+
+    'Root' => __('Root', 'bit-pi'),
+
+    'Select the workbook.' => __('Select the workbook.', 'bit-pi'),
+
+    'Workbook' => __('Workbook', 'bit-pi'),
+
+    'Select the worksheet.' => __('Select the worksheet.', 'bit-pi'),
+
+    'Worksheet' => __('Worksheet', 'bit-pi'),
+
+    'Map columns to their values. Each row will have the column-value pairs you define here.' => __('Map columns to their values. Each row will have the column-value pairs you define here.', 'bit-pi'),
+
+    'Select the workbook to add the worksheet to.' => __('Select the workbook to add the worksheet to.', 'bit-pi'),
+
+    'The name of the sheet to be added. The name should be unique. If not specified, Excel will determine the name of the new worksheet.' => __('The name of the sheet to be added. The name should be unique. If not specified, Excel will determine the name of the new worksheet.', 'bit-pi'),
+
+    'Worksheet Name' => __('Worksheet Name', 'bit-pi'),
+
+    'Select what to clear.' => __('Select what to clear.', 'bit-pi'),
+
+    'Apply To' => __('Apply To', 'bit-pi'),
+
+    'Formats' => __('Formats', 'bit-pi'),
+
+    'Contents' => __('Contents', 'bit-pi'),
+
+    'Whether to clear a specific range or the entire worksheet.' => __('Whether to clear a specific range or the entire worksheet.', 'bit-pi'),
+
+    'Select a Range' => __('Select a Range', 'bit-pi'),
+
+    'The sheet range to clear (e.g., A1:B2). Leave blank to clear entire worksheet.' => __('The sheet range to clear (e.g., A1:B2). Leave blank to clear entire worksheet.', 'bit-pi'),
+
+    'Range' => __('Range', 'bit-pi'),
+
+    'Select how to determine the table range.' => __('Select how to determine the table range.', 'bit-pi'),
+
+    'Select Range' => __('Select Range', 'bit-pi'),
+
+    'Automatically' => __('Automatically', 'bit-pi'),
+
+    'Manually' => __('Manually', 'bit-pi'),
+
+    'The range of cells that will be converted to a table (e.g., A1:B2).' => __('The range of cells that will be converted to a table (e.g., A1:B2).', 'bit-pi'),
+
+    'Whether the range has column labels.' => __('Whether the range has column labels.', 'bit-pi'),
+
+    'Has Headers' => __('Has Headers', 'bit-pi'),
+
+    'Select the table to delete.' => __('Select the table to delete.', 'bit-pi'),
+
+    'Table' => __('Table', 'bit-pi'),
+
+    'Select the worksheet to delete.' => __('Select the worksheet to delete.', 'bit-pi'),
+
+    'The range where the new row will be added, e.g., A1:C1.' => __('The range where the new row will be added, e.g., A1:C1.', 'bit-pi'),
+
+    'Award Points' => __('Award Points', 'bit-pi'),
+
+    'Revoke Points' => __('Revoke Points', 'bit-pi'),
+
+    'Award Badge' => __('Award Badge', 'bit-pi'),
+
+    'Revoke Badge' => __('Revoke Badge', 'bit-pi'),
+
+    'Award Rank' => __('Award Rank', 'bit-pi'),
+
+    'Badge ID' => __('Badge ID', 'bit-pi'),
+
+    'Enter badge ID' => __('Enter badge ID', 'bit-pi'),
+
+    'Enter the number of points to award' => __('Enter the number of points to award', 'bit-pi'),
+
+    'Select point type (leave empty for default)' => __('Select point type (leave empty for default)', 'bit-pi'),
+
+    'Point Type' => __('Point Type', 'bit-pi'),
+
+    'Reason for awarding points' => __('Reason for awarding points', 'bit-pi'),
+
+    'Enter rank ID' => __('Enter rank ID', 'bit-pi'),
+
+    'Rank ID' => __('Rank ID', 'bit-pi'),
+
+    'Enter the number of points to revoke' => __('Enter the number of points to revoke', 'bit-pi'),
+
+    'Select point type (leave empty for default, -1 for all types)' => __('Select point type (leave empty for default, -1 for all types)', 'bit-pi'),
+
+    'Reason for revoking points' => __('Reason for revoking points', 'bit-pi'),
+
+    'Create New Subscriptions' => __('Create New Subscriptions', 'bit-pi'),
+
+    'Create new subscription and send welcome email.' => __('Create new subscription and send welcome email.', 'bit-pi'),
+
+    'Retrieves all subscribers.' => __('Retrieves all subscribers.', 'bit-pi'),
+
+    'Get Subscriber (By Email)' => __('Get Subscriber (By Email)', 'bit-pi'),
+
+    'Retrieves a single subscriber by email address.' => __('Retrieves a single subscriber by email address.', 'bit-pi'),
+
+    'Get Subscriber (By Id)' => __('Get Subscriber (By Id)', 'bit-pi'),
+
+    'Retrieves a single subscriber by ID.' => __('Retrieves a single subscriber by ID.', 'bit-pi'),
+
+    'Creates a new subscriber.' => __('Creates a new subscriber.', 'bit-pi'),
+
+    'Updates an existing subscriber.' => __('Updates an existing subscriber.', 'bit-pi'),
+
+    'Delete Subscriber (By Id)' => __('Delete Subscriber (By Id)', 'bit-pi'),
+
+    'Deletes a single subscriber by ID.' => __('Deletes a single subscriber by ID.', 'bit-pi'),
+
+    'Delete Subscriber (By Email)' => __('Delete Subscriber (By Email)', 'bit-pi'),
+
+    'Deletes a single subscriber by email address.' => __('Deletes a single subscriber by email address.', 'bit-pi'),
+
+    'Get Newsletter (All)' => __('Get Newsletter (All)', 'bit-pi'),
+
+    'Retrieves all newsletters.' => __('Retrieves all newsletters.', 'bit-pi'),
+
+    'Get Newsletter (Single)' => __('Get Newsletter (Single)', 'bit-pi'),
+
+    'Retrieves a single newsletter by ID.' => __('Retrieves a single newsletter by ID.', 'bit-pi'),
+
+    'Retrieves all lists.' => __('Retrieves all lists.', 'bit-pi'),
+
+    'Retrieves a single list by ID.' => __('Retrieves a single list by ID.', 'bit-pi'),
+
+    'Subscription Form Submitted' => __('Subscription Form Submitted', 'bit-pi'),
+
+    'Triggers when a user submits a subscription form.' => __('Triggers when a user submits a subscription form.', 'bit-pi'),
+
+    'User Confirmed' => __('User Confirmed', 'bit-pi'),
+
+    'Invoked when the user status has been changed to confirmed. The user object is already saved and changes won’t take effect.' => __('Invoked when the user status has been changed to confirmed. The user object is already saved and changes won’t take effect.', 'bit-pi'),
+
+    'User Unsubscribed' => __('User Unsubscribed', 'bit-pi'),
+
+    'Fired after a subscriber has been set as unsubscribed.' => __('Fired after a subscriber has been set as unsubscribed.', 'bit-pi'),
+
+    'User Reactivated' => __('User Reactivated', 'bit-pi'),
+
+    'Since 6.7.2. Fired just after the user asks to be reactivated when just unsubscribed.' => __('Since 6.7.2. Fired just after the user asks to be reactivated when just unsubscribed.', 'bit-pi'),
+
+    'Newsletter Send End' => __('Newsletter Send End', 'bit-pi'),
+
+    'This action is triggered when a newsletter is sent and it is moved from the “sending” to the “sent” statuses.' => __('This action is triggered when a newsletter is sent and it is moved from the “sending” to the “sent” statuses.', 'bit-pi'),
+
+    'Enter the number of items per page (default is 100)' => __('Enter the number of items per page (default is 100)', 'bit-pi'),
+
+    'Subscriber Email Address' => __('Subscriber Email Address', 'bit-pi'),
+
+    'Enter the subscriber email address' => __('Enter the subscriber email address', 'bit-pi'),
+
+    'Enter the Subscriber ID' => __('Enter the Subscriber ID', 'bit-pi'),
+
+    'Select List' => __('Select List', 'bit-pi'),
+
+    'Subscriber Field Map' => __('Subscriber Field Map', 'bit-pi'),
+
+    'Select Gender' => __('Select Gender', 'bit-pi'),
+
+    'Male' => __('Male', 'bit-pi'),
+
+    'Female' => __('Female', 'bit-pi'),
+
+    'Not specified' => __('Not specified', 'bit-pi'),
+
+    'Confirmed' => __('Confirmed', 'bit-pi'),
+
+    'Not Confirmed' => __('Not Confirmed', 'bit-pi'),
+
+    'Default is Single Opt-In' => __('Default is Single Opt-In', 'bit-pi'),
+
+    'Double Opt In' => __('Double Opt In', 'bit-pi'),
+
+    'Newsletter ID' => __('Newsletter ID', 'bit-pi'),
+
+    'Enter the newsletter ID' => __('Enter the newsletter ID', 'bit-pi'),
+
+    '## Generating API Client Key and Secret' => __('## Generating API Client Key and Secret', 'bit-pi'),
+
+    'To use the API, you need to generate a **Client Key** and **Client Secret** key pair.' => __('To use the API, you need to generate a **Client Key** and **Client Secret** key pair.', 'bit-pi'),
+
+    '### Steps to Create the Key Pair:' => __('### Steps to Create the Key Pair:', 'bit-pi'),
+
+    '1. Navigate to the **Newsletter** > **API Addon Management** panel.' => __('1. Navigate to the **Newsletter** > **API Addon Management** panel.', 'bit-pi'),
+
+    '2. Click the **‘Create Key’** button to generate your keys.' => __('2. Click the **‘Create Key’** button to generate your keys.', 'bit-pi'),
+
+    'Region' => __('Region', 'bit-pi'),
+
+    'Enter the subscriber ID' => __('Enter the subscriber ID', 'bit-pi'),
+
+    'User Approved' => __('User Approved', 'bit-pi'),
+
+    'User Denied' => __('User Denied', 'bit-pi'),
+
+    'User Status Updated' => __('User Status Updated', 'bit-pi'),
+
+    'User Status Set To Approve' => __('User Status Set To Approve', 'bit-pi'),
+
+    'User Status Set To Deny' => __('User Status Set To Deny', 'bit-pi'),
+
+    'Get a Database' => __('Get a Database', 'bit-pi'),
+
+    'Get a Page' => __('Get a Page', 'bit-pi'),
+
+    'List all Users' => __('List all Users', 'bit-pi'),
+
+    'Get a User' => __('Get a User', 'bit-pi'),
+
+    'Retrieve your token bot user' => __('Retrieve your token bot user', 'bit-pi'),
+
+    'Create Page' => __('Create Page', 'bit-pi'),
+
+    'Create Database' => __('Create Database', 'bit-pi'),
+
+    'Create Database Item' => __('Create Database Item', 'bit-pi'),
+
+    'Parent Page' => __('Parent Page', 'bit-pi'),
+
+    'Select a Page' => __('Select a Page', 'bit-pi'),
+
+    'The title of the database.' => __('The title of the database.', 'bit-pi'),
+
+    'Enter the title of the database' => __('Enter the title of the database', 'bit-pi'),
+
+    'Rich Text' => __('Rich Text', 'bit-pi'),
+
+    'People' => __('People', 'bit-pi'),
+
+    'Checkbox' => __('Checkbox', 'bit-pi'),
+
+    'Select a Database' => __('Select a Database', 'bit-pi'),
+
+    'Enter the user-id to retrive the user' => __('Enter the user-id to retrive the user', 'bit-pi'),
+
+    'Enter the user id' => __('Enter the user id', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.notion.so/profile/integrations">Notion Integrations</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.notion.so/profile/integrations">Notion Integrations</a>', 'bit-pi'),
+
+    'A pagination page-offset (cursor) returned from a previous response to continue listing users from that point. keeps empty to retrive the first page.' => __('A pagination page-offset (cursor) returned from a previous response to continue listing users from that point. keeps empty to retrive the first page.', 'bit-pi'),
+
+    'Start Cursor' => __('Start Cursor', 'bit-pi'),
+
+    'Enter the start cursor' => __('Enter the start cursor', 'bit-pi'),
+
+    'The returned user-list size. Maximum: 100' => __('The returned user-list size. Maximum: 100', 'bit-pi'),
+
+    'Page Size' => __('Page Size', 'bit-pi'),
+
+    'Enter the page size' => __('Enter the page size', 'bit-pi'),
+
+    'Create a subscriber' => __('Create a subscriber', 'bit-pi'),
+
+    'List Contacts' => __('List Contacts', 'bit-pi'),
+
+    'Update Contacts' => __('Update Contacts', 'bit-pi'),
+
+    'Get Contact' => __('Get Contact', 'bit-pi'),
+
+    'Send Customer Event' => __('Send Customer Event', 'bit-pi'),
+
+    'List Product' => __('List Product', 'bit-pi'),
+
+    'Get Product' => __('Get Product', 'bit-pi'),
+
+    'Subscriber Type' => __('Subscriber Type', 'bit-pi'),
+
+    'SMS' => __('SMS', 'bit-pi'),
+
+    'nonSubscribed' => __('nonSubscribed', 'bit-pi'),
+
+    'Product Id' => __('Product Id', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.omnisend.com/o/my-account/integrations/api-keys">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.omnisend.com/o/my-account/integrations/api-keys">Here</a>', 'bit-pi'),
+
+    'Country Code' => __('Country Code', 'bit-pi'),
+
+    'Birth Date' => __('Birth Date', 'bit-pi'),
+
+    'EventName' => __('EventName', 'bit-pi'),
+
+    'Event Id' => __('Event Id', 'bit-pi'),
+
+    'Origin' => __('Origin', 'bit-pi'),
+
+    'ID' => __('ID', 'bit-pi'),
+
+    'variants' => __('variants', 'bit-pi'),
+
+    'After' => __('After', 'bit-pi'),
+
+    'Keep empty if none' => __('Keep empty if none', 'bit-pi'),
+
+    'Maximum 250' => __('Maximum 250', 'bit-pi'),
+
+    'Add offset' => __('Add offset', 'bit-pi'),
+
+    'Enter limit' => __('Enter limit', 'bit-pi'),
+
+    'Sort By' => __('Sort By', 'bit-pi'),
+
+    'Updated At' => __('Updated At', 'bit-pi'),
+
+    'Created At' => __('Created At', 'bit-pi'),
+
+    'Select sort status' => __('Select sort status', 'bit-pi'),
+
+    'Create Lead' => __('Create Lead', 'bit-pi'),
+
+    'You can get your API key from your OneHash My Settings > Settings > API Access' => __('You can get your API key from your OneHash My Settings > Settings > API Access', 'bit-pi'),
+
+    'Enter Domain' => __('Enter Domain', 'bit-pi'),
+
+    '**Note**: You must have a paid OpenAI account to use this feature' => __('**Note**: You must have a paid OpenAI account to use this feature', 'bit-pi'),
+
+    'Create a Chat Completion' => __('Create a Chat Completion', 'bit-pi'),
+
+    'Transform Text to Structured Data' => __('Transform Text to Structured Data', 'bit-pi'),
+
+    'List Batches' => __('List Batches', 'bit-pi'),
+
+    'Get A Batch' => __('Get A Batch', 'bit-pi'),
+
+    'Cancel A Batch' => __('Cancel A Batch', 'bit-pi'),
+
+    'Generate An Image' => __('Generate An Image', 'bit-pi'),
+
+    'Create A Moderation' => __('Create A Moderation', 'bit-pi'),
+
+    'Select Batch For Cancel' => __('Select Batch For Cancel', 'bit-pi'),
+
+    'Select a Batch' => __('Select a Batch', 'bit-pi'),
+
+    'If empty, the limit of the model will be used. Note that: - Low values may cause the output to be truncated. - High values may use a lot of OpenAI credit. When using reasoning models such as the o1 models, this value is the sum of reasoning + output tokens.' => __('If empty, the limit of the model will be used. Note that: - Low values may cause the output to be truncated. - High values may use a lot of OpenAI credit. When using reasoning models such as the o1 models, this value is the sum of reasoning + output tokens.', 'bit-pi'),
+
+    'Max Completion Token' => __('Max Completion Token', 'bit-pi'),
+
+    'Toggle the switch to reveal the Memory Key input field. This crucial setting allows the system to store OpenAI\'s output responses directly into your database,' => __('Toggle the switch to reveal the Memory Key input field. This crucial setting allows the system to store OpenAI\'s output responses directly into your database,', 'bit-pi'),
+
+    'Enter a unique identifier here (e.g., \'John Doe\'). This Memory Key links OpenAI\'s responses to your specified database entry' => __('Enter a unique identifier here (e.g., \'John Doe\'). This Memory Key links OpenAI\'s responses to your specified database entry', 'bit-pi'),
+
+    'Role #{COUNT}' => __('Role #{COUNT}', 'bit-pi'),
+
+    'When using JSON Object, you must also instruct the model to produce JSON via a System or User message. If not, the model can generate an unending stream of whitespace until it reaches the token limit. This will result in a long-running and seemingly "stuck" request.' => __('When using JSON Object, you must also instruct the model to produce JSON via a System or User message. If not, the model can generate an unending stream of whitespace until it reaches the token limit. This will result in a long-running and seemingly "stuck" request.', 'bit-pi'),
+
+    'Select a Format' => __('Select a Format', 'bit-pi'),
+
+    'Reducing reasoning effort can result in faster responses and fewer tokens used on reasoning in a response.' => __('Reducing reasoning effort can result in faster responses and fewer tokens used on reasoning in a response.', 'bit-pi'),
+
+    'Reasoning Effort' => __('Reasoning Effort', 'bit-pi'),
+
+    'Select a Effort' => __('Select a Effort', 'bit-pi'),
+
+    'Higher temperatures generate more diverse and creative responses. For example, 0.8. Lower temperatures generate more focused and well-defined responses. For example, 0.2. The default value is 1. Must be lower than or equal to 2.' => __('Higher temperatures generate more diverse and creative responses. For example, 0.8. Lower temperatures generate more focused and well-defined responses. For example, 0.2. The default value is 1. Must be lower than or equal to 2.', 'bit-pi'),
+
+    'Alternative to sampling with temperature, based on token probability. For example, .1 means only the tokens in the top 10% probability mass are considered. The default value is 1. Must be lower than or equal to 1.' => __('Alternative to sampling with temperature, based on token probability. For example, .1 means only the tokens in the top 10% probability mass are considered. The default value is 1. Must be lower than or equal to 1.', 'bit-pi'),
+
+    'The results can be found in the modules output in Choices. The default value is 1.' => __('The results can be found in the modules output in Choices. The default value is 1.', 'bit-pi'),
+
+    'Number of responses to generate' => __('Number of responses to generate', 'bit-pi'),
+
+    'Number of responses to generate. The results can be found in the modules output in Choices. The default value is 1.' => __('Number of responses to generate. The results can be found in the modules output in Choices. The default value is 1.', 'bit-pi'),
+
+    'Positive values discourage repeated token usage, increasing diversity and the likelihood of new topics. Negative values encourage repeated token usage, reinforcing existing patterns. Must be a number between -2 and 2.' => __('Positive values discourage repeated token usage, increasing diversity and the likelihood of new topics. Negative values encourage repeated token usage, reinforcing existing patterns. Must be a number between -2 and 2.', 'bit-pi'),
+
+    'Presence Penalty' => __('Presence Penalty', 'bit-pi'),
+
+    'This feature is in Beta. If specified, OpenAI will make a best effort to sample deterministically so that repeated requests with the same seed and parameters return the same result. Determinism is not guaranteed, and you should refer to the system_fingerprint response parameter to monitor changes in the backend.' => __('This feature is in Beta. If specified, OpenAI will make a best effort to sample deterministically so that repeated requests with the same seed and parameters return the same result. Determinism is not guaranteed, and you should refer to the system_fingerprint response parameter to monitor changes in the backend.', 'bit-pi'),
+
+    'Stop Sequences' => __('Stop Sequences', 'bit-pi'),
+
+    'Maximum of 4 sequences that will trigger OpenAI to stop generating further text. The returned text will not contain the stop sequences.' => __('Maximum of 4 sequences that will trigger OpenAI to stop generating further text. The returned text will not contain the stop sequences.', 'bit-pi'),
+
+    'Stop Sequences #{COUNT}' => __('Stop Sequences #{COUNT}', 'bit-pi'),
+
+    'Add Optional Fields' => __('Add Optional Fields', 'bit-pi'),
+
+    'Optional Fields' => __('Optional Fields', 'bit-pi'),
+
+    'omni-moderation-latest' => __('omni-moderation-latest', 'bit-pi'),
+
+    'text-moderation-latest' => __('text-moderation-latest', 'bit-pi'),
+
+    'Select Input Format' => __('Select Input Format', 'bit-pi'),
+
+    'Array of Text' => __('Array of Text', 'bit-pi'),
+
+    'Select a Input Format' => __('Select a Input Format', 'bit-pi'),
+
+    'Add Input Fields' => __('Add Input Fields', 'bit-pi'),
+
+    'Text #{COUNT}' => __('Text #{COUNT}', 'bit-pi'),
+
+    'Dall-E-3' => __('Dall-E-3', 'bit-pi'),
+
+    'Dall-E-2' => __('Dall-E-2', 'bit-pi'),
+
+    'The maximum length is 1000 characters for dall-e-2 and 4000 characters for dall-e-3.' => __('The maximum length is 1000 characters for dall-e-2 and 4000 characters for dall-e-3.', 'bit-pi'),
+
+    'Image Generation Prompt' => __('Image Generation Prompt', 'bit-pi'),
+
+    'Size of the image or images.' => __('Size of the image or images.', 'bit-pi'),
+
+    'Select Size' => __('Select Size', 'bit-pi'),
+
+    '256x256' => __('256x256', 'bit-pi'),
+
+    '512x512' => __('512x512', 'bit-pi'),
+
+    '1024x1024' => __('1024x1024', 'bit-pi'),
+
+    'Select a Size' => __('Select a Size', 'bit-pi'),
+
+    'The number of images to generate. Must be between 1 and 10.' => __('The number of images to generate. Must be between 1 and 10.', 'bit-pi'),
+
+    'Format to return the image or images in. For Base64-encoded PNG, the raw PNG image can be obtained using the IML function toBinary(<module_no>.data[].b64_json; base64) in following modules.' => __('Format to return the image or images in. For Base64-encoded PNG, the raw PNG image can be obtained using the IML function toBinary(<module_no>.data[].b64_json; base64) in following modules.', 'bit-pi'),
+
+    'Select Response Format' => __('Select Response Format', 'bit-pi'),
+
+    'url' => __('url', 'bit-pi'),
+
+    'b64_json' => __('b64_json', 'bit-pi'),
+
+    'Size of the image.' => __('Size of the image.', 'bit-pi'),
+
+    '1792x1024' => __('1792x1024', 'bit-pi'),
+
+    '1024x1792' => __('1024x1792', 'bit-pi'),
+
+    'Quality of the generated image. HD generates images with finer details and greater consistency across the image.' => __('Quality of the generated image. HD generates images with finer details and greater consistency across the image.', 'bit-pi'),
+
+    'Select Quality' => __('Select Quality', 'bit-pi'),
+
+    'Standard' => __('Standard', 'bit-pi'),
+
+    'Hd' => __('Hd', 'bit-pi'),
+
+    'Select Style' => __('Select Style', 'bit-pi'),
+
+    'Vivid' => __('Vivid', 'bit-pi'),
+
+    'Natural' => __('Natural', 'bit-pi'),
+
+    'Select a Style' => __('Select a Style', 'bit-pi'),
+
+    'Select Batch' => __('Select Batch', 'bit-pi'),
+
+    'Alloy' => __('Alloy', 'bit-pi'),
+
+    'Ash' => __('Ash', 'bit-pi'),
+
+    'Ballad' => __('Ballad', 'bit-pi'),
+
+    'Coral' => __('Coral', 'bit-pi'),
+
+    'Echo' => __('Echo', 'bit-pi'),
+
+    'Fable' => __('Fable', 'bit-pi'),
+
+    'Onyx' => __('Onyx', 'bit-pi'),
+
+    'Nova' => __('Nova', 'bit-pi'),
+
+    'Sage' => __('Sage', 'bit-pi'),
+
+    'Shimmer' => __('Shimmer', 'bit-pi'),
+
+    'Verse' => __('Verse', 'bit-pi'),
+
+    'MP3' => __('MP3', 'bit-pi'),
+
+    'Opus' => __('Opus', 'bit-pi'),
+
+    'AAC' => __('AAC', 'bit-pi'),
+
+    'FLAC' => __('FLAC', 'bit-pi'),
+
+    'WAV' => __('WAV', 'bit-pi'),
+
+    'PCM' => __('PCM', 'bit-pi'),
+
+    'Developer/System' => __('Developer/System', 'bit-pi'),
+
+    'logit_bias' => __('logit_bias', 'bit-pi'),
+
+    'logprobs' => __('logprobs', 'bit-pi'),
+
+    'metadata' => __('metadata', 'bit-pi'),
+
+    'modalities' => __('modalities', 'bit-pi'),
+
+    'parallel_tool_calls' => __('parallel_tool_calls', 'bit-pi'),
+
+    'prediction' => __('prediction', 'bit-pi'),
+
+    'service_tier' => __('service_tier', 'bit-pi'),
+
+    'store' => __('store', 'bit-pi'),
+
+    'stream' => __('stream', 'bit-pi'),
+
+    'stream_options' => __('stream_options', 'bit-pi'),
+
+    'tool_choice' => __('tool_choice', 'bit-pi'),
+
+    'tools' => __('tools', 'bit-pi'),
+
+    'top_logprobs' => __('top_logprobs', 'bit-pi'),
+
+    'user' => __('user', 'bit-pi'),
+
+    'web_search_options' => __('web_search_options', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://platform.openai.com/settings/organization/api-keys">OpenAi Api Settings</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://platform.openai.com/settings/organization/api-keys">OpenAi Api Settings</a>', 'bit-pi'),
+
+    'Limit value must be numeric.' => __('Limit value must be numeric.', 'bit-pi'),
+
+    'Batches Limit' => __('Batches Limit', 'bit-pi'),
+
+    'Short description of what type of data to extract from the text.' => __('Short description of what type of data to extract from the text.', 'bit-pi'),
+
+    'Text in any format to extract the structured data from.' => __('Text in any format to extract the structured data from.', 'bit-pi'),
+
+    'Text to Parse' => __('Text to Parse', 'bit-pi'),
+
+    'NOTE: kindly use this format for response. { "type": "json_schema", "json_schema": {{Your_JSON_Schema}} }' => __('NOTE: kindly use this format for response. { "type": "json_schema", "json_schema": {{Your_JSON_Schema}} }', 'bit-pi'),
+
+    'This machine helps you to list all available models from OpenRouter' => __('This machine helps you to list all available models from OpenRouter', 'bit-pi'),
+
+    'Fetch Credits' => __('Fetch Credits', 'bit-pi'),
+
+    'This machine helps you to fetch your remaining credits from OpenRouter' => __('This machine helps you to fetch your remaining credits from OpenRouter', 'bit-pi'),
+
+    'Select the AI model to use for generating the completion.' => __('Select the AI model to use for generating the completion.', 'bit-pi'),
+
+    'Maximum number of tokens to generate in the response. Leave empty for model default.' => __('Maximum number of tokens to generate in the response. Leave empty for model default.', 'bit-pi'),
+
+    'Max Completion Tokens' => __('Max Completion Tokens', 'bit-pi'),
+
+    'Enable memory to store and retrieve conversation history using a unique key.' => __('Enable memory to store and retrieve conversation history using a unique key.', 'bit-pi'),
+
+    'Enable Memory' => __('Enable Memory', 'bit-pi'),
+
+    'Enter a unique identifier (e.g., \'user123\'). This Memory Key links responses to your specified database entry' => __('Enter a unique identifier (e.g., \'user123\'). This Memory Key links responses to your specified database entry', 'bit-pi'),
+
+    'How many recent messages should be remembered? (e.g., 10)' => __('How many recent messages should be remembered? (e.g., 10)', 'bit-pi'),
+
+    'Controls randomness: 0 is focused and deterministic, 1 is more creative. Range: 0-2' => __('Controls randomness: 0 is focused and deterministic, 1 is more creative. Range: 0-2', 'bit-pi'),
+
+    'Nucleus sampling: consider only tokens with top_p probability mass. Range: 0-1' => __('Nucleus sampling: consider only tokens with top_p probability mass. Range: 0-1', 'bit-pi'),
+
+    'Penalty for repeated tokens. Positive values discourage repetition. Range: -2 to 2' => __('Penalty for repeated tokens. Positive values discourage repetition. Range: -2 to 2', 'bit-pi'),
+
+    'Penalty for new topics. Positive values encourage new topics. Range: -2 to 2' => __('Penalty for new topics. Positive values encourage new topics. Range: -2 to 2', 'bit-pi'),
+
+    'Choose the response format. JSON mode forces the model to return valid JSON.' => __('Choose the response format. JSON mode forces the model to return valid JSON.', 'bit-pi'),
+
+    'Random seed for deterministic sampling. Use the same seed to get consistent results.' => __('Random seed for deterministic sampling. Use the same seed to get consistent results.', 'bit-pi'),
+
+    'OpenRouter Dashboard' => __('OpenRouter Dashboard', 'bit-pi'),
+
+    'Get Membership Level (All)' => __('Get Membership Level (All)', 'bit-pi'),
+
+    'Want to see membership levels? Just hit **Test Run** to fetch them.' => __('Want to see membership levels? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Membership Level (Single)' => __('Get Membership Level (Single)', 'bit-pi'),
+
+    'Want to see a membership level? Just hit **Test Run** to fetch it.' => __('Want to see a membership level? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Add User to Membership Level' => __('Add User to Membership Level', 'bit-pi'),
+
+    'This action will add a user to a specific membership level.' => __('This action will add a user to a specific membership level.', 'bit-pi'),
+
+    'Remove User From Membership Level' => __('Remove User From Membership Level', 'bit-pi'),
+
+    'This action will remove a user from a specific membership level.' => __('This action will remove a user from a specific membership level.', 'bit-pi'),
+
+    'Admin assigned a membership level' => __('Admin assigned a membership level', 'bit-pi'),
+
+    'Purchased a membership' => __('Purchased a membership', 'bit-pi'),
+
+    'Membership subscription expired' => __('Membership subscription expired', 'bit-pi'),
+
+    'Membership level changed' => __('Membership level changed', 'bit-pi'),
+
+    'Pro-levels' => __('Pro-levels', 'bit-pi'),
+
+    'Select a pro-level' => __('Select a pro-level', 'bit-pi'),
+
+    'User Email Address' => __('User Email Address', 'bit-pi'),
+
+    'Membership Levels' => __('Membership Levels', 'bit-pi'),
+
+    'Select Membership Level' => __('Select Membership Level', 'bit-pi'),
+
+    'Membership Level Id' => __('Membership Level Id', 'bit-pi'),
+
+    'Change Payment Status' => __('Change Payment Status', 'bit-pi'),
+
+    'Payment Form Submission' => __('Payment Form Submission', 'bit-pi'),
+
+    'Payment Status Changed' => __('Payment Status Changed', 'bit-pi'),
+
+    'Payment Success' => __('Payment Success', 'bit-pi'),
+
+    'Payment Failed' => __('Payment Failed', 'bit-pi'),
+
+    'Note Created By User' => __('Note Created By User', 'bit-pi'),
+
+    'Enter the submission ID to update.' => __('Enter the submission ID to update.', 'bit-pi'),
+
+    'Submission ID' => __('Submission ID', 'bit-pi'),
+
+    'Select the new payment status.' => __('Select the new payment status.', 'bit-pi'),
+
+    'New Status' => __('New Status', 'bit-pi'),
+
+    'Ask Perplexity' => __('Ask Perplexity', 'bit-pi'),
+
+    'Choose the perplexity model to use here.' => __('Choose the perplexity model to use here.', 'bit-pi'),
+
+    'sonar' => __('sonar', 'bit-pi'),
+
+    'sonar-pro' => __('sonar-pro', 'bit-pi'),
+
+    'sonar-reasoning' => __('sonar-reasoning', 'bit-pi'),
+
+    'sonar-deep-research' => __('sonar-deep-research', 'bit-pi'),
+
+    'sonar-reasoning-pro' => __('sonar-reasoning-pro', 'bit-pi'),
+
+    'r1-1776' => __('r1-1776', 'bit-pi'),
+
+    'Enter the maximum number of completion tokens. Ensure the total of max_tokens and prompt tokens does not exceed the model\'s context window limit. If left blank, the model will generate tokens until a stop token or the context window end is reached. E.g. 900.' => __('Enter the maximum number of completion tokens. Ensure the total of max_tokens and prompt tokens does not exceed the model\'s context window limit. If left blank, the model will generate tokens until a stop token or the context window end is reached. E.g. 900.', 'bit-pi'),
+
+    'Enter the temperature value here, which must be between 0 (inclusive) and 1.999 (inclusive). This controls the randomness of the response: higher values introduce more randomness, while lower values result in more deterministic outputs. E.g. 1.5.' => __('Enter the temperature value here, which must be between 0 (inclusive) and 1.999 (inclusive). This controls the randomness of the response: higher values introduce more randomness, while lower values result in more deterministic outputs. E.g. 1.5.', 'bit-pi'),
+
+    'Enter a value between -2.0 and 2.0. Positive values penalize new tokens based on their occurrence in the text, encouraging the model to introduce new topics. This setting is incompatible with the frequency_penalty. E.g. 1.' => __('Enter a value between -2.0 and 2.0. Positive values penalize new tokens based on their occurrence in the text, encouraging the model to introduce new topics. This setting is incompatible with the frequency_penalty. E.g. 1.', 'bit-pi'),
+
+    'Enter presence-penalty value' => __('Enter presence-penalty value', 'bit-pi'),
+
+    'Enter a multiplicative penalty greater than 0. Values above 1.0 reduce the likelihood of repeating tokens, with 1.0 indicating no penalty. This setting is incompatible with the presence_penalty. E.g. 1.' => __('Enter a multiplicative penalty greater than 0. Values above 1.0 reduce the likelihood of repeating tokens, with 1.0 indicating no penalty. This setting is incompatible with the presence_penalty. E.g. 1.', 'bit-pi'),
+
+    'Enter frequency-penalty value' => __('Enter frequency-penalty value', 'bit-pi'),
+
+    'Enter the nucleus sampling threshold, which should be a value between 0 and 1 (inclusive). For each subsequent token, the model will consider the results of tokens within the top_p probability mass. We recommend adjusting either the top_k or top_p parameter, but not both simultaneously. E.g. 0.7.' => __('Enter the nucleus sampling threshold, which should be a value between 0 and 1 (inclusive). For each subsequent token, the model will consider the results of tokens within the top_p probability mass. We recommend adjusting either the top_k or top_p parameter, but not both simultaneously. E.g. 0.7.', 'bit-pi'),
+
+    'Enter the number of tokens to retain for top-k filtering, using an integer between 0 and 2048 (inclusive). Setting this value to 0 will disable top-k filtering. We recommend adjusting either the top_k or top_p parameter, but not both simultaneously. E.g. 1000.' => __('Enter the number of tokens to retain for top-k filtering, using an integer between 0 and 2048 (inclusive). Setting this value to 0 will disable top-k filtering. We recommend adjusting either the top_k or top_p parameter, but not both simultaneously. E.g. 1000.', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.perplexity.ai/account/api/keys">Here</a>' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.perplexity.ai/account/api/keys">Here</a>', 'bit-pi'),
+
+    'NewRecordV2s' => __('NewRecordV2s', 'bit-pi'),
+
+    'Select a newRecordV2' => __('Select a newRecordV2', 'bit-pi'),
+
+    'NewRecords' => __('NewRecords', 'bit-pi'),
+
+    'Select a newRecord' => __('Select a newRecord', 'bit-pi'),
+
+    'Get Campaign by ID' => __('Get Campaign by ID', 'bit-pi'),
+
+    'Get Campaigns (All)' => __('Get Campaigns (All)', 'bit-pi'),
+
+    'Get Submissions (All)' => __('Get Submissions (All)', 'bit-pi'),
+
+    'Want to see submissions? Just hit **Test Run** to fetch them.' => __('Want to see submissions? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Submissions By Campaign ID' => __('Get Submissions By Campaign ID', 'bit-pi'),
+
+    'Submission Created' => __('Submission Created', 'bit-pi'),
+
+    'Campaign Deleted' => __('Campaign Deleted', 'bit-pi'),
+
+    'Enter the campaign ID' => __('Enter the campaign ID', 'bit-pi'),
+
+    'Create Media Hub' => __('Create Media Hub', 'bit-pi'),
+
+    'Video Completed' => __('Video Completed', 'bit-pi'),
+
+    'Video Watched' => __('Video Watched', 'bit-pi'),
+
+    'Media Hub Title' => __('Media Hub Title', 'bit-pi'),
+
+    'Enter media hub title' => __('Enter media hub title', 'bit-pi'),
+
+    'Enter YouTube video URL (e.g., https://www.youtube.com/watch?v=VIDEO_ID)' => __('Enter YouTube video URL (e.g., https://www.youtube.com/watch?v=VIDEO_ID)', 'bit-pi'),
+
+    'YouTube Video URL' => __('YouTube Video URL', 'bit-pi'),
+
+    'Enter self-hosted video URL (either YouTube or self-hosted URL required)' => __('Enter self-hosted video URL (either YouTube or self-hosted URL required)', 'bit-pi'),
+
+    'Self-Hosted Video URL' => __('Self-Hosted Video URL', 'bit-pi'),
+
+    'Video preset ID (leave empty for default preset 4)' => __('Video preset ID (leave empty for default preset 4)', 'bit-pi'),
+
+    'Video Preset' => __('Video Preset', 'bit-pi'),
+
+    'Enter post author user ID' => __('Enter post author user ID', 'bit-pi'),
+
+    'Post Author ID' => __('Post Author ID', 'bit-pi'),
+
+    'User Profile Update' => __('User Profile Update', 'bit-pi'),
+
+    'User Email Confirmation' => __('User Email Confirmation', 'bit-pi'),
+
+    'Email Send By Profile Builder' => __('Email Send By Profile Builder', 'bit-pi'),
+
+    'User Approved By Admin' => __('User Approved By Admin', 'bit-pi'),
+
+    'User UnApproved By Admin' => __('User UnApproved By Admin', 'bit-pi'),
+
+    'User login giveaway' => __('User login giveaway', 'bit-pi'),
+
+    'Add Recipient' => __('Add Recipient', 'bit-pi'),
+
+    'You can get your Username and Password from <a class="text-blue-600 underline" href="https://my.rapidmail.com/api/v3/userlist.html" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your Username and Password from <a class="text-blue-600 underline" href="https://my.rapidmail.com/api/v3/userlist.html" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Recipient Lists' => __('Recipient Lists', 'bit-pi'),
+
+    'Recipient Tags' => __('Recipient Tags', 'bit-pi'),
+
+    'Set status to active' => __('Set status to active', 'bit-pi'),
+
+    'Rapidmail Field' => __('Rapidmail Field', 'bit-pi'),
+
+    'Birthdate' => __('Birthdate', 'bit-pi'),
+
+    'Extra field 1' => __('Extra field 1', 'bit-pi'),
+
+    'Extra field 2' => __('Extra field 2', 'bit-pi'),
+
+    'Extra field 3' => __('Extra field 3', 'bit-pi'),
+
+    'Extra field 4' => __('Extra field 4', 'bit-pi'),
+
+    'Extra field 5' => __('Extra field 5', 'bit-pi'),
+
+    'Extra field 6' => __('Extra field 6', 'bit-pi'),
+
+    'Extra field 7' => __('Extra field 7', 'bit-pi'),
+
+    'Extra field 8' => __('Extra field 8', 'bit-pi'),
+
+    'Extra field 9' => __('Extra field 9', 'bit-pi'),
+
+    'Extra field 10' => __('Extra field 10', 'bit-pi'),
+
+    'The format of Birthdate field should be YYYY-MM-DD.' => __('The format of Birthdate field should be YYYY-MM-DD.', 'bit-pi'),
+
+    'Purchased a membership level' => __('Purchased a membership level', 'bit-pi'),
+
+    'Membership to a specific level canceled' => __('Membership to a specific level canceled', 'bit-pi'),
+
+    'Membership to a specific level expired' => __('Membership to a specific level expired', 'bit-pi'),
+
+    'Levels' => __('Levels', 'bit-pi'),
+
+    'Select a level' => __('Select a level', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://cp.selzy.com/en/v5/user/info/api" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://cp.selzy.com/en/v5/user/info/api" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Override' => __('Override', 'bit-pi'),
+
+    'Double Optin.' => __('Double Optin.', 'bit-pi'),
+
+    'Double Optin' => __('Double Optin', 'bit-pi'),
+
+    'Contacts' => __('Contacts', 'bit-pi'),
+
+    'Get Contact By ID' => __('Get Contact By ID', 'bit-pi'),
+
+    'Retrieving all contacts From SendFox may take some time depending on the number of contacts you have.' => __('Retrieving all contacts From SendFox may take some time depending on the number of contacts you have.', 'bit-pi'),
+
+    'Unsubscribe Contact' => __('Unsubscribe Contact', 'bit-pi'),
+
+    'Retrieving all lists From SendFox may take some time depending on the number of lists you have.' => __('Retrieving all lists From SendFox may take some time depending on the number of lists you have.', 'bit-pi'),
+
+    'Select the lists to add the contact to.' => __('Select the lists to add the contact to.', 'bit-pi'),
+
+    'Enter the name of the list to create.' => __('Enter the name of the list to create.', 'bit-pi'),
+
+    'Select the contact whose information you want to retrieve.' => __('Select the contact whose information you want to retrieve.', 'bit-pi'),
+
+    'Select the contact you want to retrieve.' => __('Select the contact you want to retrieve.', 'bit-pi'),
+
+    'You can find your API key in your SendFox account settings under OAuth Apps.' => __('You can find your API key in your SendFox account settings under OAuth Apps.', 'bit-pi'),
+
+    'Select the list from which to remove the contact.' => __('Select the list from which to remove the contact.', 'bit-pi'),
+
+    'Select the contact to remove from the list.' => __('Select the contact to remove from the list.', 'bit-pi'),
+
+    'Enter the email of the contact you want to unsubscribe.' => __('Enter the email of the contact you want to unsubscribe.', 'bit-pi'),
+
+    'Add Subscriber' => __('Add Subscriber', 'bit-pi'),
+
+    'Delete Subscriber' => __('Delete Subscriber', 'bit-pi'),
+
+    'Get Subscription Status' => __('Get Subscription Status', 'bit-pi'),
+
+    'Get Active Subscriber Count' => __('Get Active Subscriber Count', 'bit-pi'),
+
+    'New Subscriber' => __('New Subscriber', 'bit-pi'),
+
+    'New Unsubscriber' => __('New Unsubscriber', 'bit-pi'),
+
+    'Campaign Sending' => __('Campaign Sending', 'bit-pi'),
+
+    'Campaign Sent' => __('Campaign Sent', 'bit-pi'),
+
+    'Select the brand.' => __('Select the brand.', 'bit-pi'),
+
+    'Brand' => __('Brand', 'bit-pi'),
+
+    'Select the list to add the subscriber to.' => __('Select the list to add the subscriber to.', 'bit-pi'),
+
+    'Enter the email address of the subscriber.' => __('Enter the email address of the subscriber.', 'bit-pi'),
+
+    'Enter the name of the subscriber.' => __('Enter the name of the subscriber.', 'bit-pi'),
+
+    'User\'s 2 letter country code.' => __('User\'s 2 letter country code.', 'bit-pi'),
+
+    'Enable if the subscriber has given GDPR consent.' => __('Enable if the subscriber has given GDPR consent.', 'bit-pi'),
+
+    'GDPR Consent' => __('GDPR Consent', 'bit-pi'),
+
+    'If enabled, Sendy will send a confirmation email. If disabled, subscriber is added immediately.' => __('If enabled, Sendy will send a confirmation email. If disabled, subscriber is added immediately.', 'bit-pi'),
+
+    'Silent Subscription' => __('Silent Subscription', 'bit-pi'),
+
+    'Enter the subscriber\'s IP address.' => __('Enter the subscriber\'s IP address.', 'bit-pi'),
+
+    'The URL where the user signed up from.' => __('The URL where the user signed up from.', 'bit-pi'),
+
+    'Referrer' => __('Referrer', 'bit-pi'),
+
+    'Honeypot field to prevent spambots from signing up. When spambots fill this field, the signup will be rejected.' => __('Honeypot field to prevent spambots from signing up. When spambots fill this field, the signup will be rejected.', 'bit-pi'),
+
+    'Honeypot' => __('Honeypot', 'bit-pi'),
+
+    'Select the brand for this campaign.' => __('Select the brand for this campaign.', 'bit-pi'),
+
+    'The \'From name\' of your campaign.' => __('The \'From name\' of your campaign.', 'bit-pi'),
+
+    'The \'From email\' of your campaign.' => __('The \'From email\' of your campaign.', 'bit-pi'),
+
+    'The \'Reply to\' of your campaign.' => __('The \'Reply to\' of your campaign.', 'bit-pi'),
+
+    'The \'Title\' of your campaign.' => __('The \'Title\' of your campaign.', 'bit-pi'),
+
+    'The \'Subject\' of your campaign.' => __('The \'Subject\' of your campaign.', 'bit-pi'),
+
+    'The \'HTML version\' of your campaign.' => __('The \'HTML version\' of your campaign.', 'bit-pi'),
+
+    'HTML Text' => __('HTML Text', 'bit-pi'),
+
+    'Whether to send the campaign immediately. Default is false (creates draft).' => __('Whether to send the campaign immediately. Default is false (creates draft).', 'bit-pi'),
+
+    'Send Campaign' => __('Send Campaign', 'bit-pi'),
+
+    'The \'Plain text version\' of your campaign (optional).' => __('The \'Plain text version\' of your campaign (optional).', 'bit-pi'),
+
+    'Plain Text' => __('Plain Text', 'bit-pi'),
+
+    'Select the lists for this campaign (optional).' => __('Select the lists for this campaign (optional).', 'bit-pi'),
+
+    'Segment IDs should be single or comma-separated (optional).' => __('Segment IDs should be single or comma-separated (optional).', 'bit-pi'),
+
+    'Segment IDs' => __('Segment IDs', 'bit-pi'),
+
+    'Lists to exclude from your campaign. List IDs should be single or comma-separated (optional).' => __('Lists to exclude from your campaign. List IDs should be single or comma-separated (optional).', 'bit-pi'),
+
+    'Exclude List IDs' => __('Exclude List IDs', 'bit-pi'),
+
+    'Segments to exclude from your campaign. Segment IDs should be single or comma-separated (optional).' => __('Segments to exclude from your campaign. Segment IDs should be single or comma-separated (optional).', 'bit-pi'),
+
+    'Exclude Segment IDs' => __('Exclude Segment IDs', 'bit-pi'),
+
+    'Google Analytics tags (optional).' => __('Google Analytics tags (optional).', 'bit-pi'),
+
+    'Whether to track email opens. Default is true.' => __('Whether to track email opens. Default is true.', 'bit-pi'),
+
+    'Track Opens' => __('Track Opens', 'bit-pi'),
+
+    'Whether to track email clicks. Default is true.' => __('Whether to track email clicks. Default is true.', 'bit-pi'),
+
+    'Track Clicks' => __('Track Clicks', 'bit-pi'),
+
+    'Select the list from which to delete the subscriber.' => __('Select the list from which to delete the subscriber.', 'bit-pi'),
+
+    'Enter the email address to delete permanently.' => __('Enter the email address to delete permanently.', 'bit-pi'),
+
+    'Failed to fetch brands' => __('Failed to fetch brands', 'bit-pi'),
+
+    'Please select a brand first' => __('Please select a brand first', 'bit-pi'),
+
+    'No lists found for this brand' => __('No lists found for this brand', 'bit-pi'),
+
+    'Enter your Sendy installation URL and API key. You can find your API key in your Sendy settings.' => __('Enter your Sendy installation URL and API key. You can find your API key in your Sendy settings.', 'bit-pi'),
+
+    'Sendy URL' => __('Sendy URL', 'bit-pi'),
+
+    'https://your-sendy-domain.com' => __('https://your-sendy-domain.com', 'bit-pi'),
+
+    'Select the list to get active subscriber count.' => __('Select the list to get active subscriber count.', 'bit-pi'),
+
+    'Select the list to check subscription status.' => __('Select the list to check subscription status.', 'bit-pi'),
+
+    'Enter the email address to check status.' => __('Enter the email address to check status.', 'bit-pi'),
+
+    'Select the list from which to unsubscribe the email address.' => __('Select the list from which to unsubscribe the email address.', 'bit-pi'),
+
+    'Enter the email address to unsubscribe.' => __('Enter the email address to unsubscribe.', 'bit-pi'),
+
+    'Get Post Meta' => __('Get Post Meta', 'bit-pi'),
+
+    'Fetches SEO meta data for a specific post.' => __('Fetches SEO meta data for a specific post.', 'bit-pi'),
+
+    'Update Post Meta' => __('Update Post Meta', 'bit-pi'),
+
+    'Updates SEO meta data for a specific post.' => __('Updates SEO meta data for a specific post.', 'bit-pi'),
+
+    'Get All Posts with SEO Meta' => __('Get All Posts with SEO Meta', 'bit-pi'),
+
+    'Fetches all posts with their SEO meta data.' => __('Fetches all posts with their SEO meta data.', 'bit-pi'),
+
+    'Get All Title Template' => __('Get All Title Template', 'bit-pi'),
+
+    'Fetches SEO title templates for all post types.' => __('Fetches SEO title templates for all post types.', 'bit-pi'),
+
+    'Get Title Template' => __('Get Title Template', 'bit-pi'),
+
+    'Fetches the SEO title template for a post type.' => __('Fetches the SEO title template for a post type.', 'bit-pi'),
+
+    'SEO Metabox Saved' => __('SEO Metabox Saved', 'bit-pi'),
+
+    'Triggers when SEO metabox data is saved for a post or page.' => __('Triggers when SEO metabox data is saved for a post or page.', 'bit-pi'),
+
+    'SEO Metabox Saved For Taxonomy' => __('SEO Metabox Saved For Taxonomy', 'bit-pi'),
+
+    'Triggers when SEO metabox data is saved for a taxonomy term.' => __('Triggers when SEO metabox data is saved for a taxonomy term.', 'bit-pi'),
+
+    'Content Analysis Completed' => __('Content Analysis Completed', 'bit-pi'),
+
+    'Triggers when SEOPress content analysis is completed for a post.' => __('Triggers when SEOPress content analysis is completed for a post.', 'bit-pi'),
+
+    'Select the post type' => __('Select the post type', 'bit-pi'),
+
+    'Number of posts per page (default: 10)' => __('Number of posts per page (default: 10)', 'bit-pi'),
+
+    'Page number (default: 1)' => __('Page number (default: 1)', 'bit-pi'),
+
+    'Select the post' => __('Select the post', 'bit-pi'),
+
+    'Post' => __('Post', 'bit-pi'),
+
+    'Canonical URL' => __('Canonical URL', 'bit-pi'),
+
+    'Robots Index' => __('Robots Index', 'bit-pi'),
+
+    'Robots Follow' => __('Robots Follow', 'bit-pi'),
+
+    'Robots Archive' => __('Robots Archive', 'bit-pi'),
+
+    'Robots Snippet' => __('Robots Snippet', 'bit-pi'),
+
+    'Robots ImageIndex' => __('Robots ImageIndex', 'bit-pi'),
+
+    'Target Keyword' => __('Target Keyword', 'bit-pi'),
+
+    'Primary Category' => __('Primary Category', 'bit-pi'),
+
+    'OG Title' => __('OG Title', 'bit-pi'),
+
+    'OG Description' => __('OG Description', 'bit-pi'),
+
+    'OG Image' => __('OG Image', 'bit-pi'),
+
+    'Twitter Title' => __('Twitter Title', 'bit-pi'),
+
+    'Twitter Description' => __('Twitter Description', 'bit-pi'),
+
+    'Twitter Image' => __('Twitter Image', 'bit-pi'),
+
+    'Add SEO Field' => __('Add SEO Field', 'bit-pi'),
+
+    'SEO Field' => __('SEO Field', 'bit-pi'),
+
+    'SEO Field Map' => __('SEO Field Map', 'bit-pi'),
+
+    'Simple Memory' => __('Simple Memory', 'bit-pi'),
+
+    'Enter key' => __('Enter key', 'bit-pi'),
+
+    'How many past interactions the model receives as context' => __('How many past interactions the model receives as context', 'bit-pi'),
+
+    'Context Window Length' => __('Context Window Length', 'bit-pi'),
+
+    'Appointment Rescheduled' => __('Appointment Rescheduled', 'bit-pi'),
+
+    'Appointment Canceled' => __('Appointment Canceled', 'bit-pi'),
+
+    '**Note**: To send messages as a bot, please connect using a valid bot token.' => __('**Note**: To send messages as a bot, please connect using a valid bot token.', 'bit-pi'),
+
+    'Create Channel' => __('Create Channel', 'bit-pi'),
+
+    'Send a message to a channel' => __('Send a message to a channel', 'bit-pi'),
+
+    'Join Channel' => __('Join Channel', 'bit-pi'),
+
+    'Find User By Email' => __('Find User By Email', 'bit-pi'),
+
+    'Name for the channel to be created. Channel names can only contain lowercase letters, numbers, hyphens, and underscores, and must be 80 characters or fewer.' => __('Name for the channel to be created. Channel names can only contain lowercase letters, numbers, hyphens, and underscores, and must be 80 characters or fewer.', 'bit-pi'),
+
+    'Switch ON if you want to create a private channel instead of a public one.' => __('Switch ON if you want to create a private channel instead of a public one.', 'bit-pi'),
+
+    'Is Private?' => __('Is Private?', 'bit-pi'),
+
+    'To get access Token, Please Visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api.slack.com/">Slack Console</a>' => __('To get access Token, Please Visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api.slack.com/">Slack Console</a>', 'bit-pi'),
+
+    'Channel' => __('Channel', 'bit-pi'),
+
+    'Select a Channel' => __('Select a Channel', 'bit-pi'),
+
+    'Select a User' => __('Select a User', 'bit-pi'),
+
+    'Specify text of the message to send.' => __('Specify text of the message to send.', 'bit-pi'),
+
+    'If you Switch No, this message will appear to come from you. Direct messages are always sent by bots.' => __('If you Switch No, this message will appear to come from you. Direct messages are always sent by bots.', 'bit-pi'),
+
+    'Send as a bot?' => __('Send as a bot?', 'bit-pi'),
+
+    'Specify the bot name here, Note that the Specified bot name will appear in Slack only if you are authorized with bot token.' => __('Specify the bot name here, Note that the Specified bot name will appear in Slack only if you are authorized with bot token.', 'bit-pi'),
+
+    'Bot Name' => __('Bot Name', 'bit-pi'),
+
+    'Specify the bot icon URL here, Note that the Specified bot icon will appear in Slack only if you are authorized with bot token.' => __('Specify the bot icon URL here, Note that the Specified bot icon will appear in Slack only if you are authorized with bot token.', 'bit-pi'),
+
+    'Bot Icon' => __('Bot Icon', 'bit-pi'),
+
+    'Self specified, this will upload the given image URL to Slack and attach it to the message separately.' => __('Self specified, this will upload the given image URL to Slack and attach it to the message separately.', 'bit-pi'),
+
+    'Attach Image by URL' => __('Attach Image by URL', 'bit-pi'),
+
+    'Enable to automatically expand links in this message. For example: turn a YouTube link into a playable widget.' => __('Enable to automatically expand links in this message. For example: turn a YouTube link into a playable widget.', 'bit-pi'),
+
+    'Is Auto Expand Links?' => __('Is Auto Expand Links?', 'bit-pi'),
+
+    'If Switch No, any usernames and channels mentioned would not be linked (or mentioned). Also affects @channel and @group.' => __('If Switch No, any usernames and channels mentioned would not be linked (or mentioned). Also affects @channel and @group.', 'bit-pi'),
+
+    'Link Usernames and Channel Names?' => __('Link Usernames and Channel Names?', 'bit-pi'),
+
+    'Enter the time (as a Unix timestamp) when the message should be sent.' => __('Enter the time (as a Unix timestamp) when the message should be sent.', 'bit-pi'),
+
+    'Schedule At' => __('Schedule At', 'bit-pi'),
+
+    'Select a channel from the list. A bot can\'t post in a private channel if it\'s not a member - you need to invite it to the channel if you are using bot token.' => __('Select a channel from the list. A bot can\'t post in a private channel if it\'s not a member - you need to invite it to the channel if you are using bot token.', 'bit-pi'),
+
+    'If you Switch No, this message will appear to come from you.' => __('If you Switch No, this message will appear to come from you.', 'bit-pi'),
+
+    'Auto-Expand Links?' => __('Auto-Expand Links?', 'bit-pi'),
+
+    'If you want this to be part of a thread, you will need the timestamp (Ts) of the parent message. For example: 1345232312616.1231232.' => __('If you want this to be part of a thread, you will need the timestamp (Ts) of the parent message. For example: 1345232312616.1231232.', 'bit-pi'),
+
+    'Thread' => __('Thread', 'bit-pi'),
+
+    'Enable Broadcast to control whether a threaded reply will also be posted as a visible message in the channel.' => __('Enable Broadcast to control whether a threaded reply will also be posted as a visible message in the channel.', 'bit-pi'),
+
+    'Broadcast Message to Channel?' => __('Broadcast Message to Channel?', 'bit-pi'),
+
+    'Became an affiliate' => __('Became an affiliate', 'bit-pi'),
+
+    'Earned a commission' => __('Earned a commission', 'bit-pi'),
+
+    'Commission-types' => __('Commission-types', 'bit-pi'),
+
+    'Select a commission-type' => __('Select a commission-type', 'bit-pi'),
+
+    'New affiliate created' => __('New affiliate created', 'bit-pi'),
+
+    'New referral affiliate created' => __('New referral affiliate created', 'bit-pi'),
+
+    'Order Status Set To On Hold' => __('Order Status Set To On Hold', 'bit-pi'),
+
+    'Order Status Set To Pending Payment' => __('Order Status Set To Pending Payment', 'bit-pi'),
+
+    'Order Status Set To Processing' => __('Order Status Set To Processing', 'bit-pi'),
+
+    'Order Status Set To Completed' => __('Order Status Set To Completed', 'bit-pi'),
+
+    'Order Status Set To Cancelled' => __('Order Status Set To Cancelled', 'bit-pi'),
+
+    'Order Status Set To Draft' => __('Order Status Set To Draft', 'bit-pi'),
+
+    'Order Status Set To Trash' => __('Order Status Set To Trash', 'bit-pi'),
+
+    'Customer Note Added to Order' => __('Customer Note Added to Order', 'bit-pi'),
+
+    'Customer Note Deleted From Order' => __('Customer Note Deleted From Order', 'bit-pi'),
+
+    'Order Restored' => __('Order Restored', 'bit-pi'),
+
+    'Create a Customer' => __('Create a Customer', 'bit-pi'),
+
+    'Create an Invoice' => __('Create an Invoice', 'bit-pi'),
+
+    'Create a Product' => __('Create a Product', 'bit-pi'),
+
+    'Create a Subscription' => __('Create a Subscription', 'bit-pi'),
+
+    'Create a PaymentIntent' => __('Create a PaymentIntent', 'bit-pi'),
+
+    'Cancel a Subscription' => __('Cancel a Subscription', 'bit-pi'),
+
+    'Retrieve Balance' => __('Retrieve Balance', 'bit-pi'),
+
+    'Retrieve Customer' => __('Retrieve Customer', 'bit-pi'),
+
+    'Retrieve Customer By ID' => __('Retrieve Customer By ID', 'bit-pi'),
+
+    'Retrieve Price' => __('Retrieve Price', 'bit-pi'),
+
+    'Retrieve Subscriptions' => __('Retrieve Subscriptions', 'bit-pi'),
+
+    'Retrieve Subscriptions By Subscription ID' => __('Retrieve Subscriptions By Subscription ID', 'bit-pi'),
+
+    'Retrieve Subscription By Customer ID' => __('Retrieve Subscription By Customer ID', 'bit-pi'),
+
+    'Enter the subscription ID, to cancel the subscription' => __('Enter the subscription ID, to cancel the subscription', 'bit-pi'),
+
+    'Subscription' => __('Subscription', 'bit-pi'),
+
+    'Enter email address of the customer' => __('Enter email address of the customer', 'bit-pi'),
+
+    'Enter description of the customer' => __('Enter description of the customer', 'bit-pi'),
+
+    'Enter the customer full name or business name' => __('Enter the customer full name or business name', 'bit-pi'),
+
+    'Enter phone-number of the customer' => __('Enter phone-number of the customer', 'bit-pi'),
+
+    'Enter address line 1' => __('Enter address line 1', 'bit-pi'),
+
+    'Enter address line 2, (e.g., apartment, suite, unit, or building)' => __('Enter address line 2, (e.g., apartment, suite, unit, or building)', 'bit-pi'),
+
+    'Enter city, district, suburb, town, or village' => __('Enter city, district, suburb, town, or village', 'bit-pi'),
+
+    'city' => __('city', 'bit-pi'),
+
+    'Enter a Two-letter country code (ISO 3166-1 alpha-2) e.g., US, BD' => __('Enter a Two-letter country code (ISO 3166-1 alpha-2) e.g., US, BD', 'bit-pi'),
+
+    'Enter postal-code' => __('Enter postal-code', 'bit-pi'),
+
+    'Enter State, county, province, or region of the customer' => __('Enter State, county, province, or region of the customer', 'bit-pi'),
+
+    'Meta Data' => __('Meta Data', 'bit-pi'),
+
+    'Enter the customer ID for creating invoice' => __('Enter the customer ID for creating invoice', 'bit-pi'),
+
+    'Enter the description of the invoice' => __('Enter the description of the invoice', 'bit-pi'),
+
+    'Select the auto advance option for the invoice' => __('Select the auto advance option for the invoice', 'bit-pi'),
+
+    'Auto advance' => __('Auto advance', 'bit-pi'),
+
+    'Select the collection method of the invoice' => __('Select the collection method of the invoice', 'bit-pi'),
+
+    'Collection Method' => __('Collection Method', 'bit-pi'),
+
+    'Charge automatically' => __('Charge automatically', 'bit-pi'),
+
+    'Send invoice' => __('Send invoice', 'bit-pi'),
+
+    'Either Days Until Due or Due Date must be supplied. The date on which payment for this invoice is due. Enter the time (as a Unix timestamp)' => __('Either Days Until Due or Due Date must be supplied. The date on which payment for this invoice is due. Enter the time (as a Unix timestamp)', 'bit-pi'),
+
+    'Either Days Until Due or Due Date must be supplied. The date on which payment for this invoice is due.' => __('Either Days Until Due or Due Date must be supplied. The date on which payment for this invoice is due.', 'bit-pi'),
+
+    'Days Until Due' => __('Days Until Due', 'bit-pi'),
+
+    'Enter the amount for the PaymentIntent as a numeric value in the smallest unit of the currency. For example, for USD, enter 1000 to represent $10.00.' => __('Enter the amount for the PaymentIntent as a numeric value in the smallest unit of the currency. For example, for USD, enter 1000 to represent $10.00.', 'bit-pi'),
+
+    'Enter the currency for the PaymentIntent using a 3-letter ISO code, e.g., usd, inr etc.' => __('Enter the currency for the PaymentIntent using a 3-letter ISO code, e.g., usd, inr etc.', 'bit-pi'),
+
+    'Enter the customer ID of the payment-intent' => __('Enter the customer ID of the payment-intent', 'bit-pi'),
+
+    'Enter the description of the payment-intent' => __('Enter the description of the payment-intent', 'bit-pi'),
+
+    'Enter the name of the product, which is visible to the customer' => __('Enter the name of the product, which is visible to the customer', 'bit-pi'),
+
+    'Enter the description of the product' => __('Enter the description of the product', 'bit-pi'),
+
+    'Service' => __('Service', 'bit-pi'),
+
+    'Good' => __('Good', 'bit-pi'),
+
+    'Enter the customer ID for creating subscription' => __('Enter the customer ID for creating subscription', 'bit-pi'),
+
+    'Enter the price ID for creating subscription' => __('Enter the price ID for creating subscription', 'bit-pi'),
+
+    'Price' => __('Price', 'bit-pi'),
+
+    'You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://dashboard.stripe.com/account/apikeys">Here</a>. Please click on "Create Secret Key"' => __('You can find credentials from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://dashboard.stripe.com/account/apikeys">Here</a>. Please click on "Create Secret Key"', 'bit-pi'),
+
+    'Payments' => __('Payments', 'bit-pi'),
+
+    'Payment Intent Created' => __('Payment Intent Created', 'bit-pi'),
+
+    'Payment Intent Succeeded' => __('Payment Intent Succeeded', 'bit-pi'),
+
+    'Payment Intent Failed' => __('Payment Intent Failed', 'bit-pi'),
+
+    'Charge Succeeded' => __('Charge Succeeded', 'bit-pi'),
+
+    'Charge Failed' => __('Charge Failed', 'bit-pi'),
+
+    'Charge Refunded' => __('Charge Refunded', 'bit-pi'),
+
+    'Checkout' => __('Checkout', 'bit-pi'),
+
+    'Checkout Session Completed' => __('Checkout Session Completed', 'bit-pi'),
+
+    'Checkout Session Expired' => __('Checkout Session Expired', 'bit-pi'),
+
+    'Invoices' => __('Invoices', 'bit-pi'),
+
+    'Invoice Finalized' => __('Invoice Finalized', 'bit-pi'),
+
+    'Invoice Paid' => __('Invoice Paid', 'bit-pi'),
+
+    'Invoice Payment Failed' => __('Invoice Payment Failed', 'bit-pi'),
+
+    'Invoice Sent' => __('Invoice Sent', 'bit-pi'),
+
+    'Subscriptions' => __('Subscriptions', 'bit-pi'),
+
+    'Subscription Created' => __('Subscription Created', 'bit-pi'),
+
+    'Subscription Updated' => __('Subscription Updated', 'bit-pi'),
+
+    'Subscription Deleted' => __('Subscription Deleted', 'bit-pi'),
+
+    'Subscription Trial Will End' => __('Subscription Trial Will End', 'bit-pi'),
+
+    'Customers' => __('Customers', 'bit-pi'),
+
+    'Customer Deleted' => __('Customer Deleted', 'bit-pi'),
+
+    'Products & Prices' => __('Products & Prices', 'bit-pi'),
+
+    'Price Created' => __('Price Created', 'bit-pi'),
+
+    'Price Updated' => __('Price Updated', 'bit-pi'),
+
+    'Payouts' => __('Payouts', 'bit-pi'),
+
+    'Payout Created' => __('Payout Created', 'bit-pi'),
+
+    'Payout Paid' => __('Payout Paid', 'bit-pi'),
+
+    'Payout Failed' => __('Payout Failed', 'bit-pi'),
+
+    'Transfers' => __('Transfers', 'bit-pi'),
+
+    'Transfer Created' => __('Transfer Created', 'bit-pi'),
+
+    'Transfer Failed' => __('Transfer Failed', 'bit-pi'),
+
+    'Enter email ID to retrieve the corresponding customers' => __('Enter email ID to retrieve the corresponding customers', 'bit-pi'),
+
+    'Enter Customer ID to retrieve the corresponding customers' => __('Enter Customer ID to retrieve the corresponding customers', 'bit-pi'),
+
+    'Enter subscription ID to retrieve the subscription' => __('Enter subscription ID to retrieve the subscription', 'bit-pi'),
+
+    'Subscription ID' => __('Subscription ID', 'bit-pi'),
+
+    'Enter customer ID to retrieve the subscription' => __('Enter customer ID to retrieve the subscription', 'bit-pi'),
+
+    'Select an event, that will attach to the webhook. The webhook will be triggered when the selected event occurs in stripe.' => __('Select an event, that will attach to the webhook. The webhook will be triggered when the selected event occurs in stripe.', 'bit-pi'),
+
+    '**Guide**: Create a Webhook endpoint, copy the URL, and add it to your Suite Dash' => __('**Guide**: Create a Webhook endpoint, copy the URL, and add it to your Suite Dash', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    '[Webhook Integration](%s) settings' => __('[Webhook Integration](%s) settings', 'bit-pi'),
+
+    '. Then, select the desired events.' => __('. Then, select the desired events.', 'bit-pi'),
+
+    'Get Contacts' => __('Get Contacts', 'bit-pi'),
+
+    'Create a Company' => __('Create a Company', 'bit-pi'),
+
+    'Get Companies' => __('Get Companies', 'bit-pi'),
+
+    'Update a Company' => __('Update a Company', 'bit-pi'),
+
+    'Subscribe Contact to Marketing' => __('Subscribe Contact to Marketing', 'bit-pi'),
+
+    'Subscription Canceled' => __('Subscription Canceled', 'bit-pi'),
+
+    'Subscription Expired' => __('Subscription Expired', 'bit-pi'),
+
+    'Subscription Unpaid' => __('Subscription Unpaid', 'bit-pi'),
+
+    'Project Created' => __('Project Created', 'bit-pi'),
+
+    'Project Updated' => __('Project Updated', 'bit-pi'),
+
+    'Project Deleted' => __('Project Deleted', 'bit-pi'),
+
+    'Client' => __('Client', 'bit-pi'),
+
+    'Select a Role' => __('Select a Role', 'bit-pi'),
+
+    'Select To Create Contact if not Exists' => __('Select To Create Contact if not Exists', 'bit-pi'),
+
+    'Contact Field Map' => __('Contact Field Map', 'bit-pi'),
+
+    'Chose Company' => __('Chose Company', 'bit-pi'),
+
+    'Get all Company' => __('Get all Company', 'bit-pi'),
+
+    'Get Specific Company' => __('Get Specific Company', 'bit-pi'),
+
+    'Chose Company type' => __('Chose Company type', 'bit-pi'),
+
+    'Page number must be a numeric value.' => __('Page number must be a numeric value.', 'bit-pi'),
+
+    'Page Number' => __('Page Number', 'bit-pi'),
+
+    'Chose Contacts' => __('Chose Contacts', 'bit-pi'),
+
+    'Get all Contact' => __('Get all Contact', 'bit-pi'),
+
+    'Get Specific Contact' => __('Get Specific Contact', 'bit-pi'),
+
+    'Chose contact type' => __('Chose contact type', 'bit-pi'),
+
+    'Select a Contact' => __('Select a Contact', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.suitedash.com/integrations/publicApi">SuiteDash Api Settings</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.suitedash.com/integrations/publicApi">SuiteDash Api Settings</a>', 'bit-pi'),
+
+    'SuiteDash API' => __('SuiteDash API', 'bit-pi'),
+
+    'Name Prefix' => __('Name Prefix', 'bit-pi'),
+
+    'Primary Email' => __('Primary Email', 'bit-pi'),
+
+    'Home Email' => __('Home Email', 'bit-pi'),
+
+    'Work Email' => __('Work Email', 'bit-pi'),
+
+    'Primary Phone' => __('Primary Phone', 'bit-pi'),
+
+    'Shop Phone' => __('Shop Phone', 'bit-pi'),
+
+    'Background Info' => __('Background Info', 'bit-pi'),
+
+    'Full Address' => __('Full Address', 'bit-pi'),
+
+    'ZIP / Postal Code' => __('ZIP / Postal Code', 'bit-pi'),
+
+    'Category Name' => __('Category Name', 'bit-pi'),
+
+    'Audiences ID' => __('Audiences ID', 'bit-pi'),
+
+    'Subscriber #{COUNT}' => __('Subscriber #{COUNT}', 'bit-pi'),
+
+    'Company Field Map' => __('Company Field Map', 'bit-pi'),
+
+    'User revoked product purchase' => __('User revoked product purchase', 'bit-pi'),
+
+    'User unrevoked product purchase' => __('User unrevoked product purchase', 'bit-pi'),
+
+    'Checkout Confirmed' => __('Checkout Confirmed', 'bit-pi'),
+
+    'New Comment On Site' => __('New Comment On Site', 'bit-pi'),
+
+    'Comment Marked As Resolved' => __('Comment Marked As Resolved', 'bit-pi'),
+
+    'Add User to Access Group' => __('Add User to Access Group', 'bit-pi'),
+
+    'Add a user to one or more access groups in SureMembers.' => __('Add a user to one or more access groups in SureMembers.', 'bit-pi'),
+
+    'Remove User from Access Group' => __('Remove User from Access Group', 'bit-pi'),
+
+    'Remove a user from one or more access groups in SureMembers.' => __('Remove a user from one or more access groups in SureMembers.', 'bit-pi'),
+
+    'User Added To Access Group' => __('User Added To Access Group', 'bit-pi'),
+
+    'User Removed From Access Group' => __('User Removed From Access Group', 'bit-pi'),
+
+    'Access Group Updated' => __('Access Group Updated', 'bit-pi'),
+
+    'Enter the email address of the user you want to integrate to access groups.' => __('Enter the email address of the user you want to integrate to access groups.', 'bit-pi'),
+
+    'Select one or more access groups to integrate the user into.' => __('Select one or more access groups to integrate the user into.', 'bit-pi'),
+
+    'Select Access Groups' => __('Select Access Groups', 'bit-pi'),
+
+    'You can get your API key from <a class="text-blue-600 underline" href="https://systeme.io/dashboard/profile/public-api-settings" target="_blank" rel="noopener noreferrer nofollow">here</a>' => __('You can get your API key from <a class="text-blue-600 underline" href="https://systeme.io/dashboard/profile/public-api-settings" target="_blank" rel="noopener noreferrer nofollow">here</a>', 'bit-pi'),
+
+    'Add Member to Team' => __('Add Member to Team', 'bit-pi'),
+
+    'This action will add a member to a team.' => __('This action will add a member to a team.', 'bit-pi'),
+
+    'Remove Member from Team' => __('Remove Member from Team', 'bit-pi'),
+
+    'This action will remove a member from a team.' => __('This action will remove a member from a team.', 'bit-pi'),
+
+    'Invite User to Team' => __('Invite User to Team', 'bit-pi'),
+
+    'This action will invite a user to join a team.' => __('This action will invite a user to join a team.', 'bit-pi'),
+
+    'Update Member Role' => __('Update Member Role', 'bit-pi'),
+
+    'This action will update a team member\'s role.' => __('This action will update a team member\'s role.', 'bit-pi'),
+
+    'Cancel Invitation' => __('Cancel Invitation', 'bit-pi'),
+
+    'This action will cancel a pending team invitation.' => __('This action will cancel a pending team invitation.', 'bit-pi'),
+
+    'Get Team by ID' => __('Get Team by ID', 'bit-pi'),
+
+    'Want to see team details? Just hit **Test Run** to fetch it.' => __('Want to see team details? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Get All Teams' => __('Get All Teams', 'bit-pi'),
+
+    'Want to see all teams? Just hit **Test Run** to fetch them.' => __('Want to see all teams? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Team Members' => __('Get Team Members', 'bit-pi'),
+
+    'Want to see team members? Just hit **Test Run** to fetch them.' => __('Want to see team members? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Team Invitations' => __('Get Team Invitations', 'bit-pi'),
+
+    'Want to see team invitations? Just hit **Test Run** to fetch them.' => __('Want to see team invitations? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Team Created' => __('Team Created', 'bit-pi'),
+
+    'Team Updated' => __('Team Updated', 'bit-pi'),
+
+    'Team Created from Order' => __('Team Created from Order', 'bit-pi'),
+
+    'Team Meta Processed' => __('Team Meta Processed', 'bit-pi'),
+
+    'Member Added to Team' => __('Member Added to Team', 'bit-pi'),
+
+    'Before Add Member to Team' => __('Before Add Member to Team', 'bit-pi'),
+
+    'Member Removed from Team' => __('Member Removed from Team', 'bit-pi'),
+
+    'Before Remove Member from Team' => __('Before Remove Member from Team', 'bit-pi'),
+
+    'Member Role Updated' => __('Member Role Updated', 'bit-pi'),
+
+    'User Invited to Team' => __('User Invited to Team', 'bit-pi'),
+
+    'Before Invite User to Team' => __('Before Invite User to Team', 'bit-pi'),
+
+    'Invitation Created' => __('Invitation Created', 'bit-pi'),
+
+    'User Joined Team' => __('User Joined Team', 'bit-pi'),
+
+    'Before User Joins Team' => __('Before User Joins Team', 'bit-pi'),
+
+    'Select the team' => __('Select the team', 'bit-pi'),
+
+    'Select Team' => __('Select Team', 'bit-pi'),
+
+    'Enter the user email' => __('Enter the user email', 'bit-pi'),
+
+    'Select the member role' => __('Select the member role', 'bit-pi'),
+
+    'Member Role' => __('Member Role', 'bit-pi'),
+
+    'Invitation ID' => __('Invitation ID', 'bit-pi'),
+
+    'Enter the invitation ID' => __('Enter the invitation ID', 'bit-pi'),
+
+    'Team ID' => __('Team ID', 'bit-pi'),
+
+    'Enter the team ID' => __('Enter the team ID', 'bit-pi'),
+
+    'Enter the user email to remove' => __('Enter the user email to remove', 'bit-pi'),
+
+    'Select the new role' => __('Select the new role', 'bit-pi'),
+
+    'New Role' => __('New Role', 'bit-pi'),
+
+    'Send Text Message or a Reply' => __('Send Text Message or a Reply', 'bit-pi'),
+
+    'Send Poll' => __('Send Poll', 'bit-pi'),
+
+    'Send Contact' => __('Send Contact', 'bit-pi'),
+
+    'Create Invite Link' => __('Create Invite Link', 'bit-pi'),
+
+    'Revoke Invite Link' => __('Revoke Invite Link', 'bit-pi'),
+
+    'Ban User' => __('Ban User', 'bit-pi'),
+
+    'Unban User' => __('Unban User', 'bit-pi'),
+
+    'Send Media' => __('Send Media', 'bit-pi'),
+
+    'All Updates' => __('All Updates', 'bit-pi'),
+
+    'Watch Callback Query' => __('Watch Callback Query', 'bit-pi'),
+
+    'Watch Channel Post' => __('Watch Channel Post', 'bit-pi'),
+
+    'Watch Edited Channel Post' => __('Watch Edited Channel Post', 'bit-pi'),
+
+    'Watch Edited Message' => __('Watch Edited Message', 'bit-pi'),
+
+    'Watch Inline Query' => __('Watch Inline Query', 'bit-pi'),
+
+    'Watch Message' => __('Watch Message', 'bit-pi'),
+
+    'Watch Poll' => __('Watch Poll', 'bit-pi'),
+
+    'Watch Pre-Checkout Query' => __('Watch Pre-Checkout Query', 'bit-pi'),
+
+    'Watch Shipping Query' => __('Watch Shipping Query', 'bit-pi'),
+
+    'Enter the Chat ID with the prefix 100 here. For example, if your channel ID is -155545555, then the chat ID will be -100155545555 or the username of the target channel (in the format @channelusername or @supergroupusername).' => __('Enter the Chat ID with the prefix 100 here. For example, if your channel ID is -155545555, then the chat ID will be -100155545555 or the username of the target channel (in the format @channelusername or @supergroupusername).', 'bit-pi'),
+
+    'Chat ID' => __('Chat ID', 'bit-pi'),
+
+    'The invite link to revoke.' => __('The invite link to revoke.', 'bit-pi'),
+
+    'Ban Until' => __('Ban Until', 'bit-pi'),
+
+    'Invite link name. Must be at most 32 characters long.' => __('Invite link name. Must be at most 32 characters long.', 'bit-pi'),
+
+    'Provide point in time (Unix timestamp) when the link will expire.' => __('Provide point in time (Unix timestamp) when the link will expire.', 'bit-pi'),
+
+    'Expire Date' => __('Expire Date', 'bit-pi'),
+
+    'Maximum number of users that can be members of the chat simultaneously after joining the chat via this invite link; 1-99999' => __('Maximum number of users that can be members of the chat simultaneously after joining the chat via this invite link; 1-99999', 'bit-pi'),
+
+    'Choose Yes, if users joining the chat via the link need to be approved by chat administrators.' => __('Choose Yes, if users joining the chat via the link need to be approved by chat administrators.', 'bit-pi'),
+
+    'Creates Join Request' => __('Creates Join Request', 'bit-pi'),
+
+    'Choose to disable notification' => __('Choose to disable notification', 'bit-pi'),
+
+    'Option 1' => __('Option 1', 'bit-pi'),
+
+    'Option 2' => __('Option 2', 'bit-pi'),
+
+    'Option 3' => __('Option 3', 'bit-pi'),
+
+    'Option 4' => __('Option 4', 'bit-pi'),
+
+    'Option 5' => __('Option 5', 'bit-pi'),
+
+    'Option 6' => __('Option 6', 'bit-pi'),
+
+    'Option 7' => __('Option 7', 'bit-pi'),
+
+    'Option 8' => __('Option 8', 'bit-pi'),
+
+    'Option 9' => __('Option 9', 'bit-pi'),
+
+    'Option 10' => __('Option 10', 'bit-pi'),
+
+    'For API token setup instructions <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://core.telegram.org/bots/features#botfather">Click Here</a>' => __('For API token setup instructions <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://core.telegram.org/bots/features#botfather">Click Here</a>', 'bit-pi'),
+
+    'Invite Link' => __('Invite Link', 'bit-pi'),
+
+    'Contact Phone Number' => __('Contact Phone Number', 'bit-pi'),
+
+    'Contact First Name' => __('Contact First Name', 'bit-pi'),
+
+    'Contact Last Name' => __('Contact Last Name', 'bit-pi'),
+
+    'Choose yes to send the message silently. Users will receive a notification with no sound.' => __('Choose yes to send the message silently. Users will receive a notification with no sound.', 'bit-pi'),
+
+    'Disable Notifications' => __('Disable Notifications', 'bit-pi'),
+
+    'Choose yes if you want to protects the contents of the sent message from forwarding and saving.' => __('Choose yes if you want to protects the contents of the sent message from forwarding and saving.', 'bit-pi'),
+
+    'Protect Content?' => __('Protect Content?', 'bit-pi'),
+
+    'Choose Protect Content' => __('Choose Protect Content', 'bit-pi'),
+
+    'Chose Media Type' => __('Chose Media Type', 'bit-pi'),
+
+    'Photo' => __('Photo', 'bit-pi'),
+
+    'Audio' => __('Audio', 'bit-pi'),
+
+    'Select Media Type' => __('Select Media Type', 'bit-pi'),
+
+    'File URL' => __('File URL', 'bit-pi'),
+
+    'Enter the caption.' => __('Enter the caption.', 'bit-pi'),
+
+    'Caption Text' => __('Caption Text', 'bit-pi'),
+
+    'Select Markdown-style or HTML-style of the text, if you want Telegram apps to show bold, italic, fixed-width text or inline URLs in your bots message.' => __('Select Markdown-style or HTML-style of the text, if you want Telegram apps to show bold, italic, fixed-width text or inline URLs in your bots message.', 'bit-pi'),
+
+    'Caption Text Format' => __('Caption Text Format', 'bit-pi'),
+
+    'HTML' => __('HTML', 'bit-pi'),
+
+    'Markdown' => __('Markdown', 'bit-pi'),
+
+    'Choose if to send the message silently. iOS users will not receive a notification,Android users will receive  notification with no sound.' => __('Choose if to send the message silently. iOS users will not receive a notification,Android users will receive  notification with no sound.', 'bit-pi'),
+
+    'Enter the message text to send.' => __('Enter the message text to send.', 'bit-pi'),
+
+    'Text Message' => __('Text Message', 'bit-pi'),
+
+    'Enter Message Thread ID. Unique identifier for the target message thread (topic) of the forum. For forum supergroups only.' => __('Enter Message Thread ID. Unique identifier for the target message thread (topic) of the forum. For forum supergroups only.', 'bit-pi'),
+
+    'Message Thread ID' => __('Message Thread ID', 'bit-pi'),
+
+    'Parse Mode' => __('Parse Mode', 'bit-pi'),
+
+    'Select Parse Mode' => __('Select Parse Mode', 'bit-pi'),
+
+    'Choose to disable link previews for links in this message.' => __('Choose to disable link previews for links in this message.', 'bit-pi'),
+
+    'Disable Link Previews' => __('Disable Link Previews', 'bit-pi'),
+
+    'Choose to disable Link Previews' => __('Choose to disable Link Previews', 'bit-pi'),
+
+    'Pass Yes if the message should be sent even if the specified replied-to message is not found.' => __('Pass Yes if the message should be sent even if the specified replied-to message is not found.', 'bit-pi'),
+
+    'Advance Setting For Reply Message' => __('Advance Setting For Reply Message', 'bit-pi'),
+
+    'Select a Feature' => __('Select a Feature', 'bit-pi'),
+
+    'Enter the ID of the original message.' => __('Enter the ID of the original message.', 'bit-pi'),
+
+    'Original Message ID' => __('Original Message ID', 'bit-pi'),
+
+    'Add Reply Markup Buttons' => __('Add Reply Markup Buttons', 'bit-pi'),
+
+    'Button Label' => __('Button Label', 'bit-pi'),
+
+    'Button Link' => __('Button Link', 'bit-pi'),
+
+    'Button #{COUNT}' => __('Button #{COUNT}', 'bit-pi'),
+
+    'Reply Message Buttons' => __('Reply Message Buttons', 'bit-pi'),
+
+    'Poll Type' => __('Poll Type', 'bit-pi'),
+
+    'Regular' => __('Regular', 'bit-pi'),
+
+    'Quiz' => __('Quiz', 'bit-pi'),
+
+    'Enter the poll question. Character Limit : 1-300 E.g. First day of the week?' => __('Enter the poll question. Character Limit : 1-300 E.g. First day of the week?', 'bit-pi'),
+
+    'Add Options' => __('Add Options', 'bit-pi'),
+
+    'Option' => __('Option', 'bit-pi'),
+
+    'Enter Text' => __('Enter Text', 'bit-pi'),
+
+    'Option #{COUNT}' => __('Option #{COUNT}', 'bit-pi'),
+
+    'Option Fields' => __('Option Fields', 'bit-pi'),
+
+    'Choose yes, if the poll allows multiple answers, ignored for polls in quiz mode. Defalut value is no.' => __('Choose yes, if the poll allows multiple answers, ignored for polls in quiz mode. Defalut value is no.', 'bit-pi'),
+
+    'Is Anonymous' => __('Is Anonymous', 'bit-pi'),
+
+    'Select is Anonymous' => __('Select is Anonymous', 'bit-pi'),
+
+    'Allows Multiple Answers?' => __('Allows Multiple Answers?', 'bit-pi'),
+
+    'Select Multiple answers' => __('Select Multiple answers', 'bit-pi'),
+
+    'Correct Option' => __('Correct Option', 'bit-pi'),
+
+    'Select Correct Option' => __('Select Correct Option', 'bit-pi'),
+
+    'Enter the text that is shown when a user chooses an incorrect answer or taps on the lamp icon in a quiz-style poll, 0-200 characters with at most 2 line feeds after entities parsing.' => __('Enter the text that is shown when a user chooses an incorrect answer or taps on the lamp icon in a quiz-style poll, 0-200 characters with at most 2 line feeds after entities parsing.', 'bit-pi'),
+
+    'Answer Explanation' => __('Answer Explanation', 'bit-pi'),
+
+    'Enter the point in time (Unix timestamp) when the poll will be automatically closed. Must be at least 5 seconds and no more than 600 seconds in the future.' => __('Enter the point in time (Unix timestamp) when the poll will be automatically closed. Must be at least 5 seconds and no more than 600 seconds in the future.', 'bit-pi'),
+
+    'Closed Date' => __('Closed Date', 'bit-pi'),
+
+    'Select the events you want to trigger.To trigger all together, select only "All Updates" from the dropdown.' => __('Select the events you want to trigger.To trigger all together, select only "All Updates" from the dropdown.', 'bit-pi'),
+
+    '**When Trigger**: A form is submitted. This trigger fires when a user submits a Thrive Leads form.' => __('**When Trigger**: A form is submitted. This trigger fires when a user submits a Thrive Leads form.', 'bit-pi'),
+
+    'Registration Form Submitted' => __('Registration Form Submitted', 'bit-pi'),
+
+    '**When Trigger**: A registration form is submitted. This trigger fires when a user submits a Thrive Leads registration form and a WordPress user is created.' => __('**When Trigger**: A registration form is submitted. This trigger fires when a user submits a Thrive Leads registration form and a WordPress user is created.', 'bit-pi'),
+
+    'Contact Sent From Bot' => __('Contact Sent From Bot', 'bit-pi'),
+
+    'Enroll User in Course' => __('Enroll User in Course', 'bit-pi'),
+
+    'List Enrolled Users' => __('List Enrolled Users', 'bit-pi'),
+
+    'Mark Course Complete' => __('Mark Course Complete', 'bit-pi'),
+
+    'Mark Lesson Complete' => __('Mark Lesson Complete', 'bit-pi'),
+
+    'Attempted (submitted) a quiz' => __('Attempted (submitted) a quiz', 'bit-pi'),
+
+    'Achieved target percentage on a quiz' => __('Achieved target percentage on a quiz', 'bit-pi'),
+
+    'Course' => __('Course', 'bit-pi'),
+
+    'Enter the email address of the user you want to enroll in the course. Leave empty to use current user email.' => __('Enter the email address of the user you want to enroll in the course. Leave empty to use current user email.', 'bit-pi'),
+
+    'Enter the User ID of the user who completed the course.' => __('Enter the User ID of the user who completed the course.', 'bit-pi'),
+
+    'Lesson' => __('Lesson', 'bit-pi'),
+
+    'Enter the email address of the user. Leave empty to use current user email.' => __('Enter the email address of the user. Leave empty to use current user email.', 'bit-pi'),
+
+    'Enter the email address of the user you want to unenroll from the course. Leave empty to use current user email.' => __('Enter the email address of the user you want to unenroll from the course. Leave empty to use current user email.', 'bit-pi'),
+
+    'Send SMS' => __('Send SMS', 'bit-pi'),
+
+    'Get all Messages' => __('Get all Messages', 'bit-pi'),
+
+    'Cell Phone' => __('Cell Phone', 'bit-pi'),
+
+    'You can only make calls from phone numbers that you\'ve verified or purchased from Twilio.' => __('You can only make calls from phone numbers that you\'ve verified or purchased from Twilio.', 'bit-pi'),
+
+    'Get a Call' => __('Get a Call', 'bit-pi'),
+
+    'Get all Calls' => __('Get all Calls', 'bit-pi'),
+
+    'Enter the sender\'s phone number where to call from.' => __('Enter the sender\'s phone number where to call from.', 'bit-pi'),
+
+    'Sender Phone Number' => __('Sender Phone Number', 'bit-pi'),
+
+    'Enter the recipient phone number to call (in E.164 format, e.g., +1234567890).' => __('Enter the recipient phone number to call (in E.164 format, e.g., +1234567890).', 'bit-pi'),
+
+    'Recipient Phone Number' => __('Recipient Phone Number', 'bit-pi'),
+
+    'Enter the message to be spoken during the call.' => __('Enter the message to be spoken during the call.', 'bit-pi'),
+
+    'Select the language for the voice call.' => __('Select the language for the voice call.', 'bit-pi'),
+
+    'English' => __('English', 'bit-pi'),
+
+    'Spanish' => __('Spanish', 'bit-pi'),
+
+    'French' => __('French', 'bit-pi'),
+
+    'German' => __('German', 'bit-pi'),
+
+    'Italian' => __('Italian', 'bit-pi'),
+
+    'Portuguese' => __('Portuguese', 'bit-pi'),
+
+    'Russian' => __('Russian', 'bit-pi'),
+
+    'Japanese' => __('Japanese', 'bit-pi'),
+
+    'Korean' => __('Korean', 'bit-pi'),
+
+    'Chinese' => __('Chinese', 'bit-pi'),
+
+    'Select Language' => __('Select Language', 'bit-pi'),
+
+    'Select the voice gender for the call.' => __('Select the voice gender for the call.', 'bit-pi'),
+
+    'Voice' => __('Voice', 'bit-pi'),
+
+    'Man' => __('Man', 'bit-pi'),
+
+    'Woman' => __('Woman', 'bit-pi'),
+
+    'Select Voice' => __('Select Voice', 'bit-pi'),
+
+    'Enable to Filter out calls with phone numbers' => __('Enable to Filter out calls with phone numbers', 'bit-pi'),
+
+    'Filter with Phone Numbers' => __('Filter with Phone Numbers', 'bit-pi'),
+
+    'Enter the sender\'s phone number (e.g., +1234567890).' => __('Enter the sender\'s phone number (e.g., +1234567890).', 'bit-pi'),
+
+    'Enter the recipient phone number (e.g., +1234567890).' => __('Enter the recipient phone number (e.g., +1234567890).', 'bit-pi'),
+
+    'Set the page size to limit the number of calls fetched.' => __('Set the page size to limit the number of calls fetched.', 'bit-pi'),
+
+    'Enable to Filter out messages with phone numbers' => __('Enable to Filter out messages with phone numbers', 'bit-pi'),
+
+    'Set the page size to limit the number of messages fetched.' => __('Set the page size to limit the number of messages fetched.', 'bit-pi'),
+
+    'Enter the Call ID that you want to Get' => __('Enter the Call ID that you want to Get', 'bit-pi'),
+
+    'Call ID' => __('Call ID', 'bit-pi'),
+
+    'Enter the message ID that you want to Get' => __('Enter the message ID that you want to Get', 'bit-pi'),
+
+    'We have attached the webhook to your Twilio.' => __('We have attached the webhook to your Twilio.', 'bit-pi'),
+
+    'Failed to attach webhook to Twilio. Please recheck your Phone Number ID' => __('Failed to attach webhook to Twilio. Please recheck your Phone Number ID', 'bit-pi'),
+
+    'Failed to fetch message services' => __('Failed to fetch message services', 'bit-pi'),
+
+    'You can find your Twilio Account SID and Auth Token from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.twilio.com/console">Twilio Console</a>.' => __('You can find your Twilio Account SID and Auth Token from <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://www.twilio.com/console">Twilio Console</a>.', 'bit-pi'),
+
+    'Twilio Credentials' => __('Twilio Credentials', 'bit-pi'),
+
+    'Enable to use Message Service instead of Phone Number' => __('Enable to use Message Service instead of Phone Number', 'bit-pi'),
+
+    'Use Message Service' => __('Use Message Service', 'bit-pi'),
+
+    'Enter the Sender Phone Number (e.g., +1234567890).' => __('Enter the Sender Phone Number (e.g., +1234567890).', 'bit-pi'),
+
+    'Select a Message Service to send SMS from.' => __('Select a Message Service to send SMS from.', 'bit-pi'),
+
+    'Message Service' => __('Message Service', 'bit-pi'),
+
+    'Select Message Service' => __('Select Message Service', 'bit-pi'),
+
+    'Enter the message you want to send.' => __('Enter the message you want to send.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor incoming voice calls.' => __('Enter the Phone Number ID for the Twilio number you want to monitor incoming voice calls.', 'bit-pi'),
+
+    'Phone Number ID' => __('Phone Number ID', 'bit-pi'),
+
+    'Please enter Phone Number ID.' => __('Please enter Phone Number ID.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor.' => __('Enter the Phone Number ID for the Twilio number you want to monitor.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor incoming SMS messages.' => __('Enter the Phone Number ID for the Twilio number you want to monitor incoming SMS messages.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor recording updates.' => __('Enter the Phone Number ID for the Twilio number you want to monitor recording updates.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor SMS status.' => __('Enter the Phone Number ID for the Twilio number you want to monitor SMS status.', 'bit-pi'),
+
+    'Enter the Phone Number ID for the Twilio number you want to monitor transcriptions.' => __('Enter the Phone Number ID for the Twilio number you want to monitor transcriptions.', 'bit-pi'),
+
+    'User Login via Form' => __('User Login via Form', 'bit-pi'),
+
+    'User Registration Complete' => __('User Registration Complete', 'bit-pi'),
+
+    'User Role Change' => __('User Role Change', 'bit-pi'),
+
+    'Survey Response' => __('Survey Response', 'bit-pi'),
+
+    'Collection New Post Created' => __('Collection New Post Created', 'bit-pi'),
+
+    'Collection Post Updated' => __('Collection Post Updated', 'bit-pi'),
+
+    'New Profile Created' => __('New Profile Created', 'bit-pi'),
+
+    'Profile Approved' => __('Profile Approved', 'bit-pi'),
+
+    'Profile Rejected' => __('Profile Rejected', 'bit-pi'),
+
+    'Post Submitted' => __('Post Submitted', 'bit-pi'),
+
+    'Post Updated' => __('Post Updated', 'bit-pi'),
+
+    'Post Approved' => __('Post Approved', 'bit-pi'),
+
+    'Post Rejected' => __('Post Rejected', 'bit-pi'),
+
+    'Post Reviewed' => __('Post Reviewed', 'bit-pi'),
+
+    'User Receives Message' => __('User Receives Message', 'bit-pi'),
+
+    'User Registered for Membership' => __('User Registered for Membership', 'bit-pi'),
+
+    'Membership Plan Activated' => __('Membership Plan Activated', 'bit-pi'),
+
+    'Membership Plan Switched' => __('Membership Plan Switched', 'bit-pi'),
+
+    'Membership Plan Canceled' => __('Membership Plan Canceled', 'bit-pi'),
+
+    'New Comment' => __('New Comment', 'bit-pi'),
+
+    'Comment New Reply' => __('Comment New Reply', 'bit-pi'),
+
+    'Profile New Wall Post' => __('Profile New Wall Post', 'bit-pi'),
+
+    'New Wall Post by User' => __('New Wall Post by User', 'bit-pi'),
+
+    'New Order Placed' => __('New Order Placed', 'bit-pi'),
+
+    'Order Approved by Vendor' => __('Order Approved by Vendor', 'bit-pi'),
+
+    'Order Declined by Vendor' => __('Order Declined by Vendor', 'bit-pi'),
+
+    'Order Canceled by Customer' => __('Order Canceled by Customer', 'bit-pi'),
+
+    'Orders Claim Listing' => __('Orders Claim Listing', 'bit-pi'),
+
+    'Order Promotion Activated' => __('Order Promotion Activated', 'bit-pi'),
+
+    'Order Promotion Canceled' => __('Order Promotion Canceled', 'bit-pi'),
+
+    'Profile Reviewed' => __('Profile Reviewed', 'bit-pi'),
+
+    'Users Timeline Approved' => __('Users Timeline Approved', 'bit-pi'),
+
+    'Users Timeline Created' => __('Users Timeline Created', 'bit-pi'),
+
+    'Comment Liked' => __('Comment Liked', 'bit-pi'),
+
+    'Post Liked' => __('Post Liked', 'bit-pi'),
+
+    'Post Quoted' => __('Post Quoted', 'bit-pi'),
+
+    'Post Reposted' => __('Post Reposted', 'bit-pi'),
+
+    'User Mentioned In Comment' => __('User Mentioned In Comment', 'bit-pi'),
+
+    'User Mentioned In Post' => __('User Mentioned In Post', 'bit-pi'),
+
+    'Post Followed' => __('Post Followed', 'bit-pi'),
+
+    'Post Unfollowed' => __('Post Unfollowed', 'bit-pi'),
+
+    'Posts' => __('Posts', 'bit-pi'),
+
+    'Select a post' => __('Select a post', 'bit-pi'),
+
+    'Booking created' => __('Booking created', 'bit-pi'),
+
+    'Booking confirmed' => __('Booking confirmed', 'bit-pi'),
+
+    'Booking changed from unpaid to paid' => __('Booking changed from unpaid to paid', 'bit-pi'),
+
+    'Booking status changed' => __('Booking status changed', 'bit-pi'),
+
+    'Outgoing Webhook' => __('Outgoing Webhook', 'bit-pi'),
+
+    'Incoming Webhook' => __('Incoming Webhook', 'bit-pi'),
+
+    'Send Template Message' => __('Send Template Message', 'bit-pi'),
+
+    'Send Message' => __('Send Message', 'bit-pi'),
+
+    'Send Document' => __('Send Document', 'bit-pi'),
+
+    'Send Image' => __('Send Image', 'bit-pi'),
+
+    'Send Audio' => __('Send Audio', 'bit-pi'),
+
+    'Send Video' => __('Send Video', 'bit-pi'),
+
+    'Send Sticker' => __('Send Sticker', 'bit-pi'),
+
+    'Send Location' => __('Send Location', 'bit-pi'),
+
+    'To get access token and business ID information, please visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.facebook.com/docs/whatsapp/business-management-api/get-started">WhatsApp Business API</a>' => __('To get access token and business ID information, please visit <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://developers.facebook.com/docs/whatsapp/business-management-api/get-started">WhatsApp Business API</a>', 'bit-pi'),
+
+    'WhatsApp Business API' => __('WhatsApp Business API', 'bit-pi'),
+
+    'Business ID' => __('Business ID', 'bit-pi'),
+
+    'Enter the recipient phone number in international format with country code, without using \' + \'. Ex: 919822012345. you must preregister the receiver\'s phone number in Meta\'s developer console.' => __('Enter the recipient phone number in international format with country code, without using \' + \'. Ex: 919822012345. you must preregister the receiver\'s phone number in Meta\'s developer console.', 'bit-pi'),
+
+    'Enter the video URL. WhatsApp API supports only H.264 + AAC encoded videos in .3gp or .mp4 formats with a maximum file size of 16 MB.' => __('Enter the video URL. WhatsApp API supports only H.264 + AAC encoded videos in .3gp or .mp4 formats with a maximum file size of 16 MB.', 'bit-pi'),
+
+    'Audio URL' => __('Audio URL', 'bit-pi'),
+
+    'Enter the document URL. which supports TXT, Excel, Word, PowerPoint, and PDF files up to 100 MB.' => __('Enter the document URL. which supports TXT, Excel, Word, PowerPoint, and PDF files up to 100 MB.', 'bit-pi'),
+
+    'Document URL' => __('Document URL', 'bit-pi'),
+
+    'Enter the caption you want to send with the Document.' => __('Enter the caption you want to send with the Document.', 'bit-pi'),
+
+    'Enter the File Name you want to send with the Document.' => __('Enter the File Name you want to send with the Document.', 'bit-pi'),
+
+    'Enter the image ULR. Which supports sending JPEG and PNG images via URL, with a maximum file size of 5 MB.' => __('Enter the image ULR. Which supports sending JPEG and PNG images via URL, with a maximum file size of 5 MB.', 'bit-pi'),
+
+    'Enter the caption you want to send with the Image.' => __('Enter the caption you want to send with the Image.', 'bit-pi'),
+
+    'Enter the latitude of the location in decimal format. Ex: 23.810331' => __('Enter the latitude of the location in decimal format. Ex: 23.810331', 'bit-pi'),
+
+    'Enter the longitude of the location in decimal format. Ex: 90.412521' => __('Enter the longitude of the location in decimal format. Ex: 90.412521', 'bit-pi'),
+
+    'Enter the name of the location. Ex: Dhaka City' => __('Enter the name of the location. Ex: Dhaka City', 'bit-pi'),
+
+    'Enter the full address of the location. Ex: Dhaka, Bangladesh' => __('Enter the full address of the location. Ex: Dhaka, Bangladesh', 'bit-pi'),
+
+    'Enter the text to be sent as message.' => __('Enter the text to be sent as message.', 'bit-pi'),
+
+    'Static stickers must be .webp and under 100 KB. Animated stickers must also be .webp and under 500 KB.' => __('Static stickers must be .webp and under 100 KB. Animated stickers must also be .webp and under 500 KB.', 'bit-pi'),
+
+    'Sticker URL' => __('Sticker URL', 'bit-pi'),
+
+    'Select the name of the message template you want to send as message.' => __('Select the name of the message template you want to send as message.', 'bit-pi'),
+
+    'Select Template Name' => __('Select Template Name', 'bit-pi'),
+
+    'Enter the direct link to the media (image, video or document) you want to send. Must be publicly accessible. Ex: https://example.com/file.jpg' => __('Enter the direct link to the media (image, video or document) you want to send. Must be publicly accessible. Ex: https://example.com/file.jpg', 'bit-pi'),
+
+    'Video URL' => __('Video URL', 'bit-pi'),
+
+    'Enter the caption you want to send with the Video.' => __('Enter the caption you want to send with the Video.', 'bit-pi'),
+
+    'Create New Level' => __('Create New Level', 'bit-pi'),
+
+    'Creates a new membership level.' => __('Creates a new membership level.', 'bit-pi'),
+
+    'Update Level' => __('Update Level', 'bit-pi'),
+
+    'Updates an existing membership level.' => __('Updates an existing membership level.', 'bit-pi'),
+
+    'Get Level (All)' => __('Get Level (All)', 'bit-pi'),
+
+    'Retrieves all membership levels.' => __('Retrieves all membership levels.', 'bit-pi'),
+
+    'Get Level (Single)' => __('Get Level (Single)', 'bit-pi'),
+
+    'Retrieves all information about the specified membership level.' => __('Retrieves all information about the specified membership level.', 'bit-pi'),
+
+    'Delete Level' => __('Delete Level', 'bit-pi'),
+
+    'Deletes an existing membership level.' => __('Deletes an existing membership level.', 'bit-pi'),
+
+    'Create New Member' => __('Create New Member', 'bit-pi'),
+
+    'Creates a new member and assigns them to a membership level.' => __('Creates a new member and assigns them to a membership level.', 'bit-pi'),
+
+    'Update Member Data' => __('Update Member Data', 'bit-pi'),
+
+    'Updates an existing member and their membership level.' => __('Updates an existing member and their membership level.', 'bit-pi'),
+
+    'Get Member (All)' => __('Get Member (All)', 'bit-pi'),
+
+    'Retrieves all members.' => __('Retrieves all members.', 'bit-pi'),
+
+    'Get Member (By ID)' => __('Get Member (By ID)', 'bit-pi'),
+
+    'Retrieves all information about the specified member.' => __('Retrieves all information about the specified member.', 'bit-pi'),
+
+    'Get Member (By Email)' => __('Get Member (By Email)', 'bit-pi'),
+
+    'Get Member (By Username)' => __('Get Member (By Username)', 'bit-pi'),
+
+    'Get Member Levels' => __('Get Member Levels', 'bit-pi'),
+
+    'Retrieves the membership levels that the specified user belongs to' => __('Retrieves the membership levels that the specified user belongs to', 'bit-pi'),
+
+    'Delete Member' => __('Delete Member', 'bit-pi'),
+
+    'Deletes an existing member.' => __('Deletes an existing member.', 'bit-pi'),
+
+    'Check User is a Member of a Level' => __('Check User is a Member of a Level', 'bit-pi'),
+
+    'Check if a user is a member of a specific membership level.' => __('Check if a user is a member of a specific membership level.', 'bit-pi'),
+
+    'Add Member To Level' => __('Add Member To Level', 'bit-pi'),
+
+    'Adds a member to a specific membership level.' => __('Adds a member to a specific membership level.', 'bit-pi'),
+
+    'Remove Member From Level' => __('Remove Member From Level', 'bit-pi'),
+
+    'Removes a member from a specific membership level.' => __('Removes a member from a specific membership level.', 'bit-pi'),
+
+    'Member Added to Level' => __('Member Added to Level', 'bit-pi'),
+
+    'Triggers when a member is added to levels.' => __('Triggers when a member is added to levels.', 'bit-pi'),
+
+    'Member Removed From Level' => __('Member Removed From Level', 'bit-pi'),
+
+    'Triggers when a member is removed from levels.' => __('Triggers when a member is removed from levels.', 'bit-pi'),
+
+    'Member Approved on Level' => __('Member Approved on Level', 'bit-pi'),
+
+    'Triggers when a member is approved on levels.' => __('Triggers when a member is approved on levels.', 'bit-pi'),
+
+    'Member Unapproved on Level' => __('Member Unapproved on Level', 'bit-pi'),
+
+    'Triggers when a member is unapproved on levels.' => __('Triggers when a member is unapproved on levels.', 'bit-pi'),
+
+    'Member Confirmed on Level' => __('Member Confirmed on Level', 'bit-pi'),
+
+    'Triggers when a member is confirmed on levels.' => __('Triggers when a member is confirmed on levels.', 'bit-pi'),
+
+    'Member Unconfirmed on Level' => __('Member Unconfirmed on Level', 'bit-pi'),
+
+    'Triggers when a member is unconfirmed on levels.' => __('Triggers when a member is unconfirmed on levels.', 'bit-pi'),
+
+    'Member Cancelled From Level' => __('Member Cancelled From Level', 'bit-pi'),
+
+    'Triggers when a member is cancelled from levels.' => __('Triggers when a member is cancelled from levels.', 'bit-pi'),
+
+    'Member Uncancelled From Level' => __('Member Uncancelled From Level', 'bit-pi'),
+
+    'Triggers when a member is uncancelled from levels.' => __('Triggers when a member is uncancelled from levels.', 'bit-pi'),
+
+    'Level ID' => __('Level ID', 'bit-pi'),
+
+    'The name of the level to create.' => __('The name of the level to create.', 'bit-pi'),
+
+    'Level name' => __('Level name', 'bit-pi'),
+
+    'The ID of the membership level to assign the member to.' => __('The ID of the membership level to assign the member to.', 'bit-pi'),
+
+    'Membership Level ID' => __('Membership Level ID', 'bit-pi'),
+
+    'The username of the member to create.' => __('The username of the member to create.', 'bit-pi'),
+
+    'Username' => __('Username', 'bit-pi'),
+
+    'The email address of the member to create.' => __('The email address of the member to create.', 'bit-pi'),
+
+    'The first name of the member to create.' => __('The first name of the member to create.', 'bit-pi'),
+
+    'The last name of the member to create.' => __('The last name of the member to create.', 'bit-pi'),
+
+    'The password of the member to create.' => __('The password of the member to create.', 'bit-pi'),
+
+    'Password' => __('Password', 'bit-pi'),
+
+    'Generate a random password for the member.' => __('Generate a random password for the member.', 'bit-pi'),
+
+    'Generate Password' => __('Generate Password', 'bit-pi'),
+
+    'The company of the member to create.' => __('The company of the member to create.', 'bit-pi'),
+
+    'The address line 1 of the member to create.' => __('The address line 1 of the member to create.', 'bit-pi'),
+
+    'Street Address Line 1' => __('Street Address Line 1', 'bit-pi'),
+
+    'The address line 2 of the member to create.' => __('The address line 2 of the member to create.', 'bit-pi'),
+
+    'Street Address Line 2' => __('Street Address Line 2', 'bit-pi'),
+
+    'The city of the member to create.' => __('The city of the member to create.', 'bit-pi'),
+
+    'City/Town' => __('City/Town', 'bit-pi'),
+
+    'The state of the member to create.' => __('The state of the member to create.', 'bit-pi'),
+
+    'The zip code of the member to create.' => __('The zip code of the member to create.', 'bit-pi'),
+
+    'Zip Code' => __('Zip Code', 'bit-pi'),
+
+    'The country of the member to create.' => __('The country of the member to create.', 'bit-pi'),
+
+    'Member Email Address' => __('Member Email Address', 'bit-pi'),
+
+    'Member Username' => __('Member Username', 'bit-pi'),
+
+    'The ID of the level to update.' => __('The ID of the level to update.', 'bit-pi'),
+
+    'The name of the level to update.' => __('The name of the level to update.', 'bit-pi'),
+
+    'Level Name' => __('Level Name', 'bit-pi'),
+
+    'The ID of the member to update.' => __('The ID of the member to update.', 'bit-pi'),
+
+    'Create a new order in your WooCommerce store.' => __('Create a new order in your WooCommerce store.', 'bit-pi'),
+
+    'Update the status of an existing order in your WooCommerce store.' => __('Update the status of an existing order in your WooCommerce store.', 'bit-pi'),
+
+    'Add Or Update Order Custom Fields (Meta Data)' => __('Add Or Update Order Custom Fields (Meta Data)', 'bit-pi'),
+
+    'Add or update custom fields (meta data) for an existing order.' => __('Add or update custom fields (meta data) for an existing order.', 'bit-pi'),
+
+    'Get Total Orders Count' => __('Get Total Orders Count', 'bit-pi'),
+
+    'Get the total count of orders in your WooCommerce store by status.' => __('Get the total count of orders in your WooCommerce store by status.', 'bit-pi'),
+
+    'Get A List Of Refunded Orders' => __('Get A List Of Refunded Orders', 'bit-pi'),
+
+    'Want to see refunded orders? Just hit **Test Run** to fetch them.' => __('Want to see refunded orders? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Want to see orders? Just hit **Test Run** to fetch them.' => __('Want to see orders? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Order (By Status)' => __('Get Order (By Status)', 'bit-pi'),
+
+    'Want to see orders by status? Just hit **Test Run** to fetch them.' => __('Want to see orders by status? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Order (By Billing Email Address)' => __('Get Order (By Billing Email Address)', 'bit-pi'),
+
+    'Want to see orders by billing email? Just hit **Test Run** to fetch them.' => __('Want to see orders by billing email? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Order (By Customer Id)' => __('Get Order (By Customer Id)', 'bit-pi'),
+
+    'Want to see orders by customer id? Just hit **Test Run** to fetch them.' => __('Want to see orders by customer id? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Want to see a specific order? Just hit **Test Run** to fetch it.' => __('Want to see a specific order? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Get Customer Total Spent' => __('Get Customer Total Spent', 'bit-pi'),
+
+    'Want to see the total amount spent by a customer? Just hit **Test Run** to fetch it.' => __('Want to see the total amount spent by a customer? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Get Customer Last Order' => __('Get Customer Last Order', 'bit-pi'),
+
+    'Want to see the last order placed by a customer? Just hit **Test Run** to fetch it.' => __('Want to see the last order placed by a customer? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Add Order Note' => __('Add Order Note', 'bit-pi'),
+
+    'Want to see all customers? Just hit **Test Run** to fetch them.' => __('Want to see all customers? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Want to see a specific customer? Just hit **Test Run** to fetch it.' => __('Want to see a specific customer? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Get Customer (By Email Address)' => __('Get Customer (By Email Address)', 'bit-pi'),
+
+    'Create a new customer in your WooCommerce store.' => __('Create a new customer in your WooCommerce store.', 'bit-pi'),
+
+    'Simple – covers the vast majority of any products you may sell. Simple products are shipped and have no options. For example, a book.' => __('Simple – covers the vast majority of any products you may sell. Simple products are shipped and have no options. For example, a book.', 'bit-pi'),
+
+    'Create Product Variation' => __('Create Product Variation', 'bit-pi'),
+
+    'Create a new product variation for an existing variable product.' => __('Create a new product variation for an existing variable product.', 'bit-pi'),
+
+    'Update Product' => __('Update Product', 'bit-pi'),
+
+    'Make sure the Product ID exists in your WooCommerce store.' => __('Make sure the Product ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Get All Products' => __('Get All Products', 'bit-pi'),
+
+    'Want to see simple products? Just hit **Test Run** to fetch them.' => __('Want to see simple products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Products (By Category)' => __('Get All Products (By Category)', 'bit-pi'),
+
+    'Want to see products by category? Just hit **Test Run** to fetch them.' => __('Want to see products by category? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Simple Products' => __('Get All Simple Products', 'bit-pi'),
+
+    'Get All Variable Products' => __('Get All Variable Products', 'bit-pi'),
+
+    'Want to see variable products? Just hit **Test Run** to fetch them.' => __('Want to see variable products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Grouped Products' => __('Get All Grouped Products', 'bit-pi'),
+
+    'Want to see grouped products? Just hit **Test Run** to fetch them.' => __('Want to see grouped products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All External Or Affiliate Products' => __('Get All External Or Affiliate Products', 'bit-pi'),
+
+    'Want to see external products? Just hit **Test Run** to fetch them.' => __('Want to see external products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Variation Products' => __('Get All Variation Products', 'bit-pi'),
+
+    'Want to see variation products? Just hit **Test Run** to fetch them.' => __('Want to see variation products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Subscription Products' => __('Get All Subscription Products', 'bit-pi'),
+
+    'Want to see subscription products? Just hit **Test Run** to fetch them.' => __('Want to see subscription products? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Product by ID' => __('Get Product by ID', 'bit-pi'),
+
+    'Get Product by SKU' => __('Get Product by SKU', 'bit-pi'),
+
+    'Make sure the SKU exists for the product.' => __('Make sure the SKU exists for the product.', 'bit-pi'),
+
+    'Update Product Stock' => __('Update Product Stock', 'bit-pi'),
+
+    'Ensure that the "Manage stock?" option is enabled for the product.' => __('Ensure that the "Manage stock?" option is enabled for the product.', 'bit-pi'),
+
+    'Delete Product (Permanently)' => __('Delete Product (Permanently)', 'bit-pi'),
+
+    'Permanently deleted products cannot be restored.' => __('Permanently deleted products cannot be restored.', 'bit-pi'),
+
+    'Delete Product (Soft Delete)' => __('Delete Product (Soft Delete)', 'bit-pi'),
+
+    'Soft deleted products can be restored from the Trash in WooCommerce.' => __('Soft deleted products can be restored from the Trash in WooCommerce.', 'bit-pi'),
+
+    'Get Products Totals' => __('Get Products Totals', 'bit-pi'),
+
+    'Get the total count of products in your WooCommerce store.' => __('Get the total count of products in your WooCommerce store.', 'bit-pi'),
+
+    'Get Product Sales Count by ID' => __('Get Product Sales Count by ID', 'bit-pi'),
+
+    'Get number of sales for the product by ID.' => __('Get number of sales for the product by ID.', 'bit-pi'),
+
+    'Update Product Status' => __('Update Product Status', 'bit-pi'),
+
+    'Update the status of a product by ID.' => __('Update the status of a product by ID.', 'bit-pi'),
+
+    'Create Product Category' => __('Create Product Category', 'bit-pi'),
+
+    'Update Product Category' => __('Update Product Category', 'bit-pi'),
+
+    'Delete Product Category' => __('Delete Product Category', 'bit-pi'),
+
+    'Get Product Category (All)' => __('Get Product Category (All)', 'bit-pi'),
+
+    'Want to see categories? Just hit **Test Run** to fetch them.' => __('Want to see categories? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Product Category (Single)' => __('Get Product Category (Single)', 'bit-pi'),
+
+    'Make sure the Category ID exists in your WooCommerce store.' => __('Make sure the Category ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Create Product Tag' => __('Create Product Tag', 'bit-pi'),
+
+    'Update Product Tag' => __('Update Product Tag', 'bit-pi'),
+
+    'Delete Product Tag' => __('Delete Product Tag', 'bit-pi'),
+
+    'Get Product Tag (All)' => __('Get Product Tag (All)', 'bit-pi'),
+
+    'Get Product Tag (Single)' => __('Get Product Tag (Single)', 'bit-pi'),
+
+    'Make sure the Tag ID exists in your WooCommerce store.' => __('Make sure the Tag ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Create Product Type' => __('Create Product Type', 'bit-pi'),
+
+    'Update Product Type' => __('Update Product Type', 'bit-pi'),
+
+    'Delete Product Type' => __('Delete Product Type', 'bit-pi'),
+
+    'Get Product Type (All)' => __('Get Product Type (All)', 'bit-pi'),
+
+    'Want to see Types? Just hit **Test Run** to fetch them.' => __('Want to see Types? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Product Type (Single)' => __('Get Product Type (Single)', 'bit-pi'),
+
+    'Make sure the Type ID exists in your WooCommerce store.' => __('Make sure the Type ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Create Product Brand' => __('Create Product Brand', 'bit-pi'),
+
+    'Update Product Brand' => __('Update Product Brand', 'bit-pi'),
+
+    'Delete Product Brand' => __('Delete Product Brand', 'bit-pi'),
+
+    'Get Product Brand (All)' => __('Get Product Brand (All)', 'bit-pi'),
+
+    'Want to see brands? Just hit **Test Run** to fetch them.' => __('Want to see brands? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Product Brand (Single)' => __('Get Product Brand (Single)', 'bit-pi'),
+
+    'Make sure the brand ID exists in your WooCommerce store.' => __('Make sure the brand ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Create Product Shipping Class' => __('Create Product Shipping Class', 'bit-pi'),
+
+    'Update Product Shipping Class' => __('Update Product Shipping Class', 'bit-pi'),
+
+    'Delete Product Shipping Class' => __('Delete Product Shipping Class', 'bit-pi'),
+
+    'Get Product Shipping Class (All)' => __('Get Product Shipping Class (All)', 'bit-pi'),
+
+    'Want to see Shipping Class? Just hit **Test Run** to fetch them.' => __('Want to see Shipping Class? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Product Shipping Class (Single)' => __('Get Product Shipping Class (Single)', 'bit-pi'),
+
+    'Make sure the Shipping Class ID exists in your WooCommerce store.' => __('Make sure the Shipping Class ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Add Or Update Product Attribute' => __('Add Or Update Product Attribute', 'bit-pi'),
+
+    'Add descriptive pieces of information that customers can use to search for this product on your store, such as “Material” or “Size”.' => __('Add descriptive pieces of information that customers can use to search for this product on your store, such as “Material” or “Size”.', 'bit-pi'),
+
+    'Remove Product Attribute' => __('Remove Product Attribute', 'bit-pi'),
+
+    'Remove descriptive pieces of information that customers can use to search for this product on your store, such as “Material” or “Size”.' => __('Remove descriptive pieces of information that customers can use to search for this product on your store, such as “Material” or “Size”.', 'bit-pi'),
+
+    'Create Attribute' => __('Create Attribute', 'bit-pi'),
+
+    'Attributes let you define extra product data, such as size or color. You can use these attributes in the shop sidebar using the "layered nav" widgets.' => __('Attributes let you define extra product data, such as size or color. You can use these attributes in the shop sidebar using the "layered nav" widgets.', 'bit-pi'),
+
+    'Update Attribute' => __('Update Attribute', 'bit-pi'),
+
+    'Get Attribute' => __('Get Attribute', 'bit-pi'),
+
+    'Make sure the Attribute ID exists in your WooCommerce store.' => __('Make sure the Attribute ID exists in your WooCommerce store.', 'bit-pi'),
+
+    'Delete Attribute' => __('Delete Attribute', 'bit-pi'),
+
+    'Permanently delete an attribute from your WooCommerce store.' => __('Permanently delete an attribute from your WooCommerce store.', 'bit-pi'),
+
+    'Get All Cart Items' => __('Get All Cart Items', 'bit-pi'),
+
+    'Want to see cart items? Just hit **Test Run** to fetch them.' => __('Want to see cart items? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Cart Totals' => __('Get Cart Totals', 'bit-pi'),
+
+    'Want to see cart totals? Just hit **Test Run** to fetch them.' => __('Want to see cart totals? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Add Product To Cart' => __('Add Product To Cart', 'bit-pi'),
+
+    'Add a specified product to the cart.' => __('Add a specified product to the cart.', 'bit-pi'),
+
+    'Remove Product From Cart' => __('Remove Product From Cart', 'bit-pi'),
+
+    'Remove a specified product from the cart.' => __('Remove a specified product from the cart.', 'bit-pi'),
+
+    'Update Coupon Data' => __('Update Coupon Data', 'bit-pi'),
+
+    'Update Coupon Code' => __('Update Coupon Code', 'bit-pi'),
+
+    'Add Emails to Coupon' => __('Add Emails to Coupon', 'bit-pi'),
+
+    'Apply Coupon to Cart' => __('Apply Coupon to Cart', 'bit-pi'),
+
+    'Get Applied Coupons from Cart' => __('Get Applied Coupons from Cart', 'bit-pi'),
+
+    'Remove Coupon from Cart' => __('Remove Coupon from Cart', 'bit-pi'),
+
+    'Want to see coupons? Just hit **Test Run** to fetch them.' => __('Want to see coupons? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Coupon Totals By Discount Type.' => __('Get Coupon Totals By Discount Type.', 'bit-pi'),
+
+    'Get All Reviews' => __('Get All Reviews', 'bit-pi'),
+
+    'Want to see reviews? Just hit **Test Run** to fetch them.' => __('Want to see reviews? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Top Selling Products Report' => __('Top Selling Products Report', 'bit-pi'),
+
+    'Get a report of top selling products in your WooCommerce store.' => __('Get a report of top selling products in your WooCommerce store.', 'bit-pi'),
+
+    'On New Order Create' => __('On New Order Create', 'bit-pi'),
+
+    'Restore Order' => __('Restore Order', 'bit-pi'),
+
+    'New Coupon Created' => __('New Coupon Created', 'bit-pi'),
+
+    'Create Customer' => __('Create Customer', 'bit-pi'),
+
+    'Product Status Updated' => __('Product Status Updated', 'bit-pi'),
+
+    'Restore Product' => __('Restore Product', 'bit-pi'),
+
+    'Product Status Changed' => __('Product Status Changed', 'bit-pi'),
+
+    'Product Added to Cart' => __('Product Added to Cart', 'bit-pi'),
+
+    'Product Removed from Cart' => __('Product Removed from Cart', 'bit-pi'),
+
+    'Order Status Set to Pending' => __('Order Status Set to Pending', 'bit-pi'),
+
+    'Order Status Set to Failed' => __('Order Status Set to Failed', 'bit-pi'),
+
+    'Order Status Set to On-hold' => __('Order Status Set to On-hold', 'bit-pi'),
+
+    'Order Status Set to Processing' => __('Order Status Set to Processing', 'bit-pi'),
+
+    'Order Status Set to Completed' => __('Order Status Set to Completed', 'bit-pi'),
+
+    'Order Status Set to Refunded' => __('Order Status Set to Refunded', 'bit-pi'),
+
+    'Order Status Set to Cancelled' => __('Order Status Set to Cancelled', 'bit-pi'),
+
+    'Code or id of the coupon to update.' => __('Code or id of the coupon to update.', 'bit-pi'),
+
+    'Coupon Code or Id' => __('Coupon Code or Id', 'bit-pi'),
+
+    'Allowed emails to use the coupon, separated by commas.' => __('Allowed emails to use the coupon, separated by commas.', 'bit-pi'),
+
+    'Allowed Emails' => __('Allowed Emails', 'bit-pi'),
+
+    'Append the emails to existing ones instead of replacing them.' => __('Append the emails to existing ones instead of replacing them.', 'bit-pi'),
+
+    'Append Emails?' => __('Append Emails?', 'bit-pi'),
+
+    'ID of the order to which the note is to be added.' => __('ID of the order to which the note is to be added.', 'bit-pi'),
+
+    'Order Id' => __('Order Id', 'bit-pi'),
+
+    'Note to be added to the order.' => __('Note to be added to the order.', 'bit-pi'),
+
+    'The ID of the order you want to update.' => __('The ID of the order you want to update.', 'bit-pi'),
+
+    'Map custom fields (meta data) to add or update for the order.' => __('Map custom fields (meta data) to add or update for the order.', 'bit-pi'),
+
+    'Custom Field Mapping (Meta Data)' => __('Custom Field Mapping (Meta Data)', 'bit-pi'),
+
+    'Name for the attribute (shown on the front-end).' => __('Name for the attribute (shown on the front-end).', 'bit-pi'),
+
+    'Attribute Name' => __('Attribute Name', 'bit-pi'),
+
+    'These are the actual options for the attribute. Should support multiple values (comma-separated input makes sense).' => __('These are the actual options for the attribute. Should support multiple values (comma-separated input makes sense).', 'bit-pi'),
+
+    'Attribute Values' => __('Attribute Values', 'bit-pi'),
+
+    'Whether the attribute should be visible on the product page.' => __('Whether the attribute should be visible on the product page.', 'bit-pi'),
+
+    'Visible on the product page?' => __('Visible on the product page?', 'bit-pi'),
+
+    'Should this attribute be used for variations (for variable products)?' => __('Should this attribute be used for variations (for variable products)?', 'bit-pi'),
+
+    'Used for Variations?' => __('Used for Variations?', 'bit-pi'),
+
+    'Id of the product to be added to cart.' => __('Id of the product to be added to cart.', 'bit-pi'),
+
+    'Quantities of the product to be added to cart.' => __('Quantities of the product to be added to cart.', 'bit-pi'),
+
+    'Product Quantity' => __('Product Quantity', 'bit-pi'),
+
+    'URL-friendly version of the name.' => __('URL-friendly version of the name.', 'bit-pi'),
+
+    'URL-friendly version of the Category name.' => __('URL-friendly version of the Category name.', 'bit-pi'),
+
+    'Unique slug or reference for the attribute; must be no more than 28 characters.' => __('Unique slug or reference for the attribute; must be no more than 28 characters.', 'bit-pi'),
+
+    'Attribute Slug' => __('Attribute Slug', 'bit-pi'),
+
+    'Enable this if you want this attribute to have product archives in your store.' => __('Enable this if you want this attribute to have product archives in your store.', 'bit-pi'),
+
+    'Enable Archives?' => __('Enable Archives?', 'bit-pi'),
+
+    'Determines the sort order of the terms on the frontend shop product pages. If using custom ordering, you can drag and drop the terms in this attribute.' => __('Determines the sort order of the terms on the frontend shop product pages. If using custom ordering, you can drag and drop the terms in this attribute.', 'bit-pi'),
+
+    'Sort Order' => __('Sort Order', 'bit-pi'),
+
+    'Menu Order' => __('Menu Order', 'bit-pi'),
+
+    'Name (Numaric)' => __('Name (Numaric)', 'bit-pi'),
+
+    'Term Id' => __('Term Id', 'bit-pi'),
+
+    'Select Sort Order' => __('Select Sort Order', 'bit-pi'),
+
+    'Type of discount to apply to the cart.' => __('Type of discount to apply to the cart.', 'bit-pi'),
+
+    'Percentage Discount' => __('Percentage Discount', 'bit-pi'),
+
+    'Fixed Cart Discount' => __('Fixed Cart Discount', 'bit-pi'),
+
+    'Fixed Product Discount' => __('Fixed Product Discount', 'bit-pi'),
+
+    'Select Discount type' => __('Select Discount type', 'bit-pi'),
+
+    'Code to use for the coupon (e.g. SUMMER_FUN).' => __('Code to use for the coupon (e.g. SUMMER_FUN).', 'bit-pi'),
+
+    'Amount of discount to apply to the cart.' => __('Amount of discount to apply to the cart.', 'bit-pi'),
+
+    'Coupon Amount' => __('Coupon Amount', 'bit-pi'),
+
+    'Coupon expiry date. Format: YYYY-MM-DD.' => __('Coupon expiry date. Format: YYYY-MM-DD.', 'bit-pi'),
+
+    'Coupon Expiry Date' => __('Coupon Expiry Date', 'bit-pi'),
+
+    'Check this box if the coupon grants free shipping. A free shipping method must be enabled in your shipping zone and be set to require "a valid free shipping coupon" (see the "Free Shipping Requires" setting).' => __('Check this box if the coupon grants free shipping. A free shipping method must be enabled in your shipping zone and be set to require "a valid free shipping coupon" (see the "Free Shipping Requires" setting).', 'bit-pi'),
+
+    'Free Shipping?' => __('Free Shipping?', 'bit-pi'),
+
+    'A description for the coupon.' => __('A description for the coupon.', 'bit-pi'),
+
+    'Coupon Description' => __('Coupon Description', 'bit-pi'),
+
+    'Minimum spend required to use the coupon.' => __('Minimum spend required to use the coupon.', 'bit-pi'),
+
+    'Minimum Amount' => __('Minimum Amount', 'bit-pi'),
+
+    'Maximum spend allowed to use the coupon.' => __('Maximum spend allowed to use the coupon.', 'bit-pi'),
+
+    'Maximum Amount' => __('Maximum Amount', 'bit-pi'),
+
+    'Check this box if the coupon cannot be used in conjunction with other coupons.' => __('Check this box if the coupon cannot be used in conjunction with other coupons.', 'bit-pi'),
+
+    'Individual Use Only?' => __('Individual Use Only?', 'bit-pi'),
+
+    'Check this box if the coupon should not apply to items on sale. Per-item coupons will only work if the item is not on sale. Per-cart coupons will only work if there are items in the cart that are not on sale.' => __('Check this box if the coupon should not apply to items on sale. Per-item coupons will only work if the item is not on sale. Per-cart coupons will only work if there are items in the cart that are not on sale.', 'bit-pi'),
+
+    'Exclude Sale Items?' => __('Exclude Sale Items?', 'bit-pi'),
+
+    'Products to which the coupon will apply.' => __('Products to which the coupon will apply.', 'bit-pi'),
+
+    'Select Products' => __('Select Products', 'bit-pi'),
+
+    'Products to which the coupon will not apply.' => __('Products to which the coupon will not apply.', 'bit-pi'),
+
+    'Exclude Products' => __('Exclude Products', 'bit-pi'),
+
+    'Select products' => __('Select products', 'bit-pi'),
+
+    'Product Category' => __('Product Category', 'bit-pi'),
+
+    'Select category' => __('Select category', 'bit-pi'),
+
+    'Exclude Product Category' => __('Exclude Product Category', 'bit-pi'),
+
+    'Number of times this coupon can be used before it is void.' => __('Number of times this coupon can be used before it is void.', 'bit-pi'),
+
+    'Usage Limit Per Coupon' => __('Usage Limit Per Coupon', 'bit-pi'),
+
+    'Number of items this coupon can be applied to when used.' => __('Number of items this coupon can be applied to when used.', 'bit-pi'),
+
+    'Limit Usage To X Items' => __('Limit Usage To X Items', 'bit-pi'),
+
+    'Number of times this coupon can be used per user.' => __('Number of times this coupon can be used per user.', 'bit-pi'),
+
+    'Usage Limit Per User' => __('Usage Limit Per User', 'bit-pi'),
+
+    'Provide first name to create the customer.' => __('Provide first name to create the customer.', 'bit-pi'),
+
+    'Provide last name to create the customer.' => __('Provide last name to create the customer.', 'bit-pi'),
+
+    'Provide display name to create the customer.' => __('Provide display name to create the customer.', 'bit-pi'),
+
+    'Provide email to create the customer.' => __('Provide email to create the customer.', 'bit-pi'),
+
+    'Provide username to create the customer.' => __('Provide username to create the customer.', 'bit-pi'),
+
+    'Provide password to create the customer.' => __('Provide password to create the customer.', 'bit-pi'),
+
+    'If enabled, a password will be automatically generated.' => __('If enabled, a password will be automatically generated.', 'bit-pi'),
+
+    'Billing Field' => __('Billing Field', 'bit-pi'),
+
+    'Map Billing Address' => __('Map Billing Address', 'bit-pi'),
+
+    'Enable this option to set shipping address same as billing address.' => __('Enable this option to set shipping address same as billing address.', 'bit-pi'),
+
+    'Set Shipping Address same as Billing Address' => __('Set Shipping Address same as Billing Address', 'bit-pi'),
+
+    'Shipping Field' => __('Shipping Field', 'bit-pi'),
+
+    'Map Shipping Address' => __('Map Shipping Address', 'bit-pi'),
+
+    'Enable this option to map product ids dynamically from previous steps.' => __('Enable this option to map product ids dynamically from previous steps.', 'bit-pi'),
+
+    'Map Product Ids' => __('Map Product Ids', 'bit-pi'),
+
+    'Select products to create order.' => __('Select products to create order.', 'bit-pi'),
+
+    'Select a products' => __('Select a products', 'bit-pi'),
+
+    'Provide product ids separated by comma. E.g. 23,45,67' => __('Provide product ids separated by comma. E.g. 23,45,67', 'bit-pi'),
+
+    'Product Ids' => __('Product Ids', 'bit-pi'),
+
+    'Provide the quantity of the product.' => __('Provide the quantity of the product.', 'bit-pi'),
+
+    'Select the status for the new order.' => __('Select the status for the new order.', 'bit-pi'),
+
+    'Select the payment method for the new order.' => __('Select the payment method for the new order.', 'bit-pi'),
+
+    'Select Payment Method' => __('Select Payment Method', 'bit-pi'),
+
+    'Select a payment method' => __('Select a payment method', 'bit-pi'),
+
+    'Provide the title for the payment method.' => __('Provide the title for the payment method.', 'bit-pi'),
+
+    'Select a coupon to apply on the new order.' => __('Select a coupon to apply on the new order.', 'bit-pi'),
+
+    'Select Coupon' => __('Select Coupon', 'bit-pi'),
+
+    'Select a coupon' => __('Select a coupon', 'bit-pi'),
+
+    'Provide any note to add with the order.' => __('Provide any note to add with the order.', 'bit-pi'),
+
+    'Add a note to your order' => __('Add a note to your order', 'bit-pi'),
+
+    'The ID of the variable product to which you want to add a variation.' => __('The ID of the variable product to which you want to add a variation.', 'bit-pi'),
+
+    'Detailed product information shown on the product page.' => __('Detailed product information shown on the product page.', 'bit-pi'),
+
+    'Full Description' => __('Full Description', 'bit-pi'),
+
+    'The standard price for this product.' => __('The standard price for this product.', 'bit-pi'),
+
+    'Regular Price' => __('Regular Price', 'bit-pi'),
+
+    'Discounted price (optional).' => __('Discounted price (optional).', 'bit-pi'),
+
+    'Sale Price' => __('Sale Price', 'bit-pi'),
+
+    'Sale price start date (YYYY-MM-DD).' => __('Sale price start date (YYYY-MM-DD).', 'bit-pi'),
+
+    'Date on Sale From' => __('Date on Sale From', 'bit-pi'),
+
+    'Sale price end date (YYYY-MM-DD).' => __('Sale price end date (YYYY-MM-DD).', 'bit-pi'),
+
+    'Date on Sale To' => __('Date on Sale To', 'bit-pi'),
+
+    'SKU refers to a Stock-keeping unit, a unique identifier for each distinct product and service that can be purchased.' => __('SKU refers to a Stock-keeping unit, a unique identifier for each distinct product and service that can be purchased.', 'bit-pi'),
+
+    'SKU' => __('SKU', 'bit-pi'),
+
+    'Controls whether or not the product is listed as "in stock" or "out of stock" on the frontend.' => __('Controls whether or not the product is listed as "in stock" or "out of stock" on the frontend.', 'bit-pi'),
+
+    'In Stock' => __('In Stock', 'bit-pi'),
+
+    'Out of Stock' => __('Out of Stock', 'bit-pi'),
+
+    'On Backorder' => __('On Backorder', 'bit-pi'),
+
+    'Select stock status' => __('Select stock status', 'bit-pi'),
+
+    'Product weight in decimal form.' => __('Product weight in decimal form.', 'bit-pi'),
+
+    'Weight (kg)' => __('Weight (kg)', 'bit-pi'),
+
+    'Product length in decimal form.' => __('Product length in decimal form.', 'bit-pi'),
+
+    'Length (cm)' => __('Length (cm)', 'bit-pi'),
+
+    'Product width in decimal form.' => __('Product width in decimal form.', 'bit-pi'),
+
+    'Width (cm)' => __('Width (cm)', 'bit-pi'),
+
+    'Product height in decimal form.' => __('Product height in decimal form.', 'bit-pi'),
+
+    'Height (cm)' => __('Height (cm)', 'bit-pi'),
+
+    'Shipping classes are used by certain shipping methods to group similar products.' => __('Shipping classes are used by certain shipping methods to group similar products.', 'bit-pi'),
+
+    'Select shipping class' => __('Select shipping class', 'bit-pi'),
+
+    'Paste image URL or upload via media library.' => __('Paste image URL or upload via media library.', 'bit-pi'),
+
+    'Variation Image URL' => __('Variation Image URL', 'bit-pi'),
+
+    'Attribute Key' => __('Attribute Key', 'bit-pi'),
+
+    'Attribute Value' => __('Attribute Value', 'bit-pi'),
+
+    'Map product attributes for the variation.' => __('Map product attributes for the variation.', 'bit-pi'),
+
+    'Attribute Field Mapping' => __('Attribute Field Mapping', 'bit-pi'),
+
+    'The main product name shown to customers.' => __('The main product name shown to customers.', 'bit-pi'),
+
+    'Name / Title' => __('Name / Title', 'bit-pi'),
+
+    'URL-friendly version of the product name (optional).' => __('URL-friendly version of the product name (optional).', 'bit-pi'),
+
+    'Summarize this product in 1-2 short sentences. We’ll show it at the top of the page.' => __('Summarize this product in 1-2 short sentences. We’ll show it at the top of the page.', 'bit-pi'),
+
+    'Controls the product\'s visibility and availability.' => __('Controls the product\'s visibility and availability.', 'bit-pi'),
+
+    'Controls the product visibility in catalog and search results.' => __('Controls the product visibility in catalog and search results.', 'bit-pi'),
+
+    'Catalog Visibility' => __('Catalog Visibility', 'bit-pi'),
+
+    'Visible' => __('Visible', 'bit-pi'),
+
+    'Catalog' => __('Catalog', 'bit-pi'),
+
+    'Select visibility' => __('Select visibility', 'bit-pi'),
+
+    'The sale will start at 00:00:00 of "From" date and end at 23:59:59 of "To" date.' => __('The sale will start at 00:00:00 of "From" date and end at 23:59:59 of "To" date.', 'bit-pi'),
+
+    'Sale Schedule' => __('Sale Schedule', 'bit-pi'),
+
+    'Track stock quantity for this product' => __('Track stock quantity for this product', 'bit-pi'),
+
+    'Stock Management' => __('Stock Management', 'bit-pi'),
+
+    'Stock quantity. If this is a variable product this value will be used to control stock for all variations, unless you define stock at variation level.' => __('Stock quantity. If this is a variable product this value will be used to control stock for all variations, unless you define stock at variation level.', 'bit-pi'),
+
+    'When product stock reaches this amount you will be notified by email. It is possible to define different values for each variation individually. The shop default value can be set in Settings > Products > Inventory.' => __('When product stock reaches this amount you will be notified by email. It is possible to define different values for each variation individually. The shop default value can be set in Settings > Products > Inventory.', 'bit-pi'),
+
+    'Low stock threshold' => __('Low stock threshold', 'bit-pi'),
+
+    'Allow backorders?' => __('Allow backorders?', 'bit-pi'),
+
+    'Notify' => __('Notify', 'bit-pi'),
+
+    'Select backorders' => __('Select backorders', 'bit-pi'),
+
+    'Check to let customers to purchase only 1 item in a single order. This is particularly useful for items that have limited quantity, for example art or handmade goods.' => __('Check to let customers to purchase only 1 item in a single order. This is particularly useful for items that have limited quantity, for example art or handmade goods.', 'bit-pi'),
+
+    'Sold individually?' => __('Sold individually?', 'bit-pi'),
+
+    'Tax status for the product (taxable, shipping, none).' => __('Tax status for the product (taxable, shipping, none).', 'bit-pi'),
+
+    'Tax Status' => __('Tax Status', 'bit-pi'),
+
+    'Taxable' => __('Taxable', 'bit-pi'),
+
+    'None' => __('None', 'bit-pi'),
+
+    'Select tax status' => __('Select tax status', 'bit-pi'),
+
+    'Tax class for this product (optional, e.g., reduced-rate).' => __('Tax class for this product (optional, e.g., reduced-rate).', 'bit-pi'),
+
+    'Tax Class' => __('Tax Class', 'bit-pi'),
+
+    'Check if the product is not shipped (e.g. a virtual service).' => __('Check if the product is not shipped (e.g. a virtual service).', 'bit-pi'),
+
+    'Virtual?' => __('Virtual?', 'bit-pi'),
+
+    'Product URL' => __('Product URL', 'bit-pi'),
+
+    'Assign product to one or more categories.' => __('Assign product to one or more categories.', 'bit-pi'),
+
+    'Categories' => __('Categories', 'bit-pi'),
+
+    'Select categories' => __('Select categories', 'bit-pi'),
+
+    'Assign product to one or more brands.' => __('Assign product to one or more brands.', 'bit-pi'),
+
+    'Brands' => __('Brands', 'bit-pi'),
+
+    'Select brands' => __('Select brands', 'bit-pi'),
+
+    'Upsells are products which you recommend instead of the currently viewed product, for example, products that are more profitable or better quality or more expensive.' => __('Upsells are products which you recommend instead of the currently viewed product, for example, products that are more profitable or better quality or more expensive.', 'bit-pi'),
+
+    'Upsells Products' => __('Upsells Products', 'bit-pi'),
+
+    'Cross-sells are products which you promote in the cart, based on the current product.' => __('Cross-sells are products which you promote in the cart, based on the current product.', 'bit-pi'),
+
+    'Cross-sells Products' => __('Cross-sells Products', 'bit-pi'),
+
+    'Enter an optional note to send the customer after purchase.' => __('Enter an optional note to send the customer after purchase.', 'bit-pi'),
+
+    'Purchase note' => __('Purchase note', 'bit-pi'),
+
+    'Custom ordering position.' => __('Custom ordering position.', 'bit-pi'),
+
+    'Menu order' => __('Menu order', 'bit-pi'),
+
+    'Enable or disable customer reviews for this product.' => __('Enable or disable customer reviews for this product.', 'bit-pi'),
+
+    'Enable reviews' => __('Enable reviews', 'bit-pi'),
+
+    'Paste multiple image URLs, comma separated.' => __('Paste multiple image URLs, comma separated.', 'bit-pi'),
+
+    'Gallery Images' => __('Gallery Images', 'bit-pi'),
+
+    'Attribute ID' => __('Attribute ID', 'bit-pi'),
+
+    'Code or id of the coupon to delete.' => __('Code or id of the coupon to delete.', 'bit-pi'),
+
+    'Permanently delete the coupon without moving it to the trash first.' => __('Permanently delete the coupon without moving it to the trash first.', 'bit-pi'),
+
+    'Force Delete?' => __('Force Delete?', 'bit-pi'),
+
+    'Brand ID' => __('Brand ID', 'bit-pi'),
+
+    'Category ID' => __('Category ID', 'bit-pi'),
+
+    'product ID' => __('product ID', 'bit-pi'),
+
+    'Shipping Class ID' => __('Shipping Class ID', 'bit-pi'),
+
+    'Type ID' => __('Type ID', 'bit-pi'),
+
+    'Provide customer email address to fetch the customer.' => __('Provide customer email address to fetch the customer.', 'bit-pi'),
+
+    'Customer Email Address' => __('Customer Email Address', 'bit-pi'),
+
+    'Provide billing email to fetch the order.' => __('Provide billing email to fetch the order.', 'bit-pi'),
+
+    'Billing Email' => __('Billing Email', 'bit-pi'),
+
+    'Select the status for the orders.' => __('Select the status for the orders.', 'bit-pi'),
+
+    'Town/City' => __('Town/City', 'bit-pi'),
+
+    'Post Code' => __('Post Code', 'bit-pi'),
+
+    'Country/Region' => __('Country/Region', 'bit-pi'),
+
+    'Name for the attribute (shown on the front-end).Should support multiple names (comma-separated input makes sense).' => __('Name for the attribute (shown on the front-end).Should support multiple names (comma-separated input makes sense).', 'bit-pi'),
+
+    'Attribute Names' => __('Attribute Names', 'bit-pi'),
+
+    'Custom Message' => __('Custom Message', 'bit-pi'),
+
+    'Select a date before which to filter the report.' => __('Select a date before which to filter the report.', 'bit-pi'),
+
+    'Date Before' => __('Date Before', 'bit-pi'),
+
+    'Select a date after which to filter the report.' => __('Select a date after which to filter the report.', 'bit-pi'),
+
+    'Date After' => __('Date After', 'bit-pi'),
+
+    'Limit the number of top sellers returned in the report. Default is 10.' => __('Limit the number of top sellers returned in the report. Default is 10.', 'bit-pi'),
+
+    'ID of the attribute you want to update.' => __('ID of the attribute you want to update.', 'bit-pi'),
+
+    'Unique slug/reference for the attribute; must be no more than 28 characters.' => __('Unique slug/reference for the attribute; must be no more than 28 characters.', 'bit-pi'),
+
+    'id of the coupon to update.' => __('id of the coupon to update.', 'bit-pi'),
+
+    'Coupon Id' => __('Coupon Id', 'bit-pi'),
+
+    'The unique identifier for the product.' => __('The unique identifier for the product.', 'bit-pi'),
+
+    'Select the new status for the order.' => __('Select the new status for the order.', 'bit-pi'),
+
+    'Pending Preview' => __('Pending Preview', 'bit-pi'),
+
+    'Stock Amount' => __('Stock Amount', 'bit-pi'),
+
+    'Operation' => __('Operation', 'bit-pi'),
+
+    'Set' => __('Set', 'bit-pi'),
+
+    'Increase' => __('Increase', 'bit-pi'),
+
+    'Decrease' => __('Decrease', 'bit-pi'),
+
+    'Select an Operation' => __('Select an Operation', 'bit-pi'),
+
+    'User Added to Membership Plan' => __('User Added to Membership Plan', 'bit-pi'),
+
+    'User Update to Membership Plan' => __('User Update to Membership Plan', 'bit-pi'),
+
+    'User\'s Membership Deleted' => __('User\'s Membership Deleted', 'bit-pi'),
+
+    'Membership User Role Updated' => __('Membership User Role Updated', 'bit-pi'),
+
+    'New Membership Note Added' => __('New Membership Note Added', 'bit-pi'),
+
+    'User\'s Membership Activation or Re-Activation' => __('User\'s Membership Activation or Re-Activation', 'bit-pi'),
+
+    'User\'s Membership Paused' => __('User\'s Membership Paused', 'bit-pi'),
+
+    'User\'s Membership Transferred' => __('User\'s Membership Transferred', 'bit-pi'),
+
+    'User\'s Membership Status Set to Cancelled' => __('User\'s Membership Status Set to Cancelled', 'bit-pi'),
+
+    'User\'s Membership Status Set to Delayed' => __('User\'s Membership Status Set to Delayed', 'bit-pi'),
+
+    'User\'s Membership Status Set to Complimentary' => __('User\'s Membership Status Set to Complimentary', 'bit-pi'),
+
+    'User\'s Membership Status Set to Pending Cancellation' => __('User\'s Membership Status Set to Pending Cancellation', 'bit-pi'),
+
+    'User\'s Membership Status Set to Paused' => __('User\'s Membership Status Set to Paused', 'bit-pi'),
+
+    'User\'s Membership Status Set to Expires' => __('User\'s Membership Status Set to Expires', 'bit-pi'),
+
+    'User\'s Membership Status Changed' => __('User\'s Membership Status Changed', 'bit-pi'),
+
+    'User Subscribes to Product' => __('User Subscribes to Product', 'bit-pi'),
+
+    'User Purchases Variable Subscription' => __('User Purchases Variable Subscription', 'bit-pi'),
+
+    'User Subscription Trial End' => __('User Subscription Trial End', 'bit-pi'),
+
+    'User Renews Subscription' => __('User Renews Subscription', 'bit-pi'),
+
+    'User Cancels Subscription' => __('User Cancels Subscription', 'bit-pi'),
+
+    'User Subscription Status Set To Pending' => __('User Subscription Status Set To Pending', 'bit-pi'),
+
+    'User Subscription Status Set To On-hold' => __('User Subscription Status Set To On-hold', 'bit-pi'),
+
+    'User Subscription Status Set To Active' => __('User Subscription Status Set To Active', 'bit-pi'),
+
+    'User Subscription Status Changed' => __('User Subscription Status Changed', 'bit-pi'),
+
+    'User Subscription Unable To Update Status' => __('User Subscription Unable To Update Status', 'bit-pi'),
+
+    'User Subscription Status Expires' => __('User Subscription Status Expires', 'bit-pi'),
+
+    'User Subscription Trashed' => __('User Subscription Trashed', 'bit-pi'),
+
+    'User Subscription Permanently Deleted' => __('User Subscription Permanently Deleted', 'bit-pi'),
+
+    'User Subscription Restore' => __('User Subscription Restore', 'bit-pi'),
+
+    'User Renewal Subscription Payment Failed' => __('User Renewal Subscription Payment Failed', 'bit-pi'),
+
+    'User Subscription Trial End Date Updated' => __('User Subscription Trial End Date Updated', 'bit-pi'),
+
+    'User Subscription Next Payment Date Updated' => __('User Subscription Next Payment Date Updated', 'bit-pi'),
+
+    'User Subscription End Date Updated' => __('User Subscription End Date Updated', 'bit-pi'),
+
+    'User Subscription Date Updated' => __('User Subscription Date Updated', 'bit-pi'),
+
+    'User Subscription Trial End Date Deleted' => __('User Subscription Trial End Date Deleted', 'bit-pi'),
+
+    'User Subscription Next Payment Date Deleted' => __('User Subscription Next Payment Date Deleted', 'bit-pi'),
+
+    'User Subscription End Date Deleted' => __('User Subscription End Date Deleted', 'bit-pi'),
+
+    'User Subscription Date Deleted' => __('User Subscription Date Deleted', 'bit-pi'),
+
+    'Create Prospect' => __('Create Prospect', 'bit-pi'),
+
+    'Add Prospect to Campaign' => __('Add Prospect to Campaign', 'bit-pi'),
+
+    'Update Prospect' => __('Update Prospect', 'bit-pi'),
+
+    'Delete Prospect' => __('Delete Prospect', 'bit-pi'),
+
+    'Search Prospect' => __('Search Prospect', 'bit-pi'),
+
+    'You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.woodpecker.co/settings/api">Woodpecker Settings</a>' => __('You can find your API key in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://app.woodpecker.co/settings/api">Woodpecker Settings</a>', 'bit-pi'),
+
+    'Add Prospect Fields' => __('Add Prospect Fields', 'bit-pi'),
+
+    'Select a campaign' => __('Select a campaign', 'bit-pi'),
+
+    'Select Prospect to Delete' => __('Select Prospect to Delete', 'bit-pi'),
+
+    'Select a Prospect' => __('Select a Prospect', 'bit-pi'),
+
+    'Organization ID' => __('Organization ID', 'bit-pi'),
+
+    'LinkedIn URL' => __('LinkedIn URL', 'bit-pi'),
+
+    'Snippet 1' => __('Snippet 1', 'bit-pi'),
+
+    'Snippet 2' => __('Snippet 2', 'bit-pi'),
+
+    'Snippet 3' => __('Snippet 3', 'bit-pi'),
+
+    'Snippet 4' => __('Snippet 4', 'bit-pi'),
+
+    'Snippet 5' => __('Snippet 5', 'bit-pi'),
+
+    'Snippet 6' => __('Snippet 6', 'bit-pi'),
+
+    'Snippet 7' => __('Snippet 7', 'bit-pi'),
+
+    'Snippet 8' => __('Snippet 8', 'bit-pi'),
+
+    'Snippet 9' => __('Snippet 9', 'bit-pi'),
+
+    'Snippet 10' => __('Snippet 10', 'bit-pi'),
+
+    'Snippet 11' => __('Snippet 11', 'bit-pi'),
+
+    'Snippet 12' => __('Snippet 12', 'bit-pi'),
+
+    'Snippet 13' => __('Snippet 13', 'bit-pi'),
+
+    'Snippet 14' => __('Snippet 14', 'bit-pi'),
+
+    'Snippet 15' => __('Snippet 15', 'bit-pi'),
+
+    'Select Prospect' => __('Select Prospect', 'bit-pi'),
+
+    'ACTIVE' => __('ACTIVE', 'bit-pi'),
+
+    'BLACKLIST' => __('BLACKLIST', 'bit-pi'),
+
+    'REPLIED' => __('REPLIED', 'bit-pi'),
+
+    'INVALID' => __('INVALID', 'bit-pi'),
+
+    'BOUNCED' => __('BOUNCED', 'bit-pi'),
+
+    'Add Prospects To' => __('Add Prospects To', 'bit-pi'),
+
+    'Campaign' => __('Campaign', 'bit-pi'),
+
+    'Prospect List' => __('Prospect List', 'bit-pi'),
+
+    'Select where to add prospects' => __('Select where to add prospects', 'bit-pi'),
+
+    'Create New User' => __('Create New User', 'bit-pi'),
+
+    'Update User' => __('Update User', 'bit-pi'),
+
+    'Delete User' => __('Delete User', 'bit-pi'),
+
+    'Get All Users' => __('Get All Users', 'bit-pi'),
+
+    'Want to see your users? Just hit **Test Run** to fetch them.' => __('Want to see your users? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Users by Role' => __('Get All Users by Role', 'bit-pi'),
+
+    'Get User by Id' => __('Get User by Id', 'bit-pi'),
+
+    'Get User by Email' => __('Get User by Email', 'bit-pi'),
+
+    'Get User by Field' => __('Get User by Field', 'bit-pi'),
+
+    'Get User Metadata (All)' => __('Get User Metadata (All)', 'bit-pi'),
+
+    'Get User Metadata (Single)' => __('Get User Metadata (Single)', 'bit-pi'),
+
+    'Update User Metadata' => __('Update User Metadata', 'bit-pi'),
+
+    'Create Role' => __('Create Role', 'bit-pi'),
+
+    'Delete Role' => __('Delete Role', 'bit-pi'),
+
+    'Add User Role' => __('Add User Role', 'bit-pi'),
+
+    'Remove User Role' => __('Remove User Role', 'bit-pi'),
+
+    'Update User Role' => __('Update User Role', 'bit-pi'),
+
+    'Previous roles have been replaced with the first role' => __('Previous roles have been replaced with the first role', 'bit-pi'),
+
+    'Get All Roles' => __('Get All Roles', 'bit-pi'),
+
+    'Want to see all roles? Just hit **Test Run** to fetch them.' => __('Want to see all roles? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Capabilities' => __('Get All Capabilities', 'bit-pi'),
+
+    'Want to see all capabilities? Just hit **Test Run** to fetch them.' => __('Want to see all capabilities? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Role Capabilities' => __('Get Role Capabilities', 'bit-pi'),
+
+    'Add Role Capabilities' => __('Add Role Capabilities', 'bit-pi'),
+
+    'Remove Role Capabilities' => __('Remove Role Capabilities', 'bit-pi'),
+
+    'Get User Capabilities' => __('Get User Capabilities', 'bit-pi'),
+
+    'Add User Capabilities' => __('Add User Capabilities', 'bit-pi'),
+
+    'Remove User Capabilities' => __('Remove User Capabilities', 'bit-pi'),
+
+    'Create New Post' => __('Create New Post', 'bit-pi'),
+
+    'Update Post Status' => __('Update Post Status', 'bit-pi'),
+
+    'Delete Post' => __('Delete Post', 'bit-pi'),
+
+    'Get Post (All)' => __('Get Post (All)', 'bit-pi'),
+
+    'Want to see all posts? Just hit **Test Run** to fetch them.' => __('Want to see all posts? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Post (Single)' => __('Get Post (Single)', 'bit-pi'),
+
+    'Get Posts by Metadata' => __('Get Posts by Metadata', 'bit-pi'),
+
+    'Get Post Metadata (All)' => __('Get Post Metadata (All)', 'bit-pi'),
+
+    'Get Post Metadata (Single)' => __('Get Post Metadata (Single)', 'bit-pi'),
+
+    'Get Post Permalink' => __('Get Post Permalink', 'bit-pi'),
+
+    'Get Post Content' => __('Get Post Content', 'bit-pi'),
+
+    'Get Post Excerpt' => __('Get Post Excerpt', 'bit-pi'),
+
+    'Get Post Status' => __('Get Post Status', 'bit-pi'),
+
+    'Get Post Comments (All)' => __('Get Post Comments (All)', 'bit-pi'),
+
+    'Want to see post Comments? Just hit **Test Run** to fetch them.' => __('Want to see post Comments? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Post Comments (Single Post)' => __('Get Post Comments (Single Post)', 'bit-pi'),
+
+    'Get User Comments' => __('Get User Comments', 'bit-pi'),
+
+    'Get User Comments (By Email)' => __('Get User Comments (By Email)', 'bit-pi'),
+
+    'Get Comment Metadata (All)' => __('Get Comment Metadata (All)', 'bit-pi'),
+
+    'Get Comment Metadata (Single)' => __('Get Comment Metadata (Single)', 'bit-pi'),
+
+    'Create New Comment' => __('Create New Comment', 'bit-pi'),
+
+    'Reply To Comment' => __('Reply To Comment', 'bit-pi'),
+
+    'Delete Comment' => __('Delete Comment', 'bit-pi'),
+
+    'Want to see all post types? Just hit **Test Run** to fetch them.' => __('Want to see all post types? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Post Type (Single Post)' => __('Get Post Type (Single Post)', 'bit-pi'),
+
+    'Register Post Type' => __('Register Post Type', 'bit-pi'),
+
+    'Unregister Post Type' => __('Unregister Post Type', 'bit-pi'),
+
+    'Add Post Type Features (Support)' => __('Add Post Type Features (Support)', 'bit-pi'),
+
+    'Create Post Tag' => __('Create Post Tag', 'bit-pi'),
+
+    'Update Post Tag' => __('Update Post Tag', 'bit-pi'),
+
+    'Delete Post Tag' => __('Delete Post Tag', 'bit-pi'),
+
+    'Add Tags to Post' => __('Add Tags to Post', 'bit-pi'),
+
+    'Remove Tags From Post' => __('Remove Tags From Post', 'bit-pi'),
+
+    'Get Post Tag (All)' => __('Get Post Tag (All)', 'bit-pi'),
+
+    'Want to see your tags? Just hit **Test Run** to fetch them.' => __('Want to see your tags? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Post Tag (Single)' => __('Get Post Tag (Single)', 'bit-pi'),
+
+    'Add New Image To Media Library' => __('Add New Image To Media Library', 'bit-pi'),
+
+    'Delete Media From Media Library' => __('Delete Media From Media Library', 'bit-pi'),
+
+    'Rename Media' => __('Rename Media', 'bit-pi'),
+
+    'Get Media (All)' => __('Get Media (All)', 'bit-pi'),
+
+    'Want to see your Medias? Just hit **Test Run** to fetch them.' => __('Want to see your Medias? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Media (By Title)' => __('Get Media (By Title)', 'bit-pi'),
+
+    'Get Media (By Id)' => __('Get Media (By Id)', 'bit-pi'),
+
+    'Get Term (All)' => __('Get Term (All)', 'bit-pi'),
+
+    'Want to see your Terms? Just hit **Test Run** to fetch them.' => __('Want to see your Terms? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Term (Single)' => __('Get Term (Single)', 'bit-pi'),
+
+    'Get Term by Taxonomy' => __('Get Term by Taxonomy', 'bit-pi'),
+
+    'Get Term by Field' => __('Get Term by Field', 'bit-pi'),
+
+    'Create New Term' => __('Create New Term', 'bit-pi'),
+
+    'Update Term' => __('Update Term', 'bit-pi'),
+
+    'Delete Term' => __('Delete Term', 'bit-pi'),
+
+    'Register Taxonomy' => __('Register Taxonomy', 'bit-pi'),
+
+    'Unregister Taxonomy' => __('Unregister Taxonomy', 'bit-pi'),
+
+    'Want to see your Taxonomies? Just hit **Test Run** to fetch them.' => __('Want to see your Taxonomies? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Add Taxonomy to Post' => __('Add Taxonomy to Post', 'bit-pi'),
+
+    'Remove Taxonomy From Post' => __('Remove Taxonomy From Post', 'bit-pi'),
+
+    'Create Category' => __('Create Category', 'bit-pi'),
+
+    'Update Category' => __('Update Category', 'bit-pi'),
+
+    'Delete Category' => __('Delete Category', 'bit-pi'),
+
+    'Add Category To Post' => __('Add Category To Post', 'bit-pi'),
+
+    'Get Category (All)' => __('Get Category (All)', 'bit-pi'),
+
+    'Want to see Categories? Just hit **Test Run** to fetch them.' => __('Want to see Categories? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get Category (Single)' => __('Get Category (Single)', 'bit-pi'),
+
+    'Check Plugin Activation Status' => __('Check Plugin Activation Status', 'bit-pi'),
+
+    'You can find the plugin file name in the' => __('You can find the plugin file name in the', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    '[Plugin File Editor](%s)' => __('[Plugin File Editor](%s)', 'bit-pi'),
+
+    'Activate Plugin' => __('Activate Plugin', 'bit-pi'),
+
+    'On Post Status Update' => __('On Post Status Update', 'bit-pi'),
+
+    '**When Trigger**: After post status change' => __('**When Trigger**: After post status change', 'bit-pi'),
+
+    '*Fires after a post status is updated.*' => __('*Fires after a post status is updated.*', 'bit-pi'),
+
+    /* translators: %s: placeholder value */
+    '[Learn More](%s)' => __('[Learn More](%s)', 'bit-pi'),
+
+    'User Added to a Role' => __('User Added to a Role', 'bit-pi'),
+
+    '**When Trigger**: When a role is added to a user.' => __('**When Trigger**: When a role is added to a user.', 'bit-pi'),
+
+    '*Used to perform actions when a user is assigned a new role.*' => __('*Used to perform actions when a user is assigned a new role.*', 'bit-pi'),
+
+    'Post Moved to Trash' => __('Post Moved to Trash', 'bit-pi'),
+
+    '**When Trigger**: After post is moved to trash' => __('**When Trigger**: After post is moved to trash', 'bit-pi'),
+
+    '*Fires after a post is moved to the trash.*' => __('*Fires after a post is moved to the trash.*', 'bit-pi'),
+
+    'Post Deleted' => __('Post Deleted', 'bit-pi'),
+
+    '**When Trigger**: After post is deleted' => __('**When Trigger**: After post is deleted', 'bit-pi'),
+
+    '*Fires after a post is deleted.*' => __('*Fires after a post is deleted.*', 'bit-pi'),
+
+    'Add Action' => __('Add Action', 'bit-pi'),
+
+    'Do Action' => __('Do Action', 'bit-pi'),
+
+    '**When Trigger**: Custom action' => __('**When Trigger**: Custom action', 'bit-pi'),
+
+    '*Perform custom action.*' => __('*Perform custom action.*', 'bit-pi'),
+
+    'Revision Creation' => __('Revision Creation', 'bit-pi'),
+
+    '**When Trigger**: During revision save' => __('**When Trigger**: During revision save', 'bit-pi'),
+
+    '*Process post revision creation.*' => __('*Process post revision creation.*', 'bit-pi'),
+
+    'Plugin Activation' => __('Plugin Activation', 'bit-pi'),
+
+    '**When Trigger**: After plugin is activated' => __('**When Trigger**: After plugin is activated', 'bit-pi'),
+
+    '*Fires after a plugin has been activated.*' => __('*Fires after a plugin has been activated.*', 'bit-pi'),
+
+    'Add Attachment' => __('Add Attachment', 'bit-pi'),
+
+    '**When Trigger**: When an attachment (media file) is added to the database.' => __('**When Trigger**: When an attachment (media file) is added to the database.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., generating thumbnails) when a media file is uploaded.*' => __('*Used to perform actions (e.g., generating thumbnails) when a media file is uploaded.*', 'bit-pi'),
+
+    'Meta Box Setup' => __('Meta Box Setup', 'bit-pi'),
+
+    '**When Trigger**: During post load' => __('**When Trigger**: During post load', 'bit-pi'),
+
+    '*Register meta boxes for post types.*' => __('*Register meta boxes for post types.*', 'bit-pi'),
+
+    'Option Addition' => __('Option Addition', 'bit-pi'),
+
+    '**When Trigger**: After option added' => __('**When Trigger**: After option added', 'bit-pi'),
+
+    '*Fires after new option is added.*' => __('*Fires after new option is added.*', 'bit-pi'),
+
+    'Admin Post Action' => __('Admin Post Action', 'bit-pi'),
+
+    '**When Trigger**: Custom admin action' => __('**When Trigger**: Custom admin action', 'bit-pi'),
+
+    '*Handle custom admin page form submissions.*' => __('*Handle custom admin page form submissions.*', 'bit-pi'),
+
+    'After Password Reset' => __('After Password Reset', 'bit-pi'),
+
+    '**When Trigger**: After password reset' => __('**When Trigger**: After password reset', 'bit-pi'),
+
+    '*Handle completed password reset.*' => __('*Handle completed password reset.*', 'bit-pi'),
+
+    'Attachment Edit' => __('Attachment Edit', 'bit-pi'),
+
+    '**When Trigger**: During media edit' => __('**When Trigger**: During media edit', 'bit-pi'),
+
+    '*Modify attachment edit form fields.*' => __('*Modify attachment edit form fields.*', 'bit-pi'),
+
+    'Attachment Save' => __('Attachment Save', 'bit-pi'),
+
+    '**When Trigger**: During media save' => __('**When Trigger**: During media save', 'bit-pi'),
+
+    '*Process attachment metadata save.*' => __('*Process attachment metadata save.*', 'bit-pi'),
+
+    'Attachment Updated' => __('Attachment Updated', 'bit-pi'),
+
+    '**When Trigger**: After attachment update' => __('**When Trigger**: After attachment update', 'bit-pi'),
+
+    '*Process attachment updates.*' => __('*Process attachment updates.*', 'bit-pi'),
+
+    'Before Delete Post' => __('Before Delete Post', 'bit-pi'),
+
+    '**When Trigger**: Before a post is permanently deleted.' => __('**When Trigger**: Before a post is permanently deleted.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., cleanup) before a post is deleted.*' => __('*Used to perform actions (e.g., cleanup) before a post is deleted.*', 'bit-pi'),
+
+    'Comment Post' => __('Comment Post', 'bit-pi'),
+
+    '**When Trigger**: When a comment is posted.' => __('**When Trigger**: When a comment is posted.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., notifications) when a comment is submitted.*' => __('*Used to perform actions (e.g., notifications) when a comment is submitted.*', 'bit-pi'),
+
+    'Term Creation' => __('Term Creation', 'bit-pi'),
+
+    '**When Trigger**: After term is created' => __('**When Trigger**: After term is created', 'bit-pi'),
+
+    '*Fires after a new term is created.*' => __('*Fires after a new term is created.*', 'bit-pi'),
+
+    'Term Created' => __('Term Created', 'bit-pi'),
+
+    '**When Trigger**: After term creation' => __('**When Trigger**: After term creation', 'bit-pi'),
+
+    '*Process new term creation.*' => __('*Process new term creation.*', 'bit-pi'),
+
+    'Customizer Registration' => __('Customizer Registration', 'bit-pi'),
+
+    '**When Trigger**: During customizer setup' => __('**When Trigger**: During customizer setup', 'bit-pi'),
+
+    '*Used to register Customizer controls, settings, and panels.*' => __('*Used to register Customizer controls, settings, and panels.*', 'bit-pi'),
+
+    'Plugin Deactivation' => __('Plugin Deactivation', 'bit-pi'),
+
+    '**When Trigger**: After plugin is deactivated' => __('**When Trigger**: After plugin is deactivated', 'bit-pi'),
+
+    '*Fires after a plugin has been deactivated.*' => __('*Fires after a plugin has been deactivated.*', 'bit-pi'),
+
+    'Media Deletion' => __('Media Deletion', 'bit-pi'),
+
+    '**When Trigger**: Before media is deleted' => __('**When Trigger**: Before media is deleted', 'bit-pi'),
+
+    '*Fires before an attachment is deleted.*' => __('*Fires before an attachment is deleted.*', 'bit-pi'),
+
+    'Comment Deletion' => __('Comment Deletion', 'bit-pi'),
+
+    '**When Trigger**: Before comment is deleted' => __('**When Trigger**: Before comment is deleted', 'bit-pi'),
+
+    '*Fires immediately before a comment is deleted.*' => __('*Fires immediately before a comment is deleted.*', 'bit-pi'),
+
+    'Option Deletion' => __('Option Deletion', 'bit-pi'),
+
+    '**When Trigger**: When option is deleted' => __('**When Trigger**: When option is deleted', 'bit-pi'),
+
+    '*Fires after an option has been deleted.*' => __('*Fires after an option has been deleted.*', 'bit-pi'),
+
+    '**When Trigger**: During post deletion' => __('**When Trigger**: During post deletion', 'bit-pi'),
+
+    '*Process post deletion.*' => __('*Process post deletion.*', 'bit-pi'),
+
+    'Site Deletion' => __('Site Deletion', 'bit-pi'),
+
+    '**When Trigger**: Before site is deleted' => __('**When Trigger**: Before site is deleted', 'bit-pi'),
+
+    '*Fires before a site is deleted in multisite.*' => __('*Fires before a site is deleted in multisite.*', 'bit-pi'),
+
+    'Term Deletion' => __('Term Deletion', 'bit-pi'),
+
+    '**When Trigger**: After term is deleted' => __('**When Trigger**: After term is deleted', 'bit-pi'),
+
+    '*Fires after a term has been deleted.*' => __('*Fires after a term has been deleted.*', 'bit-pi'),
+
+    'Delete Term Taxonomy' => __('Delete Term Taxonomy', 'bit-pi'),
+
+    '**When Trigger**: During term deletion' => __('**When Trigger**: During term deletion', 'bit-pi'),
+
+    '*Handle taxonomy term deletion.*' => __('*Handle taxonomy term deletion.*', 'bit-pi'),
+
+    '**When Trigger**: During user deletion' => __('**When Trigger**: During user deletion', 'bit-pi'),
+
+    '*Handle user deletion process.*' => __('*Handle user deletion process.*', 'bit-pi'),
+
+    'Post Option Delete' => __('Post Option Delete', 'bit-pi'),
+
+    '**When Trigger**: After option deleted' => __('**When Trigger**: After option deleted', 'bit-pi'),
+
+    '*Fires after option is deleted.*' => __('*Fires after option is deleted.*', 'bit-pi'),
+
+    'Media Edit' => __('Media Edit', 'bit-pi'),
+
+    '**When Trigger**: After media is edited' => __('**When Trigger**: After media is edited', 'bit-pi'),
+
+    '*Fires when an attachment is updated.*' => __('*Fires when an attachment is updated.*', 'bit-pi'),
+
+    'Edit Comment' => __('Edit Comment', 'bit-pi'),
+
+    '**When Trigger**: During comment edit' => __('**When Trigger**: During comment edit', 'bit-pi'),
+
+    '*Process comment edits.*' => __('*Process comment edits.*', 'bit-pi'),
+
+    'Term Update' => __('Term Update', 'bit-pi'),
+
+    '**When Trigger**: After term is updated' => __('**When Trigger**: After term is updated', 'bit-pi'),
+
+    '*Fires after a term has been updated.*' => __('*Fires after a term has been updated.*', 'bit-pi'),
+
+    'Term Edit' => __('Term Edit', 'bit-pi'),
+
+    '**When Trigger**: During term edit' => __('**When Trigger**: During term edit', 'bit-pi'),
+
+    '*Process term edits.*' => __('*Process term edits.*', 'bit-pi'),
+
+    'Edit User' => __('Edit User', 'bit-pi'),
+
+    '**When Trigger**: During user edit' => __('**When Trigger**: During user edit', 'bit-pi'),
+
+    '*Process user profile edits.*' => __('*Process user profile edits.*', 'bit-pi'),
+
+    'User Profile Edit' => __('User Profile Edit', 'bit-pi'),
+
+    '**When Trigger**: During profile editing' => __('**When Trigger**: During profile editing', 'bit-pi'),
+
+    '*Add custom fields to user profile edit screen.*' => __('*Add custom fields to user profile edit screen.*', 'bit-pi'),
+
+    'Profile Update' => __('Profile Update', 'bit-pi'),
+
+    '**When Trigger**: After profile saved' => __('**When Trigger**: After profile saved', 'bit-pi'),
+
+    '*Fires after user profile is updated by admin.*' => __('*Fires after user profile is updated by admin.*', 'bit-pi'),
+
+    'Term Edited' => __('Term Edited', 'bit-pi'),
+
+    '**When Trigger**: After term edit' => __('**When Trigger**: After term edit', 'bit-pi'),
+
+    'Rewrite Rules' => __('Rewrite Rules', 'bit-pi'),
+
+    '**When Trigger**: When permalink rules update' => __('**When Trigger**: When permalink rules update', 'bit-pi'),
+
+    '*Fires when rewrite rules are generated.*' => __('*Fires when rewrite rules are generated.*', 'bit-pi'),
+
+    'Image Sizes' => __('Image Sizes', 'bit-pi'),
+
+    '**When Trigger**: During image insertion' => __('**When Trigger**: During image insertion', 'bit-pi'),
+
+    '*Modify available image sizes.*' => __('*Modify available image sizes.*', 'bit-pi'),
+
+    'Login Footer' => __('Login Footer', 'bit-pi'),
+
+    '**When Trigger**: During login page footer' => __('**When Trigger**: During login page footer', 'bit-pi'),
+
+    '*Add content to login page footer.*' => __('*Add content to login page footer.*', 'bit-pi'),
+
+    'Login Form' => __('Login Form', 'bit-pi'),
+
+    '**When Trigger**: During login form display' => __('**When Trigger**: During login form display', 'bit-pi'),
+
+    '*Add content to the login form.*' => __('*Add content to the login form.*', 'bit-pi'),
+
+    'Login Head' => __('Login Head', 'bit-pi'),
+
+    '**When Trigger**: During login page header' => __('**When Trigger**: During login page header', 'bit-pi'),
+
+    '*Add content to login page header.*' => __('*Add content to login page header.*', 'bit-pi'),
+
+    'Login Initialization' => __('Login Initialization', 'bit-pi'),
+
+    '**When Trigger**: During login page load' => __('**When Trigger**: During login page load', 'bit-pi'),
+
+    '*Initialize login page functionality.*' => __('*Initialize login page functionality.*', 'bit-pi'),
+
+    'Lost Password Form' => __('Lost Password Form', 'bit-pi'),
+
+    '**When Trigger**: During password reset form' => __('**When Trigger**: During password reset form', 'bit-pi'),
+
+    '*Add content to password reset form.*' => __('*Add content to password reset form.*', 'bit-pi'),
+
+    'Media Tabs' => __('Media Tabs', 'bit-pi'),
+
+    '**When Trigger**: During media upload' => __('**When Trigger**: During media upload', 'bit-pi'),
+
+    '*Modify media upload tabs.*' => __('*Modify media upload tabs.*', 'bit-pi'),
+
+    'Password Reset' => __('Password Reset', 'bit-pi'),
+
+    '*Fires after a users password has been reset.*' => __('*Fires after a users password has been reset.*', 'bit-pi'),
+
+    'Personal Options Update' => __('Personal Options Update', 'bit-pi'),
+
+    '**When Trigger**: After profile options saved' => __('**When Trigger**: After profile options saved', 'bit-pi'),
+
+    '*Fires after personal options are updated for current user.*' => __('*Fires after personal options are updated for current user.*', 'bit-pi'),
+
+    '**When Trigger**: After post update' => __('**When Trigger**: After post update', 'bit-pi'),
+
+    '*Handle completed post updates.*' => __('*Handle completed post updates.*', 'bit-pi'),
+
+    'Pre-Approve Comment' => __('Pre-Approve Comment', 'bit-pi'),
+
+    '**When Trigger**: Before comment saved' => __('**When Trigger**: Before comment saved', 'bit-pi'),
+
+    '*Pre-process comment approval.*' => __('*Pre-process comment approval.*', 'bit-pi'),
+
+    '**When Trigger**: After user profile is updated' => __('**When Trigger**: After user profile is updated', 'bit-pi'),
+
+    '*Triggered when user profile is updated.*' => __('*Triggered when user profile is updated.*', 'bit-pi'),
+
+    'Registration Form' => __('Registration Form', 'bit-pi'),
+
+    '**When Trigger**: During registration form' => __('**When Trigger**: During registration form', 'bit-pi'),
+
+    '*Add fields to user registration form.*' => __('*Add fields to user registration form.*', 'bit-pi'),
+
+    'Remove Blog User' => __('Remove Blog User', 'bit-pi'),
+
+    '**When Trigger**: During user removal' => __('**When Trigger**: During user removal', 'bit-pi'),
+
+    '*Handle user removal from blog.*' => __('*Handle user removal from blog.*', 'bit-pi'),
+
+    'REST API Init' => __('REST API Init', 'bit-pi'),
+
+    '**When Trigger**: When REST API initializes' => __('**When Trigger**: When REST API initializes', 'bit-pi'),
+
+    '*Register REST API endpoints and data.*' => __('*Register REST API endpoints and data.*', 'bit-pi'),
+
+    'Password Retrieval' => __('Password Retrieval', 'bit-pi'),
+
+    '**When Trigger**: During password recovery' => __('**When Trigger**: During password recovery', 'bit-pi'),
+
+    '*Fires when a password reset is requested.*' => __('*Fires when a password reset is requested.*', 'bit-pi'),
+
+    'Save Post' => __('Save Post', 'bit-pi'),
+
+    '**When Trigger**: When a post or page is created or updated.' => __('**When Trigger**: When a post or page is created or updated.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., updating meta data) when a post is saved.*' => __('*Used to perform actions (e.g., updating meta data) when a post is saved.*', 'bit-pi'),
+
+    'Set User Role' => __('Set User Role', 'bit-pi'),
+
+    '**When Trigger**: During role change' => __('**When Trigger**: During role change', 'bit-pi'),
+
+    '*Process user role changes.*' => __('*Process user role changes.*', 'bit-pi'),
+
+    'User Profile Show' => __('User Profile Show', 'bit-pi'),
+
+    '**When Trigger**: During profile display' => __('**When Trigger**: During profile display', 'bit-pi'),
+
+    '*Add custom fields to users own profile screen.*' => __('*Add custom fields to users own profile screen.*', 'bit-pi'),
+
+    'Signup Blog Form' => __('Signup Blog Form', 'bit-pi'),
+
+    '**When Trigger**: During blog signup' => __('**When Trigger**: During blog signup', 'bit-pi'),
+
+    '*Modify blog signup form.*' => __('*Modify blog signup form.*', 'bit-pi'),
+
+    'Signup Extra Fields' => __('Signup Extra Fields', 'bit-pi'),
+
+    '**When Trigger**: During signup form' => __('**When Trigger**: During signup form', 'bit-pi'),
+
+    '*Add extra signup form fields.*' => __('*Add extra signup form fields.*', 'bit-pi'),
+
+    'Signup Finished' => __('Signup Finished', 'bit-pi'),
+
+    '**When Trigger**: After signup complete' => __('**When Trigger**: After signup complete', 'bit-pi'),
+
+    '*Handle completed user signup.*' => __('*Handle completed user signup.*', 'bit-pi'),
+
+    'Signup Header' => __('Signup Header', 'bit-pi'),
+
+    '**When Trigger**: During signup header' => __('**When Trigger**: During signup header', 'bit-pi'),
+
+    '*Modify signup page header.*' => __('*Modify signup page header.*', 'bit-pi'),
+
+    'Blog Switch' => __('Blog Switch', 'bit-pi'),
+
+    '**When Trigger**: When switching sites' => __('**When Trigger**: When switching sites', 'bit-pi'),
+
+    '*Fires when switching between blogs in multisite.*' => __('*Fires when switching between blogs in multisite.*', 'bit-pi'),
+
+    'Theme Switch' => __('Theme Switch', 'bit-pi'),
+
+    '**When Trigger**: When theme is changed' => __('**When Trigger**: When theme is changed', 'bit-pi'),
+
+    '*Fires after the theme is switched.*' => __('*Fires after the theme is switched.*', 'bit-pi'),
+
+    'Transition Comment Status' => __('Transition Comment Status', 'bit-pi'),
+
+    '**When Trigger**: When a comment transitions from one status to another (e.g., approved to spam).' => __('**When Trigger**: When a comment transitions from one status to another (e.g., approved to spam).', 'bit-pi'),
+
+    '*Used to perform actions when a comments status changes.*' => __('*Used to perform actions when a comments status changes.*', 'bit-pi'),
+
+    'Trashed Comment' => __('Trashed Comment', 'bit-pi'),
+
+    '**When Trigger**: When a comment is moved to the trash.' => __('**When Trigger**: When a comment is moved to the trash.', 'bit-pi'),
+
+    '*Used to perform actions when a comment is trashed.*' => __('*Used to perform actions when a comment is trashed.*', 'bit-pi'),
+
+    'Untrash Post' => __('Untrash Post', 'bit-pi'),
+
+    '**When Trigger**: When a post is restored from the trash.' => __('**When Trigger**: When a post is restored from the trash.', 'bit-pi'),
+
+    '*Used to perform actions when a post is untrashed.*' => __('*Used to perform actions when a post is untrashed.*', 'bit-pi'),
+
+    'Untrashed Comment' => __('Untrashed Comment', 'bit-pi'),
+
+    '**When Trigger**: When a comment is restored from the trash.' => __('**When Trigger**: When a comment is restored from the trash.', 'bit-pi'),
+
+    '*Used to perform actions when a comment is untrashed.*' => __('*Used to perform actions when a comment is untrashed.*', 'bit-pi'),
+
+    'Update Blog Public' => __('Update Blog Public', 'bit-pi'),
+
+    '**When Trigger**: During visibility change' => __('**When Trigger**: During visibility change', 'bit-pi'),
+
+    '*Handle blog visibility changes.*' => __('*Handle blog visibility changes.*', 'bit-pi'),
+
+    'Update Blog Status' => __('Update Blog Status', 'bit-pi'),
+
+    '**When Trigger**: During status change' => __('**When Trigger**: During status change', 'bit-pi'),
+
+    '*Process blog status changes.*' => __('*Process blog status changes.*', 'bit-pi'),
+
+    'Option Update' => __('Option Update', 'bit-pi'),
+
+    '**When Trigger**: When option is updated' => __('**When Trigger**: When option is updated', 'bit-pi'),
+
+    '*Fires after an option has been updated.*' => __('*Fires after an option has been updated.*', 'bit-pi'),
+
+    'Updated Option' => __('Updated Option', 'bit-pi'),
+
+    '**When Trigger**: After an option is updated in the database.' => __('**When Trigger**: After an option is updated in the database.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., logging) after an option is updated.*' => __('*Used to perform actions (e.g., logging) after an option is updated.*', 'bit-pi'),
+
+    'Update Complete' => __('Update Complete', 'bit-pi'),
+
+    '**When Trigger**: After updates finish' => __('**When Trigger**: After updates finish', 'bit-pi'),
+
+    '*Fires after WordPress core, plugin, or theme update is complete.*' => __('*Fires after WordPress core, plugin, or theme update is complete.*', 'bit-pi'),
+
+    'User Register' => __('User Register', 'bit-pi'),
+
+    '**When Trigger**: When a new user is registered.' => __('**When Trigger**: When a new user is registered.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., sending welcome emails) when a new user is registered.*' => __('*Used to perform actions (e.g., sending welcome emails) when a new user is registered.*', 'bit-pi'),
+
+    'Validate Reset' => __('Validate Reset', 'bit-pi'),
+
+    '**When Trigger**: During password reset' => __('**When Trigger**: During password reset', 'bit-pi'),
+
+    '*Validate password reset attempt.*' => __('*Validate password reset attempt.*', 'bit-pi'),
+
+    'WP After Insert Post' => __('WP After Insert Post', 'bit-pi'),
+
+    '**When Trigger**: After a post is inserted or updated in the database.' => __('**When Trigger**: After a post is inserted or updated in the database.', 'bit-pi'),
+
+    '*Used to perform actions after a post is saved or updated.*' => __('*Used to perform actions after a post is saved or updated.*', 'bit-pi'),
+
+    'WP Authenticate' => __('WP Authenticate', 'bit-pi'),
+
+    '**When Trigger**: During user authentication.' => __('**When Trigger**: During user authentication.', 'bit-pi'),
+
+    '*Used to modify or extend user authentication behavior.*' => __('*Used to modify or extend user authentication behavior.*', 'bit-pi'),
+
+    'Attachment Count' => __('Attachment Count', 'bit-pi'),
+
+    '**When Trigger**: During media count' => __('**When Trigger**: During media count', 'bit-pi'),
+
+    '*Modify attachment counting results.*' => __('*Modify attachment counting results.*', 'bit-pi'),
+
+    'Create App Password' => __('Create App Password', 'bit-pi'),
+
+    '**When Trigger**: During password creation' => __('**When Trigger**: During password creation', 'bit-pi'),
+
+    '*Handle application password creation.*' => __('*Handle application password creation.*', 'bit-pi'),
+
+    'Delete App Password' => __('Delete App Password', 'bit-pi'),
+
+    '**When Trigger**: During password deletion' => __('**When Trigger**: During password deletion', 'bit-pi'),
+
+    '*Handle application password deletion.*' => __('*Handle application password deletion.*', 'bit-pi'),
+
+    'WP Delete User' => __('WP Delete User', 'bit-pi'),
+
+    '*Process user deletion cleanup.*' => __('*Process user deletion cleanup.*', 'bit-pi'),
+
+    'Generate Attachment Metadata' => __('Generate Attachment Metadata', 'bit-pi'),
+
+    '**When Trigger**: When attachment metadata (e.g., image sizes) is generated.' => __('**When Trigger**: When attachment metadata (e.g., image sizes) is generated.', 'bit-pi'),
+
+    '*Used to modify or extend the metadata generated for media files.*' => __('*Used to modify or extend the metadata generated for media files.*', 'bit-pi'),
+
+    'WP Insert Comment' => __('WP Insert Comment', 'bit-pi'),
+
+    '**When Trigger**: When a comment is inserted into the database.' => __('**When Trigger**: When a comment is inserted into the database.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., notifications) when a comment is added.*' => __('*Used to perform actions (e.g., notifications) when a comment is added.*', 'bit-pi'),
+
+    'WP Insert Post' => __('WP Insert Post', 'bit-pi'),
+
+    '**When Trigger**: When a post is inserted into the database.' => __('**When Trigger**: When a post is inserted into the database.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., updating meta data) when a post is created or updated.*' => __('*Used to perform actions (e.g., updating meta data) when a post is created or updated.*', 'bit-pi'),
+
+    'Site Creation' => __('Site Creation', 'bit-pi'),
+
+    '**When Trigger**: After multisite site created' => __('**When Trigger**: After multisite site created', 'bit-pi'),
+
+    '*Fires after a new site is created in multisite.*' => __('*Fires after a new site is created in multisite.*', 'bit-pi'),
+
+    'WP Login' => __('WP Login', 'bit-pi'),
+
+    '**When Trigger**: When a user logs in.' => __('**When Trigger**: When a user logs in.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., logging) when a user logs in.*' => __('*Used to perform actions (e.g., logging) when a user logs in.*', 'bit-pi'),
+
+    'WP Login Failed' => __('WP Login Failed', 'bit-pi'),
+
+    '**When Trigger**: When a user login attempt fails.' => __('**When Trigger**: When a user login attempt fails.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., logging) when a login attempt fails.*' => __('*Used to perform actions (e.g., logging) when a login attempt fails.*', 'bit-pi'),
+
+    'WP Logout' => __('WP Logout', 'bit-pi'),
+
+    '**When Trigger**: When a user logs out.' => __('**When Trigger**: When a user logs out.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., cleanup) when a user logs out.*' => __('*Used to perform actions (e.g., cleanup) when a user logs out.*', 'bit-pi'),
+
+    'WP Set Comment Status' => __('WP Set Comment Status', 'bit-pi'),
+
+    '**When Trigger**: When a comment status is changed.' => __('**When Trigger**: When a comment status is changed.', 'bit-pi'),
+
+    '*Used to perform actions when a comments status is updated (e.g., approved, unapproved, spam).*' => __('*Used to perform actions when a comments status is updated (e.g., approved, unapproved, spam).*', 'bit-pi'),
+
+    'WP Trash Post' => __('WP Trash Post', 'bit-pi'),
+
+    '**When Trigger**: When a post is moved to the trash.' => __('**When Trigger**: When a post is moved to the trash.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., cleanup) when a post is trashed.*' => __('*Used to perform actions (e.g., cleanup) when a post is trashed.*', 'bit-pi'),
+
+    'Update App Password' => __('Update App Password', 'bit-pi'),
+
+    '**When Trigger**: During password update' => __('**When Trigger**: During password update', 'bit-pi'),
+
+    '*Process application password updates.*' => __('*Process application password updates.*', 'bit-pi'),
+
+    'Update Comment Count' => __('Update Comment Count', 'bit-pi'),
+
+    '**When Trigger**: After comment count' => __('**When Trigger**: After comment count', 'bit-pi'),
+
+    '*Update post comment counts.*' => __('*Update post comment counts.*', 'bit-pi'),
+
+    'WP Update User' => __('WP Update User', 'bit-pi'),
+
+    '**When Trigger**: When a users profile is updated.' => __('**When Trigger**: When a users profile is updated.', 'bit-pi'),
+
+    '*Used to perform actions (e.g., logging) when a users profile is updated.*' => __('*Used to perform actions (e.g., logging) when a users profile is updated.*', 'bit-pi'),
+
+    'Activate User' => __('Activate User', 'bit-pi'),
+
+    '**When Trigger**: During user activation' => __('**When Trigger**: During user activation', 'bit-pi'),
+
+    '*Process multisite user activation.*' => __('*Process multisite user activation.*', 'bit-pi'),
+
+    'Delete Network User' => __('Delete Network User', 'bit-pi'),
+
+    '*Handle multisite user deletion.*' => __('*Handle multisite user deletion.*', 'bit-pi'),
+
+    'New Blog' => __('New Blog', 'bit-pi'),
+
+    '**When Trigger**: After blog creation' => __('**When Trigger**: After blog creation', 'bit-pi'),
+
+    '*Process new blog creation in multisite.*' => __('*Process new blog creation in multisite.*', 'bit-pi'),
+
+    'New Network User' => __('New Network User', 'bit-pi'),
+
+    '**When Trigger**: After user creation' => __('**When Trigger**: After user creation', 'bit-pi'),
+
+    '*Process new multisite user.*' => __('*Process new multisite user.*', 'bit-pi'),
+
+    'Hook Name' => __('Hook Name', 'bit-pi'),
+
+    'Post Id' => __('Post Id', 'bit-pi'),
+
+    'Post Category' => __('Post Category', 'bit-pi'),
+
+    'any post category' => __('any post category', 'bit-pi'),
+
+    'If true, don\'t delete existing categories, just add on. If false, replace the categories with the new categories.' => __('If true, don\'t delete existing categories, just add on. If false, replace the categories with the new categories.', 'bit-pi'),
+
+    'Append' => __('Append', 'bit-pi'),
+
+    'Post type key. Must not exceed 20 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.' => __('Post type key. Must not exceed 20 characters and may only contain lowercase alphanumeric characters, dashes, and underscores.', 'bit-pi'),
+
+    'Post Type Key' => __('Post Type Key', 'bit-pi'),
+
+    'Select Features (Supports)' => __('Select Features (Supports)', 'bit-pi'),
+
+    'Select Post tags' => __('Select Post tags', 'bit-pi'),
+
+    'If true, don’t delete existing terms, just add on. If false, replace the terms with the new terms.' => __('If true, don’t delete existing terms, just add on. If false, replace the terms with the new terms.', 'bit-pi'),
+
+    'Provide one or more Taxonomy Terms as a comma-separated list or array. Accepted formats: wordpress, manage_options, read (string input) ["wordpress", "manage_options", "read"] (array input)' => __('Provide one or more Taxonomy Terms as a comma-separated list or array. Accepted formats: wordpress, manage_options, read (string input) ["wordpress", "manage_options", "read"] (array input)', 'bit-pi'),
+
+    'Taxonomy Term' => __('Taxonomy Term', 'bit-pi'),
+
+    'Author Name' => __('Author Name', 'bit-pi'),
+
+    'Author Email Address' => __('Author Email Address', 'bit-pi'),
+
+    'Author Website URL' => __('Author Website URL', 'bit-pi'),
+
+    'any post type' => __('any post type', 'bit-pi'),
+
+    'any post status' => __('any post status', 'bit-pi'),
+
+    'Post Author' => __('Post Author', 'bit-pi'),
+
+    'any post author' => __('any post author', 'bit-pi'),
+
+    'Post Excerpt' => __('Post Excerpt', 'bit-pi'),
+
+    'Post Date' => __('Post Date', 'bit-pi'),
+
+    'Post Date GMT' => __('Post Date GMT', 'bit-pi'),
+
+    'Post Slug' => __('Post Slug', 'bit-pi'),
+
+    'Provide the Id of the parent post if this is a child post.' => __('Provide the Id of the parent post if this is a child post.', 'bit-pi'),
+
+    'Post Parent Id' => __('Post Parent Id', 'bit-pi'),
+
+    'Only visible to those who know the password.' => __('Only visible to those who know the password.', 'bit-pi'),
+
+    'Post Password' => __('Post Password', 'bit-pi'),
+
+    'Post Featured Image URL' => __('Post Featured Image URL', 'bit-pi'),
+
+    'Post Featured Image ID' => __('Post Featured Image ID', 'bit-pi'),
+
+    'Enable to use Featured Image ID field instead of URL.' => __('Enable to use Featured Image ID field instead of URL.', 'bit-pi'),
+
+    'Use Featured Image ID instead of URL' => __('Use Featured Image ID instead of URL', 'bit-pi'),
+
+    'Select Taxonomy' => __('Select Taxonomy', 'bit-pi'),
+
+    'any post Taxonomy' => __('any post Taxonomy', 'bit-pi'),
+
+    'Select Taxonomy Term' => __('Select Taxonomy Term', 'bit-pi'),
+
+    'any post Taxonomy Term' => __('any post Taxonomy Term', 'bit-pi'),
+
+    'Post Custom Field Map' => __('Post Custom Field Map', 'bit-pi'),
+
+    'Term Name' => __('Term Name', 'bit-pi'),
+
+    'The taxonomy to which to add the term. Example: Trigger Type, Flow Category.' => __('The taxonomy to which to add the term. Example: Trigger Type, Flow Category.', 'bit-pi'),
+
+    'URL-friendly version of the term name.' => __('URL-friendly version of the term name.', 'bit-pi'),
+
+    'Select User Role' => __('Select User Role', 'bit-pi'),
+
+    'Selecting this option will trigger a welcome email from WordPress upon user registration.' => __('Selecting this option will trigger a welcome email from WordPress upon user registration.', 'bit-pi'),
+
+    'Select Email Notification' => __('Select Email Notification', 'bit-pi'),
+
+    'Both (Admin & User)' => __('Both (Admin & User)', 'bit-pi'),
+
+    'Generate Password Automatically' => __('Generate Password Automatically', 'bit-pi'),
+
+    'Custom User Password' => __('Custom User Password', 'bit-pi'),
+
+    'User Meta Field Map' => __('User Meta Field Map', 'bit-pi'),
+
+    'Show User Meta Field Mapping' => __('Show User Meta Field Mapping', 'bit-pi'),
+
+    'Provide the unique role name. (Example: editor, subscriber)' => __('Provide the unique role name. (Example: editor, subscriber)', 'bit-pi'),
+
+    'Role Name' => __('Role Name', 'bit-pi'),
+
+    'Provide the human readable name for the role. (Example: Editor, Subscriber)' => __('Provide the human readable name for the role. (Example: Editor, Subscriber)', 'bit-pi'),
+
+    'Role Display Name' => __('Role Display Name', 'bit-pi'),
+
+    'Provide one or more user role capabilities as a comma-separated list or array. Accepted formats: edit_posts, manage_options, read (string input) ["edit_posts", "manage_options", "read"] (array input)' => __('Provide one or more user role capabilities as a comma-separated list or array. Accepted formats: edit_posts, manage_options, read (string input) ["edit_posts", "manage_options", "read"] (array input)', 'bit-pi'),
+
+    'Role Capabilities' => __('Role Capabilities', 'bit-pi'),
+
+    'Map Email' => __('Map Email', 'bit-pi'),
+
+    'Re-Assign User' => __('Re-Assign User', 'bit-pi'),
+
+    'Re-Assign User Id' => __('Re-Assign User Id', 'bit-pi'),
+
+    'Map Custom User Id' => __('Map Custom User Id', 'bit-pi'),
+
+    'Use this code to trigger the action' => __('Use this code to trigger the action', 'bit-pi'),
+
+    'Select User Roles' => __('Select User Roles', 'bit-pi'),
+
+    'Custom User Role' => __('Custom User Role', 'bit-pi'),
+
+    'Map Custom User Role' => __('Map Custom User Role', 'bit-pi'),
+
+    'Comment Id' => __('Comment Id', 'bit-pi'),
+
+    'Post Meta Key' => __('Post Meta Key', 'bit-pi'),
+
+    'Media Id' => __('Media Id', 'bit-pi'),
+
+    'Media Title' => __('Media Title', 'bit-pi'),
+
+    'Post Meta value' => __('Post Meta value', 'bit-pi'),
+
+    'The field to retrieve the data. slug, name, term_id or term_taxonomy_id.' => __('The field to retrieve the data. slug, name, term_id or term_taxonomy_id.', 'bit-pi'),
+
+    'Enter the matching value for the selected field' => __('Enter the matching value for the selected field', 'bit-pi'),
+
+    'Taxonomy name is Optional, if field is term_taxonomy_id.' => __('Taxonomy name is Optional, if field is term_taxonomy_id.', 'bit-pi'),
+
+    'Taxonomy' => __('Taxonomy', 'bit-pi'),
+
+    'The field to retrieve the user with. id | slug | email | login.' => __('The field to retrieve the user with. id | slug | email | login.', 'bit-pi'),
+
+    'Enter the matching value for the selected field — e.g., user id, email address, or username.' => __('Enter the matching value for the selected field — e.g., user id, email address, or username.', 'bit-pi'),
+
+    'User Meta Key' => __('User Meta Key', 'bit-pi'),
+
+    'A unique, lowercase slug (no spaces) used internally by WordPress. Example: automation_trigger. Once set, this should not be changed.' => __('A unique, lowercase slug (no spaces) used internally by WordPress. Example: automation_trigger. Once set, this should not be changed.', 'bit-pi'),
+
+    'Taxonomy Identifier' => __('Taxonomy Identifier', 'bit-pi'),
+
+    'Provide the plugin file name of the plugin to check if it is active. Example: bit-pi/bit-pi.php' => __('Provide the plugin file name of the plugin to check if it is active. Example: bit-pi/bit-pi.php', 'bit-pi'),
+
+    'Plugin File' => __('Plugin File', 'bit-pi'),
+
+    'Whether to bypass Trash and force deletion.' => __('Whether to bypass Trash and force deletion.', 'bit-pi'),
+
+    'Force Delete' => __('Force Delete', 'bit-pi'),
+
+    'Editor' => __('Editor', 'bit-pi'),
+
+    'Comments' => __('Comments', 'bit-pi'),
+
+    'Revisions' => __('Revisions', 'bit-pi'),
+
+    'Trackbacks' => __('Trackbacks', 'bit-pi'),
+
+    'Author' => __('Author', 'bit-pi'),
+
+    'Excerpt' => __('Excerpt', 'bit-pi'),
+
+    'Page Attributes' => __('Page Attributes', 'bit-pi'),
+
+    'Thumbnail' => __('Thumbnail', 'bit-pi'),
+
+    'Post Formats' => __('Post Formats', 'bit-pi'),
+
+    'Nickname' => __('Nickname', 'bit-pi'),
+
+    'Biographical Info' => __('Biographical Info', 'bit-pi'),
+
+    'any post' => __('any post', 'bit-pi'),
+
+    'Hierarchy (Category Style)' => __('Hierarchy (Category Style)', 'bit-pi'),
+
+    'A short descriptive summary of what the post type is.' => __('A short descriptive summary of what the post type is.', 'bit-pi'),
+
+    'Customize the permastruct slug. Defaults to Post Type key.' => __('Customize the permastruct slug. Defaults to Post Type key.', 'bit-pi'),
+
+    'Custom URL Slug' => __('Custom URL Slug', 'bit-pi'),
+
+    'The display name for your taxonomy shown in the admin menu and meta boxes. Example: Trigger Type, Flow Category.' => __('The display name for your taxonomy shown in the admin menu and meta boxes. Example: Trigger Type, Flow Category.', 'bit-pi'),
+
+    'Select the content types (like posts, pages, or custom post types) this taxonomy should apply to.' => __('Select the content types (like posts, pages, or custom post types) this taxonomy should apply to.', 'bit-pi'),
+
+    'Assign To Post Types' => __('Assign To Post Types', 'bit-pi'),
+
+    'Enable this if you want terms to support parent–child relationships (like categories). Disable for flat structures (like tags).' => __('Enable this if you want terms to support parent–child relationships (like categories). Disable for flat structures (like tags).', 'bit-pi'),
+
+    'Toggle to show or hide this taxonomy in the WordPress dashboard. If off, it will still function but not be visible in menus.' => __('Toggle to show or hide this taxonomy in the WordPress dashboard. If off, it will still function but not be visible in menus.', 'bit-pi'),
+
+    'Show in Admin Interface' => __('Show in Admin Interface', 'bit-pi'),
+
+    'Required if you are using the block editor (Gutenberg) or building headless features via the REST API.' => __('Required if you are using the block editor (Gutenberg) or building headless features via the REST API.', 'bit-pi'),
+
+    'Enable for REST API' => __('Enable for REST API', 'bit-pi'),
+
+    'Optional. Describe the purpose of this taxonomy. This appears in the admin area and helps other users understand its use.' => __('Optional. Describe the purpose of this taxonomy. This appears in the admin area and helps other users understand its use.', 'bit-pi'),
+
+    'Customize the URL used for term archive pages. For example, trigger makes term links look like /trigger/form-submit/. Leave blank to use the default.' => __('Customize the URL used for term archive pages. For example, trigger makes term links look like /trigger/form-submit/. Leave blank to use the default.', 'bit-pi'),
+
+    'Comment Reply' => __('Comment Reply', 'bit-pi'),
+
+    'Post type to unregister.' => __('Post type to unregister.', 'bit-pi'),
+
+    'Provide the id of the parent post if this is a child post.' => __('Provide the id of the parent post if this is a child post.', 'bit-pi'),
+
+    'Create Reservation' => __('Create Reservation', 'bit-pi'),
+
+    'Update Reservation' => __('Update Reservation', 'bit-pi'),
+
+    'Delete Reservation' => __('Delete Reservation', 'bit-pi'),
+
+    'Get Reservation (By ID)' => __('Get Reservation (By ID)', 'bit-pi'),
+
+    'Want to see a specific reservation? Just hit **Test Run** to fetch it.' => __('Want to see a specific reservation? Just hit **Test Run** to fetch it.', 'bit-pi'),
+
+    'Get All Reservations' => __('Get All Reservations', 'bit-pi'),
+
+    'Want to see reservations? Just hit **Test Run** to fetch them.' => __('Want to see reservations? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Get All Locations' => __('Get All Locations', 'bit-pi'),
+
+    'Want to see locations? Just hit **Test Run** to fetch them.' => __('Want to see locations? Just hit **Test Run** to fetch them.', 'bit-pi'),
+
+    'Reservation Created' => __('Reservation Created', 'bit-pi'),
+
+    'Reservation Updated' => __('Reservation Updated', 'bit-pi'),
+
+    'Reservation Deleted' => __('Reservation Deleted', 'bit-pi'),
+
+    'Reservation Cancelled' => __('Reservation Cancelled', 'bit-pi'),
+
+    'Reservation Notification Sent' => __('Reservation Notification Sent', 'bit-pi'),
+
+    'Reservation Cancelled Notification Sent' => __('Reservation Cancelled Notification Sent', 'bit-pi'),
+
+    'Order Notification Sent' => __('Order Notification Sent', 'bit-pi'),
+
+    'Reservation ID' => __('Reservation ID', 'bit-pi'),
+
+    'Enter the Reservation ID' => __('Enter the Reservation ID', 'bit-pi'),
+
+    'Total Guest' => __('Total Guest', 'bit-pi'),
+
+    'Table Name' => __('Table Name', 'bit-pi'),
+
+    'Branch ID' => __('Branch ID', 'bit-pi'),
+
+    'Branch Name' => __('Branch Name', 'bit-pi'),
+
+    'Select the new status' => __('Select the new status', 'bit-pi'),
+
+    'Enter notes (optional)' => __('Enter notes (optional)', 'bit-pi'),
+
+    'New topic added' => __('New topic added', 'bit-pi'),
+
+    'New reply added' => __('New reply added', 'bit-pi'),
+
+    'Upvoted a post or topic' => __('Upvoted a post or topic', 'bit-pi'),
+
+    'Downvoted a post or topic' => __('Downvoted a post or topic', 'bit-pi'),
+
+    'Liked a post or topic' => __('Liked a post or topic', 'bit-pi'),
+
+    'Disliked a post or topic' => __('Disliked a post or topic', 'bit-pi'),
+
+    'Received an upvote as an author' => __('Received an upvote as an author', 'bit-pi'),
+
+    'Received a downvote as an author' => __('Received a downvote as an author', 'bit-pi'),
+
+    'Received a like as an author' => __('Received a like as an author', 'bit-pi'),
+
+    'Received a dislike as an author' => __('Received a dislike as an author', 'bit-pi'),
+
+    'Answered a question' => __('Answered a question', 'bit-pi'),
+
+    'Received an answer to a question' => __('Received an answer to a question', 'bit-pi'),
+
+    'Select a topic' => __('Select a topic', 'bit-pi'),
+
+    'Users' => __('Users', 'bit-pi'),
+
+    'Select a user' => __('Select a user', 'bit-pi'),
+
+    'Forums' => __('Forums', 'bit-pi'),
+
+    'Select a forum' => __('Select a forum', 'bit-pi'),
+
+    'Job Published' => __('Job Published', 'bit-pi'),
+
+    '**When Trigger**: After a user publishes a new job of a particular type.' => __('**When Trigger**: After a user publishes a new job of a particular type.', 'bit-pi'),
+
+    'Job marked as filled' => __('Job marked as filled', 'bit-pi'),
+
+    '**When Trigger**: After a user marks a job as filled..' => __('**When Trigger**: After a user marks a job as filled..', 'bit-pi'),
+
+    'Job marked as not filled' => __('Job marked as not filled', 'bit-pi'),
+
+    '**When Trigger**: After a user marks a job as not filled.' => __('**When Trigger**: After a user marks a job as not filled.', 'bit-pi'),
+
+    'Specific job type marked as filled' => __('Specific job type marked as filled', 'bit-pi'),
+
+    '**When Trigger**: After user marks a specific type (e.g., job types – full time, part time, etc.) of job as filled..' => __('**When Trigger**: After user marks a specific type (e.g., job types – full time, part time, etc.) of job as filled..', 'bit-pi'),
+
+    'Specific job type marked as not filled' => __('Specific job type marked as not filled', 'bit-pi'),
+
+    '**When Trigger**: After a user marks a specific type (e.g., job types – full time, part time, etc.) of job as not filled.' => __('**When Trigger**: After a user marks a specific type (e.g., job types – full time, part time, etc.) of job as not filled.', 'bit-pi'),
+
+    'Job updated' => __('Job updated', 'bit-pi'),
+
+    '**When Trigger**: After a user updates a job from the job dashboard.' => __('**When Trigger**: After a user updates a job from the job dashboard.', 'bit-pi'),
+
+    'Application received for a specific job type' => __('Application received for a specific job type', 'bit-pi'),
+
+    '**When Trigger**: After a user receives an application for a specific type of job.' => __('**When Trigger**: After a user receives an application for a specific type of job.', 'bit-pi'),
+
+    'User received an application for a specific job type' => __('User received an application for a specific job type', 'bit-pi'),
+
+    '**When Trigger**: After a user’s application is set to a specific job type.' => __('**When Trigger**: After a user’s application is set to a specific job type.', 'bit-pi'),
+
+    'Application status updated' => __('Application status updated', 'bit-pi'),
+
+    '**When Trigger**: After a user’s application is set to a specific status.' => __('**When Trigger**: After a user’s application is set to a specific status.', 'bit-pi'),
+
+    'Specific job type application status updated' => __('Specific job type application status updated', 'bit-pi'),
+
+    '**When Trigger**: After a user’s application for a specific job type is set to a specific status.' => __('**When Trigger**: After a user’s application for a specific job type is set to a specific status.', 'bit-pi'),
+
+    'Applied with resume' => __('Applied with resume', 'bit-pi'),
+
+    '**When Trigger**: After a user applies with a resume.' => __('**When Trigger**: After a user applies with a resume.', 'bit-pi'),
+
+    'Select Job Type' => __('Select Job Type', 'bit-pi'),
+
+    'Select a job type' => __('Select a job type', 'bit-pi'),
+
+    'Select Application Status' => __('Select Application Status', 'bit-pi'),
+
+    'Select a application-statuses' => __('Select a application-statuses', 'bit-pi'),
+
+    'Select Job' => __('Select Job', 'bit-pi'),
+
+    'Select a job' => __('Select a job', 'bit-pi'),
+
+    'Select a Job Type' => __('Select a Job Type', 'bit-pi'),
+
+    'User submits a poll' => __('User submits a poll', 'bit-pi'),
+
+    'Subscription Activated' => __('Subscription Activated', 'bit-pi'),
+
+    'Subscription Cancelled' => __('Subscription Cancelled', 'bit-pi'),
+
+    'Subscription Status Changed' => __('Subscription Status Changed', 'bit-pi'),
+
+    'Enquiry Created' => __('Enquiry Created', 'bit-pi'),
+
+    'Post Form Submission' => __('Post Form Submission', 'bit-pi'),
+
+    'Registration Form Submission' => __('Registration Form Submission', 'bit-pi'),
+
+    'Profile Edit Form Submission' => __('Profile Edit Form Submission', 'bit-pi'),
+
+    'User Metadata updated via Profile Edit Form' => __('User Metadata updated via Profile Edit Form', 'bit-pi'),
+
+    'Subscription Pack Updated' => __('Subscription Pack Updated', 'bit-pi'),
+
+    'Note: navigate to the WS Form settings, select "Run WordPress Hook" as the action type, and enter the Hook Tag: bit_pi_do_action.' => __('Note: navigate to the WS Form settings, select "Run WordPress Hook" as the action type, and enter the Hook Tag: bit_pi_do_action.', 'bit-pi'),
+
+    'Create a Lead' => __('Create a Lead', 'bit-pi'),
+
+    'User Name' => __('User Name', 'bit-pi'),
+
+    'Create Project' => __('Create Project', 'bit-pi'),
+
+    'Update Project' => __('Update Project', 'bit-pi'),
+
+    'Delete Project' => __('Delete Project', 'bit-pi'),
+
+    'List Projects' => __('List Projects', 'bit-pi'),
+
+    'Create Milestone' => __('Create Milestone', 'bit-pi'),
+
+    'Create Tasklist' => __('Create Tasklist', 'bit-pi'),
+
+    'Select the portal where you want to create the milestone.' => __('Select the portal where you want to create the milestone.', 'bit-pi'),
+
+    'Portal ID' => __('Portal ID', 'bit-pi'),
+
+    'Select the project where you want to create the milestone.' => __('Select the project where you want to create the milestone.', 'bit-pi'),
+
+    'Project ID' => __('Project ID', 'bit-pi'),
+
+    'Enter the title for the milestone.' => __('Enter the title for the milestone.', 'bit-pi'),
+
+    'Enter the milestone start date in MM-DD-YYYY format (e.g., 12-20-2025).' => __('Enter the milestone start date in MM-DD-YYYY format (e.g., 12-20-2025).', 'bit-pi'),
+
+    'Enter the milestone end date in MM-DD-YYYY format (e.g., 12-31-2025).' => __('Enter the milestone end date in MM-DD-YYYY format (e.g., 12-31-2025).', 'bit-pi'),
+
+    'Select the owner of the milestone.' => __('Select the owner of the milestone.', 'bit-pi'),
+
+    'Owner ID' => __('Owner ID', 'bit-pi'),
+
+    'Select the flag type for the milestone.' => __('Select the flag type for the milestone.', 'bit-pi'),
+
+    'Internal' => __('Internal', 'bit-pi'),
+
+    'Select the portal where you want to create the project.' => __('Select the portal where you want to create the project.', 'bit-pi'),
+
+    'Select the owner of the project.' => __('Select the owner of the project.', 'bit-pi'),
+
+    'Enter the project name.' => __('Enter the project name.', 'bit-pi'),
+
+    'Project Name' => __('Project Name', 'bit-pi'),
+
+    'Enter a description for the project.' => __('Enter a description for the project.', 'bit-pi'),
+
+    'Project Description' => __('Project Description', 'bit-pi'),
+
+    'Enter the project start date (e.g., 2025-12-20).' => __('Enter the project start date (e.g., 2025-12-20).', 'bit-pi'),
+
+    'Enter the project end date (e.g., 2025-12-31).' => __('Enter the project end date (e.g., 2025-12-31).', 'bit-pi'),
+
+    'Select whether the project is strict or not.' => __('Select whether the project is strict or not.', 'bit-pi'),
+
+    'Strict Project' => __('Strict Project', 'bit-pi'),
+
+    'Strict' => __('Strict', 'bit-pi'),
+
+    'Not Strict' => __('Not Strict', 'bit-pi'),
+
+    'Select the group for the project.' => __('Select the group for the project.', 'bit-pi'),
+
+    'Select the budget type for the project.' => __('Select the budget type for the project.', 'bit-pi'),
+
+    'Budget Type' => __('Budget Type', 'bit-pi'),
+
+    'Based on Project' => __('Based on Project', 'bit-pi'),
+
+    'Based on Milestone' => __('Based on Milestone', 'bit-pi'),
+
+    'Based on Task' => __('Based on Task', 'bit-pi'),
+
+    'Based on User' => __('Based on User', 'bit-pi'),
+
+    'Enter the budgeted hours in HH:MM format (e.g., 22:00 for 22 hours).' => __('Enter the budgeted hours in HH:MM format (e.g., 22:00 for 22 hours).', 'bit-pi'),
+
+    'Budgeted Hours' => __('Budgeted Hours', 'bit-pi'),
+
+    'Enter the threshold hours in HH:MM format (e.g., 27:00).' => __('Enter the threshold hours in HH:MM format (e.g., 27:00).', 'bit-pi'),
+
+    'Threshold Hours' => __('Threshold Hours', 'bit-pi'),
+
+    'Select the billing method for the project.' => __('Select the billing method for the project.', 'bit-pi'),
+
+    'Billing Method' => __('Billing Method', 'bit-pi'),
+
+    'Based on Project Hours' => __('Based on Project Hours', 'bit-pi'),
+
+    'Based on Staff Hours' => __('Based on Staff Hours', 'bit-pi'),
+
+    'Enter the project rate per hour.' => __('Enter the project rate per hour.', 'bit-pi'),
+
+    'Rate Per Hour' => __('Rate Per Hour', 'bit-pi'),
+
+    'Enter the currency code (e.g., USD, EUR). Must be at most 3 characters long.' => __('Enter the currency code (e.g., USD, EUR). Must be at most 3 characters long.', 'bit-pi'),
+
+    'Select the portal where you want to create the task.' => __('Select the portal where you want to create the task.', 'bit-pi'),
+
+    'Select the project where you want to create the task.' => __('Select the project where you want to create the task.', 'bit-pi'),
+
+    'Enter the task name.' => __('Enter the task name.', 'bit-pi'),
+
+    'Enter the task description.' => __('Enter the task description.', 'bit-pi'),
+
+    'Enter the task start date (e.g., 2025-12-20).' => __('Enter the task start date (e.g., 2025-12-20).', 'bit-pi'),
+
+    'Enter the task end date (e.g., 2025-12-31).' => __('Enter the task end date (e.g., 2025-12-31).', 'bit-pi'),
+
+    'Select the tasklist for the task.' => __('Select the tasklist for the task.', 'bit-pi'),
+
+    'Tasklist ID' => __('Tasklist ID', 'bit-pi'),
+
+    'Select the person responsible for the task.' => __('Select the person responsible for the task.', 'bit-pi'),
+
+    'Person Responsible (Owner ID)' => __('Person Responsible (Owner ID)', 'bit-pi'),
+
+    'Select the priority for the task.' => __('Select the priority for the task.', 'bit-pi'),
+
+    'Select the portal where you want to create the tasklist.' => __('Select the portal where you want to create the tasklist.', 'bit-pi'),
+
+    'Select the project where you want to create the tasklist.' => __('Select the project where you want to create the tasklist.', 'bit-pi'),
+
+    'Enter the name for the tasklist.' => __('Enter the name for the tasklist.', 'bit-pi'),
+
+    'Select the flag type for the tasklist.' => __('Select the flag type for the tasklist.', 'bit-pi'),
+
+    'Select the milestone for the tasklist.' => __('Select the milestone for the tasklist.', 'bit-pi'),
+
+    'Milestone ID' => __('Milestone ID', 'bit-pi'),
+
+    'Select the portal where the project is located.' => __('Select the portal where the project is located.', 'bit-pi'),
+
+    'Select the project you want to delete.' => __('Select the project you want to delete.', 'bit-pi'),
+
+    'You can find your OAuth credentials in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api-console.zoho.com/">Zoho API Console</a>' => __('You can find your OAuth credentials in <a target="_blank" class="text-blue-600 underline" rel="noopener noreferrer nofollow" href="https://api-console.zoho.com/">Zoho API Console</a>', 'bit-pi'),
+
+    'US (com)' => __('US (com)', 'bit-pi'),
+
+    'AU (com.au)' => __('AU (com.au)', 'bit-pi'),
+
+    'EU (eu)' => __('EU (eu)', 'bit-pi'),
+
+    'IN (in)' => __('IN (in)', 'bit-pi'),
+
+    'CN (com.cn)' => __('CN (com.cn)', 'bit-pi'),
+
+    'Select Domain' => __('Select Domain', 'bit-pi'),
+
+    'Select the portal to list projects from.' => __('Select the portal to list projects from.', 'bit-pi'),
+
+    'Select the project you want to update.' => __('Select the project you want to update.', 'bit-pi'),
+
+    'Select Project' => __('Select Project', 'bit-pi'),
+
+    'Create a Meeting' => __('Create a Meeting', 'bit-pi'),
+
+    'Get a Meeting' => __('Get a Meeting', 'bit-pi'),
+
+    'Get Many Meetings' => __('Get Many Meetings', 'bit-pi'),
+
+    'Delete Meeting' => __('Delete Meeting', 'bit-pi'),
+
+    'Send Chat Message' => __('Send Chat Message', 'bit-pi'),
+
+    'Update Meeting' => __('Update Meeting', 'bit-pi'),
+
+    'Create Webinar' => __('Create Webinar', 'bit-pi'),
+
+    '**Note**: A webinar subscription is required to use this feature.' => __('**Note**: A webinar subscription is required to use this feature.', 'bit-pi'),
+
+    'Meeting Created' => __('Meeting Created', 'bit-pi'),
+
+    'Meeting Updated' => __('Meeting Updated', 'bit-pi'),
+
+    'Meeting Ended' => __('Meeting Ended', 'bit-pi'),
+
+    'Participant Joined waiting room' => __('Participant Joined waiting room', 'bit-pi'),
+
+    'Participant Joined Meeting' => __('Participant Joined Meeting', 'bit-pi'),
+
+    'Participant Left Meeting' => __('Participant Left Meeting', 'bit-pi'),
+
+    'Webinar Created' => __('Webinar Created', 'bit-pi'),
+
+    'Webinar Started' => __('Webinar Started', 'bit-pi'),
+
+    'Webinar Ended' => __('Webinar Ended', 'bit-pi'),
+
+    'Member Joined Chat' => __('Member Joined Chat', 'bit-pi'),
+
+    'Member Left Chat' => __('Member Left Chat', 'bit-pi'),
+
+    'Recording started' => __('Recording started', 'bit-pi'),
+
+    'Recording Completed' => __('Recording Completed', 'bit-pi'),
+
+    'Meeting title displayed to participants.' => __('Meeting title displayed to participants.', 'bit-pi'),
+
+    'Topic' => __('Topic', 'bit-pi'),
+
+    'Enter the meeting start time here. To set the meeting time as GMT, the format should be YYYY-MM-DDTHH:mm:ssZ. E.g. 2024-06-31T12:02:00Z.' => __('Enter the meeting start time here. To set the meeting time as GMT, the format should be YYYY-MM-DDTHH:mm:ssZ. E.g. 2024-06-31T12:02:00Z.', 'bit-pi'),
+
+    'Length of the meeting in minutes (e.g., 30, 60, 90).' => __('Length of the meeting in minutes (e.g., 30, 60, 90).', 'bit-pi'),
+
+    'Duration (minutes)' => __('Duration (minutes)', 'bit-pi'),
+
+    'IANA timezone (e.g., America/New_York). Leave empty to use your Zoom account timezone.' => __('IANA timezone (e.g., America/New_York). Leave empty to use your Zoom account timezone.', 'bit-pi'),
+
+    'Optional passcode required to join the meeting. Password can only have a maximum 10 characters' => __('Optional passcode required to join the meeting. Password can only have a maximum 10 characters', 'bit-pi'),
+
+    'Short description shown in calendar invites and meeting details.' => __('Short description shown in calendar invites and meeting details.', 'bit-pi'),
+
+    'Agenda' => __('Agenda', 'bit-pi'),
+
+    'Start recording automatically when the meeting begins. Choose where to save recordings.' => __('Start recording automatically when the meeting begins. Choose where to save recordings.', 'bit-pi'),
+
+    'Auto Recording' => __('Auto Recording', 'bit-pi'),
+
+    'Local' => __('Local', 'bit-pi'),
+
+    'Select how registration requests are approved.' => __('Select how registration requests are approved.', 'bit-pi'),
+
+    'Registrant Approval' => __('Registrant Approval', 'bit-pi'),
+
+    'Auto' => __('Auto', 'bit-pi'),
+
+    'Manual' => __('Manual', 'bit-pi'),
+
+    'Allowed audio options for participants.' => __('Allowed audio options for participants.', 'bit-pi'),
+
+    'VoIP' => __('VoIP', 'bit-pi'),
+
+    'Telephony' => __('Telephony', 'bit-pi'),
+
+    '3rd Party' => __('3rd Party', 'bit-pi'),
+
+    'Both VoIP and Telephony' => __('Both VoIP and Telephony', 'bit-pi'),
+
+    'Automatically turn on participant video when they join.' => __('Automatically turn on participant video when they join.', 'bit-pi'),
+
+    'Start with participant video on' => __('Start with participant video on', 'bit-pi'),
+
+    'Mute participants as soon as they join the meeting.' => __('Mute participants as soon as they join the meeting.', 'bit-pi'),
+
+    'Mute Participants Upon Entry' => __('Mute Participants Upon Entry', 'bit-pi'),
+
+    'Allow participants to join before the host enters the meeting.' => __('Allow participants to join before the host enters the meeting.', 'bit-pi'),
+
+    'Join Before Host' => __('Join Before Host', 'bit-pi'),
+
+    'Place participants in a waiting room until admitted by the host.' => __('Place participants in a waiting room until admitted by the host.', 'bit-pi'),
+
+    'Waiting Room' => __('Waiting Room', 'bit-pi'),
+
+    'Automatically turn on panelist video when they join.' => __('Automatically turn on panelist video when they join.', 'bit-pi'),
+
+    'Start Panelist Video' => __('Start Panelist Video', 'bit-pi'),
+
+    'Enable Practice Session.' => __('Enable Practice Session.', 'bit-pi'),
+
+    'Enable Practice Session' => __('Enable Practice Session', 'bit-pi'),
+
+    'Show share button in the webinar.' => __('Show share button in the webinar.', 'bit-pi'),
+
+    'Show Share Button' => __('Show Share Button', 'bit-pi'),
+
+    'Allow participants to join from multiple devices.' => __('Allow participants to join from multiple devices.', 'bit-pi'),
+
+    'Allow Multiple Devices' => __('Allow Multiple Devices', 'bit-pi'),
+
+    'Only allow authenticated users to join.' => __('Only allow authenticated users to join.', 'bit-pi'),
+
+    'Only Authenticated Users' => __('Only Authenticated Users', 'bit-pi'),
+
+    'Send email notifications to registrants.' => __('Send email notifications to registrants.', 'bit-pi'),
+
+    'Registrants Email Notification' => __('Registrants Email Notification', 'bit-pi'),
+
+    'Choose an existing Zoom meeting.' => __('Choose an existing Zoom meeting.', 'bit-pi'),
+
+    'Select Meeting' => __('Select Meeting', 'bit-pi'),
+
+    'Search or select a meeting' => __('Search or select a meeting', 'bit-pi'),
+
+    'Choose occurrence ID to remove a single occurrence. Leave this field empty to remove all occurrences.' => __('Choose occurrence ID to remove a single occurrence. Leave this field empty to remove all occurrences.', 'bit-pi'),
+
+    'Occurrence ID' => __('Occurrence ID', 'bit-pi'),
+
+    'Search or select an occurrence' => __('Search or select an occurrence', 'bit-pi'),
+
+    'Notify host and alternative host about the meeting cancellation via email.' => __('Notify host and alternative host about the meeting cancellation via email.', 'bit-pi'),
+
+    'Schedule Reminder' => __('Schedule Reminder', 'bit-pi'),
+
+    'Limit the type of meetings to retrieve. Options are Live, Scheduled, and Upcoming.' => __('Limit the type of meetings to retrieve. Options are Live, Scheduled, and Upcoming.', 'bit-pi'),
+
+    'Scheduled' => __('Scheduled', 'bit-pi'),
+
+    'Upcoming' => __('Upcoming', 'bit-pi'),
+
+    'Select whether to target a channel or a contact.' => __('Select whether to target a channel or a contact.', 'bit-pi'),
+
+    'Target Type' => __('Target Type', 'bit-pi'),
+
+    'Select target type' => __('Select target type', 'bit-pi'),
+
+    'Select a channel.' => __('Select a channel.', 'bit-pi'),
+
+    'Channels' => __('Channels', 'bit-pi'),
+
+    'Select a channel' => __('Select a channel', 'bit-pi'),
+
+    'Select a contact.' => __('Select a contact.', 'bit-pi'),
+
+    'Enter the message to send.' => __('Enter the message to send.', 'bit-pi'),
+
+    'Type your message' => __('Type your message', 'bit-pi')
+];
+/* THIS IS THE END OF THE GENERATED FILE */

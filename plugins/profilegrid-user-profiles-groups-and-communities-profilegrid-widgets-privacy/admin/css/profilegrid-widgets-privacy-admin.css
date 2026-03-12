@@ -1,0 +1,54 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 10 May, 2017, 10:30:46 AM
+    Author     : ProfileGrid
+*/
+div[id*="pg_groups_slider_widget"] .widget-top {
+    background: #0DB14B;
+    color: #fff;
+}
+
+div[id*="pg_groups_slider_widget"] .widget-top .widget-title h3,
+div[id*="pg_groups_slider_widget"] .widget-top .widget-title h3 span.in-widget-title {
+    color: #fff;
+}
+
+.pg-widgets-privacy {
+    margin: 20px 0px;
+}
+
+.pg-widgets-privacy ul.uimradio li {
+    list-style: none;
+}
+
+.pg-widgets-privacy ul.uimradio{
+margin: 20px 0px;
+padding-left: 0;
+ }
+
+.pg-widgets-privacy ul.uimradio li input[type=radio] {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    box-shadow: none;
+} 
+
+.pg-widgets-privacy ul.uimradio li input[type=radio]:checked {
+    background: #0DB14B;
+    border-color: #0DB14B;
+}
+
+.pg-widgets-privacy ul.uimradio li input[type=radio]:checked:before {
+    background-color: #fff;
+    margin: 4px 0px 0px 4px;
+    content: "\2022";
+    text-indent: -9999px;
+    border-radius: 50px;
+    font-size: 28px;
+    width: 8px;
+    height: 8px;
+}

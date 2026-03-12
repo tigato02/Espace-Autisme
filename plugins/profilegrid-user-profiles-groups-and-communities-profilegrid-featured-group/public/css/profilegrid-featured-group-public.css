@@ -1,0 +1,90 @@
+
+
+.pg-featured-group-wrap {}
+
+.pg-featured-group-box {
+    border: 1px solid rgb(236 236 236);
+    display: inline-block;
+    width: 100%;
+    margin-top: 26px;
+    text-align: center;
+    padding: 40px 0px 0px 0px;
+    background-color: rgb(255 255 255 / 28%);
+}
+
+.pg-featured-group-box .pg-featured-group-image {
+    text-align: center;
+    margin: 20px auto;
+}
+.pg-featured-group-box .pg-featured-group-image a {}
+.pg-featured-group-box .pg-featured-group-image a img {
+    width: 190px !important;
+    height: 190px !important;
+    border-radius: 50%;
+    object-fit: cover;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    margin: 0px auto;
+}
+
+.pg-featured-group-box .pg-featured-group-name {}
+
+.pg-featured-group-box .pg-featured-group-button {
+    padding: 0px 0px;
+    border-top: 1px solid rgb(236 236 236);
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: flex-end;
+}
+
+.pg-featured-group-box .pg-featured-group-button > div {
+    display: inline-block;
+    border-right: 1px solid rgb(236 236 236);
+    width: 49%;
+    text-align: center;
+    padding: 11px 0px;
+    margin-bottom: 0px;
+}
+
+.pg-featured-group-wrap.pg-featured-narrow .pg-featured-group-box .pg-featured-group-button button{
+    font-size: 12px;
+}
+
+
+.pg-featured-group-box .pg-featured-group-button > div:last-child { border-right: 0px solid rgb(236 236 236);;}
+.pg-featured-group-box .pg-featured-group-button .pg-join-group-button {
+
+}
+.pg-featured-group-box .pg-featured-group-button .pg-view-member-button .pm-group-signup{
+    margin-bottom: 0px;
+}
+
+.pg-featured-group-box .pg-featured-group-button .pm-group-signup button {
+    background-color: transparent !important;
+    color: inherit !important;
+    font-size: inherit;
+    font-weight: inherit;
+    font-family: inherit;
+    text-transform: inherit;
+    box-shadow: none;
+    border: 0px;
+    padding: 0px;
+    margin: 0px;
+    background-image: none; 
+    outline: 0px
+}
+.pm-group-signup form{border:none !important;}
+
+.pg_featured_group_widget #pm-edit-group-popup .pm-popup-container .pm-popup-title {
+    box-sizing: border-box;
+}
+
+#pm-edit-group-popup .pm-popup-container .pm-popup-title {
+    box-sizing: border-box;
+}
+
+

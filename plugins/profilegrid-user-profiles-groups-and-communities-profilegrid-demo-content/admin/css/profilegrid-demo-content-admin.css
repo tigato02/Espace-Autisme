@@ -1,0 +1,22 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 10 May, 2017, 10:30:46 AM
+    Author     : sarthak
+*/
+
+
+#pm_import_hidden_field.pg-demo-content-notification {  
+    width: 100%;
+    float: left;
+    text-align: left;
+    background-color: #fafafa;
+    padding: 15px;
+    font-size: 12px;
+    border: 1px solid #eee;
+    border-left: 4px solid #4bafe1;
+    margin-top: 11px;
+}

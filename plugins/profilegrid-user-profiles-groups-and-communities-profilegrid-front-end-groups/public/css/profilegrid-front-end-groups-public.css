@@ -1,0 +1,16 @@
+/*************** Front End Groups**************/
+/**
+ * All of the CSS for your plubic-specific functionality should be
+ * included in this file.
+ */
+
+.pmagic .pg-group-limit-message-editor .pm-field-input .quicktags-toolbar input,
+.pmagic .pg-sucess-message-editor .pm-field-input .quicktags-toolbar input{   
+    width: auto;
+    box-shadow: none;
+    font-weight: normal;
+}
+
+.pmagic #pm_add_group .pmrow .pm-col .pm-field-input {    
+    text-align: left;
+}

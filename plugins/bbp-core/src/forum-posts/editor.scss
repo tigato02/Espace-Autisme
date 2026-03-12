@@ -1,0 +1,58 @@
+// Editor styles
+@import './../../assets/frontend/scss/el-widgets/variables';
+@import './../../assets/frontend/scss/el-widgets/forumPosts';
+
+.block-editor-block-list__layout{
+    .wp-block-bbp-core-forum-posts{
+        .bbpc-posts-list{
+            .community-post{
+                .author-avatar{
+                    margin-right: 20px;
+                }
+            }
+        }
+    }
+}
+
+// Pro-gated toggle wrapper with badge overlay.
+.bbpc-pro-gated {
+	position: relative;
+	overflow: visible !important;
+	padding: 10px 12px;
+	border: 1px solid #e2e2e2;
+	border-radius: 6px;
+	background: rgba(0, 0, 0, 0.02);
+	margin-bottom: 8px;
+
+	.components-base-control,
+	.components-form-token-field {
+		pointer-events: none;
+		opacity: 0.55;
+		overflow: visible !important;
+	}
+
+	.components-base-control__field {
+		overflow: visible !important;
+	}
+}
+
+// Small inline PRO badge — top-right corner of the gated area.
+.bbpc-pro-watermark {
+	position: absolute;
+	top: -8px;
+	right: 8px;
+	z-index: 2;
+	display: inline-block;
+	padding: 2px 8px;
+	font-size: 9px;
+	font-weight: 700;
+	line-height: 16px;
+	color: #fff;
+	background: linear-gradient(135deg, #6366f1, #8b5cf6);
+	border-radius: 4px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	pointer-events: none;
+	user-select: none;
+	box-shadow: 0 1px 3px rgba(99, 102, 241, 0.4);
+}

@@ -1,0 +1,252 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Language: \n"
+"POT-Creation-Date: 2019-06-07 05:53+0000\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Loco https://localise.biz/"
+
+#: admin/class-profilegrid-group-multi-admins-admin.php:99
+#: includes/class-profilegrid-group-multi-admins-request.php:108
+#: includes/class-profilegrid-group-multi-admins-request.php:117
+#: public/class-profilegrid-group-multi-admins-public.php:99
+msgid "Sorry, no user with this username in this group."
+msgstr ""
+
+#: admin/class-profilegrid-group-multi-admins-admin.php:100
+msgid "Select a Multiple Secondary Admins"
+msgstr ""
+
+#: admin/class-profilegrid-group-multi-admins-admin.php:101
+msgid "Select a Primary Admin"
+msgstr ""
+
+#: admin/class-profilegrid-group-multi-admins-admin.php:134
+#, php-format
+msgid ""
+"Profilegrid Multi Group Managers work with ProfileGrid Plugin. You can "
+"install it  from <a href='%s'>Here</a>."
+msgstr ""
+
+#: admin/class-profilegrid-group-multi-admins-admin.php:143
+msgid ""
+"Please Update ProfileGrid to latest version for Multi Group Managers to work."
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:12
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:58
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:23
+#, php-format
+msgid ""
+"You are about to make <strong>%s</strong> an %s  of this group.Do you wish "
+"to proceed?"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:32
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:106
+#: public/partials/profile-magic-multi-admin-tab-content.php:25
+msgid "Add"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:33
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:107
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:143
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:197
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:236
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:288
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:69
+#, php-format
+msgid ""
+"You can add upto <strong>5 %s</strong> to your group by entring their "
+"usernames below."
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:121
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:303
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:341
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:380
+msgid "Failed!"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:121
+msgid "Confirm"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:135
+#, php-format
+msgid ""
+"You are going to remove <strong>%s</strong> from the Group %s List. The user "
+"will still remain a member of the group. Do you wish to proceed?"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:142
+#: includes/class-profilegrid-group-multi-admins-request.php:90
+#: public/partials/profile-magic-multi-admin-tab-content.php:5
+msgid "Remove"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:161
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:252
+msgid "New Message"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:172
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:262
+msgid "To:"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:184
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:273
+msgid "Message:"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:187
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:277
+msgid "Type your message here"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:196
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:287
+msgid "Send"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:214
+msgid "Remove Users"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:235
+msgid "Yes"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:303
+msgid "Results"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:314
+#, php-format
+msgid "Following %s were added to the group successfully:"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:327
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:367
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:407
+msgid "Close"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:338
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:341
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:377
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:380
+msgid "Success!"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:342
+msgid "Manager successfully removed."
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:356
+#: includes/class-profilegrid-group-multi-admins-html-generator.php:396
+msgid "Something went wrong. Please try again or contact the admin."
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-request.php:66
+msgid "Name"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-request.php:68
+msgid "Registered on"
+msgstr ""
+
+#: includes/class-profilegrid-group-multi-admins-request.php:98
+#: includes/class-profilegrid-group-multi-admins-request.php:100
+#: public/partials/profile-magic-multi-admin-tab-content.php:6
+msgid "Message"
+msgstr ""
+
+#: public/class-profilegrid-group-multi-admins-public.php:97
+msgid "Select a Multiple Secondary"
+msgstr ""
+
+#: public/class-profilegrid-group-multi-admins-public.php:98
+msgid "You can only select"
+msgstr ""
+
+#: public/class-profilegrid-group-multi-admins-public.php:338
+#, php-format
+msgid "Make %s"
+msgstr ""
+
+#: admin/partials/profile-magic-multi-admin-option.php:45
+msgid "Primary Manager:"
+msgstr ""
+
+#: admin/partials/profile-magic-multi-admin-option.php:73
+#: admin/partials/profile-magic-multi-admin-option.php:91
+msgid "Select from existing users. Start typing for real-time search."
+msgstr ""
+
+#: admin/partials/profile-magic-multi-admin-option.php:79
+msgid "Secondary Managers:"
+msgstr ""
+
+#: admin/partials/profile-magic-multi-admin_manager_option.php:8
+msgid "Front End Admin Manager"
+msgstr ""
+
+#: admin/partials/profile-magic-multi-admin_manager_option.php:16
+msgid ""
+"Allows Site Managers and Primary Group Managers to Add Secondary Managers "
+"from Group Settings in frontend."
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:14
+msgid "Alphabetically A-Z"
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:15
+msgid "Alphabetically Z-A"
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:16
+msgid "Latest First"
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:17
+msgid "Oldest First"
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:18
+msgid "Suspended"
+msgstr ""
+
+#: public/partials/profile-magic-multi-admin-tab-content.php:26
+msgid "Search"
+msgstr ""
+
+#. Name of the plugin
+msgid "Profilegrid Multi Group Managers"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Don't stay limited to just one Manager per Group. Unlock the ability to have "
+"more than one Managers for your ProfileGrid User Groups now. With all of "
+"them sharing the same level of control."
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr ""
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr ""

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bbp-core/forum-overview",
+  "version": "0.1.0",
+  "title": "Forumax Forum Overview",
+  "category": "bbp-core",
+  "icon": "chart-bar",
+  "description": "Displays forum statistics including total forums, topics, replies, and members with animated counters.",
+  "attributes": {
+    "layout": {
+      "type": "string",
+      "default": "grid"
+    },
+    "columns": {
+      "type": "number",
+      "default": 4
+    },
+    "show_forums": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_topics": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_replies": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_members": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_active_members": {
+      "type": "boolean",
+      "default": false
+    },
+    "show_icons": {
+      "type": "boolean",
+      "default": true
+    },
+    "enable_animation": {
+      "type": "boolean",
+      "default": true
+    },
+    "label_forums": {
+      "type": "string",
+      "default": "Forums"
+    },
+    "label_topics": {
+      "type": "string",
+      "default": "Topics"
+    },
+    "label_replies": {
+      "type": "string",
+      "default": "Replies"
+    },
+    "label_members": {
+      "type": "string",
+      "default": "Members"
+    },
+    "label_active_members": {
+      "type": "string",
+      "default": "Active Members"
+    },
+    "count_color": {
+      "type": "string"
+    },
+    "label_color": {
+      "type": "string"
+    },
+    "icon_color": {
+      "type": "string"
+    },
+    "card_bg_color": {
+      "type": "string"
+    },
+    "card_border_color": {
+      "type": "string"
+    },
+    "card_hover_bg_color": {
+      "type": "string"
+    },
+    "count_font_size": {
+      "type": "number",
+      "default": 0
+    },
+    "label_font_size": {
+      "type": "number",
+      "default": 0
+    },
+    "icon_size": {
+      "type": "number",
+      "default": 0
+    },
+    "card_gap": {
+      "type": "number",
+      "default": 0
+    },
+    "card_padding": {
+      "type": "number",
+      "default": 0
+    },
+    "card_border_radius": {
+      "type": "number",
+      "default": 0
+    },
+    "mobile_columns": {
+      "type": "number",
+      "default": 2
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "bbp-core",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,44 @@
+{
+  "key": "group_60607941281c8",
+  "title": "Video",
+  "fields": [
+    {
+      "key": "field_6060794753696",
+      "label": "Video URL",
+      "name": "video_url",
+      "type": "text",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "maxlength": ""
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_format",
+        "operator": "==",
+        "value": "video"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1644055487
+}

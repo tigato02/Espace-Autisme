@@ -1,0 +1,113 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Language: \n"
+"POT-Creation-Date: 2019-05-20 11:35+0000\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Loco https://localise.biz/"
+
+#: admin/class-profilegrid-group-fields-admin.php:104
+#: admin/partials/profilegrid-group-fields-group-option.php:75
+#: admin/partials/profilegrid-group-fields-group-option.php:78
+msgid "Their answer"
+msgstr ""
+
+#: admin/class-profilegrid-group-fields-admin.php:105
+#: admin/partials/profilegrid-group-fields-group-option.php:37
+#: admin/partials/profilegrid-group-fields-group-option.php:56
+msgid "Field Label"
+msgstr ""
+
+#: admin/class-profilegrid-group-fields-admin.php:106
+#: admin/partials/profilegrid-group-fields-group-option.php:38
+#: admin/partials/profilegrid-group-fields-group-option.php:57
+#: admin/partials/profilegrid-group-fields-group-option.php:77
+msgid "Delete"
+msgstr ""
+
+#: admin/class-profilegrid-group-fields-admin.php:107
+#: admin/partials/profilegrid-group-fields-group-option.php:39
+#: admin/partials/profilegrid-group-fields-group-option.php:58
+msgid "Field Value"
+msgstr ""
+
+#: admin/class-profilegrid-group-fields-admin.php:115
+msgid "Group Fields Settings"
+msgstr ""
+
+#: admin/class-profilegrid-group-fields-admin.php:144
+#, php-format
+msgid ""
+"ProfileGrid Custom Group Fields work with ProfileGrid Plugin. You can "
+"install it  from <a href='%s'>Here</a>."
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-admin-display.php:31
+msgid "Custom Group Fields Setting"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-admin-display.php:42
+msgid "Enable Custom Group Fields Setting"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-admin-display.php:48
+msgid "Turn this option on to enable customized fields for all the Groups."
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-admin-display.php:57
+msgid "Cancel"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-admin-display.php:61
+msgid "Save"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-group-option.php:3
+msgid "Custom Group Fields:"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-group-option.php:9
+msgid "Turn on customized Group fields options for this group."
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-group-option.php:16
+msgid "Add Fields:"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-group-option.php:71
+msgid "Click to add option"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-group-option.php:86
+msgid ""
+"Add custom fields with labels and values here. To append a new field, press "
+"Click to add more."
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-setting-option.php:7
+msgid "Custom Group Fields"
+msgstr ""
+
+#: admin/partials/profilegrid-group-fields-setting-option.php:9
+msgid "Customized group fields"
+msgstr ""
+
+#. Name of the plugin
+msgid "ProfileGrid Custom Group Fields"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Create and add custom fields to groups too! Now your user groups can have "
+"more detailed information and personality just like your user profile pages."
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr ""
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr ""

@@ -1,0 +1,244 @@
+{
+  "key": "group_5ead4ea38b97c",
+  "title": "Action Button",
+  "fields": [
+    {
+      "key": "field_6065c35fb1d55",
+      "label": "Button Visibility",
+      "name": "is_menu_btn",
+      "type": "true_false",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "message": "",
+      "default_value": 1,
+      "ui": 1,
+      "ui_on_text": "Show",
+      "ui_off_text": "Hide"
+    },
+    {
+      "key": "field_5f2ce9d0eb4af",
+      "label": "Link",
+      "name": "action_btn_link",
+      "type": "link",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array"
+    },
+    {
+      "key": "field_60830041f43e8",
+      "label": "Border Radius",
+      "name": "btn_border_radius",
+      "type": "text",
+      "instructions": "You can input here the 4 border radius values clock-wise. Separate the values with a single space. Read more about the value https:\/\/is.gd\/uw573C",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "maxlength": ""
+    },
+    {
+      "key": "field_5f2d2b4dd303a",
+      "label": "Background Color",
+      "name": "btn_background_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    },
+    {
+      "key": "field_5f2d2d32cc3ae",
+      "label": "Text Color",
+      "name": "btn_text_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    },
+    {
+      "key": "field_5f2d2d5acc3af",
+      "label": "Border Color",
+      "name": "btn_border_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    },
+    {
+      "key": "field_5f2d2e9fcc3b0",
+      "label": "Hover Background Color",
+      "name": "hover_btn_background_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    },
+    {
+      "key": "field_5f2d2eb8cc3b1",
+      "label": "Hover Text Color",
+      "name": "hover_btn_text_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    },
+    {
+      "key": "field_5f2d2ee6cc3b2",
+      "label": "Hover Border Color",
+      "name": "hover_btn_border_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "post"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0,
+  "modified": 1644245325
+}

@@ -1,0 +1,1984 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WordPress SDK\n"
+"Report-Msgid-Bugs-To: https://github.com/Freemius/wordpress-sdk/issues\n"
+"PO-Revision-Date: 2026-03-12 02:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_CA\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
+"1000000 == 0 ? 1 : 2;\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: get_text_inline;get_text_x_inline:1,2c;$this->"
+"get_text_inline;$this->get_text_x_inline:1,2c;$this->_fs->get_text_inline;"
+"$this->_fs->get_text_x_inline:1,2c;$this->fs->get_text_inline;$this->fs->"
+"get_text_x_inline:1,2c;$fs->get_text_inline;$fs->get_text_x_inline:1,2c;"
+"$this->_parent->get_text_inline;$this->_parent->get_text_x_inline:1,2c;"
+"fs_text_inline;fs_echo_inline;fs_esc_js_inline;fs_esc_attr_inline;"
+"fs_esc_attr_echo_inline;fs_esc_html_inline;fs_esc_html_echo_inline;"
+"fs_text_x_inline:1,2c;fs_echo_x_inline:1,2c;fs_esc_attr_x_inline:1,2c;"
+"fs_esc_js_x_inline:1,2c;fs_esc_js_echo_x_inline:1,2c;fs_esc_html_x_inline:1,"
+"2c;fs_esc_html_echo_x_inline:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"\n"
+"POT-Creation-Date: 2026-03-12 02:15+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.3.30\n"
+"X-Loco-Fallback: fr_FR\n"
+"X-Loco-Template: vendor/fs/languages/freemius-fr_FR.mo\n"
+"X-Loco-Template-Mode: PO,JSON"
+
+msgid " %s to access version %s security & feature updates, and support."
+msgstr ""
+"%s pour accéder aux mises à jour de sécurité et de fonctionnalités de la "
+"version %s, et au support."
+
+msgid ""
+"%1$s will immediately stop all future recurring payments and your %2$s plan "
+"license will expire in %3$s."
+msgstr ""
+"%1$s va immédiatement arrêter tous les futurs paiements récurrents et la "
+"licence de votre formule %2$s expirera dans %3$s."
+
+msgctxt "%s - plugin name. As complete \"PluginX\" activation now"
+msgid "Complete \"%s\" Activation Now"
+msgstr "Compléter \"%s\" Activer Maintenant"
+
+msgid "%s Add-on was successfully purchased."
+msgstr "L'Add-on %s a bien été acheté."
+
+msgid "%s Installs"
+msgstr "%s Installations"
+
+msgid "%s Licenses"
+msgstr "%s Licences"
+
+msgid "%s ago"
+msgstr "Il y a %s"
+
+msgid "%s and its add-ons"
+msgstr "%s et ses add-ons"
+
+msgid "%s commission when a customer purchases a new license."
+msgstr "Commission de %s quand un client achète une nouvelle licence."
+
+msgid ""
+"%s free trial was successfully cancelled. Since the add-on is premium only "
+"it was automatically deactivated. If you like to use it in the future, "
+"you'll have to purchase a license."
+msgstr ""
+"La période d'essai du %s a bien été annulé. L'add-on a été désactivé car il "
+"ne fonctionne qu'avec la version premium. Si vous souhaitez l'utiliser "
+"ultérieurement, vous devrez acheter une licence."
+
+msgid ""
+"%s is a premium only add-on. You have to purchase a license first before "
+"activating the plugin."
+msgstr ""
+"%sest un add-on pour la version premium. Vous devez acheter une licence "
+"avant d'activer le plugin."
+
+msgid "%s is the new owner of the account."
+msgstr "%s est le nouveau propriétaire du compte."
+
+msgid "%s minimum payout amount."
+msgstr "Montant de paiement minimum %s."
+
+msgid "%s or higher"
+msgstr "%s ou plus"
+
+msgid "%s rating"
+msgstr "%s notation"
+
+msgid "%s ratings"
+msgstr "%snotations "
+
+msgid "%s sec"
+msgstr "%s sec"
+
+msgid "%s star"
+msgstr "%s étoile"
+
+msgid "%s stars"
+msgstr "%s étoiles"
+
+msgid "%s time"
+msgstr "%s fois"
+
+msgid "%s times"
+msgstr "%s fois"
+
+msgid "%s to access version %s security & feature updates, and support."
+msgstr ""
+"%s pour permettre les mises à jour de sécurité et de fonctionnalités de la "
+"version %s, et le support."
+
+msgid ""
+"%s tracking cookie after the first visit to maximize earnings potential."
+msgstr ""
+"Cookie de tracking de %s après la première visite pour maximiser les "
+"potentiels de gain."
+
+msgid "%s's paid features"
+msgstr "Fonctionnalités payantes de %s"
+
+msgid ""
+"%sClick here%s to choose the sites where you'd like to activate the license "
+"on."
+msgstr ""
+"%sCliquez ici %s pour choisir les sites sur lesquels vous souhaitez activer "
+"la licence."
+
+msgid "API"
+msgstr "API"
+
+msgctxt "ASCII arrow left icon"
+msgid "&#x2190;"
+msgstr "&#x2190;"
+
+msgctxt "ASCII arrow right icon"
+msgid "&#x27a4;"
+msgstr "&#x27a4;"
+
+msgid "Account"
+msgstr "Compte"
+
+msgid "Account Details"
+msgstr "Détails du compte"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Activate %s"
+msgstr "Activer %s"
+
+msgid "Activate %s Plan"
+msgstr "Activer la formule %s"
+
+msgid "Activate %s features"
+msgstr "Activer les fonctionnalités %s"
+
+msgid "Activate Free Version"
+msgstr "Activez la version gratuite"
+
+msgid "Activate License"
+msgstr "Activer la licence"
+
+msgid "Activate license on all pending sites."
+msgstr "Activer la licence sur tous les sites en attente."
+
+msgid "Activate license on all sites in the network."
+msgstr "Activer la licence sur tous les sites du réseau."
+
+msgid "Activate this add-on"
+msgstr "Activer cet add-on"
+
+msgid "Activated"
+msgstr "Activé"
+
+msgid "Add Ons for %s"
+msgstr "Add Ons pour %s"
+
+msgid "Add Ons of module %s"
+msgstr "Add Ons du module %s"
+
+msgid "Add another domain"
+msgstr "Ajouter une autre adresse"
+
+msgid "Add-On"
+msgstr "Add-On"
+
+msgid "Add-Ons"
+msgstr "Add-Ons"
+
+msgid "Add-on must be deployed to WordPress.org or Freemius."
+msgstr "Les add-ons doivent être déposés sur WordPress.org ou Freemius."
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Address Line %d"
+msgstr "Adresse ligne %d"
+
+msgid "Affiliate"
+msgstr "Affiliation"
+
+msgid "Affiliation"
+msgstr "Affiliation"
+
+msgid "After your free %s, pay as little as %s"
+msgstr "Après vos %s gratuits, payez seulement %s"
+
+msgid "Agree & Activate License"
+msgstr "Valider & Activer la licence"
+
+msgid "All Requests"
+msgstr "Toutes les demandes"
+
+msgid "All Types"
+msgstr "Tous les types"
+
+msgid "Allow & Continue"
+msgstr "Autoriser & Continuer"
+
+msgid ""
+"Alternatively, you can skip it for now and activate the license later, in "
+"your %s's network-level Account page."
+msgstr ""
+"Éventuellement, vous pouvez l'ignorer pour l'instant et activer la licence "
+"plus tard, sur votre page de compte du réseau %s."
+
+msgid "Amount"
+msgstr "Montant"
+
+msgid ""
+"An automated download and installation of %s (paid version) from %s will "
+"start in %s. If you would like to do it manually - click the cancellation "
+"button now."
+msgstr ""
+"Un téléchargement et une installation automatique de %s (version premium) de "
+"%s va commencer dans %s. Si vous voulez le faire manuellement, cliquez sur "
+"le bouton d'annulation maintenant."
+
+msgid "Anonymous feedback"
+msgstr "Commentaire anonyme"
+
+msgid "Apply on all pending sites."
+msgstr "Activer sur tous les sites en attente."
+
+msgid "Apply on all sites in the network."
+msgstr "Effectuer sur tous les sites dans le réseau."
+
+msgid "Apply to become an affiliate"
+msgstr "Postuler pour devenir un affilié"
+
+msgid "Are you sure you want to delete all Freemius data?"
+msgstr "Êtes-vous sûr de vouloir supprimer toutes les données de Freemius ?"
+
+msgid "Are you sure you want to proceed?"
+msgstr "Êtes-vous de vouloir continuer ?"
+
+msgid ""
+"As we reserve 30 days for potential refunds, we only pay commissions that "
+"are older than 30 days."
+msgstr ""
+"Comme nous bloquons sur 30 jours pour les remboursements éventuels, seules "
+"sont payées les commissions de plus de 30 jours."
+
+msgid "Auto installation only works for opted-in users."
+msgstr ""
+"L'installation automatique ne fonctionne que pour les utilisateurs qui se "
+"sont inscrits."
+
+msgid "Auto renews in %s"
+msgstr "Renouvellements automatique dans %s"
+
+msgid "Automatic Installation"
+msgstr "Installation automatique"
+
+msgid "Average Rating"
+msgstr "Note moyenne"
+
+msgid "Awesome"
+msgstr "Formidable"
+
+msgid "Become an affiliate"
+msgstr "Devenir un affilié"
+
+msgid "Billing"
+msgstr "Facturation"
+
+msgid "Blocking"
+msgstr "Bloquant"
+
+msgid "Blog ID"
+msgstr "Blog ID"
+
+msgid "Body"
+msgstr "Body"
+
+msgid "Business name"
+msgstr "Raison sociale"
+
+msgid "Buy a license now"
+msgstr "Acheter une licence maintenant"
+
+msgid "Buy license"
+msgstr "Acheter une licence"
+
+msgid "Can't find your license key?"
+msgstr "Vous ne trouvez pas votre clef de licence ?"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Cancel %s & Proceed"
+msgstr "Annuler %s et poursuivre"
+
+msgid ""
+"Cancel %s - I no longer need any security & feature updates, nor support for "
+"%s because I'm not planning to use the %s on this, or any other site."
+msgstr ""
+"Annuler %s - Je n'ai plus besoin de mises à jour de sécurité et de "
+"fonctionnalités, ni de support pour %s parce que je n'ai pas l'intention "
+"d'utiliser le %s sur ce site, ou tout autre site."
+
+msgid "Cancel %s?"
+msgstr "Annuler %s ?"
+
+msgid "Cancel Installation"
+msgstr "Annuler l'installation"
+
+msgid "Cancel Subscription"
+msgstr "Annuler l'abonnement"
+
+msgid "Cancel Trial"
+msgstr "Annuler la période d'essai"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Cancelling %s"
+msgstr "Annulation de %s"
+
+msgid "Cancelling %s..."
+msgstr "Annulation de %s..."
+
+msgid "Cancelling the subscription"
+msgstr "Annuler votre abonnement"
+
+msgid ""
+"Cancelling the trial will immediately block access to all premium features. "
+"Are you sure?"
+msgstr ""
+"Annuler la période d'essai va immédiatement bloquer les fonctionnalités "
+"premium. Souhaitez-vous continuer ?"
+
+msgid "Change License"
+msgstr "Changer la licence"
+
+msgid "Change Ownership"
+msgstr "Changement De Propriétaire"
+
+msgid "Change Plan"
+msgstr "Changer de formule"
+
+msgid "Checkout"
+msgstr "Paiement"
+
+msgid "City"
+msgstr "Ville"
+
+msgid "Clear API Cache"
+msgstr "Vider le cache API"
+
+msgid "Clear Updates Transients"
+msgstr "Vider les transients de mise à jour"
+
+msgid "Click here to use the plugin anonymously"
+msgstr "Cliquer ici pour utiliser le plugin anonymement"
+
+msgid "Click to see reviews that provided a rating of %s"
+msgstr "Cliquez pour voir les avis avec une notation de %s"
+
+msgid "Click to view full-size screenshot %d"
+msgstr "Cliquez pour voir la capture d'écran %d en pleine taille"
+
+msgctxt "Clone resolution admin notice products list label"
+msgid "Products"
+msgstr "Produits"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Compatible up to"
+msgstr "Compatible jusqu'à"
+
+msgid "Contact"
+msgstr "Contact"
+
+msgid "Contact Support"
+msgstr "Contacter l'Assistance"
+
+msgid "Contact Us"
+msgstr "Contactez Nous"
+
+msgid "Contributors"
+msgstr "Contributeurs"
+
+msgid "Couldn't activate %s."
+msgstr "Impossible d'activer %s."
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "Cron Type"
+msgstr "Type de Cron"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Deactivate"
+msgstr "Désactiver"
+
+msgid "Deactivate License"
+msgstr "Désactiver la licence"
+
+msgid ""
+"Deactivating or uninstalling the %s will automatically disable the license, "
+"which you'll be able to use on another site."
+msgstr ""
+"Désactiver ou désinstaller le %s désactivera automatiquement la licence, que "
+"vous pourrez utiliser sur un autre site."
+
+msgid ""
+"Deactivating your license will block all premium features, but will enable "
+"activating the license on another site. Are you sure you want to proceed?"
+msgstr ""
+"Désactiver la licence bloquera toutes les fonctionnalités premium mais vous "
+"permettra d'activer la licence sur un autre site. Êtes-vous sûr de vouloir "
+"continuer ?"
+
+msgid "Deactivation"
+msgstr "Désactivation"
+
+msgid "Debug Log"
+msgstr "Debug Log"
+
+msgid "Delegate to Site Admins"
+msgstr "Déléguer aux administrateurs du site"
+
+msgid "Delete All Accounts"
+msgstr "Supprimer tous les comptes"
+
+msgid "Details"
+msgstr "Détails"
+
+msgid ""
+"Don't cancel %s - I'm still interested in getting security & feature updates,"
+" as well as be able to contact support."
+msgstr ""
+"Ne pas annuler %s - Je veux toujours recevoir les mises à jour de sécurité "
+"et de fonctionnalités, ainsi que d'être en mesure de contacter le support."
+
+msgid "Don't have a license key?"
+msgstr "Vous n'avez pas de clef de licence ?"
+
+msgid "Donate to this plugin"
+msgstr "Faire une donation pour ce plugin"
+
+msgid "Downgrading your plan"
+msgstr "Rétrograder votre formule"
+
+msgid "Download"
+msgstr "Téléchargement"
+
+msgid "Download %s Version"
+msgstr "Télécharger la version %s"
+
+msgid "Download the latest %s version"
+msgstr "Télécharger la dernière version %s"
+
+msgid "Download the latest version"
+msgstr "Télécharger la dernière version"
+
+msgid "Downloaded"
+msgstr "Téléchargé"
+
+msgid ""
+"Due to violation of our affiliation terms, we decided to temporarily block "
+"your affiliation account. If you have any questions, please contact support."
+msgstr ""
+"Suite à une violation de nos conditions d'affiliation, nous avons décidé de "
+"bloquer temporairement votre compte d'affilié. Si vous avez la moindre "
+"question, merci de contacter le support."
+
+msgid ""
+"During the update process we detected %d site(s) that are still pending "
+"license activation."
+msgstr ""
+"Durant le processus de mise à jour nous avons détecté %d site(s) toujours en "
+"attente d'activation de la licence."
+
+msgid ""
+"During the update process we detected %s site(s) in the network that are "
+"still pending your attention."
+msgstr ""
+"Durant le processus de mise à jour nous avons détecté %s site(s) dans le "
+"réseau que vous devez vérifier."
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Email address"
+msgstr "Adresse email"
+
+msgid "End"
+msgstr "Fin"
+
+msgid ""
+"Enter the domain of your website or other websites from where you plan to "
+"promote the %s."
+msgstr ""
+"Indiquez l'adresse de votre site ou d'autres sites sur lesquels vous pensez "
+"faire la promotion du %s"
+
+msgid ""
+"Enter the email address you've used for the upgrade below and we will resend "
+"you the license key."
+msgstr ""
+"Indiquez ci-dessous l'adresse email que vous avez utilisez pour la mise à "
+"jour et nous allons vous renvoyer le code de la licence."
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "Error received from the server:"
+msgstr "Une erreur a été reçu depuis le serveur :"
+
+msgid "Expired"
+msgstr "Expiré"
+
+msgid "Expires in %s"
+msgstr "Expire dans %s"
+
+msgid "Extra Domains"
+msgstr "Adresses supplémentaires"
+
+msgid "Extra domains where you will be marketing the product from."
+msgstr ""
+"Adresses supplémentaires depuis lesquelles vous ferez la promotion du "
+"produit."
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid ""
+"For compliance with the WordPress.org guidelines, before we start the trial "
+"we ask that you opt in with your user and non-sensitive site information, "
+"allowing the %s to periodically send data to %s to check for version updates "
+"and to validate your trial."
+msgstr ""
+"Pour être en accord avec les directives de WordPress.org, avant que nous "
+"commencions la période d'essai, nous vous demandons de nous permettre de "
+"récupérer votre nom d'utilisateur et des informations non sensibles du site "
+"afin de permettre au %s de communiquer avec %s pour vérifier les mises à "
+"jour et valider votre période d'essai."
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid "Free Trial"
+msgstr "Essai gratuit"
+
+msgid "Free version"
+msgstr "Version gratuite"
+
+msgid "Freemius API"
+msgstr "API Freemius"
+
+msgid "Freemius Debug"
+msgstr "Débuggage Freemius"
+
+msgid ""
+"Freemius SDK couldn't find the plugin's main file. Please contact "
+"sdk@freemius.com with the current error."
+msgstr ""
+"Le SDK Freemius ne trouve pas le fichier principal du plugin. Merci de "
+"contacter sdk@freemius.com en indiquant l'erreur."
+
+msgid "Freemius State"
+msgstr "État de Freemius"
+
+msgid "Full name"
+msgstr "Nom complet"
+
+msgid "Function"
+msgstr "Fonction"
+
+msgid "Get commission for automated subscription renewals."
+msgstr ""
+"Obtenez des commissions pour les renouvellements automatiques d'abonnement."
+
+msgid "Have a license key?"
+msgstr "Vous avez une clef de licence ?"
+
+msgid ""
+"Hey there, did you know that %s has an affiliate program? If you like the %s "
+"you can become our ambassador and earn some cash!"
+msgstr ""
+"Dites, savez-vous que %s propose un système de affiliation ? Si vous aimez "
+"le %s vous pouvez devenir notre ambassadeur et gagner de l'argent !"
+
+msgid ""
+"How do you like %s so far? Test all our %s premium features with a %d-day "
+"free trial."
+msgstr ""
+"Que pensez-vous de %s ? Testez nos %s fonctionnalités premium avec %d jours "
+"d'essai gratuit."
+
+msgid "How to upload and activate?"
+msgstr "Comment téléverser et activer ?"
+
+msgid "How will you promote us?"
+msgstr "Comment allez-vous faire de la promotion ?"
+
+msgid "I can't pay for it anymore"
+msgstr "Je ne peux plus payer pour ça"
+
+msgid "I couldn't understand how to make it work"
+msgstr "Je ne comprends pas comment le faire fonctionner"
+
+msgid "I don't like to share my information with you"
+msgstr "Je ne veux pas partager mes informations avec vous"
+
+msgid "I found a better %s"
+msgstr "J'ai trouvé un meilleur %s"
+
+msgid ""
+"I have upgraded my account but when I try to Sync the License, the plan "
+"remains %s."
+msgstr ""
+"J'ai mis à jour mon compte mais quand j'essaie de synchroniser la licence, "
+"la formule est toujours %s."
+
+msgid "I no longer need the %s"
+msgstr "Je n'ai plus besoin du %s"
+
+msgid "I only needed the %s for a short period"
+msgstr "Je n'ai besoin de %s que pour une courte période"
+
+msgid "ID"
+msgstr "ID"
+
+msgid ""
+"If you click it, this decision will be delegated to the sites administrators."
+msgstr ""
+"Si vous cliquez, cette décision sera déléguée aux administrateurs des sites."
+
+msgid "If you have a moment, please let us know why you are %s"
+msgstr "Si vous avez un instant, merci de nous indiquer pourquoi %s"
+
+msgid ""
+"If you would like to give up the ownership of the %s's account to %s click "
+"the Change Ownership button."
+msgstr ""
+"Si vous voulez transférer la propriété du compte de %s à %s cliquez sur le "
+"bouton Changement De Propriétaire"
+
+msgid ""
+"If you'd like to use the %s on those sites, please enter your license key "
+"below and click the activation button."
+msgstr ""
+"Si vous voulez utiliser le %s sur ces sites, merci d'indiquer votre clé de "
+"licence ci-dessous et de cliquer sur le bouton d'activation."
+
+msgid "Important Upgrade Notice:"
+msgstr "Information importante de mise à jour :"
+
+msgid "In %s"
+msgstr "Dans %s"
+
+msgid ""
+"In case you are NOT planning on using this %s on this site (or any other "
+"site) - would you like to cancel the %s as well?"
+msgstr ""
+"Dans le cas où vous n'avez PAS l'intention d'utiliser ce %s sur ce site (ou "
+"tout autre site) - voulez-vous aussi annuler le %s ?"
+
+msgid "Install Free Version Now"
+msgstr "Installer la version gratuite maintenant"
+
+msgid "Install Free Version Update Now"
+msgstr "Installer la dernière mise à jour gratuite maintenant"
+
+msgid "Install Now"
+msgstr "Installer maintenant"
+
+msgid "Install Update Now"
+msgstr "Installer la mise à jour maintenant"
+
+msgid "Installing plugin: %s"
+msgstr "Installation du plugin : %s"
+
+msgid "Invalid module ID."
+msgstr "ID du module non valide."
+
+msgid "Invalid site details collection."
+msgstr "Récupération des détails du site non valide."
+
+msgid "Invoice"
+msgstr "Facture"
+
+msgid "Is Active"
+msgstr "Est actif"
+
+msgid "It looks like the license could not be activated."
+msgstr "Il semble que la licence ne puisse être activée."
+
+msgid "It looks like the license deactivation failed."
+msgstr "Il semble que la désactivation de la licence a échoué."
+
+msgid ""
+"It looks like you are not in trial mode anymore so there's nothing to cancel "
+":)"
+msgstr ""
+"Il semble que vous ne soyez plus en période d'essai donc il n'y a rien à "
+"annuler :)"
+
+msgid ""
+"It looks like you are still on the %s plan. If you did upgrade or change "
+"your plan, it's probably an issue on our side - sorry."
+msgstr ""
+"Il semble que vous soyez encore sur la formule %s. Si vous avez mis à jour "
+"ou changer votre formule, le problème est probablement de votre côté - "
+"désolé."
+
+msgid "It looks like your site currently doesn't have an active license."
+msgstr "Il semble que votre site n'ait pas de licence active."
+
+msgid ""
+"It seems like one of the authentication parameters is wrong. Update your "
+"Public Key, Secret Key & User ID, and try again."
+msgstr ""
+"Il semble que l'un des paramètres d'authentification soit faux. Veuillez "
+"mettre à jour votre  Public Key, votre Secret Key ainsi que vote User ID et "
+"essayez à nouveau."
+
+msgid "It's not what I was looking for"
+msgstr "Ce n'est pas ce que je recherche"
+
+msgid ""
+"Just letting you know that the add-ons information of %s is being pulled "
+"from an external server."
+msgstr ""
+"Sachez que les informations de l'add-ons de %s sont issus d'un serveur "
+"externe."
+
+msgid "Key"
+msgstr "Clef"
+
+msgid "Kindly share what didn't work so we can fix it for future users..."
+msgstr ""
+"Merci de nous indiquer ce qui ne fonctionne pas afin que nous puissions le "
+"corriger pour les futurs utilisateurs..."
+
+msgid "Kindly tell us the reason so we can improve."
+msgstr ""
+"S'il vous plait, dites nous pourquoi afin que nous puissions nous améliorer."
+
+msgid "Last"
+msgstr "Dernier"
+
+msgid "Last Updated"
+msgstr "Dernière mise à jour"
+
+msgid "Last license"
+msgstr "Dernière licence"
+
+msgid "Latest Free Version Installed"
+msgstr "La dernière version gratuite a été installé"
+
+msgid "Latest Version Installed"
+msgstr "Dernière Version Installée"
+
+msgid "Learn more"
+msgstr "En savoir plus"
+
+msgid "Length"
+msgstr "Longueur"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "License Agreement"
+msgstr "Contrat de licence"
+
+msgid "License Key"
+msgstr "Clef de licence"
+
+msgid "License key"
+msgstr "Clef de licence"
+
+msgid "License key is empty."
+msgstr "La clé de licence est vide."
+
+msgid "Lifetime"
+msgstr "À vie"
+
+msgid "Like the %s? Become our ambassador and earn cash ;-)"
+msgstr "Vous aimez %s ? Devenez notre ambassadeur et gagnez du cash ;-)"
+
+msgid "Load DB Option"
+msgstr "Chargement des options de la base de données"
+
+msgid "Localhost"
+msgstr "Localhost"
+
+msgid "Log"
+msgstr "Log"
+
+msgid "Logger"
+msgstr "Logger"
+
+msgid "Message"
+msgstr "Message"
+
+msgid "Method"
+msgstr "Méthode"
+
+msgid "Migrate Options to Network"
+msgstr "Migrer les options vers le réseau"
+
+msgid "Mobile apps"
+msgstr "Applications mobiles"
+
+msgid "Module"
+msgstr "Module"
+
+msgid "Module Path"
+msgstr "Chemin d'accès du module"
+
+msgid "Module Type"
+msgstr "Type de module"
+
+msgid "More information about %s"
+msgstr "Plus d'informations à propos de %s"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Network Blog"
+msgstr "Réseau de Blog"
+
+msgid "Network User"
+msgstr "Réseau d'Utilisateur"
+
+msgid "New"
+msgstr "Nouveau"
+
+msgid "New Version Available"
+msgstr "Une nouvelle version est disponible"
+
+msgid "Newer Free Version (%s) Installed"
+msgstr "La nouvelle version gratuite ( %s ) a été installé"
+
+msgid "Newer Version (%s) Installed"
+msgstr "Nouvelle Version (%s) Installée"
+
+msgid "Newsletter"
+msgstr "Newsletter"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "No"
+msgstr "Non"
+
+msgid "No ID"
+msgstr "ID manquant"
+
+msgid "No commitment for %s - cancel anytime"
+msgstr "Pas d'engagement durant %s - annuler quand vous voulez"
+
+msgid "No commitment for %s days - cancel anytime!"
+msgstr "Pas d'engagement durant %s jours - annuler quand vous voulez !"
+
+msgid "No credit card required"
+msgstr "Pas besoin de carte bancaire"
+
+msgid "No expiration"
+msgstr "Pas d'expiration"
+
+msgid "Non-expiring"
+msgstr "Sans expiration"
+
+msgid "None of the %s's plans supports a trial period."
+msgstr "Aucune formule du %s ne propose de période d'essai."
+
+msgid "O.K"
+msgstr "O.K"
+
+msgid ""
+"Once your license expires you can still use the Free version but you will "
+"NOT have access to the %s features."
+msgstr ""
+"Une fois la licence expirée vous pourrez toujours utiliser la version "
+"gratuite mais vous n'aurez PAS accès aux fonctionnalités de %s."
+
+msgid ""
+"Once your license expires you will no longer be able to use the %s, unless "
+"you activate it again with a valid premium license."
+msgstr ""
+"Une fois votre licence expirée, vous ne pourrez plus utiliser le %s, sauf si "
+"vous l'activez à nouveau avec une licence premium valide."
+
+msgid "Opt In"
+msgstr "Inscription"
+
+msgid "Opt Out"
+msgstr "Désinscription"
+
+msgid "Opt in to make \"%s\" better!"
+msgstr "Inscrivez-vous pour améliorer \"%s\" !"
+
+msgid "Other"
+msgstr "Autre"
+
+msgid "Owner Email"
+msgstr "Email du propriétaire"
+
+msgid "Owner ID"
+msgstr "ID du propriétaire"
+
+msgid "Owner Name"
+msgstr "Nom du propriétaire"
+
+msgid "PCI compliant"
+msgstr "Compatible PCI"
+
+msgid "Paid add-on must be deployed to Freemius."
+msgstr "Les add-ons payant doivent être déposés sur Freemius"
+
+msgid "PayPal account email address"
+msgstr "Adresse email du compte PayPal"
+
+msgid "Payments"
+msgstr "Paiements"
+
+msgid "Payouts are in USD and processed monthly via PayPal."
+msgstr ""
+"Les paiements se font en Dollars US et sont effectués mensuellement via "
+"PayPal."
+
+msgid "Plan"
+msgstr "Formule"
+
+msgid "Plan %s do not exist, therefore, can't start a trial."
+msgstr ""
+"La formule %s n'existe pas, il n'est pas possible de commencer une période "
+"d'essai."
+
+msgid "Plan %s does not support a trial period."
+msgstr "La formule %s ne propose pas de période d'essai."
+
+msgid "Plan ID"
+msgstr "ID de la formule"
+
+msgid "Please contact us here"
+msgstr "Merci de nous contacter ici"
+
+msgid "Please contact us with the following message:"
+msgstr "Merci de nous contacter avec le message suivant :"
+
+msgid "Please download %s."
+msgstr "Merci de télécharger %s."
+
+msgid ""
+"Please enter the license key that you received in the email right after the "
+"purchase:"
+msgstr ""
+"Merci d'indiquer le code de licence que vous avez reçu par email juste après "
+"l'achat :"
+
+msgid ""
+"Please feel free to provide any relevant website or social media statistics, "
+"e.g. monthly unique site visits, number of email subscribers, followers, etc."
+" (we will keep this information confidential)."
+msgstr ""
+"N'hésitez pas à indiquer des statistiques pertinentes concernant votre site "
+"ou vos réseaux sociaux telles que le nombre de visiteurs mensuel, le nombre "
+"d'abonnés, de followers, etc... (C'est informations resteront "
+"confidentielles)"
+
+msgid "Please follow these steps to complete the upgrade"
+msgstr "Merci de suivre ces étapes pour finaliser la mise à jour"
+
+msgid ""
+"Please let us know if you'd like us to contact you for security & feature "
+"updates, educational content, and occasional offers:"
+msgstr ""
+"Merci de nous indiquer si vous souhaitez que nous vous contactions pour les "
+"mises à jour de sécurité et de fonctionnalités, du contenu instructif et des "
+"offres spéciales :"
+
+msgid ""
+"Please note that we will not be able to grandfather outdated pricing for "
+"renewals/new subscriptions after a cancellation. If you choose to renew the "
+"subscription manually in the future, after a price increase, which typically "
+"occurs once a year, you will be charged the updated price."
+msgstr ""
+"Veuillez noter que nous ne serons pas en mesure de garantir le maintien des "
+"prix actuels pour les renouvellements/nouveaux abonnements après une "
+"annulation. Si vous choisissez de renouveler l'abonnement manuellement à "
+"l'avenir, après une augmentation de prix, qui se produit généralement une "
+"fois par an, le prix mis à jour vous sera facturé."
+
+msgid ""
+"Please provide details on how you intend to promote %s (please be as "
+"specific as possible)."
+msgstr ""
+"Merci d'indiquer en détail comment vous allez faire la promotion du %s (en "
+"étant aussi précis que possible)"
+
+msgid "Please provide your full name."
+msgstr "Merci d'indiquer vos prénom et nom."
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Plugin Homepage"
+msgstr "Site Web du plugin"
+
+msgid "Plugin ID"
+msgstr "ID du plugin"
+
+msgid "Plugin Install"
+msgstr "Installation du Plugin"
+
+msgctxt "Plugin installer section title"
+msgid "Changelog"
+msgstr "Changelog"
+
+msgctxt "Plugin installer section title"
+msgid "Description"
+msgstr "Description"
+
+msgctxt "Plugin installer section title"
+msgid "FAQ"
+msgstr "FAQ"
+
+msgctxt "Plugin installer section title"
+msgid "Features & Pricing"
+msgstr "Fonctionnalités & Tarifs"
+
+msgctxt "Plugin installer section title"
+msgid "Installation"
+msgstr "Installation"
+
+msgctxt "Plugin installer section title"
+msgid "Other Notes"
+msgstr "Autres Informations"
+
+msgctxt "Plugin installer section title"
+msgid "Reviews"
+msgstr "Commentaires"
+
+msgid ""
+"Plugin is a \"Serviceware\" which means it does not have a premium code "
+"version."
+msgstr ""
+"Le plugin est un  \"Serviceware\" ce qui veut dire qu'il n'a pas de version "
+"premium de code."
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "Plugins & Themes Sync"
+msgstr "Synchronisation des plugin et des thèmes"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Premium %s version was successfully activated."
+msgstr "La version premium de %s a été activée avec succès."
+
+msgid "Premium add-on version already installed."
+msgstr "La version premium de l'add-on est déjà installée."
+
+msgid "Premium version"
+msgstr "Version premium"
+
+msgid "Premium version already active."
+msgstr "Version premium déjà active."
+
+msgid "Pricing"
+msgstr "Tarifs"
+
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+msgid "Proceed"
+msgstr "Poursuivre"
+
+msgid "Process ID"
+msgstr "ID du processus"
+
+msgid "Processing"
+msgstr "Traitement en cours"
+
+msgid "Products"
+msgstr "Produits"
+
+msgid "Program Summary"
+msgstr "Sommaire du programme"
+
+msgid "Promotion methods"
+msgstr "Méthodes de promotion"
+
+msgid "Province"
+msgstr "Région"
+
+msgid "Public Key"
+msgstr "Clef publique"
+
+msgid "Purchase License"
+msgstr "Acheter une licence"
+
+msgid "Quick Feedback"
+msgstr "Commentaires rapides"
+
+msgid "Quota"
+msgstr "Quota"
+
+msgid "Re-send activation email"
+msgstr "Renvoyer l'email d'activation"
+
+msgid ""
+"Refer new customers to our %s and earn %s commission on each successful sale "
+"you refer!"
+msgstr ""
+"Parrainez des nouveaux clients pour notre %s et gagnez une commission de %s "
+"sur chaque vente réussie que vous affiliez."
+
+msgid "Renew license"
+msgstr "Renouvelez votre licence"
+
+msgid "Renew your license now"
+msgstr "Renouvelez votre licence maintenant"
+
+msgid "Requests"
+msgstr "Demandes"
+
+msgid "Requires WordPress Version"
+msgstr "Version de WordPress requise"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "SDK"
+msgstr "SDK"
+
+msgid "SDK Path"
+msgstr "Chemin d'accès du SDK"
+
+msgid "Save %s"
+msgstr "Économisez %s"
+
+msgid "Scheduled Crons"
+msgstr "Crons programmés"
+
+msgid "Screenshots"
+msgstr "Captures d'écran"
+
+msgid "Search by address"
+msgstr "Recherche par adresse"
+
+msgid "Secret Key"
+msgstr "Clef secrête"
+
+msgid "Secure HTTPS %s page, running from an external domain"
+msgstr "Page %s sécurisée HTTPS, s'exécutant sur un domaine externe"
+
+msgid ""
+"Seems like we are having some temporary issue with your subscription "
+"cancellation. Please try again in few minutes."
+msgstr ""
+"Il semble que nous ayons un problème temporaire avec l'annulation de votre "
+"abonnement. Merci de réessayer dans quelques minutes."
+
+msgid ""
+"Seems like we are having some temporary issue with your trial cancellation. "
+"Please try again in few minutes."
+msgstr ""
+"Il semble que nous ayons un problème temporaire pour annuler votre période "
+"d'essai. Merci de réessayer dans quelques minutes."
+
+msgid "Seems like you got the latest release."
+msgstr "Il semble que vous ayez la dernière version."
+
+msgid "Select Country"
+msgstr "Choisir le pays"
+
+msgid "Send License Key"
+msgstr "Envoyer le code de la licence"
+
+msgid "Set DB Option"
+msgstr "Mise en place des options de la base de données"
+
+msgid "Simulate Network Upgrade"
+msgstr "Simuler la mise à jour du réseau"
+
+msgid "Simulate Trial Promotion"
+msgstr "Simuler la promotion d'essai"
+
+msgid "Single Site License"
+msgstr "Licence 1 site"
+
+msgid "Site ID"
+msgstr "Site ID"
+
+msgid "Site successfully opted in."
+msgstr "Site ajouté avec succès."
+
+msgid "Sites"
+msgstr "Sites"
+
+msgid "Skip & %s"
+msgstr "Passer & %s"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Social media (Facebook, Twitter, etc.)"
+msgstr "Réseaux sociaux (Facebook, Twitter, etc.)"
+
+msgid ""
+"Sorry for the inconvenience and we are here to help if you give us a chance."
+msgstr ""
+"Désolé pour le dérangement et nous sommes là pour vous aider si vous nous le "
+"permettez."
+
+msgid ""
+"Sorry, we could not complete the email update. Another user with the same "
+"email is already registered."
+msgstr ""
+"Désolé, nous ne pouvons pas mettre à jour l'email. Il existe déjà un autre "
+"utilisateur avec cette adresse."
+
+msgid "Start"
+msgstr "Début"
+
+msgid "Start Trial"
+msgstr "Essai gratuit"
+
+msgid "Start my free %s"
+msgstr "Commencer ma %s gratuite"
+
+msgid "State"
+msgstr "État"
+
+msgid "Submit & %s"
+msgstr "Envoyer & %s"
+
+msgid "Subscription"
+msgstr "Inscription"
+
+msgid "Support"
+msgstr "Support"
+
+msgid "Support Forum"
+msgstr "Forum de Support"
+
+msgid "Sync Data From Server"
+msgstr "Synchronisation des données depuis le serveur"
+
+msgid "Tax / VAT ID"
+msgstr "Code TVA"
+
+msgid "Terms of Service"
+msgstr "Conditions générales de service"
+
+msgid ""
+"Thank you for applying for our affiliate program, unfortunately, we've "
+"decided at this point to reject your application. Please try again in 30 "
+"days."
+msgstr ""
+"Merci d'avoir postulé à notre programme d'affiliation, malheureusement, nous "
+"avons décidé pour le moment de décliner votre dossier. Merci d'essayer à "
+"nouveau d'ici 30 jours."
+
+msgid ""
+"Thank you for applying for our affiliate program, we'll review your details "
+"during the next 14 days and will get back to you with further information."
+msgstr ""
+"Merci d'avoir postulé à notre programme d'affiliation, nous regarderons "
+"votre dossier durant les 14 prochains jours et nous reviendrons vers vous "
+"avec d'autres informations."
+
+msgid "Thank you so much for using %s and its add-ons!"
+msgstr "Merci beaucoup d'utiliser %s et ses add-ons !"
+
+msgid "Thank you so much for using %s!"
+msgstr "Merci beaucoup d'utiliser %s !"
+
+msgid "Thank you so much for using our products!"
+msgstr "Merci beaucoup d'utiliser nos produits !"
+
+msgid "Thank you!"
+msgstr "Merci !"
+
+msgid "Thanks %s!"
+msgstr "Merci %s !"
+
+msgid ""
+"Thanks for confirming the ownership change. An email was just sent to %s for "
+"final approval."
+msgstr ""
+"Merci pour la confirmation du changement de propriétaire. Un email vient "
+"d'être envoyé à %s pour la validation finale."
+
+msgid "The %s broke my site"
+msgstr "Le %s a cassé mon site"
+
+msgid "The %s didn't work"
+msgstr "Le %s n'a pas fonctionné"
+
+msgid "The %s didn't work as expected"
+msgstr "Le %s n'a pas fonctionné comme prévu"
+
+msgid "The %s is great, but I need specific feature that you don't support"
+msgstr ""
+"Le %s est bien mais j'ai besoin de fonctionnalités spécifiques que vous ne "
+"proposez pas"
+
+msgid "The %s is not working"
+msgstr "Le %s ne fonctionne pas"
+
+msgid "The %s suddenly stopped working"
+msgstr "Le %s a soudainement arrêté de fonctionner"
+
+msgid ""
+"The installation process has started and may take a few minutes to complete. "
+"Please wait until it is done - do not refresh this page."
+msgstr ""
+"L'installation a commencé et peut prendre quelques minutes pour se finir. "
+"Merci de patienter jusqu'à ce qu'elle soit terminée - veuillez ne pas "
+"rafraichir cette page."
+
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+"Le package du plugin à télécharger ne contient pas de dossier avec le bon "
+"slug et iln'a pas été possible de le renommer."
+
+msgid "The upgrade of %s was successfully completed."
+msgstr "La mise à jour du %s s'est terminée avec succès "
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "Theme Switch"
+msgstr "Changement de Thème"
+
+msgid "Themes"
+msgstr "Thèmes"
+
+msgid "There is a %s of %s available."
+msgstr "Il y a une %s de %s disponible."
+
+msgid "There is a new version of %s available."
+msgstr "Il y a une nouvelle version disponible de %s. "
+
+msgid ""
+"This plugin has not been marked as compatible with your version of WordPress."
+msgstr ""
+"Ce plugin n'a pas été indiqué comme étant compatible avec votre version "
+"actuelle de WordPress"
+
+msgid "This plugin has not been tested with your current version of WordPress."
+msgstr "Ce plugin n'a pas été testé avec votre actuelle version de WordPress"
+
+msgid "Timestamp"
+msgstr "Timestamp"
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Town"
+msgstr "Ville"
+
+msgid "Trial"
+msgstr "Période d'essai"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Unable to connect to the filesystem. Please confirm your credentials."
+msgstr ""
+"Impossible de se connecter au système de fichiers. Merci de confirmer vos "
+"autorisations."
+
+msgid "Unlimited Licenses"
+msgstr "Licences sites illimités"
+
+msgid "Unlimited Updates"
+msgstr "Mises à jour illimitées"
+
+msgid "Unlimited commissions."
+msgstr "Commissions illimitées."
+
+msgid "Up to %s Sites"
+msgstr "Jusqu'à %s Sites"
+
+msgid "Update"
+msgstr "Mise à jour"
+
+msgid "Update License"
+msgstr "Mettre à jour la licence"
+
+msgid "Updates, announcements, marketing, no spam"
+msgstr "Mises à jour, annonces, marketing, pas de spam"
+
+msgid "Upgrade"
+msgstr "Mise à jour"
+
+msgid "Upload and activate the downloaded version"
+msgstr "Téléverser et activer la version téléchargée"
+
+msgctxt ""
+"Used to express elation, enthusiasm, or triumph (especially in electronic "
+"communication)."
+msgid "W00t"
+msgstr "Génial"
+
+msgid "User ID"
+msgstr "User ID"
+
+msgid "Users"
+msgstr "Utilisateurs"
+
+msgid "Value"
+msgstr "Valeur"
+
+msgid ""
+"Verification mail was just sent to %s. If you can't find it after 5 min, "
+"please check your spam box."
+msgstr ""
+"Un email de vérification vient d'être envoyé sur %s. Si vous ne le recevez "
+"pas d'ici 5 minutes, merci de vérifier dans vos spams."
+
+msgid "Verified"
+msgstr "Vérifié"
+
+msgid "Verify Email"
+msgstr "Vérifier l'email"
+
+msgid "Version %s was released."
+msgstr "La version %s vient d'être publiée."
+
+msgid "View details"
+msgstr "Voir les détails"
+
+msgid "View paid features"
+msgstr "Voir les fonctionnalités payantes"
+
+msgid "Warning"
+msgstr "Attention"
+
+msgid ""
+"We can't see any active licenses associated with that email address, are you "
+"sure it's the right address?"
+msgstr ""
+"Nous ne trouvons aucune licence active associée avec cette adresse email, "
+"êtes-vous qu'il s'agit de la bonne adresse ?"
+
+msgid ""
+"We couldn't find your email address in the system, are you sure it's the "
+"right address?"
+msgstr ""
+"Nous ne trouvons pas votre adresse mail dans notre système, êtes-vous qu'il "
+"s'agit de la bonne adresse ?"
+
+msgid "We made a few tweaks to the %s, %s"
+msgstr "Nous avons fait quelques modifications au %s, %s"
+
+msgid "We're excited to introduce the Freemius network-level integration."
+msgstr ""
+"Nous sommes impatient de vous présenter l'intégration Freemius au niveau "
+"réseau."
+
+msgid "Website, email, and social media statistics (optional)"
+msgstr ""
+"Statistiques du site web, de l'adresse email et des réseaux sociaux "
+"(optionnel)"
+
+msgid "What did you expect?"
+msgstr "À quoi vous attendiez-vous ?"
+
+msgid "What feature?"
+msgstr "Quelle fonctionnalité ?"
+
+msgid "What is your %s?"
+msgstr "Quel est votre %s ?"
+
+msgid "What price would you feel comfortable paying?"
+msgstr "Quel prix seriez-vous prêt à payer ?"
+
+msgid "What you've been looking for?"
+msgstr "Que recherchez-vous ?"
+
+msgid "What's the %s's name?"
+msgstr "Quel est le nom du %s ?"
+
+msgid "Where are you going to promote the %s?"
+msgstr "Où allez-vous faire la promotion du %s ? "
+
+msgid "WordPress.org Plugin Page"
+msgstr "Page WordPress.org du plugin"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "Yes - %s"
+msgstr "Oui - %s"
+
+msgid "You already utilized a trial before."
+msgstr "Vous avez déjà utilisé la période d'essai."
+
+msgid ""
+"You are 1-click away from starting your %1$s-day free trial of the %2$s plan."
+msgstr ""
+"Vous êtes à 1 clic de commencer votre période d'essai gratuite de %1$s jours "
+"de la formule %2$s."
+
+msgid "You are all good!"
+msgstr "Vous êtes tout bon !"
+
+msgid "You are already running the %s in a trial mode."
+msgstr "Vous utilisez déjà le %s en période d'essai. "
+
+msgid "You are just one step away - %s"
+msgstr "Il ne reste qu'une étape - %s"
+
+msgid ""
+"You can still enjoy all %s features but you will not have access to %s "
+"security & feature updates, nor support."
+msgstr ""
+"Vous pouvez toujours profiter de toutes les fonctionnalités de %s mais vous "
+"n'aurez plus accès aux mises à jour de sécurité ou de fonctionnalités de %s, "
+"ni au support."
+
+msgid "You do not have a valid license to access the premium version."
+msgstr "Vous n'avez pas de licence valide pour accéder à la version premium."
+
+msgid "You have a %s license."
+msgstr "Vous avez une license pour %s."
+
+msgid "You have successfully updated your %s."
+msgstr "Votre %s a bien été mis à jour."
+
+msgid ""
+"You might have missed it, but you don't have to share any data and can just "
+"%s the opt-in."
+msgstr ""
+"Peut-être que cela vous a échappé mais vous n'êtes pas obligé de partager la "
+"moindre information et vous pouvez juste %s l'enregistrement."
+
+msgid ""
+"You've already opted-in to our usage-tracking, which helps us keep improving "
+"the %s."
+msgstr ""
+"Vous avez déjà validé notre suivi d'utilisation qui nous permet de continuer "
+"à améliorer le %s."
+
+msgid ""
+"You've already opted-in to our usage-tracking, which helps us keep improving "
+"them."
+msgstr ""
+"Vous avez déjà validé notre suivi d'utilisation qui nous permet de continuer "
+"à les améliorer."
+
+msgid "Your %s Add-on plan was successfully upgraded."
+msgstr "Votre Add-on %s a bien été mis à jour."
+
+msgid "Your %s free trial was successfully cancelled."
+msgstr "Votre période d'essai %s a bien été annulé."
+
+msgid "Your account was successfully activated with the %s plan."
+msgstr "Votre compte a été activé avec succès avec la formule %s."
+
+msgid ""
+"Your affiliate application for %s has been accepted! Log in to your "
+"affiliate area at: %s."
+msgstr ""
+"Votre dossier d'affiliation pour %s a été accepté ! Identifiez-vous dans "
+"votre espace affilié sur : %s."
+
+msgid "Your affiliation account was temporarily suspended."
+msgstr "Votre compte affilié a été suspendu temporairement."
+
+msgid "Your email has been successfully verified - you are AWESOME!"
+msgstr "Votre email a été vérifié avec succès - vous êtes FORMIDABLE !"
+
+msgid ""
+"Your free trial has expired. %1$sUpgrade now%2$s to continue using the %3$s "
+"without interruptions."
+msgstr ""
+"Votre période d'essai gratuite est terminée. %1$sFaites la mise à jour "
+"maintenant%2$s pour continuer à utiliser le %3$s sans interruption."
+
+msgid ""
+"Your free trial has expired. You can still continue using all our free "
+"features."
+msgstr ""
+"Votre période d'essai gratuite est terminée. Vous pouvez continuer à "
+"utiliser toutes nos fonctionnalités gratuites."
+
+msgid ""
+"Your license has been cancelled. If you think it's a mistake, please contact "
+"support."
+msgstr ""
+"Votre licence a été annulé. Si vous pensez qu'il s'agit d'une erreur, merci "
+"de contacter le support."
+
+msgid ""
+"Your license has expired. %1$sUpgrade now%2$s to continue using the %3$s "
+"without interruptions."
+msgstr ""
+"Votre licence a expiré.%1$sFaites la mise à jour maintenant%2$s pour "
+"continuer à utiliser le %3$s sans interruption."
+
+msgid ""
+"Your license has expired. You can still continue using all the %s features, "
+"but you'll need to renew your license to continue getting updates and "
+"support."
+msgstr ""
+"Votre licence a expiré. Vous pouvez toujours utiliser les fonctionnalités %s "
+"mais vous devrez renouveler votre licence pour recevoir les mises à jour et "
+"une assistance."
+
+msgid ""
+"Your license has expired. You can still continue using the free %s forever."
+msgstr ""
+"Votre licence a expiré. Vous pouvez toujours utiliser la version gratuite "
+"indéfiniment."
+
+msgid "Your license was successfully activated."
+msgstr "Votre licence a bien été activée."
+
+msgid "Your license was successfully deactivated, you are back to the %s plan."
+msgstr ""
+"Votre licence a bien été désactivé, vous utilisez à présent la formule %s."
+
+msgid "Your name was successfully updated."
+msgstr "Votre nom a été mis à jour."
+
+msgid "Your plan was successfully changed to %s."
+msgstr "Votre formule a bien été modifié vers %s. "
+
+msgid "Your plan was successfully upgraded."
+msgstr "Votre formule a bien été mise à jour."
+
+msgid ""
+"Your subscription was successfully cancelled. Your %s plan license will "
+"expire in %s."
+msgstr ""
+"Votre abonnement a bien été annulé. Votre licence de la formule %s expirera "
+"dans %s."
+
+msgid "Your trial has been successfully started."
+msgstr "Votre période d'essai a bien démarré."
+
+msgid "ZIP / Postal Code"
+msgstr "Code postal"
+
+msgctxt "a positive response"
+msgid "Right on"
+msgstr "Directement"
+
+msgctxt "addonX cannot run without pluginY"
+msgid "%s cannot run without %s."
+msgstr "%s ne peut pas fonctionner sans %s."
+
+msgctxt "addonX cannot run..."
+msgid "%s cannot run without the plugin."
+msgstr "%s ne peut pas fonctionner sans le plugin."
+
+msgctxt "advance notice of something that will need attention."
+msgid "Heads up"
+msgstr "Avertissement"
+
+msgid "allow"
+msgstr "autoriser"
+
+msgctxt "as 5 licenses left"
+msgid "%s left"
+msgstr "%s restante(s)"
+
+msgctxt "as activating plugin"
+msgid "Activating"
+msgstr "Activation en cours"
+
+msgctxt "as annual period"
+msgid "year"
+msgstr "année"
+
+msgctxt "as application program interface"
+msgid "API"
+msgstr "API"
+
+msgctxt "as close a window"
+msgid "Dismiss"
+msgstr "Fermer"
+
+msgctxt "as code debugging"
+msgid "Debugging"
+msgstr "Debuggage"
+
+msgctxt "as congratulations"
+msgid "Congrats"
+msgstr "Félicitations"
+
+msgctxt "as connection blocked"
+msgid "Blocked"
+msgstr "Bloqué"
+
+msgctxt "as connection was successful"
+msgid "Connected"
+msgstr "Connecté"
+
+msgctxt "as download latest version"
+msgid "Download Latest"
+msgstr "Télécharger la dernière version"
+
+msgctxt "as download latest version"
+msgid "Download Latest Free Version"
+msgstr "Télécharger la dernière version gratuite"
+
+msgctxt "as every month"
+msgid "Monthly"
+msgstr "Mensuel"
+
+msgctxt "as expiration date"
+msgid "Expiration"
+msgstr "Expiration"
+
+msgctxt "as file/folder path"
+msgid "Path"
+msgstr "Chemin"
+
+msgctxt "as in the process of sending an email"
+msgid "Sending email"
+msgstr "Email en cours d'envoi"
+
+msgctxt "as monthly period"
+msgid "mo"
+msgstr "mois"
+
+msgctxt "as once a year"
+msgid "Annual"
+msgstr "Annuel"
+
+msgctxt "as once a year"
+msgid "Annually"
+msgstr "Annuel"
+
+msgctxt "as once a year"
+msgid "Once"
+msgstr "Une fois"
+
+msgctxt "as product pricing plan"
+msgid "Plan"
+msgstr "Formule"
+
+msgctxt "as secret encryption key missing"
+msgid "No Secret"
+msgstr "Clef secrète manquante"
+
+msgctxt "as software development kit versions"
+msgid "SDK Versions"
+msgstr "Versions du SDK"
+
+msgctxt "as software license"
+msgid "License"
+msgstr "Licence"
+
+msgctxt "as synchronize"
+msgid "Sync"
+msgstr "Synchroniser"
+
+msgctxt "as synchronize license"
+msgid "Sync License"
+msgstr "Synchroniser la licence"
+
+msgctxt "as the plugin author"
+msgid "Author"
+msgstr "Auteur"
+
+msgctxt "as turned off"
+msgid "Off"
+msgstr "Off"
+
+msgctxt "as turned on"
+msgid "On"
+msgstr "On"
+
+msgid "based on %s"
+msgstr "Basé sur %s"
+
+msgctxt "call to action"
+msgid "Start free trial"
+msgstr "Commencer l'essai gratuit"
+
+msgctxt "close a window"
+msgid "Dismiss"
+msgstr "Fermer"
+
+msgctxt "close window"
+msgid "Dismiss"
+msgstr "Fermer"
+
+msgid "deactivating"
+msgstr "Désactivation"
+
+msgid "delegate"
+msgstr "déléguer"
+
+msgid ""
+"do %sNOT%s send me security & feature updates, educational content and "
+"offers."
+msgstr ""
+"ne %sPAS%s m'envoyer de mises à jour de sécurité ou de fonctionnalités, ni "
+"de contenu instructif, ni d'offre."
+
+msgctxt "e.g. Professional Plan"
+msgid "%s Plan"
+msgstr "Formule %s"
+
+msgctxt "e.g. billed monthly"
+msgid "Billed %s"
+msgstr "%s Facturé"
+
+msgctxt "e.g. the best product"
+msgid "Best"
+msgstr "Best"
+
+msgctxt "exclamation"
+msgid "Hey"
+msgstr "Hey"
+
+msgctxt "exclamation"
+msgid "Oops"
+msgstr "Oups"
+
+msgctxt "greeting"
+msgid "Hey %s,"
+msgstr "Hey %s,"
+
+msgctxt "interjection expressing joy or exuberance"
+msgid "Yee-haw"
+msgstr "Youpi"
+
+msgid "license"
+msgstr "licence"
+
+msgctxt "like websites"
+msgid "Sites"
+msgstr "Sites"
+
+msgctxt "milliseconds"
+msgid "ms"
+msgstr "ms"
+
+msgid "new version"
+msgstr "Nouvelle version"
+
+msgid "not verified"
+msgstr "Non vérifié"
+
+msgctxt "noun"
+msgid "Price"
+msgstr "Tarif"
+
+msgctxt "noun"
+msgid "Pricing"
+msgstr "Tarifs"
+
+msgctxt "product version"
+msgid "Version"
+msgstr "Version"
+
+msgctxt "seconds"
+msgid "sec"
+msgstr "sec"
+
+msgid "skip"
+msgstr "passer"
+
+msgctxt ""
+"something somebody says when they are thinking about what you have just said."
+msgid "Hmm"
+msgstr "Hmm"
+
+msgid "start the trial"
+msgstr "commencer la période d'essai"
+
+msgid "subscription"
+msgstr "abonnement"
+
+msgid "switching"
+msgstr "Changement"
+
+msgid "the latest %s version here"
+msgstr "la dernière version de %s ici"
+
+msgid "trial"
+msgstr "essai"
+
+msgctxt "trial period"
+msgid "Trial"
+msgstr "Période d'essai"
+
+msgctxt "verb"
+msgid "Delete"
+msgstr "Supprimer"
+
+msgctxt "verb"
+msgid "Downgrade"
+msgstr "Rétrograder"
+
+msgctxt "verb"
+msgid "Edit"
+msgstr "Éditer"
+
+msgctxt "verb"
+msgid "Hide"
+msgstr "Cacher"
+
+msgctxt "verb"
+msgid "Opt In"
+msgstr "Inscription"
+
+msgctxt "verb"
+msgid "Opt Out"
+msgstr "Désinscription"
+
+msgctxt "verb"
+msgid "Purchase"
+msgstr "Acheter"
+
+msgctxt "verb"
+msgid "Show"
+msgstr "Afficher"
+
+msgctxt "verb"
+msgid "Skip"
+msgstr "Passer"
+
+msgctxt "verb"
+msgid "Update"
+msgstr "Mise à jour"
+
+msgctxt "verb"
+msgid "Upgrade"
+msgstr "Mise à jour"
+
+msgctxt "x-ago"
+msgid "%s ago"
+msgstr "Il y a %s"

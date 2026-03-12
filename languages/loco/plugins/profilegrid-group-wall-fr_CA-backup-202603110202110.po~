@@ -1,0 +1,254 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2019-05-18 17:30+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:02+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid Group Wall\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/class-profilegrid-group-wall-admin.php:121
+#: admin/partials/profilegrid-group-wall-admin-display.php:32
+msgid "Group Wall Settings"
+msgstr ""
+
+#: admin/class-profilegrid-group-wall-admin.php:150
+#, php-format
+msgid ""
+"ProfileGrid Group Wall work with ProfileGrid Plugin. You can install it  "
+"from <a href='%s'>Here</a>."
+msgstr ""
+
+#: admin/class-profilegrid-group-wall-admin.php:161
+msgid "Wall Post Submission Form"
+msgstr ""
+
+#: admin/class-profilegrid-group-wall-admin.php:164
+msgid ""
+"Allows group members to write and submit posts to their group wall. Users "
+"can also upload and attach images to their wall posts."
+msgstr ""
+
+#: admin/class-profilegrid-group-wall-admin.php:174
+msgid "User Group(s)"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:51
+msgid "Posted on"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:74
+#: includes/class-profilegrid-group-wall-functions.php:95
+msgid "Add Comment"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "0 Comment"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "1 Comment"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "% Comments"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:109
+msgid "Load More"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:119
+msgid "This group does not have any wall post yet."
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:139
+msgid "Delete Post"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:139
+msgid ""
+"Are you sure you wish to delete this post? This action cannot be reversed."
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:162
+msgid "Delete This comment"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:162
+msgid ""
+"Are you sure you wish to delete this comment? This action cannot be reversed."
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:203
+#, php-format
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-profilegrid-group-wall-functions.php:220
+msgid "See all comments"
+msgstr ""
+
+#: public/class-profilegrid-group-wall-public.php:102
+msgid "More"
+msgstr ""
+
+#: public/class-profilegrid-group-wall-public.php:103
+msgid "Less"
+msgstr ""
+
+#: public/class-profilegrid-group-wall-public.php:114
+#: public/class-profilegrid-group-wall-public.php:115
+#: admin/partials/profilegrid-group-wall-setting-option.php:7
+msgid "Group Wall"
+msgstr ""
+
+#: public/class-profilegrid-group-wall-public.php:136
+msgid "Discussions"
+msgstr ""
+
+#: public/class-profilegrid-group-wall-public.php:170
+msgid ""
+"Admin has disabled Wall submissions. You cannot submit a new blog post at "
+"the moment."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:43
+msgid "Enable Group Wall"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:49
+msgid ""
+"Turn on group wall where members of the group can post and comment on "
+"others' posts."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:56
+msgid "Add Group Wall Page:"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:61
+msgid "Select Page"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:67
+msgid "Select the page that will be used to create new posts for Group wall."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:73
+msgid "Default Group Wall post Status"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:77
+msgid "Published"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:78
+msgid "Pending"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:79
+msgid "Draft"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:82
+msgid ""
+"Status of the wall post after user submits it. You can allow it to be "
+"automatically approved or save it as Pending for moderation."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:87
+msgid "Feature Image"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:93
+msgid ""
+"Turn on to allow users to add featured image to their post. A featured image "
+"is displayed prominently above the wall post."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:100
+msgid "Use Tinymce Editor"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:106
+msgid ""
+"Turn it on to allow users to use WordPress' rich text editor for post "
+"formatting. Keep it off if you only wish to allow users to post content in "
+"plain text."
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:113
+#: public/partials/themes/default/add-wall-tpl.php:66
+msgid "Cancel"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:117
+msgid "Save"
+msgstr ""
+
+#: admin/partials/profilegrid-group-wall-setting-option.php:9
+msgid "Configuration for Group Wall Extension."
+msgstr ""
+
+#: public/partials/pg-groupwalls.php:10 public/partials/pg-groupwalls.php:17
+#: public/partials/profile-magic-add-wall.php:29
+msgid "Failed security check"
+msgstr ""
+
+#: public/partials/pg-groupwalls.php:27
+msgid "Write New Post"
+msgstr ""
+
+#: public/partials/profile-magic-add-wall.php:36
+msgid "This is required field"
+msgstr ""
+
+#: public/partials/profile-magic-add-wall.php:66
+msgid ""
+"Adding Group Wall posts is only available to Group members. Join a User "
+"Group now to begin posting your updates to the Group Wall."
+msgstr ""
+
+#: public/partials/themes/default/add-wall-tpl.php:13
+msgid "Description"
+msgstr ""
+
+#: public/partials/themes/default/add-wall-tpl.php:29
+msgid "Image"
+msgstr ""
+
+#: public/partials/themes/default/add-wall-tpl.php:44
+msgid "Select Group(s)"
+msgstr ""
+
+#: public/partials/themes/default/add-wall-tpl.php:65
+msgid "Submit"
+msgstr ""
+
+#. Name of the plugin
+msgid "ProfileGrid Group Wall"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Add social activity to your User Groups. Now users can create new posts, "
+"comment on other users' posts and browse Group timeline."
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr ""
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr ""

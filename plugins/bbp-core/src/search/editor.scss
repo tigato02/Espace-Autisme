@@ -1,0 +1,196 @@
+// Editor styles
+@import './../../assets/frontend/scss/el-widgets/variables';
+@import './../../assets/frontend/scss/el-widgets/search';
+
+.bbpc-search-keyword-upsell {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto 0;
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px dashed #ddd;
+    border-radius: 8px;
+    width: fit-content;
+
+    img {
+        max-width: 100%;
+        height: auto;
+        opacity: 0.5;
+        display: block;
+    }
+
+    .upsell-btn-wrapper {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+
+        // Parent class for the upgrade button to avoid conflicts
+        &.bbpc-upgrade-btn {
+            display: inline-block;
+
+            a {
+                padding: 10px 20px;
+                background: linear-gradient(90deg, #172473, #0fa2d0) !important;
+                color: #fff !important;
+                text-decoration: none !important;
+                border: none !important;
+                border-radius: 4px;
+                display: inline-block;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+                &:hover {
+                    opacity: 0.9;
+                    transform: translateY(-2px);
+                    color: #fff !important;
+                    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+                }
+            }
+        }
+    }
+}
+
+// Keywords Repeater Styles
+.bbpc-keywords-repeater {
+    margin-top: 8px;
+
+    .bbpc-keyword-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 4px;
+        margin-bottom: 4px;
+
+        .components-base-control {
+            flex: 1;
+            margin-bottom: 0;
+        }
+
+        .components-button {
+            margin-top: 6px;
+            flex-shrink: 0;
+        }
+    }
+
+    > .components-button {
+        margin-top: 8px;
+    }
+}
+
+// Color Control Styles
+.bbpc-color-controls-group {
+    margin-top: 16px;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 12px;
+}
+
+.bbpc-color-control {
+    margin-bottom: 0 !important;
+
+    .bbpc-color-control__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 6px 0;
+    }
+
+    .bbpc-color-control__label {
+        font-size: 12px;
+        color: #1e1e1e;
+        flex: 1;
+    }
+
+    .bbpc-color-indicator-btn {
+        padding: 0 !important;
+        min-width: unset !important;
+        width: 28px;
+        height: 28px;
+        border-radius: 50% !important;
+        border: 1px solid #ddd !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        flex-shrink: 0;
+        background: transparent !important;
+
+        .component-color-indicator {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: block;
+        }
+
+        &:hover {
+            border-color: #007cba !important;
+        }
+    }
+}
+
+.bbpc-color-popover {
+    .components-color-picker {
+        width: 260px;
+    }
+}
+
+// Pro badge for gated features.
+.bbpc-pro-badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 18px;
+    color: #fff;
+    background: linear-gradient(90deg, #172473, #0fa2d0);
+    border-radius: 3px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+// Pro-gated toggle wrapper with badge overlay.
+.bbpc-pro-gated {
+	position: relative;
+	overflow: visible !important;
+	padding: 10px 12px;
+	border: 1px solid #e2e2e2;
+	border-radius: 6px;
+	background: rgba(0, 0, 0, 0.02);
+	margin-bottom: 8px;
+
+	// Dim the inner controls so they appear locked.
+	.components-base-control {
+		pointer-events: none;
+		opacity: 0.55;
+		overflow: visible !important;
+	}
+
+	.components-base-control__field {
+		overflow: visible !important;
+	}
+}
+
+// Small inline PRO badge — top-right corner of the gated area.
+.bbpc-pro-watermark {
+	position: absolute;
+	top: -8px;
+	right: 8px;
+	z-index: 2;
+	display: inline-block;
+	padding: 2px 8px;
+	font-size: 9px;
+	font-weight: 700;
+	line-height: 16px;
+	color: #fff;
+	background: linear-gradient(135deg, #6366f1, #8b5cf6);
+	border-radius: 4px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	pointer-events: none;
+	user-select: none;
+	box-shadow: 0 1px 3px rgba(99, 102, 241, 0.4);
+}

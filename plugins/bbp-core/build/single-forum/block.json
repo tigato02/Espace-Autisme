@@ -1,0 +1,131 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "bbp-core/single-forum",
+  "version": "0.1.0",
+  "title": "Forumax Single Forum",
+  "category": "bbp-core",
+  "icon": "admin-post",
+  "description": "Displays a single forum with multiple style variations and customizable controls.",
+  "attributes": {
+    "forum_id": {
+      "type": "string",
+      "default": ""
+    },
+    "style": {
+      "type": "string",
+      "default": "1"
+    },
+    "cover_image": {
+      "type": "object"
+    },
+    "ppp": {
+      "type": "number",
+      "default": 3
+    },
+    "order": {
+      "type": "string",
+      "default": "ASC"
+    },
+    "word_length": {
+      "type": "number",
+      "default": 12
+    },
+    "read_more": {
+      "type": "string",
+      "default": "View All"
+    },
+    "columns": {
+      "type": "number",
+      "default": 1
+    },
+    "show_voice": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_replies": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_freshness": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_excerpt": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_view_all": {
+      "type": "boolean",
+      "default": true
+    },
+    "show_cover_badges": {
+      "type": "boolean",
+      "default": true
+    },
+    "title_color": {
+      "type": "string"
+    },
+    "title_hover_color": {
+      "type": "string"
+    },
+    "excerpt_color": {
+      "type": "string"
+    },
+    "meta_color": {
+      "type": "string"
+    },
+    "bg_color": {
+      "type": "string"
+    },
+    "cover_overlay_color": {
+      "type": "string",
+      "default": "rgba(28, 38, 56, 0.5)"
+    },
+    "border_radius": {
+      "type": "number",
+      "default": 8
+    },
+    "title_font_size": {
+      "type": "number"
+    },
+    "meta_font_size": {
+      "type": "number"
+    },
+    "title_font_weight": {
+      "type": "string",
+      "default": "600"
+    },
+    "row_padding": {
+      "type": "number",
+      "default": 16
+    },
+    "row_gap": {
+      "type": "number",
+      "default": 10
+    },
+    "cover_height": {
+      "type": "number",
+      "default": 250
+    },
+    "hide_voice_mobile": {
+      "type": "boolean",
+      "default": true
+    },
+    "hide_replies_mobile": {
+      "type": "boolean",
+      "default": false
+    },
+    "hide_user_mobile": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "bbp-core",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}

@@ -1,0 +1,898 @@
+{
+  "key": "group_5eac41e5865c2",
+  "title": "Options :: Page",
+  "fields": [
+    {
+      "key": "field_5f2cdf91c769d",
+      "label": "Banner",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "left",
+      "endpoint": 0
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_5f2cd54180fa3",
+      "label": "Banner",
+      "name": "is_banner",
+      "type": "true_false",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "message": "",
+      "default_value": 1,
+      "ui": 1,
+      "ui_on_text": "Show",
+      "ui_off_text": "Hide",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_5f2cd54180fa3",
+      "__name": "is_banner",
+      "__label": "Banner"
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_5f2cd56580fa4",
+      "label": "Ornament",
+      "name": "is_banner_ornament",
+      "type": "true_false",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd54180fa3",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "message": "",
+      "default_value": 1,
+      "ui": 1,
+      "ui_on_text": "",
+      "ui_off_text": "",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_5f2cd56580fa4",
+      "__name": "is_banner_ornament",
+      "__label": "Ornament"
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_5f2cd5b780fa5",
+      "label": "Left Ornament",
+      "name": "banner_left_ornament",
+      "type": "image",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd56580fa4",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all",
+      "min_width": "",
+      "min_height": "",
+      "min_size": "",
+      "max_width": "",
+      "max_height": "",
+      "max_size": "",
+      "mime_types": "",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_5f2cd5b780fa5",
+      "__name": "banner_left_ornament",
+      "__label": "Left Ornament"
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_5f2cd5f580fa6",
+      "label": "Right Ornament",
+      "name": "banner_right_ornament",
+      "type": "image",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd56580fa4",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array",
+      "preview_size": "medium",
+      "library": "all",
+      "min_width": "",
+      "min_height": "",
+      "min_size": "",
+      "max_width": "",
+      "max_height": "",
+      "max_size": "",
+      "mime_types": "",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_5f2cd5f580fa6",
+      "__name": "banner_right_ornament",
+      "__label": "Right Ornament"
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_60962bd53047c",
+      "label": "Background Color",
+      "name": "banner_background_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd54180fa3",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_60962bd53047c",
+      "__name": "banner_background_color",
+      "__label": "Background Color"
+    },
+    {
+      "key": "field_5f2cdfa1c769e_field_60962dfd551da",
+      "label": "Text Color",
+      "name": "banner_text_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5f2cdfa1c769e",
+      "__key": "field_60962dfd551da",
+      "__name": "banner_text_color",
+      "__label": "Text Color"
+    },
+    {
+      "key": "field_5f2ce0b1c769f",
+      "label": "Header",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "left",
+      "endpoint": 0
+    },
+    {
+      "key": "field_5f2ce0cdc76a0_field_5f2cd6ce48707",
+      "label": "Header Type",
+      "name": "ama_header_type",
+      "type": "button_group",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "choices": {
+        "default": "Default",
+        "black": "Black",
+        "white": "White"
+      },
+      "allow_null": 0,
+      "default_value": "default",
+      "layout": "horizontal",
+      "return_format": "value",
+      "_clone": "field_5f2ce0cdc76a0",
+      "__key": "field_5f2cd6ce48707",
+      "__name": "ama_header_type",
+      "__label": "Header Type"
+    },
+    {
+      "key": "field_5f2ce0cdc76a0_field_5f2cd6f648708",
+      "label": "Menu Item Color",
+      "name": "menu_item_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5f2ce0cdc76a0",
+      "__key": "field_5f2cd6f648708",
+      "__name": "menu_item_color",
+      "__label": "Menu Item Color"
+    },
+    {
+      "key": "field_5f45871197d62",
+      "label": "Page Settings",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "left",
+      "endpoint": 0
+    },
+    {
+      "key": "field_5f45871f97d63_field_5f4585bfde473",
+      "label": "Padding Top",
+      "name": "page_padding_top",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f45871f97d63",
+      "__key": "field_5f4585bfde473",
+      "__name": "page_padding_top",
+      "__label": "Padding Top"
+    },
+    {
+      "key": "field_5f45871f97d63_field_5f4585e1de474",
+      "label": "Padding Right",
+      "name": "page_padding_right",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f45871f97d63",
+      "__key": "field_5f4585e1de474",
+      "__name": "page_padding_right",
+      "__label": "Padding Right"
+    },
+    {
+      "key": "field_5f45871f97d63_field_5f4585ebde475",
+      "label": "Padding Bottom",
+      "name": "page_padding_bottom",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f45871f97d63",
+      "__key": "field_5f4585ebde475",
+      "__name": "page_padding_bottom",
+      "__label": "Padding Bottom"
+    },
+    {
+      "key": "field_5f45871f97d63_field_5f4585f2de476",
+      "label": "Padding Left",
+      "name": "page_padding_left",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f45871f97d63",
+      "__key": "field_5f4585f2de476",
+      "__name": "page_padding_left",
+      "__label": "Padding Left"
+    },
+    {
+      "key": "field_5f45871f97d63_field_5f47285b9029a",
+      "label": "Page Layout",
+      "name": "page_layout",
+      "type": "select",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "choices": {
+        "default": "Default",
+        "boxed": "Boxed",
+        "full-width": "Full-width"
+      },
+      "default_value": false,
+      "allow_null": 0,
+      "multiple": 0,
+      "ui": 0,
+      "return_format": "value",
+      "ajax": 0,
+      "placeholder": "",
+      "_clone": "field_5f45871f97d63",
+      "__key": "field_5f47285b9029a",
+      "__name": "page_layout",
+      "__label": "Page Layout"
+    },
+    {
+      "key": "field_5ead503c2a715",
+      "label": "Action Button",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "left",
+      "endpoint": 0
+    },
+    {
+      "key": "field_5ead50252a714_field_6065c35fb1d55",
+      "label": "Button Visibility",
+      "name": "is_menu_btn",
+      "type": "true_false",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "message": "",
+      "default_value": 0,
+      "ui": 1,
+      "ui_on_text": "Show",
+      "ui_off_text": "Hide",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_6065c35fb1d55",
+      "__name": "is_menu_btn",
+      "__label": "Button Visibility"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2ce9d0eb4af",
+      "label": "Link",
+      "name": "action_btn_link",
+      "type": "link",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "return_format": "array",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2ce9d0eb4af",
+      "__name": "action_btn_link",
+      "__label": "Link"
+    },
+    {
+      "key": "field_5ead50252a714_field_60830041f43e8",
+      "label": "Border Radius",
+      "name": "btn_border_radius",
+      "type": "text",
+      "instructions": "You can input here the 4 border radius values clock-wise. Separate the values with a single space. Read more about the value https:\/\/is.gd\/uw573C",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "",
+      "maxlength": "",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_60830041f43e8",
+      "__name": "btn_border_radius",
+      "__label": "Border Radius"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2b4dd303a",
+      "label": "Background Color",
+      "name": "btn_background_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2b4dd303a",
+      "__name": "btn_background_color",
+      "__label": "Background Color"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2d32cc3ae",
+      "label": "Text Color",
+      "name": "btn_text_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2d32cc3ae",
+      "__name": "btn_text_color",
+      "__label": "Text Color"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2d5acc3af",
+      "label": "Border Color",
+      "name": "btn_border_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2d5acc3af",
+      "__name": "btn_border_color",
+      "__label": "Border Color"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2e9fcc3b0",
+      "label": "Hover Background Color",
+      "name": "hover_btn_background_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2e9fcc3b0",
+      "__name": "hover_btn_background_color",
+      "__label": "Hover Background Color"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2eb8cc3b1",
+      "label": "Hover Text Color",
+      "name": "hover_btn_text_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2eb8cc3b1",
+      "__name": "hover_btn_text_color",
+      "__label": "Hover Text Color"
+    },
+    {
+      "key": "field_5ead50252a714_field_5f2d2ee6cc3b2",
+      "label": "Hover Border Color",
+      "name": "hover_btn_border_color",
+      "type": "color_picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_6065c35fb1d55",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "33.3",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "enable_opacity": false,
+      "return_format": "string",
+      "_clone": "field_5ead50252a714",
+      "__key": "field_5f2d2ee6cc3b2",
+      "__name": "hover_btn_border_color",
+      "__label": "Hover Border Color"
+    },
+    {
+      "key": "field_5f2ce0f4c76a1",
+      "label": "Footer",
+      "name": "",
+      "type": "tab",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+      },
+      "placement": "left",
+      "endpoint": 0
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_5f2cd6286a5f9",
+      "label": "Footer Visibility",
+      "name": "footer_visibility",
+      "type": "true_false",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": 0,
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "message": "",
+      "default_value": 1,
+      "ui": 1,
+      "ui_on_text": "Shown",
+      "ui_off_text": "Hidden",
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_5f2cd6286a5f9",
+      "__name": "footer_visibility",
+      "__label": "Footer Visibility"
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_604ca9c227f76",
+      "label": "Background Color",
+      "name": "footer_background_color",
+      "type": "extended-color-picker",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd6286a5f9",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "50",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "color_palette": "",
+      "hide_palette": 0,
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_604ca9c227f76",
+      "__name": "footer_background_color",
+      "__label": "Background Color"
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_5f2cd64d6a5fa",
+      "label": "Padding Top",
+      "name": "footer_pt",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd6286a5f9",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_5f2cd64d6a5fa",
+      "__name": "footer_pt",
+      "__label": "Padding Top"
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_5f2cd6816a5fc",
+      "label": "Padding Right",
+      "name": "padding_right",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd6286a5f9",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_5f2cd6816a5fc",
+      "__name": "padding_right",
+      "__label": "Padding Right"
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_5f2cd68b6a5fd",
+      "label": "Padding Bottom",
+      "name": "padding_bottom",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd6286a5f9",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_5f2cd68b6a5fd",
+      "__name": "padding_bottom",
+      "__label": "Padding Bottom"
+    },
+    {
+      "key": "field_5f2ce106c76a2_field_5f2cd6966a5fe",
+      "label": "Padding Left",
+      "name": "padding_left",
+      "type": "number",
+      "instructions": "",
+      "required": 0,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_5f2cd6286a5f9",
+            "operator": "==",
+            "value": "1"
+          }
+        ]
+      ],
+      "wrapper": {
+        "width": "25",
+        "class": "",
+        "id": ""
+      },
+      "default_value": "",
+      "placeholder": "",
+      "prepend": "",
+      "append": "px",
+      "min": "",
+      "max": "",
+      "step": "",
+      "_clone": "field_5f2ce106c76a2",
+      "__key": "field_5f2cd6966a5fe",
+      "__name": "padding_left",
+      "__label": "Padding Left"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "page"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "hide_on_screen": "",
+  "active": true,
+  "description": "",
+  "show_in_rest": false,
+  "modified": 1644055487
+}

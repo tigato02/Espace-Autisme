@@ -1,0 +1,25 @@
+/*!**************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/forum-ajax/style.scss ***!
+  \**************************************************************************************************************************************************************************************************************************************************/
+.wp-block-bbp-core-forum-ajax.forum-post-widget a {
+  text-decoration: none;
+}
+.wp-block-bbp-core-forum-ajax .author img.avatar {
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50% !important;
+  -o-object-fit: cover;
+     object-fit: cover;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+.wp-block-bbp-core-forum-ajax .frmx-topic-excerpt {
+  margin: 0;
+  padding: 0;
+}
+.wp-block-bbp-core-forum-ajax .post-title h6 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}

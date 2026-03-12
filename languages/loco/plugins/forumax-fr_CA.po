@@ -1,0 +1,4281 @@
+# Copyright (C) 2026 spider-themes
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Forumax 2.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/forumax\n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-20T10:59:52+00:00\n"
+"PO-Revision-Date: 2026-03-12 02:10+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: forumax\n"
+"Language: fr_CA\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.3.30"
+
+#. Plugin Name of the plugin
+#: forumax.php includes/admin/Menu.php:36 includes/admin/Menu.php:37
+#: includes/admin/menu/statistics.php:8
+#: includes/admin/notices/bbPress-required.php:30
+#: includes/Blocks/Blocks_Register.php:22
+#: includes/Elementor/Forumax_Widgets.php:83
+msgid "Forumax"
+msgstr "Forumax"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: forumax.php
+msgid "https://forumax.spider-themes.net/"
+msgstr "https://forumax.spider-themes.net/"
+
+#. Description of the plugin
+#: forumax.php
+msgid ""
+"Forumax is forum software for community discussions with public and private "
+"replies, private chats, voting, solved topics and more."
+msgstr ""
+"Forumax est un logiciel de forum pour les discussions communautaires avec "
+"des réponses publiques et privées, des chats privés, des votes, des sujets "
+"résolus et bien plus encore."
+
+#. Author of the plugin
+#: forumax.php
+msgid "spider-themes"
+msgstr "thèmes d'araignées"
+
+#: forumax.php:295 includes/admin/menu/dashboard.php:558
+msgid "Documentation"
+msgstr "Documentation"
+
+#: forumax.php:520
+msgid "Cannot Deactivate Forumax"
+msgstr "Impossible de désactiver Forumax"
+
+#: forumax.php:521
+msgid "You cannot deactivate Forumax while Forumax Pro is active."
+msgstr "Vous ne pouvez pas désactiver Forumax lorsque Forumax Pro est actif."
+
+#: forumax.php:522
+msgid "Please deactivate Forumax Pro first, then you can deactivate Forumax."
+msgstr ""
+"Veuillez d'abord désactiver Forumax Pro, puis vous pourrez désactiver "
+"Forumax."
+
+#: forumax.php:523
+msgid "Plugin Dependency Error"
+msgstr "Erreur de dépendance du plugin"
+
+#: forumax.php:550
+msgid "Please deactivate Forumax Pro first"
+msgstr "Veuillez d'abord désactiver Forumax Pro."
+
+#: forumax.php:551
+msgid "Deactivate"
+msgstr "Désactiver"
+
+#: forumax.php:552
+msgid "Forumax Pro is active"
+msgstr "Forumax Pro est actif"
+
+#: forumax.php:457
+msgid "Action Required: Update Your Theme!"
+msgstr "Action requise : Mettez à jour votre thème !"
+
+#. translators: 1: theme name, 2: required version
+#: forumax.php:461
+msgid ""
+"You have updated the %1$s. To ensure full compatibility and prevent widget "
+"issues, please update your %2$s theme to version %3$s or higher."
+msgstr ""
+"Vous avez mis à jour le thème %1$s. Pour garantir une compatibilité totale "
+"et éviter les problèmes de widgets, veuillez mettre à jour votre thème %2$s "
+"vers la version %3$s ou une version supérieure."
+
+#: forumax.php:462
+msgid "Forumax Plugin"
+msgstr "Plugin Forumax"
+
+#: forumax.php:470
+msgid "Update Theme Now"
+msgstr "Mettre à jour le thème maintenant"
+
+#: includes/admin/Admin_Assets.php:78
+msgid "Enter Forum Title"
+msgstr "Titre du forum"
+
+#: includes/admin/Admin_Assets.php:79
+msgid "Enter Topic Title"
+msgstr "Saisissez le titre du sujet"
+
+#: includes/admin/Admin_Assets.php:80
+msgid "Are you sure to delete?"
+msgstr "Êtes-vous sûr de vouloir supprimer ?"
+
+#: includes/admin/Admin_Assets.php:81
+msgid ""
+"This forum will be deleted with all the topics and you won't be able to "
+"revert!"
+msgstr ""
+"Ce forum sera supprimé, ainsi que tous les sujets qui y figurent, et vous ne "
+"pourrez pas revenir en arrière !"
+
+#: includes/admin/Admin_Assets.php:82
+msgid "This topic will be deleted and you won't be able to revert!"
+msgstr "Ce sujet sera supprimé et vous ne pourrez pas revenir en arrière !"
+
+#: includes/admin/Demo_Importer.php:21
+msgid "Security check failed."
+msgstr "Le contrôle de sécurité a échoué."
+
+#: includes/admin/Demo_Importer.php:26
+msgid "You do not have permission to import data."
+msgstr "Vous n'êtes pas autorisé à importer des données."
+
+#: includes/admin/Demo_Importer.php:32
+msgid "Demo data file not found."
+msgstr "Fichier de données de démonstration introuvable."
+
+#: includes/admin/Demo_Importer.php:73
+msgid "Demo data imported successfully! Refreshing page..."
+msgstr ""
+"Données de démonstration importées avec succès ! Actualisation de la page…"
+
+#: includes/admin/Demo_Importer.php:99
+msgid "Failed to parse XML file."
+msgstr "Échec de l'analyse du fichier XML."
+
+#. translators: %1$d: forums count, %2$d: topics count, %3$d: replies count
+#: includes/admin/Demo_Importer.php:203
+#, php-format
+msgid ""
+"Successfully imported %1$d forums, %2$d topics, and %3$d replies. Refreshing "
+"page..."
+msgstr ""
+"Importation réussie de %1$d forums, %2$d sujets et %3$d réponses. "
+"Actualisation de la page…"
+
+#: includes/admin/Menu.php:48 includes/admin/Menu.php:49
+#: includes/admin/menu/dashboard.php:88
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#: includes/admin/Menu.php:58 includes/admin/Menu.php:59
+#: includes/admin/menu/dashboard.php:259
+#: includes/admin/options/options_admin_ui.php:29
+msgid "Forum Builder"
+msgstr "Créateur de forum"
+
+#: includes/admin/menu/admin_ui.php:132
+msgid "Add Topic"
+msgstr "Ajouter un sujet"
+
+#: includes/admin/menu/admin_ui.php:147
+msgid "Folder Open"
+msgstr "Ouvrir le dossier"
+
+#: includes/admin/menu/admin_ui.php:148
+msgid ""
+"No forums found. Get started by creating a new forum or importing demo data."
+msgstr ""
+"Aucun forum trouvé. Commencez par créer un nouveau forum ou importer des "
+"données de démonstration."
+
+#: includes/admin/menu/admin_ui.php:152
+msgid "Create Forum"
+msgstr "Créer un forum"
+
+#: includes/admin/menu/admin_ui.php:154
+msgid "or"
+msgstr "ou"
+
+#: includes/admin/menu/admin_ui.php:157
+msgid "Import Demo Data"
+msgstr "Importer des données de démonstration"
+
+#: includes/admin/menu/admin_ui/forums.php:42
+msgid "Toggle sub-forums"
+msgstr "Afficher/masquer les sous-forums"
+
+#: includes/admin/menu/admin_ui/forums.php:68
+msgid "Edit this forum."
+msgstr "Modifiez ce forum."
+
+#: includes/admin/menu/admin_ui/forums.php:75
+msgid "View this forum in new tab"
+msgstr "Afficher ce forum dans un nouvel onglet"
+
+#: includes/admin/menu/admin_ui/forums.php:81
+msgid "Move this forum to the Trash"
+msgstr "Déplacer ce forum à la corbeille"
+
+#: includes/admin/menu/admin_ui/forums.php:84
+msgid "Add Sub-Forum"
+msgstr "Ajouter un sous-forum"
+
+#: includes/admin/menu/admin_ui/header.php:7
+#: includes/admin/menu/admin_ui/header.php:39
+#: includes/admin/menu/dashboard.php:120 includes/ajax_actions.php:62
+#: includes/ajax_actions.php:121 templates/content-statistics.php:25
+#: templates/user-profile.php:34 widgets/Forumax_Forums_List.php:183
+msgid "Forums"
+msgstr "Forums"
+
+#: includes/admin/menu/admin_ui/header.php:12
+msgid "Add Forum"
+msgstr "Ajouter un forum"
+
+#: includes/admin/menu/admin_ui/header.php:19
+msgid "Search on ..."
+msgstr "Rechercher sur ..."
+
+#: includes/admin/menu/admin_ui/header.php:26
+msgid "Settings Icon"
+msgstr "Icône des paramètres"
+
+#: includes/admin/menu/admin_ui/header.php:36
+msgid "Choose classic UI"
+msgstr "Choisissez l'interface utilisateur classique"
+
+#: includes/admin/menu/admin_ui/header.php:42
+#: includes/admin/menu/dashboard.php:140 includes/ajax_actions.php:82
+#: includes/ajax_actions.php:141 includes/Elementor/Docy_Single_Forum.php:119
+#: includes/Elementor/Single_forum.php:110 templates/content-statistics.php:30
+#: templates/loop-forums.php:24 widgets/forum-info/Forum_Information.php:64
+msgid "Topics"
+msgstr "Sujets"
+
+#: includes/admin/menu/admin_ui/header.php:45
+#: includes/admin/menu/dashboard.php:168 includes/admin/menu/dashboard.php:343
+#: includes/Blocks/Blocks_Register.php:1259
+#: includes/Elementor/Forum_Ajax.php:334
+#: includes/Elementor/inc/forum-ajax.php:192
+#: templates/content-statistics.php:36 templates/loop-forums.php:25
+#: widgets/forum-info/Forum_Information.php:82
+msgid "Replies"
+msgstr "Réponses"
+
+#: includes/admin/menu/admin_ui/header.php:57
+#: includes/admin/menu/dashboard.php:478
+msgid "Notifications"
+msgstr "Notifications"
+
+#: includes/admin/menu/admin_ui/header.php:59
+msgid "Notify Icon"
+msgstr "Icône de notification"
+
+#: includes/admin/menu/admin_ui/header.php:60
+msgid "Pro Icon"
+msgstr "Icône Pro"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:17
+#: includes/admin/options/options_admin_ui.php:10
+#: includes/admin/options/options_admin_ui.php:21
+msgid "All Topics"
+msgstr "Tous les sujets"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:24
+#: includes/admin/menu/admin_ui/topics.php:52
+msgid "Open icon"
+msgstr "Ouvrir l'icône"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:25
+#: includes/admin/options/options_admin_ui.php:4
+#: includes/admin/options/options_admin_ui.php:15
+msgid "Open"
+msgstr "Ouvrir"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:33
+#: includes/admin/options/options_admin_ui.php:5
+#: includes/admin/options/options_admin_ui.php:16
+#: includes/classes/Forumax_Forum_Class.php:188
+msgid "Closed"
+msgstr "Fermé"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:39
+msgid "Spam & Pending Topics"
+msgstr "Spam et sujets en attente"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:41
+#: includes/admin/options/options_admin_ui.php:6
+#: includes/admin/options/options_admin_ui.php:17
+msgid "Hidden"
+msgstr "Caché"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:49
+#: includes/admin/options/options_admin_ui.php:7
+#: includes/admin/options/options_admin_ui.php:18
+msgid "No Reply"
+msgstr "Pas de réponse"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:57
+#: includes/admin/options/options_admin_ui.php:8
+#: includes/admin/options/options_admin_ui.php:19
+msgid "Solved"
+msgstr "Résolu"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:65
+#: includes/admin/options/options_admin_ui.php:9
+#: includes/admin/options/options_admin_ui.php:20
+msgid "Unsolved"
+msgstr "Non résolu"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:75
+msgid "Trash icons"
+msgstr "Icônes de la corbeille"
+
+#: includes/admin/menu/admin_ui/tab_filters.php:76
+msgid "Trashed"
+msgstr "Déchets"
+
+#: includes/admin/menu/admin_ui/topics.php:25
+msgid "Approve this Topic"
+msgstr "Approuver ce sujet"
+
+#: includes/admin/menu/admin_ui/topics.php:47
+msgid "Status: Closed."
+msgstr "Statut : Fermé."
+
+#: includes/admin/menu/admin_ui/topics.php:50
+msgid "Status: Topic"
+msgstr "Statut : Sujet"
+
+#: includes/admin/menu/admin_ui/topics.php:52
+msgid "Open Topic"
+msgstr "Sujet ouvert"
+
+#: includes/admin/menu/admin_ui/topics.php:66
+msgid "&nbsp; By: "
+msgstr "Par: "
+
+#. translators: %d: Number of published replies
+#: includes/admin/menu/admin_ui/topics.php:111
+#, php-format
+msgid "%d Published replies"
+msgstr "%d Réponses publiées"
+
+#. translators: %d: Number of Pending replies
+#: includes/admin/menu/admin_ui/topics.php:126
+#, php-format
+msgid "%d Pending replies"
+msgstr "%d Réponses en attente"
+
+#: includes/admin/menu/admin_ui/topics.php:139
+msgid "View this reply in new tab"
+msgstr "Afficher cette réponse dans un nouvel onglet"
+
+#: includes/admin/menu/admin_ui/topics.php:146
+msgid "Move this topic to the Trash"
+msgstr "Déplacer ce sujet à la corbeille"
+
+#: includes/admin/menu/admin_ui/topics.php:178
+msgid "Approve This Reply"
+msgstr "Approuver cette réponse"
+
+#: includes/admin/menu/Approve_Topic.php:18
+msgid "You do not have permission to approve topics."
+msgstr "Vous n'êtes pas autorisé à approuver les sujets."
+
+#: includes/admin/menu/Approve_Topic.php:23
+#: includes/admin/menu/Approve_Topic.php:43
+msgid "Security check failed. Please try again."
+msgstr "Le contrôle de sécurité a échoué. Veuillez réessayer."
+
+#: includes/admin/menu/Approve_Topic.php:38
+msgid "You do not have permission to approve replies."
+msgstr "Vous n'êtes pas autorisé à approuver les réponses."
+
+#: includes/admin/menu/dashboard.php:20
+msgid "bbPress is Required"
+msgstr "bbPress est requis"
+
+#: includes/admin/menu/dashboard.php:23
+msgid "The Forumax Dashboard requires bbPress to be installed and activated."
+msgstr ""
+"Le tableau de bord Forumax nécessite l'installation et l'activation de "
+"bbPress."
+
+#: includes/admin/menu/dashboard.php:84 includes/admin/menu/statistics.php:17
+msgid "Forumax Logo"
+msgstr "Logo de Forumax"
+
+#: includes/admin/menu/dashboard.php:91
+msgid "Your forum overview at a glance"
+msgstr "Aperçu du forum en un coup d'œil"
+
+#: includes/admin/menu/dashboard.php:102 includes/admin/menu/dashboard.php:286
+#: includes/admin/menu/statistics.php:20
+#: includes/admin/options/options_topics.php:113
+#: includes/admin/options/settings.php:15
+#: includes/features/bbpc_attachments/code/admin.php:31
+msgid "Settings"
+msgstr "Paramètres"
+
+#: includes/admin/menu/dashboard.php:125 includes/admin/menu/dashboard.php:153
+#: includes/admin/menu/dashboard.php:173 includes/admin/menu/dashboard.php:192
+#: includes/admin/menu/dashboard.php:212 includes/admin/menu/dashboard.php:301
+#: includes/admin/menu/dashboard.php:371
+#: includes/Elementor/Docy_Single_Forum.php:156
+#: includes/Elementor/Single_forum.php:145
+msgid "View All"
+msgstr "Afficher tout"
+
+#: includes/admin/menu/dashboard.php:145 templates/content-statistics.php:58
+msgid "Hidden Topics"
+msgstr "Sujets cachés"
+
+#: includes/admin/menu/dashboard.php:148
+msgid "hidden"
+msgstr "caché"
+
+#: includes/admin/menu/dashboard.php:188
+msgid "Users"
+msgstr "Utilisateurs"
+
+#: includes/admin/menu/dashboard.php:207 templates/content-statistics.php:42
+msgid "Topic Tags"
+msgstr "Étiquettes thématiques"
+
+#: includes/admin/menu/dashboard.php:228
+msgid "Pending Review"
+msgstr "En attente d'examen"
+
+#: includes/admin/menu/dashboard.php:233
+msgid "Needs Attention"
+msgstr "Nécessite une attention particulière"
+
+#: includes/admin/menu/dashboard.php:248
+msgid "Quick Actions"
+msgstr "Actions rapides"
+
+#: includes/admin/menu/dashboard.php:268
+msgid "New Forum"
+msgstr "Nouveau forum"
+
+#: includes/admin/menu/dashboard.php:277
+msgid "New Topic"
+msgstr "Nouveau sujet"
+
+#: includes/admin/menu/dashboard.php:297 widgets/Forumax_Recent_Topics.php:284
+msgid "Recent Topics"
+msgstr "Sujets récents"
+
+#: includes/admin/menu/dashboard.php:337 includes/admin/menu/dashboard.php:409
+msgid "ago"
+msgstr "il y a"
+
+#: includes/admin/menu/dashboard.php:356
+msgid "No topics yet. Create your first topic!"
+msgstr "Aucun sujet pour l'instant. Créez votre premier sujet !"
+
+#: includes/admin/menu/dashboard.php:367 widgets/Forumax_Recent_Replies.php:218
+msgid "Recent Replies"
+msgstr "Réponses récentes"
+
+#: includes/admin/menu/dashboard.php:401
+msgid "on"
+msgstr "sur"
+
+#: includes/admin/menu/dashboard.php:421
+msgid "No replies yet."
+msgstr "Aucune réponse pour l'instant."
+
+#: includes/admin/menu/dashboard.php:435
+msgid "Engagement"
+msgstr "Fiançailles"
+
+#: includes/admin/menu/dashboard.php:441
+msgid "Avg. Replies per Topic"
+msgstr "Nombre moyen de réponses par sujet"
+
+#: includes/admin/menu/dashboard.php:449
+msgid "Total Discussions"
+msgstr "Discussions totales"
+
+#: includes/admin/menu/dashboard.php:463
+#: includes/Blocks/Blocks_Register.php:766
+#: includes/Blocks/Blocks_Register.php:769
+#: includes/Blocks/Blocks_Register.php:1010
+#: includes/Blocks/Blocks_Register.php:1014
+msgid "Upgrade to Pro"
+msgstr "Passez à la version Pro"
+
+#: includes/admin/menu/dashboard.php:469
+msgid "Private Replies (Pro)"
+msgstr "Réponses privées (Pro)"
+
+#: includes/admin/menu/dashboard.php:472
+msgid "Topic Voting System"
+msgstr "Système de vote par sujet"
+
+#: includes/admin/menu/dashboard.php:475
+msgid "Advanced Attachments"
+msgstr "Accessoires avancés"
+
+#: includes/admin/menu/dashboard.php:481
+msgid "Elementor Templates"
+msgstr "Modèles Elementor"
+
+#: includes/admin/menu/dashboard.php:486
+msgid "Upgrade Now"
+msgstr "Mettez à niveau maintenant"
+
+#: includes/admin/menu/dashboard.php:497
+msgid "System Info"
+msgstr "Informations système"
+
+#: includes/admin/menu/dashboard.php:503
+msgid "Forumax Version"
+msgstr "Version Forumax"
+
+#: includes/admin/menu/dashboard.php:511
+msgid "bbPress Version"
+msgstr "Version bbPress"
+
+#: includes/admin/menu/dashboard.php:519
+msgid "WordPress Version"
+msgstr "Version WordPress"
+
+#: includes/admin/menu/dashboard.php:527
+msgid "PHP Version"
+msgstr "Version PHP"
+
+#: includes/admin/menu/dashboard.php:535
+msgid "Plan"
+msgstr "Plan"
+
+#: includes/admin/menu/dashboard.php:539
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin/menu/dashboard.php:539
+msgid "Free"
+msgstr "Gratuit"
+
+#: includes/admin/menu/dashboard.php:549
+msgid "Helpful Links"
+msgstr "Liens utiles"
+
+#: includes/admin/menu/dashboard.php:564
+msgid "Support"
+msgstr "Soutien"
+
+#: includes/admin/menu/dashboard.php:570
+msgid "Live Demo"
+msgstr "Démo en direct"
+
+#: includes/admin/menu/dashboard.php:577
+msgid "Leave a Review"
+msgstr "Laisser un avis"
+
+#: includes/admin/menu/statistics.php:10
+msgid "Expand bbPress powered forums with useful features."
+msgstr "Développez les forums bbPress avec des fonctionnalités utiles."
+
+#: includes/admin/menu/statistics.php:43
+msgid "User Stats"
+msgstr "Statistiques des utilisateurs"
+
+#: includes/admin/menu/statistics.php:50
+msgid " Forums"
+msgstr "Forums"
+
+#: includes/admin/menu/statistics.php:55
+msgid " Topics"
+msgstr "Sujets"
+
+#: includes/admin/menu/statistics.php:60
+#: includes/Blocks/Blocks_Register.php:285
+#: includes/Blocks/Blocks_Register.php:399
+#: includes/Elementor/inc/forum/forum_tab.php:36
+#: includes/Elementor/inc/forum/forum_tab.php:130
+msgid " Replies"
+msgstr "Réponses"
+
+#: includes/admin/menu/statistics.php:65
+msgid " Topic Tags"
+msgstr "Étiquettes thématiques"
+
+#: includes/admin/menu/statistics.php:71
+msgid " Empty Topic Tags"
+msgstr "Étiquettes de sujet vides"
+
+#: includes/admin/notices/asking-for-review.php:49
+msgid "Give Forumax a review"
+msgstr "Donnez votre avis sur Forumax"
+
+#: includes/admin/notices/asking-for-review.php:53
+msgid ""
+"Thank you for choosing Forumax. We hope you love it. Could you take a couple "
+"of seconds posting a nice review to share your happy experience?"
+msgstr ""
+"Merci d'avoir choisi Forumax. Nous espérons que vous l'apprécierez. Pourriez-"
+"vous prendre quelques instants pour laisser un avis positif et partager "
+"votre expérience ?"
+
+#. translators: 1: number of forums created, 2: additional topics text
+#: includes/admin/notices/asking-for-review.php:60
+#, php-format
+msgid ""
+"You have created <b>%1$d</b> forums%2$s with Forumax. That's awesome! May we "
+"ask you to give it a 5-Star rating on WordPress? <br> It will help us spread "
+"the word and boost our motivation."
+msgstr ""
+"Vous avez créé des forums avec Forumax. C'est génial ! Pourriez-vous lui "
+"attribuer une note de 5 étoiles sur WordPress ? Cela nous aiderait à le "
+"faire connaître et nous motiverait encore plus."
+
+#: includes/admin/notices/asking-for-review.php:74
+msgid "We will be forever grateful. Thank you in advance."
+msgstr "Nous vous en serons éternellement reconnaissants. Merci d'avance."
+
+#: includes/admin/notices/asking-for-review.php:78
+msgid "Ok, you deserve"
+msgstr "D'accord, tu le mérites"
+
+#: includes/admin/notices/asking-for-review.php:87
+msgid "Nope, maybe later"
+msgstr "Non, peut-être plus tard."
+
+#: includes/admin/notices/asking-for-review.php:91
+msgid "Never show again"
+msgstr "Ne plus jamais se montrer"
+
+#: includes/admin/notices/bbPress-required.php:22
+msgid "Activate Now!"
+msgstr "Activez maintenant !"
+
+#: includes/admin/notices/bbPress-required.php:23
+msgid "Install Now!"
+msgstr "Installez maintenant !"
+
+#: includes/admin/notices/bbPress-required.php:31
+msgid "requires"
+msgstr "nécessite"
+
+#: includes/admin/notices/bbPress-required.php:32
+msgid "bbPress"
+msgstr "bbPress"
+
+#: includes/admin/notices/bbPress-required.php:33
+msgid "plugin to be installed and active. Please install or activate it now!"
+msgstr ""
+"Ce plugin doit être installé et activé. Veuillez l'installer ou l'activer "
+"maintenant !"
+
+#: includes/admin/notices/bbPress-required.php:50
+msgid "Installing..."
+msgstr "Installation en cours..."
+
+#: includes/admin/notices/bbPress-required.php:61
+msgid "Installed"
+msgstr "Installé"
+
+#: includes/admin/notices/bbPress-required.php:64
+msgid "Something went wrong."
+msgstr "Quelque chose a mal fonctionné."
+
+#: includes/admin/notices/bbPress-required.php:65
+msgid "Failed"
+msgstr "Échoué"
+
+#: includes/admin/notices/bbPress-required.php:95
+msgid "You don't have permission to install plugins."
+msgstr "Vous n'avez pas l'autorisation d'installer des plugins."
+
+#: includes/admin/notices/deactivate-other-forum-plugins.php:24
+msgid "We have detected the bbPress plugin is installed on the site."
+msgstr "Nous avons détecté que le plugin bbPress est installé sur le site."
+
+#: includes/admin/notices/deactivate-other-forum-plugins.php:26
+msgid ""
+"To ensure Forumax works properly and without conflicts, please deactivate "
+"bbPress."
+msgstr ""
+"Pour garantir le bon fonctionnement de Forumax et l'absence de conflits, "
+"veuillez désactiver bbPress."
+
+#. translators: %s is the name of the plugin being deactivated.
+#: includes/admin/notices/deactivate-other-forum-plugins.php:32
+#, php-format
+msgid "Deactivate %s"
+msgstr "Désactiver %s"
+
+#: includes/admin/notices/offer.php:21
+msgid "Upgrade to Forumax Pro"
+msgstr "Passez à Formax Pro"
+
+#: includes/admin/notices/offer.php:22
+msgid "Massive discount"
+msgstr "Remise exceptionnelle"
+
+#: includes/admin/notices/offer.php:27 includes/admin/notices/offer.php:35
+msgctxt "coupon"
+msgid "Coupon"
+msgstr "Coupon"
+
+#: includes/admin/notices/offer.php:29
+msgid "Up to 40% Off"
+msgstr "Jusqu'à 40 % de réduction"
+
+#: includes/admin/notices/offer.php:30
+msgid "This is limited time offer!"
+msgstr "Offre à durée limitée !"
+
+#: includes/admin/notices/offer.php:37
+msgid "Grab the deal"
+msgstr "Saisissez cette opportunité !"
+
+#: includes/admin/notices/offer.php:38
+msgid "Before it expires!"
+msgstr "Avant qu'il n'expire !"
+
+#: includes/admin/notices/offer.php:43
+msgid "Coupon Code:"
+msgstr "Code promo :"
+
+#: includes/admin/notices/offer.php:46
+msgid "Coupon copied."
+msgstr "Coupon copié."
+
+#: includes/admin/notices/offer.php:47
+msgid "Copy"
+msgstr "Copie"
+
+#: includes/admin/notices/offer.php:52
+msgid "Claim Discount"
+msgstr "Réclamez une réduction"
+
+#: includes/admin/notices/offer.php:110
+msgid "Notice dismissed for this user."
+msgstr "Notification rejetée pour cet utilisateur."
+
+#: includes/admin/notices/offer.php:112
+msgid "User not logged in."
+msgstr "Utilisateur non connecté."
+
+#: includes/admin/options/options-social-login.php:6
+msgid "Social Login"
+msgstr "Connexion via les réseaux sociaux"
+
+#: includes/admin/options/options-social-login.php:12
+msgid "Enable Social Login"
+msgstr "Activer la connexion via les réseaux sociaux"
+
+#: includes/admin/options/options-social-login.php:21
+msgid ""
+"Configure your social login providers below. Make sure to create apps on the "
+"respective platforms and enter the required credentials."
+msgstr ""
+"Configurez vos fournisseurs de connexion via les réseaux sociaux ci-dessous. "
+"Veillez à créer des applications sur les plateformes respectives et à saisir "
+"les identifiants requis."
+
+#: includes/admin/options/options-social-login.php:29
+msgid "Google Login"
+msgstr "Connexion Google"
+
+#: includes/admin/options/options-social-login.php:36
+msgid "Enable Google Login"
+msgstr "Activer la connexion Google"
+
+#: includes/admin/options/options-social-login.php:42
+msgid "Client ID"
+msgstr "ID client"
+
+#: includes/admin/options/options-social-login.php:44
+#, php-format
+msgid ""
+"Get your Client ID from <a href=\"%s\" target=\"_blank\">Google Developer "
+"Console</a>"
+msgstr ""
+"Récupérez votre ID client depuis <a href=\"%s\" target=\"_blank\">la console "
+"Google Developer.</a>"
+
+#: includes/admin/options/options-social-login.php:53
+#: includes/admin/options/options-social-login.php:97
+msgid "Authorized Redirect URI"
+msgstr "URI de redirection autorisée"
+
+#: includes/admin/options/options-social-login.php:55
+#, php-format
+msgid ""
+"Copy this URI and paste it into the \"Authorized redirect URIs\" field in "
+"your Google Console: <code>%s</code>"
+msgstr ""
+"Copiez cet URI et collez-le dans le champ « URI de redirection autorisées » "
+"de votre console Google : <code>%s</code>"
+
+#: includes/admin/options/options-social-login.php:63
+msgid "Client Secret"
+msgstr "Secret du client"
+
+#: includes/admin/options/options-social-login.php:73
+msgid "Facebook Login"
+msgstr "Connexion Facebook"
+
+#: includes/admin/options/options-social-login.php:80
+msgid "Enable Facebook Login"
+msgstr "Activer la connexion Facebook"
+
+#: includes/admin/options/options-social-login.php:86
+msgid "App ID"
+msgstr "ID de l'application"
+
+#: includes/admin/options/options-social-login.php:88
+#, php-format
+msgid ""
+"Get your App ID from <a href=\"%s\" target=\"_blank\">Facebook Developers</a>"
+msgstr ""
+"Obtenez votre identifiant d&#39;application auprès <a href=\"%s\" "
+"target=\"_blank\">des développeurs Facebook</a>"
+
+#: includes/admin/options/options-social-login.php:99
+#, php-format
+msgid ""
+"Copy this URI and paste it into the \"Valid OAuth Redirect URIs\" field in "
+"your Facebook App settings: <code>%s</code>"
+msgstr ""
+"Copiez cet URI et collez-le dans le champ « URI de redirection OAuth "
+"valides » des paramètres de votre application Facebook : <code>%s</code>"
+
+#: includes/admin/options/options-social-login.php:107
+msgid "App Secret"
+msgstr "Secret de l'application"
+
+#: includes/admin/options/options-social-login.php:117
+msgid "X Login"
+msgstr "Connexion X"
+
+#: includes/admin/options/options-social-login.php:124
+msgid "Enable X Login"
+msgstr "Activer la connexion X"
+
+#: includes/admin/options/options-social-login.php:130
+msgid "API Key"
+msgstr "Clé API"
+
+#: includes/admin/options/options-social-login.php:132
+#, php-format
+msgid ""
+"Get your API Key from <a href=\"%s\" target=\"_blank\">X Developer Portal</a>"
+msgstr ""
+"Obtenez votre clé API depuis <a href=\"%s\" target=\"_blank\">le portail "
+"développeur X</a>"
+
+#: includes/admin/options/options-social-login.php:141
+msgid "Authorized Callback URL"
+msgstr "URL de rappel autorisée"
+
+#: includes/admin/options/options-social-login.php:143
+#, php-format
+msgid ""
+"Copy this URI and paste it into the \"Callback URI / Redirect URL\" field in "
+"your X App settings: <code>%s</code>"
+msgstr ""
+"Copiez cet URI et collez-le dans le champ « URI de rappel / URL de "
+"redirection » des paramètres de votre application X : <code>%s</code>"
+
+#: includes/admin/options/options-social-login.php:151
+msgid "API Secret"
+msgstr "Secret de l'API"
+
+#: includes/admin/options/options_admin_ui.php:11
+msgid "Trash"
+msgstr "Poubelle"
+
+#: includes/admin/options/options_admin_ui.php:36
+msgid "Classic post types"
+msgstr "Types de publications classiques"
+
+#: includes/admin/options/options_admin_ui.php:37
+msgid ""
+"Since you can manage the Forums from our unified forums UI, you can hide or "
+"disable the classic menus."
+msgstr ""
+"Puisque vous pouvez gérer les forums depuis notre interface utilisateur "
+"unifiée, vous pouvez masquer ou désactiver les menus classiques."
+
+#: includes/admin/options/options_admin_ui.php:38
+msgid "Native Forum, Topics and Replies post types menus will be hidden. "
+msgstr ""
+"Les menus des types de messages « Forum natif », « Sujets » et « Réponses » "
+"seront masqués."
+
+#: includes/admin/options/options_admin_ui.php:39
+#: includes/admin/options/options_attachments.php:40
+#: includes/Elementor/Forum_Ajax.php:77 includes/Elementor/Forum_Tab.php:93
+#: includes/Elementor/Forum_Tab.php:180
+msgid "Show"
+msgstr "Montrer"
+
+#: includes/admin/options/options_admin_ui.php:40
+#: includes/admin/options/options_attachments.php:39
+#: includes/admin/options/options_voting.php:59
+#: includes/Elementor/Forum_Ajax.php:78 includes/Elementor/Forum_Tab.php:94
+#: includes/Elementor/Forum_Tab.php:181
+msgid "Hide"
+msgstr "Cacher"
+
+#: includes/admin/options/options_admin_ui.php:47
+msgid "Choose default filter"
+msgstr "Choisissez le filtre par défaut"
+
+#: includes/admin/options/options_admin_ui.php:48
+#: includes/admin/options/options_voting.php:55 includes/bbpress-config.php:126
+msgid "Select an option"
+msgstr "Sélectionnez une option"
+
+#: includes/admin/options/options_admin_ui.php:56
+msgid "Filters to show on admin page."
+msgstr "Filtres à afficher sur la page d'administration."
+
+#: includes/admin/options/options_attachments.php:6
+#: includes/features/bbpc_attachments/code/front.php:263
+#: includes/features/bbpc_attachments/code/meta.php:106
+#: includes/features/bbpc_attachments/forms/uploader.php:16
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+#: includes/admin/options/options_attachments.php:13
+msgid "Show attachments on topic replies."
+msgstr "Afficher les pièces jointes aux réponses à ce sujet."
+
+#: includes/admin/options/options_attachments.php:19
+msgctxt "forumax maximum file size upload"
+msgid "Maximum File Size"
+msgstr "Taille maximale du fichier"
+
+#: includes/admin/options/options_attachments.php:20
+msgid "Input the values in Kilo Bytes (KB)"
+msgstr "Saisissez les valeurs en kilo-octets (Ko)."
+
+#: includes/admin/options/options_attachments.php:29
+msgctxt "forumax maximum file size upload"
+msgid "Maximum number of file to upload at once"
+msgstr "Nombre maximal de fichiers pouvant être téléchargés simultanément"
+
+#: includes/admin/options/options_attachments.php:38
+msgid "Hide Attachment from visitors"
+msgstr "Masquer la pièce jointe aux visiteurs"
+
+#: includes/admin/options/options_attachments.php:46
+msgid "Who can upload files "
+msgstr "Qui peut télécharger des fichiers ?"
+
+#: includes/admin/options/options_attachments.php:52
+msgid "Users who can upload attachments."
+msgstr "Utilisateurs autorisés à télécharger des pièces jointes."
+
+#: includes/admin/options/options_attachments.php:54 includes/functions.php:404
+msgid "Keymaster"
+msgstr "Maître des clés"
+
+#: includes/admin/options/options_attachments.php:55 includes/functions.php:406
+msgid "Moderator"
+msgstr "Modérateur"
+
+#: includes/admin/options/options_attachments.php:56
+msgid "Participant"
+msgstr "Participant"
+
+#: includes/admin/options/options_attachments.php:57
+msgid "Spectator"
+msgstr "Spectateur"
+
+#: includes/admin/options/options_attachments.php:58
+msgid "Blocked"
+msgstr "Bloqué"
+
+#: includes/admin/options/options_attachments.php:65
+msgid "When an associated Topic or Reply has been deleted"
+msgstr "Lorsqu'un sujet ou une réponse associée a été supprimée"
+
+#: includes/admin/options/options_attachments.php:72
+msgid "Delete the attachment along with forum/topic."
+msgstr "Supprimez la pièce jointe ainsi que le forum/sujet."
+
+#: includes/admin/options/options_attachments.php:78
+msgid "Forums integration"
+msgstr "Intégration des forums"
+
+#: includes/admin/options/options_attachments.php:83
+msgid ""
+"With these options you can modify the forums to include attachment elements."
+msgstr ""
+"Ces options vous permettent de modifier les forums pour y inclure des pièces "
+"jointes."
+
+#: includes/admin/options/options_attachments.php:89
+msgid "Attachment Icon"
+msgstr "Icône de pièce jointe"
+
+#: includes/admin/options/options_attachments.php:96
+msgid "File type Icons"
+msgstr "Type de fichier : Icônes"
+
+#: includes/admin/options/options_attachments.php:102
+msgid "Display of image attachments"
+msgstr "Affichage des pièces jointes d'images"
+
+#: includes/admin/options/options_attachments.php:107
+msgid ""
+"Attached images can be displayed as thumbnails, and from here you can "
+"control this."
+msgstr ""
+"Les images jointes peuvent être affichées sous forme de vignettes, et vous "
+"pouvez contrôler cela ici."
+
+#: includes/admin/options/options_attachments.php:113
+msgid "With Caption"
+msgstr "Avec légende"
+
+#: includes/admin/options/options_attachments.php:120
+msgid "Image Link Type"
+msgstr "Type de lien image"
+
+#: includes/admin/options/options_attachments.php:122
+msgid "Download"
+msgstr "Télécharger"
+
+#: includes/admin/options/options_attachments.php:123
+msgid "Lightbox"
+msgstr "Boîte lumineuse"
+
+#: includes/admin/options/options_attachments.php:132
+msgid "Image thumbnails size"
+msgstr "Taille des vignettes d'images"
+
+#: includes/admin/options/options_attachments.php:137
+msgid ""
+"Changing thumbnails size affects only new image attachments. To use new size "
+"for old attachments, resize them using Regenerate Thumbnails plugin."
+msgstr ""
+"La modification de la taille des vignettes n'affecte que les nouvelles "
+"images jointes. Pour appliquer la nouvelle taille aux anciennes images "
+"jointes, redimensionnez-les à l'aide de l'extension Regenerate Thumbnails."
+
+#: includes/admin/options/options_attachments.php:143
+msgid "Thumbnail width"
+msgstr "Largeur de la miniature"
+
+#: includes/admin/options/options_attachments.php:150
+msgid "Thumbnail height"
+msgstr "Hauteur de la miniature"
+
+#: includes/admin/options/options_chat.php:18
+msgid "Chat"
+msgstr "Chat"
+
+#: includes/admin/options/options_chat.php:24
+msgid "Chat System"
+msgstr "Système de chat"
+
+#: includes/admin/options/options_chat.php:30
+msgid "Enable Chat"
+msgstr "Activer le chat"
+
+#: includes/admin/options/options_chat.php:31
+msgid "Enable the private messaging chat system for forum users."
+msgstr ""
+"Activer le système de messagerie privée pour les utilisateurs du forum."
+
+#: includes/admin/options/options_chat.php:39
+msgid "File Attachments"
+msgstr "Pièces jointes"
+
+#: includes/admin/options/options_chat.php:46
+msgid "Enable File Uploads"
+msgstr "Activer le téléchargement de fichiers"
+
+#: includes/admin/options/options_chat.php:47
+msgid "Allow users to send file attachments in chat."
+msgstr "Autoriser les utilisateurs à envoyer des pièces jointes dans le chat."
+
+#: includes/admin/options/options_chat.php:56
+msgid "Max File Size"
+msgstr "Taille maximale du fichier"
+
+#: includes/admin/options/options_chat.php:57
+msgid "Maximum file size for attachments."
+msgstr "Taille maximale des fichiers joints."
+
+#: includes/admin/options/options_chat.php:73
+msgid "Allowed File Types"
+msgstr "Types de fichiers autorisés"
+
+#: includes/admin/options/options_chat.php:74
+msgid "Select which file types can be uploaded in chat."
+msgstr ""
+"Sélectionnez les types de fichiers qui peuvent être téléchargés dans la "
+"conversation."
+
+#: includes/admin/options/options_chat.php:77
+msgid "JPG"
+msgstr "JPG"
+
+#: includes/admin/options/options_chat.php:78
+msgid "JPEG"
+msgstr "JPEG"
+
+#: includes/admin/options/options_chat.php:79
+msgid "PNG"
+msgstr "PNG"
+
+#: includes/admin/options/options_chat.php:80
+msgid "GIF"
+msgstr "GIF"
+
+#: includes/admin/options/options_chat.php:81
+msgid "WebP"
+msgstr "WebP"
+
+#: includes/admin/options/options_chat.php:82
+msgid "PDF"
+msgstr "PDF"
+
+#: includes/admin/options/options_chat.php:83
+msgid "DOC"
+msgstr "DOC"
+
+#: includes/admin/options/options_chat.php:84
+msgid "DOCX"
+msgstr "DOCX"
+
+#: includes/admin/options/options_chat.php:85
+msgid "ZIP"
+msgstr "FERMETURE ÉCLAIR"
+
+#: includes/admin/options/options_chat.php:86
+msgid "MP4"
+msgstr "MP4"
+
+#: includes/admin/options/options_chat.php:87
+msgid "WebM"
+msgstr "WebM"
+
+#: includes/admin/options/options_chat.php:100
+msgid "Emoji"
+msgstr "Émoji"
+
+#: includes/admin/options/options_chat.php:107
+msgid "Enable Emoji Picker"
+msgstr "Activer le sélecteur d'émojis"
+
+#: includes/admin/options/options_chat.php:108
+msgid "Show emoji picker in chat input area."
+msgstr "Afficher le sélecteur d'émojis dans la zone de saisie du chat."
+
+#: includes/admin/options/options_chat.php:117
+msgid "Appearance"
+msgstr "Apparence"
+
+#: includes/admin/options/options_chat.php:124
+msgid "User Message Bubble"
+msgstr "Bulle de message utilisateur"
+
+#: includes/admin/options/options_chat.php:125
+msgid "Background color for messages sent by the user."
+msgstr "Couleur de fond des messages envoyés par l'utilisateur."
+
+#: includes/admin/options/options_chat.php:137
+msgid "Other User Message Bubble"
+msgstr "Bulle de message d'un autre utilisateur"
+
+#: includes/admin/options/options_chat.php:138
+msgid "Background color for messages received from other users."
+msgstr "Couleur de fond des messages reçus d'autres utilisateurs."
+
+#: includes/admin/options/options_chat.php:150
+msgid "Chat Assistants"
+msgstr "Assistants de conversation"
+
+#: includes/admin/options/options_chat.php:157
+msgid "Enable Chat Assistants"
+msgstr "Activer les assistants de chat"
+
+#: includes/admin/options/options_chat.php:158
+msgid ""
+"Allow designated moderators/keymasters to reply to any user in chat. These "
+"users will appear in the conversations list for everyone."
+msgstr ""
+"Autoriser les modérateurs/administrateurs désignés à répondre à n'importe "
+"quel utilisateur dans le chat. Ces utilisateurs apparaîtront dans la liste "
+"des conversations pour tous."
+
+#: includes/admin/options/options_chat.php:167
+msgid "Select Assistants"
+msgstr "Sélectionner les assistants"
+
+#: includes/admin/options/options_chat.php:168
+msgid ""
+"Select users who can assist anyone in chat. Only moderators and keymasters "
+"are shown."
+msgstr ""
+"Sélectionnez les utilisateurs pouvant aider tous les participants à la "
+"discussion. Seuls les modérateurs et les administrateurs de clés sont "
+"affichés."
+
+#: includes/admin/options/options_chat.php:169
+msgid "Select assistants..."
+msgstr "Sélectionner les assistants..."
+
+#: includes/admin/options/options_chat.php:183
+msgid "Assistants Section Label"
+msgstr "Étiquette de la section des assistants"
+
+#: includes/admin/options/options_chat.php:184
+msgid "Label shown above assistants in the conversations list."
+msgstr ""
+"Étiquette affichée au-dessus des assistants dans la liste des conversations."
+
+#: includes/admin/options/options_chat.php:185
+msgid "Support Team"
+msgstr "Équipe de soutien"
+
+#: includes/admin/options/options_general.php:22
+msgid "General"
+msgstr "Général"
+
+#: includes/admin/options/options_general.php:28
+msgid "Frontend Brand Color"
+msgstr "Couleur de marque du frontend"
+
+#: includes/admin/options/options_general.php:36
+msgid "Options Visibility on Customizer"
+msgstr "Visibilité des options dans le personnalisateur"
+
+#: includes/admin/options/options_general.php:37
+#: includes/admin/options/options_topics.php:235
+msgid "Enabled"
+msgstr "Activé"
+
+#: includes/admin/options/options_general.php:38
+#: includes/admin/options/options_topics.php:236
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: includes/admin/options/options_general.php:45
+msgid "Sidebar Position"
+msgstr "Position de la barre latérale"
+
+#: includes/admin/options/options_general.php:47
+#: includes/Elementor/Search.php:102 includes/Elementor/Search.php:144
+msgid "Left"
+msgstr "Gauche"
+
+#: includes/admin/options/options_general.php:48
+#: includes/Elementor/Search.php:106 includes/Elementor/Search.php:152
+msgid "Right"
+msgstr "Droite"
+
+#: includes/admin/options/options_general.php:55
+msgid "Customizer Options"
+msgstr "Options de personnalisation"
+
+#: includes/admin/options/options_general.php:56 templates/loop-forums.php:19
+msgid "Forum"
+msgstr "Forum"
+
+#: includes/admin/options/options_general.php:57
+msgid "Topic"
+msgstr "Sujet"
+
+#: includes/admin/options/options_mini_profile.php:6
+#: includes/admin/options/options_mini_profile.php:11
+msgid "Mini Profile"
+msgstr "Mini profil"
+
+#: includes/admin/options/options_mini_profile.php:18
+#: includes/admin/options/options_notification.php:20
+msgid "Show / Hide"
+msgstr "Afficher / Masquer"
+
+#: includes/admin/options/options_mini_profile.php:24
+#: includes/admin/options/options_notification.php:26
+msgid "Avatar"
+msgstr "Avatar"
+
+#: includes/admin/options/options_mini_profile.php:31
+#: includes/admin/options/options_notification.php:33
+msgid "Select Location"
+msgstr "Sélectionner l'emplacement"
+
+#: includes/admin/options/options_mini_profile.php:32
+msgid "Select the menu location to display the mini profile."
+msgstr "Sélectionnez l'emplacement du menu pour afficher le mini-profil."
+
+#: includes/admin/options/options_mini_profile.php:39
+#: includes/admin/options/options_notification.php:42
+msgid "Menu Location"
+msgstr "Emplacement du menu"
+
+#: includes/admin/options/options_mini_profile.php:41
+msgid "To insert the mini profile into this location."
+msgstr "Pour insérer le mini-profil à cet emplacement."
+
+#: includes/admin/options/options_mini_profile.php:47
+#: includes/admin/options/options_notification.php:51
+msgid "<b>Or</b> Selector"
+msgstr "<b>Ou</b> Sélecteur"
+
+#: includes/admin/options/options_mini_profile.php:48
+#: includes/admin/options/options_notification.php:52
+msgid "To insert end of this selector. Ex: <code>.parent_selector</code>"
+msgstr ""
+"Pour insérer la fin de ce sélecteur. Ex : <code>.parent_selector</code>"
+
+#: includes/admin/options/options_mini_profile.php:56
+#: includes/admin/options/options_mini_profile.php:89
+#: includes/admin/options/options_notification.php:60
+#: includes/admin/options/options_notification.php:112
+msgid "Gap"
+msgstr "Écart"
+
+#: includes/admin/options/options_mini_profile.php:58
+msgid ""
+"Set the gap between the menu and the Mini Profile's avatar image. The gap "
+"will be applied to Left side of the Avatar image."
+msgstr ""
+"Définissez l'espace entre le menu et l'image de l'avatar du mini-profil. Cet "
+"espace sera appliqué à gauche de l'image de l'avatar."
+
+#: includes/admin/options/options_mini_profile.php:69
+msgid "Dropdown Profile Box"
+msgstr "Boîte de profil déroulante"
+
+#: includes/admin/options/options_mini_profile.php:76
+#: includes/admin/options/options_notification.php:99
+msgid "Width"
+msgstr "Largeur"
+
+#: includes/admin/options/options_mini_profile.php:90
+msgid ""
+"Set the gap between the Avatar image and the Mini Profile's dropdwon box. "
+"This option is helpful to adjust the menu height with the Mini Profile's "
+"dropdwon box"
+msgstr ""
+"Définissez l'écart entre l'image de l'avatar et la boîte déroulante du mini-"
+"profil. Cette option permet d'ajuster la hauteur du menu déroulant du mini-"
+"profil."
+
+#: includes/admin/options/options_mini_profile.php:115
+#: includes/Elementor/Search.php:272 includes/Elementor/Search.php:324
+#: includes/Elementor/Search.php:536
+msgid "Border Radius"
+msgstr "Rayon de bordure"
+
+#: includes/admin/options/options_mini_profile.php:126
+#: includes/admin/options/options_notification.php:216
+msgid "Color Management"
+msgstr "Gestion des couleurs"
+
+#: includes/admin/options/options_mini_profile.php:134
+#: includes/admin/options/options_notification.php:224
+msgid "Content"
+msgstr "Contenu"
+
+#: includes/admin/options/options_mini_profile.php:135
+msgid "Change the color of the information at the top of the mini profile."
+msgstr "Modifier la couleur des informations en haut du mini-profil."
+
+#: includes/admin/options/options_mini_profile.php:140
+msgid "Author name"
+msgstr "Nom de l'auteur"
+
+#: includes/admin/options/options_mini_profile.php:154
+msgid "Author Role"
+msgstr "Rôle de l'auteur"
+
+#: includes/admin/options/options_mini_profile.php:164
+msgid "Summery"
+msgstr "Résumé"
+
+#: includes/admin/options/options_mini_profile.php:187
+msgid "Links"
+msgstr "Links"
+
+#: includes/admin/options/options_mini_profile.php:188
+msgid "Change the color of the information at the bottom of the mini profile."
+msgstr "Modifier la couleur des informations en bas du mini-profil."
+
+#: includes/admin/options/options_notification.php:8
+#: includes/admin/options/options_notification.php:13
+msgid "Notification"
+msgstr "Notification"
+
+#: includes/admin/options/options_notification.php:34
+msgid "Select the menu location to display the notification."
+msgstr "Sélectionnez l'emplacement du menu où afficher la notification."
+
+#: includes/admin/options/options_notification.php:45
+msgid "To insert the notification into this location."
+msgstr "Pour insérer la notification à cet emplacement."
+
+#: includes/admin/options/options_notification.php:62
+msgid ""
+"Set the gap between the menu and the Notification's avatar image. The gap "
+"will be applied to Left side of the Avatar image."
+msgstr ""
+"Définissez l'espace entre le menu et l'image de l'avatar de la notification. "
+"Cet espace sera appliqué à gauche de l'image de l'avatar."
+
+#: includes/admin/options/options_notification.php:74
+#: includes/Elementor/Search.php:64
+msgid "Icon"
+msgstr "Icône"
+
+#: includes/admin/options/options_notification.php:84
+msgid "Unread Counter"
+msgstr "Compteur de non-lus"
+
+#: includes/admin/options/options_notification.php:92
+msgid "Dropdown notification Box"
+msgstr "Boîte de notification déroulante"
+
+#: includes/admin/options/options_notification.php:113
+msgid ""
+"Set the gap between the Avatar image and the Notification's dropdwon box. "
+"This option is helpful to adjust the menu height with the Notification's "
+"dropdwon box"
+msgstr ""
+"Définissez l'écart entre l'image de l'avatar et la boîte déroulante de "
+"notification. Cette option permet d'ajuster la hauteur du menu par rapport à "
+"la boîte déroulante de notification."
+
+#: includes/admin/options/options_notification.php:149
+msgid "Head"
+msgstr "Tête"
+
+#: includes/admin/options/options_notification.php:157
+#: includes/admin/options/options_topics.php:107
+msgid "Enable / Disable"
+msgstr "Activer / Désactiver"
+
+#: includes/admin/options/options_notification.php:165
+msgid "Alerts"
+msgstr "Alertes"
+
+#: includes/admin/options/options_notification.php:166
+msgid "Heading Text"
+msgstr "Titre"
+
+#: includes/admin/options/options_notification.php:206
+msgid "Head Sticky"
+msgstr "Tête collante"
+
+#: includes/admin/options/options_notification.php:225
+msgid "Change the color of the information at the top of the Notification."
+msgstr "Modifier la couleur des informations en haut de la notification."
+
+#: includes/admin/options/options_replies.php:6
+msgid "Topic Replies"
+msgstr "Réponses au sujet"
+
+#: includes/admin/options/options_replies.php:13
+msgid "Insert Media"
+msgstr "Insérer un média"
+
+#: includes/admin/options/options_replies.php:14
+msgid ""
+"Enable/Disable the custom image insert button with upload & URL modal for "
+"editors."
+msgstr ""
+"Activer/Désactiver le bouton d'insertion d'image personnalisée avec fenêtre "
+"modale de téléchargement et d'URL pour les éditeurs."
+
+#: includes/admin/options/options_replies.php:21
+#: includes/admin/options/options_topics.php:28
+msgid "Auto Approval"
+msgstr "Approbation automatique"
+
+#: includes/admin/options/options_replies.php:22
+#: includes/admin/options/options_topics.php:29
+msgid "Enable/ Disable Auto Approval feature."
+msgstr "Activer/Désactiver la fonction d'approbation automatique."
+
+#: includes/admin/options/options_replies.php:28
+msgid "Replies with Attachments"
+msgstr "Réponses avec pièces jointes"
+
+#: includes/admin/options/options_replies.php:29
+msgid "Approve or Unapprove if attachment is added with the reply"
+msgstr "Approuver ou refuser si une pièce jointe est ajoutée à la réponse"
+
+#: includes/admin/options/options_replies.php:42
+msgid "Private Replies"
+msgstr "Réponses privées"
+
+#: includes/admin/options/options_replies.php:43
+msgid "Enable/ Disable Private Replies feature."
+msgstr "Activer/Désactiver la fonction de réponses privées."
+
+#: includes/admin/options/options_replies.php:48
+msgid "Anonymous Reply"
+msgstr "Réponse anonyme"
+
+#: includes/admin/options/options_replies.php:49
+msgid "Allow anonymous to reply a topic."
+msgstr "Autoriser les réponses anonymes à un sujet."
+
+#: includes/admin/options/options_replies.php:55
+#: includes/admin/options/options_topics.php:50
+msgid "Anonymous Label"
+msgstr "Étiquette anonyme"
+
+#: includes/admin/options/options_replies.php:56
+#: includes/admin/options/options_topics.php:51
+msgid "Post Anonymously"
+msgstr "Publier anonymement"
+
+#: includes/admin/options/options_replies.php:63
+#: includes/admin/options/options_topics.php:64
+msgid "React Reactions"
+msgstr "Réactions de réaction"
+
+#: includes/admin/options/options_replies.php:64
+#: includes/admin/options/options_topics.php:65
+msgid "To enable or disable the react reactions."
+msgstr "Pour activer ou désactiver les réactions React."
+
+#: includes/admin/options/options_replies.php:71
+#: includes/admin/options/options_topics.php:72
+msgid "React Button Text"
+msgstr "Texte du bouton React"
+
+#: includes/admin/options/options_replies.php:72
+#: includes/admin/options/options_topics.php:73
+msgid "React"
+msgstr "Réagir"
+
+#: includes/admin/options/options_replies.php:78
+msgid "Reply Timeline Navigation"
+msgstr "Navigation dans la chronologie des réponses"
+
+#: includes/admin/options/options_replies.php:79
+msgid ""
+"Enable/Disable Discourse-style vertical timeline navigation for replies."
+msgstr ""
+"Activer/Désactiver la navigation verticale de type Discourse pour les "
+"réponses."
+
+#: includes/admin/options/options_shortcode.php:6
+msgid "Shortcodes"
+msgstr "codes courts"
+
+#: includes/admin/options/options_shortcode.php:12
+msgid "My Profile URL"
+msgstr "URL de mon profil"
+
+#: includes/admin/options/options_shortcode.php:13
+msgid "Use this shortcode to get the user's own profile URL"
+msgstr "Utilisez ce code court pour obtenir l'URL du profil de l'utilisateur."
+
+#: includes/admin/options/options_shortcode.php:21
+msgid "Login Form Shortcode"
+msgstr "Code court du formulaire de connexion"
+
+#: includes/admin/options/options_shortcode.php:22
+msgid ""
+"You can replace the default login form with your own login form shortcode."
+msgstr ""
+"Vous pouvez remplacer le formulaire de connexion par défaut par votre propre "
+"code court de formulaire de connexion."
+
+#: includes/admin/options/options_topics.php:7
+msgid "Forum Topics"
+msgstr "Sujets du forum"
+
+#: includes/admin/options/options_topics.php:12
+msgid "Title Prefix"
+msgstr "Préfixe du titre"
+
+#: includes/admin/options/options_topics.php:15
+msgid "Q:"
+msgstr "Q :"
+
+#: includes/admin/options/options_topics.php:21
+msgid "Solved Topics"
+msgstr "Sujets résolus"
+
+#: includes/admin/options/options_topics.php:22
+msgid "Enable/ Disable Solved Topics feature."
+msgstr "Activer/Désactiver la fonctionnalité « Sujets résolus »."
+
+#: includes/admin/options/options_topics.php:35
+msgid "Pending Notice"
+msgstr "Avis en attente"
+
+#: includes/admin/options/options_topics.php:36
+msgid "Your topic is awaiting for moderation."
+msgstr "Votre sujet est en attente de modération."
+
+#: includes/admin/options/options_topics.php:43
+msgid "Anonymous Topic"
+msgstr "Sujet anonyme"
+
+#: includes/admin/options/options_topics.php:44
+msgid "Allow anonymous to create topics."
+msgstr "Autoriser les utilisateurs anonymes à créer des sujets."
+
+#: includes/admin/options/options_topics.php:58
+msgid "Reaction"
+msgstr "Réaction"
+
+#: includes/admin/options/options_topics.php:80
+msgid "Custom Reactions"
+msgstr "Réactions personnalisées"
+
+#: includes/admin/options/options_topics.php:81
+msgid "Add extra emoji reactions."
+msgstr "Ajouter des réactions emoji supplémentaires."
+
+#: includes/admin/options/options_topics.php:86
+msgid "Icon (Emoji)"
+msgstr "Icône (Émoji)"
+
+#: includes/admin/options/options_topics.php:91
+#: includes/admin/options/options_topics.php:123
+#: templates/loop-topics-head.php:26
+msgid "Label"
+msgstr "Étiquette"
+
+#: includes/admin/options/options_topics.php:95
+msgid "Add Reaction"
+msgstr "Ajouter une réaction"
+
+#: includes/admin/options/options_topics.php:98
+msgid "Reaction:"
+msgstr "Réaction:"
+
+#: includes/admin/options/options_topics.php:102
+msgid "Same Topic Voting"
+msgstr "Vote sur un même sujet"
+
+#: includes/admin/options/options_topics.php:114
+msgid "Customize voting button text and color for single topic."
+msgstr ""
+"Personnalisez le texte et la couleur du bouton de vote pour un sujet donné."
+
+#: includes/admin/options/options_topics.php:118
+msgid "Button"
+msgstr "Bouton"
+
+#: includes/admin/options/options_topics.php:124
+msgid "I have the same question"
+msgstr "J'ai la même question"
+
+#: includes/admin/options/options_topics.php:130
+#: includes/admin/options/options_topics.php:179
+#: includes/Elementor/Forum_Ajax.php:109 includes/Elementor/Forum_Ajax.php:149
+#: includes/Elementor/Forum_Ajax.php:179
+msgid "Color"
+msgstr "Couleur"
+
+#: includes/admin/options/options_topics.php:139
+#: includes/admin/options/options_topics.php:192
+#: includes/Elementor/Search.php:303
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: includes/admin/options/options_topics.php:153
+#: includes/admin/options/options_topics.php:209
+msgid "Hover Background"
+msgstr "Arrière-plan au survol"
+
+#: includes/admin/options/options_topics.php:167
+msgid "Success"
+msgstr "Succès"
+
+#: includes/admin/options/options_topics.php:172
+#: includes/Elementor/Search.php:65
+msgid "Text"
+msgstr "Texte"
+
+#: includes/admin/options/options_topics.php:173
+msgid "Updated vote successfully"
+msgstr "Vote mis à jour avec succès"
+
+#: includes/admin/options/options_topics.php:229
+msgid "Sharing Topics"
+msgstr "Sujets de partage"
+
+#: includes/admin/options/options_topics.php:234
+msgid "Share Button"
+msgstr "Bouton de partage"
+
+#: includes/admin/options/options_topics.php:243
+msgid "Share Button Label"
+msgstr "Étiquette du bouton Partager"
+
+#: includes/admin/options/options_topics.php:244 includes/hooks/actions.php:57
+msgid "Share this Topic"
+msgstr "Partager ce sujet"
+
+#: includes/admin/options/options_topics.php:253
+msgid "Copy Link Button"
+msgstr "Copier le bouton du lien"
+
+#: includes/admin/options/options_topics.php:261
+msgid "Copy Link Label"
+msgstr "Copier le lien"
+
+#: includes/admin/options/options_topics.php:262 includes/hooks/actions.php:51
+msgid "Or copy link"
+msgstr "Ou copiez le lien"
+
+#: includes/admin/options/options_topics.php:271
+msgid "Success Message"
+msgstr "Message de réussite"
+
+#: includes/admin/options/options_topics.php:272
+msgid "URL copied to clipboard"
+msgstr "URL copiée dans le presse-papiers"
+
+#: includes/admin/options/options_topics.php:280
+msgid "Real-Time Alert"
+msgstr "Alerte en temps réel"
+
+#: includes/admin/options/options_topics.php:285
+msgid "Real-Time Chat Notice"
+msgstr "Avis de chat en temps réel"
+
+#: includes/admin/options/options_topics.php:292
+msgid "Alert Label"
+msgstr "Étiquette d'alerte"
+
+#: includes/admin/options/options_topics.php:293
+#, php-format
+msgid "See %d new topics"
+msgstr "Voir %d nouveaux sujets"
+
+#: includes/admin/options/options_topics.php:294
+#, php-format
+msgid "Use %d for the number of topics."
+msgstr "Utilisez %d pour le nombre de sujets."
+
+#: includes/admin/options/options_topics.php:301
+msgid "Polling Interval (seconds)"
+msgstr "Intervalle d'interrogation (secondes)"
+
+#: includes/admin/options/options_users.php:4
+msgid "Users Details"
+msgstr "Détails des utilisateurs"
+
+#: includes/admin/options/options_users.php:10
+msgid "User Details"
+msgstr "Détails de l'utilisateur"
+
+#: includes/admin/options/options_users.php:14
+msgid "User Menu Background"
+msgstr "Arrière-plan du menu utilisateur"
+
+#: includes/admin/options/options_users.php:15
+msgid "Select a pre-designed banner background style."
+msgstr "Sélectionnez un style de fond de bannière prédéfini."
+
+#: includes/admin/options/options_users.php:22
+msgid "Key master Icon"
+msgstr "Icône du maître clé"
+
+#: includes/admin/options/options_users.php:31
+msgid "Moderator Icon"
+msgstr "Icône de modérateur"
+
+#: includes/admin/options/options_users.php:40
+msgid "Participant Icon"
+msgstr "Icône de participant"
+
+#: includes/admin/options/options_users.php:49
+msgid "Blocked Icon"
+msgstr "Icône bloquée"
+
+#: includes/admin/options/options_voting.php:6
+msgid "Voting"
+msgstr "Vote"
+
+#: includes/admin/options/options_voting.php:13
+msgid "Enable BBP Voting Features?"
+msgstr "Activer les fonctionnalités de vote BBP ?"
+
+#: includes/admin/options/options_voting.php:18
+msgid "Voting Labels"
+msgstr "Étiquettes de vote"
+
+#: includes/admin/options/options_voting.php:26
+msgid "Show Labels"
+msgstr "Afficher les étiquettes"
+
+#: includes/admin/options/options_voting.php:27
+msgid "Show the labels that describe what up and down mean?"
+msgstr "Afficher les étiquettes qui décrivent ce que signifient haut et bas ?"
+
+#: includes/admin/options/options_voting.php:34
+msgid "Upvote Label."
+msgstr "Étiquette de vote positif."
+
+#: includes/admin/options/options_voting.php:35
+msgid "Upvote"
+msgstr "Vote positif"
+
+#: includes/admin/options/options_voting.php:36
+msgid "Change the upvote label from \"Upvote\" to something else."
+msgstr "Remplacez le libellé du vote positif par autre chose."
+
+#: includes/admin/options/options_voting.php:43
+msgid "Downvote Label."
+msgstr "Étiquette de vote négatif."
+
+#: includes/admin/options/options_voting.php:44
+msgid "Downvote"
+msgstr "Vote négatif"
+
+#: includes/admin/options/options_voting.php:45
+msgid "Change the downvote label from \"Downvote\" to something else."
+msgstr "Remplacez le libellé du vote négatif par autre chose."
+
+#: includes/admin/options/options_voting.php:52
+msgid "Display Vote Numbers"
+msgstr "Afficher les résultats des votes"
+
+#: includes/admin/options/options_voting.php:53
+msgid "Choose how to display the number of up votes and down votes"
+msgstr "Choisissez comment afficher le nombre de votes positifs et négatifs."
+
+#: includes/admin/options/options_voting.php:57
+#: includes/Elementor/Search.php:487
+msgid "Hover"
+msgstr "Flotter"
+
+#: includes/admin/options/options_voting.php:58
+msgid "Always Show"
+msgstr "Toujours afficher"
+
+#: includes/admin/options/options_voting.php:67
+msgid "Voting Buttons"
+msgstr "Boutons de vote"
+
+#: includes/admin/options/options_voting.php:75
+msgid "Voting on Topics"
+msgstr "Vote sur les sujets"
+
+#: includes/admin/options/options_voting.php:76
+#: includes/admin/options/options_voting.php:85
+msgid "You can override this at the forum level"
+msgstr "Vous pouvez modifier ce paramètre au niveau du forum."
+
+#: includes/admin/options/options_voting.php:84
+msgid "Voting on Replies"
+msgstr "Voter sur les réponses"
+
+#: includes/admin/options/options_voting.php:93
+msgid "Down Votes"
+msgstr "Votes négatifs"
+
+#: includes/admin/options/options_voting.php:94
+msgid "Only Allow Up Votes"
+msgstr "Autoriser uniquement les votes positifs"
+
+#: includes/admin/options/options_voting.php:100
+msgid "View-Only Scores"
+msgstr "Résultats en lecture seule"
+
+#: includes/admin/options/options_voting.php:108
+msgid "Disable voting for visitors who are not logged in"
+msgstr "Désactiver le vote pour les visiteurs non connectés"
+
+#: includes/admin/options/options_voting.php:109
+msgid ""
+"Scores will display (if configured to), but voting will be disabled if not "
+"logged in"
+msgstr ""
+"Les scores s'afficheront (si configuré), mais le vote sera désactivé si vous "
+"n'êtes pas connecté."
+
+#: includes/admin/options/options_voting.php:118
+msgid "Disable adding new votes after a topic is closed"
+msgstr "Désactiver l'ajout de nouveaux votes après la fermeture d'un sujet"
+
+#: includes/admin/options/options_voting.php:119
+msgid ""
+"Scores will display (if configured to), but new votes for the topic or the "
+"topic's replies will be disabled"
+msgstr ""
+"Les scores s'afficheront (si cette option est configurée), mais les nouveaux "
+"votes pour le sujet ou les réponses au sujet seront désactivés."
+
+#: includes/admin/options/options_voting.php:128
+msgid "Don't allow authors to vote on their own topic/reply"
+msgstr "N'autorisez pas les auteurs à voter sur leur propre sujet/réponse."
+
+#: includes/admin/options/options_voting.php:129
+msgid "They can still vote on other people's topics/replies"
+msgstr "Ils peuvent toujours voter sur les sujets/réponses des autres."
+
+#: includes/admin/options/options_voting.php:136
+msgid "Admin Voting"
+msgstr "Vote des administrateurs"
+
+#: includes/admin/options/options_voting.php:144
+msgid "Allow any administrator user to vote as much as they want?"
+msgstr ""
+"Autoriser tout utilisateur administrateur à voter autant qu'il le souhaite ?"
+
+#: includes/admin/options/options_voting.php:151
+msgid "Sort by Voting Scores"
+msgstr "Trier par score de vote"
+
+#: includes/admin/options/options_voting.php:159
+msgid "Sort topics in a forum using their voting scores?"
+msgstr "Trier les sujets d'un forum en fonction de leurs scores de vote ?"
+
+#: includes/admin/options/options_voting.php:160
+msgid "Highest voted topics on top"
+msgstr "Les sujets les plus populaires en haut de la liste"
+
+#: includes/admin/options/options_voting.php:169
+msgid "Sort replies on a topic using their voting scores?"
+msgstr "Trier les réponses à un sujet en fonction de leurs scores de vote ?"
+
+#: includes/admin/options/options_voting.php:170
+msgid "Highest voted replies on top"
+msgstr "Les réponses les plus populaires en haut"
+
+#: includes/admin/options/options_voting.php:179
+msgid " Break out the lead topic to separate it from the replies"
+msgstr "Mettez en évidence le sujet principal pour le séparer des réponses."
+
+#: includes/admin/options/options_voting.php:180
+msgid ""
+"Simply enabled the built-in hook, bbp_show_lead_topic. This is useful to "
+"resolve a bug when sort order is messed up when Threaded Replies are enabled."
+msgstr ""
+"J'ai simplement activé le hook intégré bbp_show_lead_topic. Cela permet de "
+"corriger un bug qui perturbe l'ordre de tri lorsque les réponses groupées "
+"sont activées."
+
+#: includes/admin/options/settings.php:11
+msgid "Forumax Settings"
+msgstr "Paramètres de Forumax"
+
+#: includes/admin/Pro_El_Widget_Map.php:29
+msgid "See it in Action"
+msgstr "Découvrez-le en action"
+
+#: includes/admin/Pro_El_Widget_Service.php:20
+#: includes/Elementor/Forum_Ajax.php:19
+msgid "Forumax Ajax Forums"
+msgstr "Forumax Ajax Forums"
+
+#: includes/admin/Pro_El_Widget_Service.php:29
+#: includes/Elementor/Forum_posts.php:32
+msgid "Forumax Forum Topics"
+msgstr "Sujets du forum Forumax"
+
+#: includes/admin/Pro_El_Widget_Service.php:38
+#: includes/Elementor/Forum_Tab.php:19
+msgid "Forumax Forum Tabs"
+msgstr "Onglets du forum Forumax"
+
+#: includes/admin/Pro_El_Widget_Service.php:47
+#: includes/Elementor/Docy_Forums.php:31
+#: includes/Elementor/Forumax_Forums.php:29
+msgid "Forumax Forums"
+msgstr "Forums Forumax"
+
+#: includes/admin/Pro_El_Widget_Service.php:56 includes/Elementor/Search.php:21
+msgid "Forumax Search"
+msgstr "Recherche Forumax"
+
+#: includes/admin/Pro_El_Widget_Service.php:65
+#: includes/Elementor/Single_forum.php:25
+msgid "Forumax Single Forum"
+msgstr "Forumax Forum unique"
+
+#: includes/ajax_actions.php:97
+msgid "Not Found Result!"
+msgstr "Résultat introuvable !"
+
+#: includes/ajax_actions.php:299 includes/ajax_actions.php:420
+#: includes/ajax_actions.php:557
+msgid "Oops! No results matched your search."
+msgstr "Oups ! Aucun résultat ne correspond à votre recherche."
+
+#: includes/ajax_actions.php:300 includes/ajax_actions.php:421
+#: includes/ajax_actions.php:558
+msgid "You could search again."
+msgstr "Vous pouvez effectuer une nouvelle recherche."
+
+#: includes/Blocks/Blocks_Register.php:168
+#: includes/Elementor/Forum_posts.php:128
+msgid "Last active: "
+msgstr "Dernière activité :"
+
+#: includes/Blocks/Blocks_Register.php:203
+#: includes/Elementor/inc/forum/forum_tab.php:2
+msgid "Show Forum"
+msgstr "Afficher le forum"
+
+#: includes/Blocks/Blocks_Register.php:204
+#: includes/Elementor/Docy_Forum_Topics.php:96
+#: includes/Elementor/Forum_Tab.php:141
+#: includes/Elementor/inc/forum/forum_tab.php:3
+msgid "Show Topics"
+msgstr "Afficher les sujets"
+
+#: includes/Blocks/Blocks_Register.php:282
+#: includes/Blocks/Blocks_Register.php:556
+#: includes/Blocks/Blocks_Register.php:607
+#: includes/Elementor/Forumax_Forums.php:164
+#: includes/Elementor/Forumax_Forums.php:205
+#: includes/Elementor/inc/forum/forum_tab.php:34
+#: includes/Elementor/inc/forums/forums-2.php:15
+#: includes/Elementor/inc/forums/forums-2.php:67
+msgid " Posts"
+msgstr "Messages"
+
+#: includes/Blocks/Blocks_Register.php:340
+#: includes/Elementor/inc/forum/forum_tab.php:75
+msgid "User circle"
+msgstr "Cercle des utilisateurs"
+
+#: includes/Blocks/Blocks_Register.php:353
+#: includes/Elementor/inc/forum/forum_tab.php:88
+msgid "Time outline"
+msgstr "Chronologie"
+
+#: includes/Blocks/Blocks_Register.php:379
+#: includes/Elementor/inc/forum/forum_tab.php:112
+msgid "View icon"
+msgstr "Icône de vue"
+
+#: includes/Blocks/Blocks_Register.php:381
+#: includes/Elementor/inc/forum/forum_tab.php:114
+msgid " Views"
+msgstr "Vues"
+
+#: includes/Blocks/Blocks_Register.php:385
+#: includes/Elementor/inc/forum/forum_tab.php:117
+msgid "Like icon"
+msgstr "J'aime l'icône"
+
+#: includes/Blocks/Blocks_Register.php:392
+#: includes/Elementor/inc/forum/forum_tab.php:124
+msgid " Likes"
+msgstr "J'aime"
+
+#: includes/Blocks/Blocks_Register.php:396
+#: includes/Elementor/inc/forum/forum_tab.php:127
+msgid "Comment icon"
+msgstr "icône de commentaire"
+
+#: includes/Blocks/Blocks_Register.php:530
+#: includes/Elementor/Forumax_Forums.php:95
+msgid "More Communities"
+msgstr "Plus de communautés"
+
+#: includes/Blocks/Blocks_Register.php:673 includes/Elementor/Search.php:89
+#: templates/form-search.php:21
+msgid "Search"
+msgstr "Recherche"
+
+#: includes/Blocks/Blocks_Register.php:914
+#: includes/Elementor/Docy_Single_Forum.php:227
+#: includes/Elementor/Single_forum.php:235
+msgid "Please select a forum."
+msgstr "Veuillez sélectionner un forum."
+
+#: includes/Blocks/Blocks_Register.php:1122
+#: includes/Elementor/Forum_Ajax.php:228
+msgid "All"
+msgstr "Tous"
+
+#: includes/Blocks/Blocks_Register.php:1127
+#: includes/Elementor/Forum_Ajax.php:233
+msgid "Popular"
+msgstr "Populaire"
+
+#: includes/Blocks/Blocks_Register.php:1132
+#: includes/Elementor/Forum_Ajax.php:238
+msgid "Featured"
+msgstr "En vedette"
+
+#: includes/Blocks/Blocks_Register.php:1137
+#: includes/Elementor/Forum_Ajax.php:243
+msgid "Recent"
+msgstr "Récent"
+
+#: includes/Blocks/Blocks_Register.php:1142
+#: includes/Elementor/Forum_Ajax.php:248
+msgid "Unloved"
+msgstr "Non aimé"
+
+#: includes/Blocks/Blocks_Register.php:1147
+#: includes/Elementor/Forum_Ajax.php:253
+msgid "Loved"
+msgstr "Aimé"
+
+#: includes/Blocks/Blocks_Register.php:1180
+#: includes/Elementor/Forum_Ajax.php:277
+msgid "User circle alt icon"
+msgstr "icône alternative du cercle utilisateur"
+
+#: includes/Blocks/Blocks_Register.php:1197
+#: includes/Elementor/Forum_Ajax.php:291
+#: includes/Elementor/inc/forum-ajax.php:149
+msgid "Time outline icon"
+msgstr "icône de contour temporel"
+
+#: includes/Blocks/Blocks_Register.php:1221
+#: includes/Elementor/Forum_Ajax.php:305
+#: includes/Elementor/inc/forum-ajax.php:163
+msgid "Eye outline icon"
+msgstr "icône de contour de l'œil"
+
+#: includes/Blocks/Blocks_Register.php:1229
+#: includes/Elementor/Forum_Ajax.php:310
+msgid "Views"
+msgstr "Vues"
+
+#: includes/Blocks/Blocks_Register.php:1235
+#: includes/Elementor/Forum_Ajax.php:315
+msgid "Thumbs-up outline icon"
+msgstr "Icône de contour du pouce levé"
+
+#: includes/Blocks/Blocks_Register.php:1246
+#: includes/Elementor/Forum_Ajax.php:325
+#: includes/Elementor/inc/forum-ajax.php:183
+msgid "Likes"
+msgstr "Goûts"
+
+#: includes/Blocks/Blocks_Register.php:1252
+#: includes/Elementor/Forum_Ajax.php:330
+msgid "Chat bubbles icon"
+msgstr "icône des bulles de discussion"
+
+#: includes/classes/Forumax_Forum_Class.php:142
+msgid "TOPIC"
+msgstr "SUJET"
+
+#: includes/classes/Forumax_Forum_Class.php:146
+msgid "Comments"
+msgstr "Commentaires"
+
+#: includes/classes/Forumax_Forum_Class.php:147 templates/user-details.php:71
+msgid "Favorites"
+msgstr "Favoris"
+
+#: includes/classes/Forumax_Forum_Class.php:161
+msgid " Open"
+msgstr " Ouvrir"
+
+#: includes/classes/Forumax_Forum_Class.php:172
+msgid " Closed"
+msgstr " Fermé"
+
+#: includes/classes/Forumax_Forum_Class.php:183
+msgid "Sticky"
+msgstr "Collant"
+
+#: includes/Elementor/Docy_Forums.php:61
+#: includes/Elementor/Docy_Forum_Topics.php:59
+#: includes/Elementor/Docy_Single_Forum.php:55
+#: includes/Elementor/Single_forum.php:50
+msgid "Preset Skins"
+msgstr "Thèmes prédéfinis"
+
+#: includes/Elementor/Docy_Forums.php:68
+#: includes/Elementor/Docy_Single_Forum.php:62
+#: includes/Elementor/Single_forum.php:65
+msgid "Forums Style"
+msgstr "Style des forums"
+
+#: includes/Elementor/Docy_Forums.php:73
+msgid "01 : Forums"
+msgstr "01 : Forums"
+
+#: includes/Elementor/Docy_Forums.php:77
+msgid "02 : Forums"
+msgstr "02 : Forums"
+
+#: includes/Elementor/Docy_Forums.php:91
+#: includes/Elementor/Docy_Forum_Topics.php:89
+#: includes/Elementor/Docy_Single_Forum.php:103
+#: includes/Elementor/Forumax_Forums.php:54
+#: includes/Elementor/Forum_Ajax.php:46 includes/Elementor/Forum_posts.php:63
+#: includes/Elementor/Single_forum.php:104
+msgid "Filter Options"
+msgstr "Options de filtrage"
+
+#: includes/Elementor/Docy_Forums.php:98
+#: includes/Elementor/Forumax_Forums.php:60
+#: includes/Elementor/Forum_Ajax.php:52 includes/Elementor/Forum_Tab.php:55
+#: includes/Elementor/Forum_Tab.php:62 includes/Elementor/Forum_Tab.php:148
+msgid "Show Forums"
+msgstr "Afficher les forums"
+
+#: includes/Elementor/Docy_Forums.php:99
+#: includes/Elementor/Forumax_Forums.php:61
+msgid ""
+"Show the forums count at the initial view. Default is 5 forums in a row."
+msgstr ""
+"Afficher le nombre de forums dès la première consultation. Par défaut, 5 "
+"forums sont affichés à la suite."
+
+#: includes/Elementor/Docy_Forums.php:109
+#: includes/Elementor/Forumax_Forums.php:70
+msgid "Hidden Forums"
+msgstr "Forums cachés"
+
+#: includes/Elementor/Docy_Forums.php:110
+#: includes/Elementor/Forumax_Forums.php:71
+msgid "Hidden forums will show on clicking on the More button."
+msgstr "Les forums cachés s'afficheront en cliquant sur le bouton « Plus »."
+
+#: includes/Elementor/Docy_Forums.php:120
+#: includes/Elementor/Docy_Forum_Topics.php:133
+#: includes/Elementor/Docy_Single_Forum.php:130
+#: includes/Elementor/Forumax_Forums.php:80
+#: includes/Elementor/Forum_Ajax.php:61 includes/Elementor/Forum_posts.php:79
+#: includes/Elementor/Forum_Tab.php:70 includes/Elementor/Forum_Tab.php:157
+#: includes/Elementor/Single_forum.php:119
+msgid "Order"
+msgstr "Commande"
+
+#: includes/Elementor/Docy_Forums.php:136
+msgid "Read More Options"
+msgstr "Lire plus d'options"
+
+#: includes/Elementor/Docy_Forums.php:143
+#: includes/Elementor/Docy_Single_Forum.php:153
+#: includes/Elementor/Forumax_Forums.php:92
+#: includes/Elementor/Single_forum.php:142
+msgid "Read More Text"
+msgstr "Lire la suite du texte"
+
+#: includes/Elementor/Docy_Forums.php:153
+msgid "Read Less Text"
+msgstr "Lire moins de texte"
+
+#: includes/Elementor/Docy_Forums.php:167
+msgid "Shape Images"
+msgstr "Images de formes"
+
+#: includes/Elementor/Docy_Forums.php:175
+msgid "Shape"
+msgstr "Forme"
+
+#: includes/Elementor/Docy_Forum_Topics.php:31
+msgid "Forumax Topics Forum"
+msgstr "Forumax Sujets du forum"
+
+#: includes/Elementor/Docy_Forum_Topics.php:66
+msgid "Skin"
+msgstr "Peau"
+
+#: includes/Elementor/Docy_Forum_Topics.php:71
+msgid "List"
+msgstr "Liste"
+
+#: includes/Elementor/Docy_Forum_Topics.php:75
+msgid "List with excerpt"
+msgstr "Liste avec extrait"
+
+#: includes/Elementor/Docy_Forum_Topics.php:106
+msgid "Author Avatars"
+msgstr "Avatars d'auteurs"
+
+#: includes/Elementor/Docy_Forum_Topics.php:119
+msgid "Excerpt Length"
+msgstr "Longueur de l'extrait"
+
+#: includes/Elementor/Docy_Forum_Topics.php:120
+msgid "Enter the excerpt length in words count."
+msgstr "Veuillez indiquer la longueur de l'extrait en nombre de mots."
+
+#: includes/Elementor/Docy_Forum_Topics.php:150
+msgid "Bottom Content"
+msgstr "Contenu inférieur"
+
+#: includes/Elementor/Docy_Forum_Topics.php:157
+msgid "Bottom Text"
+msgstr "Texte du bas"
+
+#: includes/Elementor/Docy_Forum_Topics.php:170
+msgid "Style Items"
+msgstr "Articles de mode"
+
+#: includes/Elementor/Docy_Forum_Topics.php:178
+#: includes/Elementor/Search.php:357 includes/Elementor/Search.php:378
+msgid "Spacing"
+msgstr "Espacement"
+
+#: includes/Elementor/Docy_Forum_Topics.php:179
+msgid "Spacing between the topic items"
+msgstr "Espacement entre les éléments thématiques"
+
+#: includes/Elementor/Docy_Forum_Topics.php:211
+msgid "Style Section"
+msgstr "Section Style"
+
+#: includes/Elementor/Docy_Forum_Topics.php:219
+msgid "Shape 01"
+msgstr "Forme 01"
+
+#: includes/Elementor/Docy_Forum_Topics.php:233
+msgid "Shape 02"
+msgstr "Forme 02"
+
+#: includes/Elementor/Docy_Single_Forum.php:30
+msgid "Forumax Single Forum "
+msgstr "Forumax Forum unique"
+
+#: includes/Elementor/Docy_Single_Forum.php:67
+#: includes/Elementor/Single_forum.php:70
+msgid "01 : Single Forum With Topics"
+msgstr "01 : Forum unique avec sujets"
+
+#: includes/Elementor/Docy_Single_Forum.php:71
+#: includes/Elementor/Single_forum.php:74
+msgid "02 : Single Forum"
+msgstr "02 : Forum unique"
+
+#: includes/Elementor/Docy_Single_Forum.php:84
+#: includes/Elementor/Single_forum.php:87
+msgid "Thumbnail"
+msgstr "Vignette"
+
+#: includes/Elementor/Docy_Single_Forum.php:91
+#: includes/Elementor/Single_forum.php:93
+msgid "Custom Cover Image"
+msgstr "Image de couverture personnalisée"
+
+#: includes/Elementor/Docy_Single_Forum.php:93
+#: includes/Elementor/Single_forum.php:95
+msgid "If this is not set, the featured image will be used by default"
+msgstr ""
+"Si cette option n'est pas définie, l'image mise en avant sera utilisée par "
+"défaut."
+
+#: includes/Elementor/Docy_Single_Forum.php:110
+#: includes/Elementor/Single_forum.php:56
+msgid "Select Forum"
+msgstr "Sélectionner le forum"
+
+#: includes/Elementor/Docy_Single_Forum.php:120
+#: includes/Elementor/Single_forum.php:111
+msgid "Maximum number of topics."
+msgstr "Nombre maximal de sujets."
+
+#: includes/Elementor/Docy_Single_Forum.php:143
+#: includes/Elementor/Single_forum.php:132
+msgid "Number of Words"
+msgstr "Nombre de mots"
+
+#: includes/Elementor/Docy_Single_Forum.php:145
+#: includes/Elementor/Single_forum.php:134
+msgid "Number of words to show as forum content"
+msgstr "Nombre de mots à afficher comme contenu du forum"
+
+#: includes/Elementor/Docy_Single_Forum.php:166
+#: includes/Elementor/Single_forum.php:154
+msgid "Single Forum Style"
+msgstr "Style de forum unique"
+
+#: includes/Elementor/Forumax_Forums.php:104
+msgid "Forum Style"
+msgstr "Style de forum"
+
+#: includes/Elementor/Forumax_Forums.php:113
+msgid "Forum Title Typography"
+msgstr "Typographie du titre du forum"
+
+#: includes/Elementor/Forumax_Forums.php:123
+msgid "More text typography"
+msgstr "Typographie de texte supplémentaire"
+
+#: includes/Elementor/Forumax_Forums.php:132
+msgid "More text color"
+msgstr "Plus de couleurs de texte"
+
+#: includes/Elementor/Forum_Ajax.php:53 includes/Elementor/Forum_Tab.php:63
+#: includes/Elementor/Forum_Tab.php:149
+msgid ""
+"Show the forums count at the initial view. Default is 9 forums in a row."
+msgstr ""
+"Afficher le nombre de forums dès la première consultation. Par défaut, 9 "
+"forums sont affichés à la suite."
+
+#: includes/Elementor/Forum_Ajax.php:75
+msgid "Tab Filter"
+msgstr "Filtre d'onglets"
+
+#: includes/Elementor/Forum_Ajax.php:91
+msgid "Title Style"
+msgstr "Style de titre"
+
+#: includes/Elementor/Forum_Ajax.php:99
+msgid "Forum Title"
+msgstr "Titre du forum"
+
+#: includes/Elementor/Forum_Ajax.php:120
+msgid "Hover Color"
+msgstr "Couleur au survol"
+
+#: includes/Elementor/Forum_Ajax.php:140
+msgid "Forum Meta"
+msgstr "Forum Meta"
+
+#: includes/Elementor/Forum_Ajax.php:170
+msgid "Parent Forum"
+msgstr "Forum des parents"
+
+#: includes/Elementor/Forum_Ajax.php:190
+msgid "Hover color"
+msgstr "couleur au survol"
+
+#: includes/Elementor/Forum_posts.php:70
+msgid "Show Forum Topics"
+msgstr "Afficher les sujets du forum"
+
+#: includes/Elementor/Forum_Tab.php:47
+msgid "Forum Filter Options"
+msgstr "Options de filtrage du forum"
+
+#: includes/Elementor/Forum_Tab.php:53 includes/Elementor/Forum_Tab.php:221
+msgid "Forum Tab Title"
+msgstr "Titre de l'onglet Forum"
+
+#: includes/Elementor/Forum_Tab.php:56 includes/Elementor/Forum_Tab.php:142
+msgid "Enter the tab title"
+msgstr "Saisissez le titre de l'onglet"
+
+#: includes/Elementor/Forum_Tab.php:83 includes/Elementor/Forum_Tab.php:170
+msgid "View More Button"
+msgstr "Bouton « Voir plus »"
+
+#: includes/Elementor/Forum_Tab.php:91 includes/Elementor/Forum_Tab.php:178
+msgid "Button (Show/Hide)"
+msgstr "Bouton (Afficher/Masquer)"
+
+#: includes/Elementor/Forum_Tab.php:102 includes/Elementor/Forum_Tab.php:190
+msgid "Button Label"
+msgstr "Étiquette de bouton"
+
+#: includes/Elementor/Forum_Tab.php:105 includes/Elementor/Forum_Tab.php:193
+msgid "View More"
+msgstr "Voir plus"
+
+#: includes/Elementor/Forum_Tab.php:114 includes/Elementor/Forum_Tab.php:202
+msgid "Button URL"
+msgstr "URL du bouton"
+
+#: includes/Elementor/Forum_Tab.php:133
+msgid "Topic Filter Options"
+msgstr "Options de filtrage par sujet"
+
+#: includes/Elementor/Forum_Tab.php:139
+msgid "Topics Tab Title"
+msgstr "Titre de l'onglet Sujets"
+
+#: includes/Elementor/Forum_Tab.php:231
+msgid "Tab Label Typography"
+msgstr "Typographie des étiquettes d'onglets"
+
+#: includes/Elementor/Forum_Tab.php:239
+msgid "Tab Label Color"
+msgstr "Couleur de l'étiquette de l'onglet"
+
+#: includes/Elementor/Forum_Tab.php:252
+msgid "Forum Tab Button"
+msgstr "Bouton d'onglet Forum"
+
+#: includes/Elementor/Forum_Tab.php:259 includes/Elementor/Search.php:418
+msgid "Margin"
+msgstr "Marge"
+
+#: includes/Elementor/Forum_Tab.php:270
+msgid "Tab button padding"
+msgstr "marge intérieure du bouton Tab"
+
+#: includes/Elementor/inc/forum-ajax.php:112
+msgid "No featured (sticky) topics found"
+msgstr "Aucun sujet mis en avant (épinglé) trouvé"
+
+#: includes/Elementor/inc/forum-ajax.php:137
+msgid "User circle icon"
+msgstr "icône du cercle utilisateur"
+
+#: includes/Elementor/inc/forum-ajax.php:168
+msgid "Views dddddd"
+msgstr "Vues dddddd"
+
+#: includes/Elementor/inc/forum-ajax.php:173
+#: includes/features/bbp_voting/agree-disagree/actions.php:158
+msgid "Thumbs up icon"
+msgstr "icône pouce levé"
+
+#: includes/Elementor/inc/forum-ajax.php:187
+msgid "Chatbubbles outline icon"
+msgstr "Icône de contour des bulles de chat"
+
+#: includes/Elementor/inc/forum-ajax.php:202
+msgid "no posts found"
+msgstr "Aucun message trouvé"
+
+#: includes/Elementor/inc/forums/forums-1.php:48 templates/loop-forums.php:25
+msgid "Posts"
+msgstr "Messages"
+
+#: includes/Elementor/Search.php:44 includes/Elementor/Search.php:201
+msgid "Form"
+msgstr "Formulaire"
+
+#: includes/Elementor/Search.php:50
+msgid "Placeholder"
+msgstr "Espace réservé"
+
+#: includes/Elementor/Search.php:60
+msgid "Search Type"
+msgstr "Type de recherche"
+
+#: includes/Elementor/Search.php:72
+msgid "Submit Button Icon"
+msgstr "Icône du bouton Soumettre"
+
+#: includes/Elementor/Search.php:86
+msgid "Submit Button Text"
+msgstr "Texte du bouton Soumettre"
+
+#: includes/Elementor/Search.php:98
+msgid "Submit Alignment"
+msgstr "Soumettre l'alignement"
+
+#: includes/Elementor/Search.php:117 includes/Elementor/Search.php:411
+msgid "Keywords"
+msgstr "Mots clés"
+
+#: includes/Elementor/Search.php:128
+msgid "Keywords Label"
+msgstr "Étiquette des mots clés"
+
+#: includes/Elementor/Search.php:140
+msgid "Keywords Alignment"
+msgstr "Alignement des mots clés"
+
+#: includes/Elementor/Search.php:148
+msgid "Center"
+msgstr "Centre"
+
+#: includes/Elementor/Search.php:165
+msgid "Title"
+msgstr "Titre"
+
+#: includes/Elementor/Search.php:174
+msgid "Repeater List"
+msgstr "Liste répétitive"
+
+#: includes/Elementor/Search.php:179
+msgid "Keyword #1"
+msgstr "Mot-clé n° 1"
+
+#: includes/Elementor/Search.php:182
+msgid "Keyword #2"
+msgstr "Mot-clé n° 2"
+
+#: includes/Elementor/Search.php:208
+msgid "Input"
+msgstr "Saisir"
+
+#: includes/Elementor/Search.php:215
+msgid "Text Color"
+msgstr "Couleur du texte"
+
+#: includes/Elementor/Search.php:225
+msgid "Placeholder Color"
+msgstr "Couleur de remplacement"
+
+#: includes/Elementor/Search.php:236
+msgid "Border"
+msgstr "Frontière"
+
+#: includes/Elementor/Search.php:243 includes/Elementor/Search.php:473
+#: includes/Elementor/Search.php:503
+msgid "Background Color"
+msgstr "Couleur de fond"
+
+#: includes/Elementor/Search.php:254 includes/Elementor/Search.php:399
+#: includes/Elementor/Search.php:517
+msgid "Typography"
+msgstr "Typographie"
+
+#: includes/Elementor/Search.php:261 includes/Elementor/Search.php:313
+#: includes/Elementor/Search.php:524
+msgid "Padding"
+msgstr "Rembourrage"
+
+#: includes/Elementor/Search.php:283 templates/form-forum.php:158
+#: templates/form-reply-move.php:78 templates/form-reply.php:174
+#: templates/form-topic-merge.php:100 templates/form-topic-split.php:104
+#: templates/form-topic.php:220
+msgid "Submit"
+msgstr "Soumettre"
+
+#: includes/Elementor/Search.php:291
+msgid "Button Color"
+msgstr "Couleur du bouton"
+
+#: includes/Elementor/Search.php:336
+msgid "Icon Size"
+msgstr "Taille de l'icône"
+
+#: includes/Elementor/Search.php:419
+msgid "Margin around the keywords block"
+msgstr "Marge autour du bloc de mots-clés"
+
+#: includes/Elementor/Search.php:432
+msgid "Label Color"
+msgstr "Couleur de l'étiquette"
+
+#: includes/Elementor/Search.php:444
+msgid "Label Typography"
+msgstr "Typographie des étiquettes"
+
+#: includes/Elementor/Search.php:456
+msgid "Normal"
+msgstr "Normale"
+
+#: includes/Elementor/Search.php:462 includes/Elementor/Search.php:493
+msgid "Keyword Color"
+msgstr "Couleur du mot-clé"
+
+#: includes/Elementor/Search/ajax-sarch-results.php:1
+msgid "No Results Found"
+msgstr "Aucun résultat trouvé"
+
+#: includes/Elementor/Search/search-spinner.php:2
+msgid "loading"
+msgstr "chargement"
+
+#: includes/Elementor/Single_forum.php:171
+msgid "Title Typography"
+msgstr "Typographie du titre"
+
+#: includes/Elementor/Single_forum.php:180
+msgid "Title Color"
+msgstr "Couleur du titre"
+
+#: includes/Elementor/Single_forum.php:194
+msgid "Excerpt Typography"
+msgstr "Extrait de typographie"
+
+#: includes/Elementor/Single_forum.php:202
+msgid "Excerpt Color"
+msgstr "Extrait Couleur"
+
+#: includes/features/bbp-private-replies.php:87
+msgid "Set author's post as private."
+msgstr "Rendre la publication de l'auteur privée."
+
+#: includes/features/bbp-private-replies.php:91
+msgid "Set as private reply"
+msgstr "Répondre en privé"
+
+#: includes/features/bbp-private-replies.php:205
+msgid "This reply has been marked as private."
+msgstr "Cette réponse a été marquée comme privée."
+
+#: includes/features/bbp-private-replies.php:207
+msgid "This is a private reply."
+msgstr "Ceci est une réponse privée."
+
+#: includes/features/bbpc_attachments/code/admin.php:40
+msgid "Upgrade to GD bbPress Toolbox Pro"
+msgstr "Passez à GD bbPress Toolbox Pro"
+
+#: includes/features/bbpc_attachments/code/admin.php:52
+#: templates/form-user-edit.php:59
+msgid "Website"
+msgstr "Site web"
+
+#: includes/features/bbpc_attachments/code/admin.php:53
+msgid "On Twitter"
+msgstr "Sur Twitter"
+
+#: includes/features/bbpc_attachments/code/admin.php:54
+msgid "On Facebook"
+msgstr "Sur Facebook"
+
+#: includes/features/bbpc_attachments/code/admin.php:60
+msgid "Get Help"
+msgstr "Obtenez de l'aide"
+
+#: includes/features/bbpc_attachments/code/admin.php:61
+msgid "General Plugin Information"
+msgstr "Informations générales sur le plugin"
+
+#: includes/features/bbpc_attachments/code/admin.php:62
+msgid "Home Page on Dev4Press.com"
+msgstr "Page d'accueil sur Dev4Press.com"
+
+#: includes/features/bbpc_attachments/code/admin.php:63
+msgid "Home Page on WordPress.org"
+msgstr "Page d'accueil sur WordPress.org"
+
+#: includes/features/bbpc_attachments/code/admin.php:64
+msgid "Getting Plugin Support"
+msgstr "Obtention d'une assistance pour les plugins"
+
+#: includes/features/bbpc_attachments/code/admin.php:65
+msgid "Support Forum on Dev4Press.com"
+msgstr "Forum d'assistance sur Dev4Press.com"
+
+#: includes/features/bbpc_attachments/code/admin.php:66
+msgid "Support Forum on WordPress.org"
+msgstr "Forum d'assistance sur WordPress.org"
+
+#: includes/features/bbpc_attachments/code/admin.php:75
+msgid ""
+"On Dev4Press website you can find many useful plugins, themes and tutorials, "
+"all for WordPress. Please, take a few minutes to browse some of these "
+"resources, you might find some of them very useful."
+msgstr ""
+"Sur le site web Dev4Press, vous trouverez de nombreux plugins, thèmes et "
+"tutoriels utiles pour WordPress. Prenez quelques minutes pour parcourir ces "
+"ressources ; vous pourriez en trouver certaines très utiles."
+
+#: includes/features/bbpc_attachments/code/admin.php:76
+msgid "Plugins"
+msgstr "Plugins"
+
+#: includes/features/bbpc_attachments/code/admin.php:76
+msgid ""
+"We have more than 10 plugins available, some of them are commercial and some "
+"are available for free."
+msgstr ""
+"Nous proposons plus de 10 plugins, certains commerciaux et d'autres gratuits."
+
+#: includes/features/bbpc_attachments/code/admin.php:77
+msgid "Knowledge Base"
+msgstr "Base de connaissances"
+
+#: includes/features/bbpc_attachments/code/admin.php:77
+msgid ""
+"Premium and free tutorials for our plugins themes, and many general and "
+"practical WordPress tutorials."
+msgstr ""
+"Tutoriels gratuits et premium pour nos thèmes et plugins, ainsi que de "
+"nombreux tutoriels WordPress généraux et pratiques."
+
+#: includes/features/bbpc_attachments/code/admin.php:78
+msgid "Support Forums"
+msgstr "Forums d'assistance"
+
+#: includes/features/bbpc_attachments/code/admin.php:78
+msgid ""
+"Premium support forum for all with valid licenses to get help. Also, report "
+"bugs and leave suggestions."
+msgstr ""
+"Forum d'assistance premium pour tous les détenteurs de licences valides. "
+"Signalez les bugs et faites des suggestions."
+
+#: includes/features/bbpc_attachments/code/defaults.php:13
+msgid "File exceeds allowed file size."
+msgstr "Le fichier dépasse la taille autorisée."
+
+#: includes/features/bbpc_attachments/code/defaults.php:14
+msgid "File not uploaded."
+msgstr "Fichier non téléchargé."
+
+#: includes/features/bbpc_attachments/code/defaults.php:15
+msgid "Upload file size exceeds PHP maximum file size allowed."
+msgstr ""
+"La taille du fichier téléchargé dépasse la taille maximale autorisée par PHP."
+
+#: includes/features/bbpc_attachments/code/defaults.php:16
+msgid "Upload file size exceeds FORM specified file size."
+msgstr ""
+"La taille du fichier téléchargé dépasse la taille spécifiée dans le "
+"formulaire."
+
+#: includes/features/bbpc_attachments/code/defaults.php:17
+msgid "Upload file only partially uploaded."
+msgstr "Fichier partiellement téléchargé."
+
+#: includes/features/bbpc_attachments/code/defaults.php:18
+msgid "Can't write file to the disk."
+msgstr "Impossible d'écrire le fichier sur le disque."
+
+#: includes/features/bbpc_attachments/code/defaults.php:19
+msgid "Temporary folder for upload is missing."
+msgstr "Le dossier temporaire pour le téléchargement est manquant."
+
+#: includes/features/bbpc_attachments/code/defaults.php:20
+msgid "Server extension restriction stopped upload."
+msgstr "La restriction d'extension du serveur a empêché le chargement."
+
+#: includes/features/bbpc_attachments/code/front.php:89
+msgid "This operation is not reversible. Are you sure?"
+msgstr "Cette opération est irréversible. En êtes-vous sûr ?"
+
+#: includes/features/bbpc_attachments/code/front.php:248
+msgid "attachment"
+msgid_plural "attachments"
+msgstr[0] "pièce jointe"
+msgstr[1] "pièces jointes"
+
+#. translators: %s: Login URL
+#: includes/features/bbpc_attachments/code/front.php:269
+#, php-format
+msgid "You must be <a href='%s'>logged in</a> to view attached files."
+msgstr ""
+"Vous devez être <a href='%s'>connecté</a> pour visualiser les fichiers "
+"joints."
+
+#: includes/features/bbpc_attachments/code/front.php:298
+msgid "delete"
+msgstr "supprimer"
+
+#: includes/features/bbpc_attachments/code/front.php:302
+msgid "detach"
+msgstr "détacher"
+
+#: includes/features/bbpc_attachments/code/front.php:395
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:34
+msgid "Upload Errors"
+msgstr "Erreurs de chargement"
+
+#: includes/features/bbpc_attachments/code/meta.php:120
+msgid "Attachments Settings"
+msgstr "Paramètres des pièces jointes"
+
+#: includes/features/bbpc_attachments/code/meta.php:121
+#: includes/features/bbpc_attachments/code/meta.php:122
+msgid "Attachments List"
+msgstr "Liste des pièces jointes"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:5
+msgid "No attachments here."
+msgstr "Aucune pièce jointe ici."
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:23
+msgid "edit"
+msgstr "modifier"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:3
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:4
+msgid "Disable Attachments"
+msgstr "Désactiver les pièces jointes"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:14
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:15
+msgid "Override Defaults"
+msgstr "Remplacer les valeurs par défaut"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:24
+msgid "Settings to override"
+msgstr "Paramètres à remplacer"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:26
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:27
+msgid "Maximum file size"
+msgstr "Taille maximale du fichier"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:32
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:33
+msgid "Maximum files to upload"
+msgstr "Nombre maximal de fichiers à télécharger"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:35
+msgid "at once"
+msgstr "immédiatement"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:38
+msgid "Hide list of attachments"
+msgstr "Masquer la liste des pièces jointes"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:39
+msgid "Hide From Visitors"
+msgstr "Se cacher des visiteurs"
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:47
+msgid "From visitors"
+msgstr "Des visiteurs"
+
+#: includes/features/bbpc_attachments/forms/uploader.php:2
+msgid "Upload Attachments"
+msgstr "Télécharger des pièces jointes"
+
+#. translators: %s: Allowed file upload size
+#: includes/features/bbpc_attachments/forms/uploader.php:8
+#, php-format
+msgid "Maximum file size allowed is %s."
+msgstr "La taille maximale autorisée pour les fichiers est de %s."
+
+#: includes/features/bbpc_attachments/forms/uploader.php:21
+msgid "+ Add another file"
+msgstr "+ Ajouter un autre fichier"
+
+#: includes/features/bbp_solved_topic.php:58
+#: includes/features/bbp_solved_topic.php:66
+msgid "Mark as solved"
+msgstr "Marquer comme résolu"
+
+#: includes/features/bbp_solved_topic.php:61
+#: includes/features/bbp_solved_topic.php:64
+msgid "Mark as unsolved"
+msgstr "Marquer comme non résolu"
+
+#: includes/features/bbp_solved_topic.php:80
+#: includes/features/bbp_solved_topic.php:92
+msgid "You do not have the permission to do that!"
+msgstr "Vous n'avez pas la permission de faire cela !"
+
+#: includes/features/bbp_solved_topic.php:137
+msgid "Set this reply as Best Answer."
+msgstr "Déterminez cette réponse comme meilleure réponse."
+
+#: includes/features/bbp_solved_topic.php:157
+msgid "Set this post as solved."
+msgstr "Marquer ce message comme résolu."
+
+#: includes/features/bbp_solved_topic.php:342
+msgid "Best Answer"
+msgstr "Meilleure réponse"
+
+#: includes/features/bbp_solved_topic.php:375 includes/hooks/actions.php:28
+msgid "Resolved"
+msgstr "Résolu"
+
+#: includes/features/bbp_voting/agree-disagree/actions.php:146
+msgid "Liked Topics"
+msgstr "Sujets appréciés"
+
+#: includes/features/bbp_voting/agree-disagree/actions.php:170
+msgid "Disliked Topics"
+msgstr "Sujets détestés"
+
+#: includes/features/bbp_voting/agree-disagree/actions.php:184
+msgid "Thumbs down icon"
+msgstr "Icône pouce vers le bas"
+
+#: includes/features/bbp_voting/agree-disagree/actions.php:195
+msgid "You don't have votes!"
+msgstr "Vous n'avez pas de votes !"
+
+#. translators: %s: Display name of the user
+#: includes/features/bbp_voting/agree-disagree/init.php:20
+#, php-format
+msgid "%s's Votings"
+msgstr "Votes de %s"
+
+#: includes/features/bbp_voting/agree-disagree/init.php:25
+msgid "Reactions"
+msgstr "Réactions"
+
+#: includes/features/bbp_voting/metabox.php:23
+msgid "Default"
+msgstr "Défaut"
+
+#: includes/features/bbp_voting/metabox.php:24
+msgid "Enable"
+msgstr "Activer"
+
+#: includes/features/bbp_voting/metabox.php:25
+msgid "Disable"
+msgstr "Désactiver"
+
+#: includes/features/bbp_voting/metabox.php:29
+msgid "Enable or disable voting on topics or replies, only for this forum."
+msgstr ""
+"Activer ou désactiver le vote sur les sujets ou les réponses, uniquement "
+"pour ce forum."
+
+#: includes/features/bbp_voting/metabox.php:33
+msgid "Voting on Topics:"
+msgstr "Vote sur les sujets :"
+
+#: includes/features/bbp_voting/metabox.php:50
+msgid "Voting on Replies:"
+msgstr "Vote sur les réponses :"
+
+#: includes/features/bbp_voting/metabox.php:67
+msgid ""
+"Enable or disable sorting based on votes on topics or replies, only for this "
+"forum."
+msgstr ""
+"Activer ou désactiver le tri en fonction des votes sur les sujets ou les "
+"réponses, uniquement pour ce forum."
+
+#: includes/features/bbp_voting/metabox.php:71
+msgid "Sort Topics by Votes:"
+msgstr "Trier les sujets par votes :"
+
+#: includes/features/bbp_voting/metabox.php:88
+msgid "Sort Replies by Votes:"
+msgstr "Trier les réponses par nombre de votes :"
+
+#: includes/functions.php:295
+msgid "Select Menu Location"
+msgstr "Sélectionner l'emplacement du menu"
+
+#: includes/functions.php:362
+msgid "Forumax Sidebar"
+msgstr "Barre latérale Forumax"
+
+#: includes/functions.php:363
+msgid "Add widgets here for the Forumax Sidebar area"
+msgstr "Ajoutez ici des widgets pour la zone de la barre latérale Forumax"
+
+#: includes/functions.php:408
+msgid "Admin"
+msgstr "Administrateur"
+
+#: includes/hooks/actions.php:50
+msgid "Copied!"
+msgstr "Copié !"
+
+#: includes/hooks/actions.php:96
+msgid "Copy Link"
+msgstr "Copier le lien"
+
+#: includes/hooks/actions.php:98
+msgid "Clipboard Icon"
+msgstr "Icône du presse-papiers"
+
+#: includes/login-form.php:5 templates/feedback-logged-in.php:16
+msgid "You are already logged in."
+msgstr "Vous êtes déjà connecté."
+
+#: includes/login-form.php:11
+msgid "Sign in"
+msgstr "Se connecter"
+
+#: includes/login-form.php:12 templates/form-user-edit.php:100
+#: templates/form-user-login.php:19 templates/form-user-register.php:28
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+#: includes/login-form.php:13 templates/form-user-login.php:24
+#: templates/form-user-passwords.php:19
+msgid "Password"
+msgstr "Mot de passe"
+
+#: includes/login-form.php:14
+msgid "Invalid username or password. Please try again."
+msgstr "Nom d'utilisateur ou mot de passe incorrect. Veuillez réessayer."
+
+#: includes/login-form.php:15
+msgid "Enter your username"
+msgstr "Saisissez votre nom d'utilisateur"
+
+#: includes/login-form.php:16
+msgid "Enter your password"
+msgstr "Saisissez votre mot de passe"
+
+#: includes/login-form.php:40
+msgid "Remember Me"
+msgstr "Souviens-toi de moi"
+
+#: includes/login-form.php:56
+msgid "Don’t have an account yet?"
+msgstr "Vous n'avez pas encore de compte ?"
+
+#: includes/login-form.php:58
+msgid "Sign up here"
+msgstr "Inscrivez-vous ici"
+
+#: templates/alert-topic-lock.php:21
+msgid "Leave"
+msgstr "Partir"
+
+#: templates/alert-topic-lock.php:22
+msgid "Stay"
+msgstr "Rester"
+
+#: templates/content-single-topic-lead.php:63
+msgid "Subscribed"
+msgstr "Abonné"
+
+#: templates/content-single-topic-lead.php:98
+msgid "Tagged:&nbsp;"
+msgstr "Étiqueté :"
+
+#: templates/content-single-topic.php:33
+msgid "All Replies"
+msgstr "Toutes les réponses"
+
+#: templates/content-statistics.php:20
+msgid "Registered Users"
+msgstr "Utilisateurs enregistrés"
+
+#: templates/content-statistics.php:49
+msgid "Empty Topic Tags"
+msgstr "Étiquettes de sujet vides"
+
+#: templates/content-statistics.php:69
+msgid "Hidden Replies"
+msgstr "Réponses cachées"
+
+#: templates/feedback-no-access.php:15
+msgid "Private"
+msgstr "Privé"
+
+#: templates/feedback-no-access.php:19
+msgid "You do not have permission to view this forum."
+msgstr "Vous n'êtes pas autorisé à consulter ce forum."
+
+#: templates/feedback-no-forums.php:16
+msgid "Oh, bother! No forums were found here."
+msgstr "Zut ! Aucun forum n'a été trouvé ici."
+
+#: templates/feedback-no-replies.php:16
+msgid "Oh, bother! No replies were found here."
+msgstr "Zut ! Aucune réponse n'a été trouvée."
+
+#: templates/feedback-no-search.php:16
+msgid "Oh, bother! No search results were found here."
+msgstr "Zut ! Aucun résultat de recherche n'a été trouvé."
+
+#: templates/feedback-no-topics.php:16
+msgid "Oh, bother! No topics were found here."
+msgstr "Zut ! Aucun sujet n'a été trouvé ici."
+
+#: templates/form-anonymous.php:18
+msgid "Author Information"
+msgstr "Informations sur l'auteur"
+
+#: templates/form-anonymous.php:18
+msgid "Your information:"
+msgstr "Vos informations :"
+
+#: templates/form-anonymous.php:23
+msgid "Name (required):"
+msgstr "Nom (obligatoire) :"
+
+#: templates/form-anonymous.php:28
+msgid "Mail (will not be published) (required):"
+msgstr "Courriel (ne sera pas publié) (obligatoire) :"
+
+#: templates/form-anonymous.php:33
+msgid "Website:"
+msgstr "Site web:"
+
+#: templates/form-forum.php:34 templates/form-topic.php:37
+#, php-format
+msgid "Now Editing &ldquo;%s&rdquo;"
+msgstr "Modification en cours de « %s »"
+
+#: templates/form-forum.php:37
+#, php-format
+msgid "Create New Forum in &ldquo;%s&rdquo;"
+msgstr "Créer un nouveau forum dans « %s »"
+
+#: templates/form-forum.php:38
+msgid "Create New Forum"
+msgstr "Créer un nouveau forum"
+
+#: templates/form-forum.php:50 templates/form-reply.php:46
+msgid ""
+"This forum is closed to new content, however your posting capabilities still "
+"allow you to post."
+msgstr ""
+"Ce forum est fermé aux nouveaux messages, mais vous pouvez toujours publier "
+"des messages grâce à vos droits d'auteur."
+
+#: templates/form-forum.php:60 templates/form-reply.php:56
+#: templates/form-topic.php:64
+msgid "Your account has the ability to post unrestricted HTML content."
+msgstr "Votre compte vous permet de publier du contenu HTML sans restriction."
+
+#: templates/form-forum.php:73
+#, php-format
+msgid "Forum Name (Maximum Length: %d):"
+msgstr "Nom du forum (longueur maximale : %d) :"
+
+#: templates/form-forum.php:88 templates/form-reply.php:77
+msgid ""
+"You may use these <abbr title=\"HyperText Markup Language\">HTML</abbr> tags "
+"and attributes:"
+msgstr ""
+"Vous pouvez utiliser ces balises et attributs <abbr title=\"Langage de "
+"balisage hypertexte\">HTML</abbr> :"
+
+#: templates/form-forum.php:99
+msgid "Forum Moderators:"
+msgstr "Modérateurs du forum :"
+
+#: templates/form-forum.php:110
+msgid "Forum Type:"
+msgstr "Type de forum :"
+
+#: templates/form-forum.php:119 widgets/Forumax_Topic_Info.php:52
+msgid "Status:"
+msgstr "Statut:"
+
+#: templates/form-forum.php:128
+msgid "Visibility:"
+msgstr "Visibilité:"
+
+#: templates/form-forum.php:137
+msgid "Parent Forum:"
+msgstr "Forum des parents :"
+
+#: templates/form-forum.php:142
+msgid "&mdash; No parent &mdash;"
+msgstr "— Aucun parent —"
+
+#: templates/form-forum.php:183
+#, php-format
+msgid "The forum &#8216;%s&#8217; is closed to new content."
+msgstr "Le forum &#39;%s&#39; est fermé aux nouveaux contenus."
+
+#: templates/form-forum.php:194
+msgid "You cannot create new forums."
+msgstr "Vous ne pouvez pas créer de nouveaux forums."
+
+#: templates/form-forum.php:195
+msgid "You must be logged in to create new forums."
+msgstr "Vous devez être connecté pour créer de nouveaux forums."
+
+#: templates/form-protected.php:16
+msgid "Protected"
+msgstr "Protégé"
+
+#: templates/form-reply-move.php:24
+#, php-format
+msgid "Move reply \"%s\""
+msgstr "Déplacer la réponse « %s »"
+
+#: templates/form-reply-move.php:30
+msgid ""
+"You can either make this reply a new topic with a new title, or merge it "
+"into an existing topic."
+msgstr ""
+"Vous pouvez soit créer un nouveau sujet avec un nouveau titre pour cette "
+"réponse, soit la fusionner avec un sujet existant."
+
+#: templates/form-reply-move.php:36
+msgid ""
+"If you choose an existing topic, replies will be ordered by the time and "
+"date they were created."
+msgstr ""
+"Si vous choisissez un sujet existant, les réponses seront classées par date "
+"et heure de création."
+
+#: templates/form-reply-move.php:41
+msgid "Move Method"
+msgstr "Méthode de déplacement"
+
+#: templates/form-reply-move.php:45 templates/form-topic-split.php:45
+#, php-format
+msgid "New topic in %s titled:"
+msgstr "Nouveau sujet dans %s intitulé :"
+
+#: templates/form-reply-move.php:46
+#, php-format
+msgid "Moved: %s"
+msgstr "Déplacé : %s"
+
+#: templates/form-reply-move.php:53 templates/form-topic-split.php:53
+msgid "Use an existing topic in this forum:"
+msgstr "Utilisez un sujet existant dans ce forum :"
+
+#: templates/form-reply-move.php:73 templates/form-topic-merge.php:95
+#: templates/form-topic-split.php:99
+msgid "This process cannot be undone."
+msgstr "Ce processus est irréversible."
+
+#: templates/form-reply-move.php:92
+msgid "You do not have permission to edit this reply."
+msgstr "Vous n'êtes pas autorisé à modifier cette réponse."
+
+#: templates/form-reply-move.php:93
+msgid "You cannot edit this reply."
+msgstr "Vous ne pouvez pas modifier cette réponse."
+
+#: templates/form-reply-search.php:16
+msgid "Search replies:"
+msgstr "Réponses à la recherche :"
+
+#: templates/form-reply-search.php:17
+msgid "Search in Reply"
+msgstr "Recherche dans la réponse"
+
+#: templates/form-reply.php:28
+#, php-format
+msgid "Reply To: %s"
+msgstr "Réponse à : %s"
+
+#: templates/form-reply.php:28
+#, php-format
+msgid "Reply #%1$s in %2$s"
+msgstr "Réponse #%1$s dans %2$s"
+
+#: templates/form-reply.php:36
+msgid ""
+"This topic is marked as closed to new replies, however your posting "
+"capabilities still allow you to reply."
+msgstr ""
+"Ce sujet est marqué comme fermé aux nouvelles réponses, mais vous pouvez "
+"toujours y répondre grâce à vos droits de publication."
+
+#: templates/form-reply.php:88
+msgid "Tags:"
+msgstr "Étiquettes :"
+
+#: templates/form-reply.php:106 templates/form-topic.php:203
+msgid "Notify the author of follow-up replies via email"
+msgstr "Informer l'auteur des réponses de suivi par courriel"
+
+#: templates/form-reply.php:110 templates/form-topic.php:208
+msgid "Notify me of follow-up replies via email"
+msgstr "M'avertir des réponses de suivi par courriel"
+
+#: templates/form-reply.php:127
+msgid "Reply To:"
+msgstr "Répondre à :"
+
+#: templates/form-reply.php:136
+msgid "Reply Status:"
+msgstr "Statut de la réponse :"
+
+#: templates/form-reply.php:151 templates/form-topic.php:170
+msgid "Keep a log of this edit:"
+msgstr "Conservez une trace de cette modification :"
+
+#: templates/form-reply.php:155 templates/form-topic.php:174
+msgid "Optional reason for editing:"
+msgstr "Motif facultatif de la modification :"
+
+#: templates/form-reply.php:198
+#, php-format
+msgid "The topic &#8216;%s&#8217; is closed to new replies."
+msgstr "Le sujet « %s » est fermé aux nouvelles réponses."
+
+#: templates/form-reply.php:208 templates/form-topic.php:245
+#, php-format
+msgid "The forum &#8216;%s&#8217; is closed to new topics and replies."
+msgstr "Le forum &#39;%s&#39; est fermé aux nouveaux sujets et aux réponses."
+
+#: templates/form-reply.php:219
+msgid "You cannot reply to this topic."
+msgstr "Vous ne pouvez pas répondre à ce sujet."
+
+#: templates/form-reply.php:220
+msgid "You must be logged in to reply to this topic."
+msgstr "Vous devez être connecté pour répondre à ce sujet."
+
+#: templates/form-search.php:18
+msgid "Search for:"
+msgstr "Rechercher:"
+
+#: templates/form-topic-merge.php:24
+#, php-format
+msgid "Merge topic \"%s\""
+msgstr "Fusionner le sujet « %s »"
+
+#: templates/form-topic-merge.php:30
+msgid ""
+"Select the topic to merge this one into. The destination topic will remain "
+"the lead topic, and this one will change into a reply."
+msgstr ""
+"Sélectionnez le sujet dans lequel fusionner ce message. Le sujet de "
+"destination restera le sujet principal et celui-ci deviendra une réponse."
+
+#: templates/form-topic-merge.php:31
+msgid ""
+"To keep this topic as the lead, go to the other topic and use the merge tool "
+"from there instead."
+msgstr ""
+"Pour que ce sujet reste le sujet principal, rendez-vous sur l'autre sujet et "
+"utilisez l'outil de fusion à partir de là."
+
+#: templates/form-topic-merge.php:37
+msgid ""
+"Replies to both topics are merged chronologically, ordered by the time and "
+"date they were published. Topics may be updated to a 1 second difference to "
+"maintain chronological order based on the merge direction."
+msgstr ""
+"Les réponses aux deux sujets sont fusionnées par ordre chronologique, selon "
+"leur date et heure de publication. Un décalage d'une seconde peut être "
+"observé entre les sujets afin de préserver l'ordre chronologique en fonction "
+"du sens de la fusion."
+
+#: templates/form-topic-merge.php:42
+msgid "Destination"
+msgstr "Destination"
+
+#: templates/form-topic-merge.php:46
+msgid "Merge with this topic:"
+msgstr "Fusionner avec ce sujet :"
+
+#: templates/form-topic-merge.php:61
+msgid "There are no other topics in this forum to merge with."
+msgstr "Il n'y a pas d'autres sujets dans ce forum avec lesquels fusionner."
+
+#: templates/form-topic-merge.php:69 templates/form-topic-split.php:73
+msgid "Topic Extras"
+msgstr "Suppléments thématiques"
+
+#: templates/form-topic-merge.php:76
+msgid "Merge topic subscribers"
+msgstr "Fusionner les abonnés au sujet"
+
+#: templates/form-topic-merge.php:81
+msgid "Merge topic favoriters"
+msgstr "Fusionner les favoris du sujet"
+
+#: templates/form-topic-merge.php:86
+msgid "Merge topic tags"
+msgstr "Fusionner les balises de sujet"
+
+#: templates/form-topic-merge.php:114 templates/form-topic-split.php:118
+msgid "You do not have permission to edit this topic."
+msgstr "Vous n'êtes pas autorisé à modifier ce sujet."
+
+#: templates/form-topic-merge.php:115 templates/form-topic-split.php:119
+msgid "You cannot edit this topic."
+msgstr "Vous ne pouvez pas modifier ce sujet."
+
+#: templates/form-topic-search.php:17
+msgid "Search topics:"
+msgstr "Sujets de recherche :"
+
+#: templates/form-topic-search.php:18
+msgid "Search in Topics"
+msgstr "Recherche par sujet"
+
+#: templates/form-topic-split.php:24
+#, php-format
+msgid "Split topic \"%s\""
+msgstr "Sujet divisé \"%s\""
+
+#: templates/form-topic-split.php:30
+msgid ""
+"When you split a topic, you are slicing it in half starting with the reply "
+"you just selected. Choose to use that reply as a new topic with a new title, "
+"or merge those replies into an existing topic."
+msgstr ""
+"Lorsque vous divisez un sujet, vous le coupez en deux en commençant par la "
+"réponse que vous venez de sélectionner. Vous pouvez alors choisir d'utiliser "
+"cette réponse comme nouveau sujet avec un nouveau titre, ou fusionner ces "
+"réponses avec un sujet existant."
+
+#: templates/form-topic-split.php:36
+msgid ""
+"If you use the existing topic option, replies within both topics will be "
+"merged chronologically. The order of the merged replies is based on the time "
+"and date they were posted."
+msgstr ""
+"Si vous utilisez l'option « Sujet existant », les réponses des deux sujets "
+"seront fusionnées par ordre chronologique. L'ordre des réponses fusionnées "
+"est basé sur la date et l'heure de leur publication."
+
+#: templates/form-topic-split.php:41
+msgid "Split Method"
+msgstr "Méthode de séparation"
+
+#: templates/form-topic-split.php:46
+#, php-format
+msgid "Split: %s"
+msgstr "Fractionnement : %s"
+
+#: templates/form-topic-split.php:80
+msgid "Copy subscribers to the new topic"
+msgstr "Copier les abonnés au nouveau sujet"
+
+#: templates/form-topic-split.php:85
+msgid "Copy favoriters to the new topic"
+msgstr "Copier les favoris dans le nouveau sujet"
+
+#: templates/form-topic-split.php:90
+msgid "Copy topic tags to the new topic"
+msgstr "Copiez les étiquettes du sujet vers le nouveau sujet."
+
+#: templates/form-topic-tag.php:19
+#, php-format
+msgid "Manage Tag: \"%s\""
+msgstr "Gérer l'étiquette : « %s »"
+
+#: templates/form-topic-tag.php:23
+msgid "Rename"
+msgstr "Rebaptiser"
+
+#: templates/form-topic-tag.php:27
+msgid "Leave the slug empty to have one automatically generated."
+msgstr ""
+"Laissez le champ slug vide pour qu'un slug soit généré automatiquement."
+
+#: templates/form-topic-tag.php:33
+msgid ""
+"Changing the slug affects its permalink. Any links to the old slug will stop "
+"working."
+msgstr ""
+"Modifier l'identifiant (slug) affecte le lien permanent. Tous les liens "
+"pointant vers l'ancien identifiant (slug) deviendront inactifs."
+
+#: templates/form-topic-tag.php:40
+msgid "Name:"
+msgstr "Nom:"
+
+#: templates/form-topic-tag.php:45
+msgid "Slug:"
+msgstr "Limace:"
+
+#: templates/form-topic-tag.php:50
+msgid "Description:"
+msgstr "Description:"
+
+#: templates/form-topic-tag.php:55
+msgid "Update"
+msgstr "Mise à jour"
+
+#: templates/form-topic-tag.php:69 templates/form-topic-tag.php:85
+msgid "Merge"
+msgstr "Fusionner"
+
+#: templates/form-topic-tag.php:73
+msgid "Merging tags together cannot be undone."
+msgstr "La fusion des balises est irréversible."
+
+#: templates/form-topic-tag.php:80
+msgid "Existing tag:"
+msgstr "Balise existante :"
+
+#: templates/form-topic-tag.php:85
+#, php-format
+msgid ""
+"Are you sure you want to merge the \"%s\" tag into the tag you specified?"
+msgstr ""
+"Êtes-vous sûr de vouloir fusionner la balise « %s » avec la balise que vous "
+"avez spécifiée ?"
+
+#: templates/form-topic-tag.php:100 templates/form-topic-tag.php:117
+msgid "Delete"
+msgstr "Supprimer"
+
+#: templates/form-topic-tag.php:104
+msgid "This does not delete your topics. Only the tag itself is deleted."
+msgstr ""
+"Vos sujets ne sont pas supprimés. Seule l'étiquette elle-même est supprimée."
+
+#: templates/form-topic-tag.php:109
+msgid "Deleting a tag cannot be undone."
+msgstr "La suppression d'une étiquette est irréversible."
+
+#: templates/form-topic-tag.php:110
+msgid "Any links to this tag will no longer function."
+msgstr "Tout lien vers cette étiquette ne fonctionnera plus."
+
+#: templates/form-topic-tag.php:117
+#, php-format
+msgid ""
+"Are you sure you want to delete the \"%s\" tag? This is permanent and cannot "
+"be undone."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer la balise « %s » ? Cette action est "
+"définitive et ne peut être annulée."
+
+#: templates/form-topic.php:40
+#, php-format
+msgid "Create New Topic in &ldquo;%s&rdquo;"
+msgstr "Créer un nouveau sujet dans « %s »"
+
+#: templates/form-topic.php:41
+msgid "Create New Topic"
+msgstr "Créer un nouveau sujet"
+
+#: templates/form-topic.php:53
+msgid ""
+"This forum is marked as closed to new topics, however your posting "
+"capabilities still allow you to create a topic."
+msgstr ""
+"Ce forum est fermé aux nouveaux sujets, mais vous pouvez toujours créer un "
+"sujet grâce à vos droits de publication."
+
+#: templates/form-topic.php:79
+#, php-format
+msgid "Topic Title (Maximum Length: %d):"
+msgstr "Titre du sujet (Longueur maximale : %d) :"
+
+#: templates/form-topic.php:96
+#, php-format
+msgid "You may use these %s tags and attributes:"
+msgstr "Vous pouvez utiliser ces balises et attributs %s :"
+
+#: templates/form-topic.php:108
+msgid "Topic Tags:"
+msgstr "Étiquettes thématiques :"
+
+#: templates/form-topic.php:122 templates/loop-search-forum.php:24
+#: widgets/Forumax_Topic_Info.php:48
+msgid "Forum:"
+msgstr "Forum:"
+
+#: templates/form-topic.php:125
+msgid "&mdash; No forum &mdash;"
+msgstr "— Pas de forum —"
+
+#: templates/form-topic.php:141
+msgid "Topic Type:"
+msgstr "Type de sujet :"
+
+#: templates/form-topic.php:153
+msgid "Topic Status:"
+msgstr "État du sujet :"
+
+#: templates/form-topic.php:258
+msgid "You cannot create new topics."
+msgstr "Vous ne pouvez pas créer de nouveaux sujets."
+
+#: templates/form-topic.php:259
+msgid "You must be logged in to create new topics."
+msgstr "Vous devez être connecté pour créer de nouveaux sujets."
+
+#: templates/form-user-edit.php:19
+msgid "Name"
+msgstr "Nom"
+
+#: templates/form-user-edit.php:26
+msgid "First Name"
+msgstr "Prénom"
+
+#: templates/form-user-edit.php:29
+msgid "Enter First Name"
+msgstr "Entrez le prénom"
+
+#: templates/form-user-edit.php:33
+msgid "Last Name"
+msgstr "Nom de famille"
+
+#: templates/form-user-edit.php:36
+msgid "Enter Last Name"
+msgstr "Entrez le nom de famille"
+
+#: templates/form-user-edit.php:40
+msgid "Nickname"
+msgstr "Surnom"
+
+#: templates/form-user-edit.php:43
+msgid "Enter Nickname"
+msgstr "Saisissez le surnom"
+
+#: templates/form-user-edit.php:48
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#: templates/form-user-edit.php:61
+msgid "Enter Website URL"
+msgstr "Saisissez l'URL du site Web"
+
+#: templates/form-user-edit.php:80
+msgid "Biographical Info"
+msgstr "Informations biographiques"
+
+#: templates/form-user-edit.php:83
+msgid "Write about yourself"
+msgstr "Parlez de vous"
+
+#: templates/form-user-edit.php:94
+msgid "Account"
+msgstr "Compte"
+
+#: templates/form-user-edit.php:107 templates/form-user-register.php:33
+msgid "Email"
+msgstr "E-mail"
+
+#: templates/form-user-edit.php:117
+msgid "Language"
+msgstr "Langue"
+
+#: templates/form-user-edit.php:128
+msgid "User Role"
+msgstr "Rôle de l'utilisateur"
+
+#: templates/form-user-edit.php:135
+msgid "Network Role"
+msgstr "Rôle au sein du réseau"
+
+#: templates/form-user-edit.php:138
+msgid "Grant this user super admin privileges for the Network."
+msgstr ""
+"Accordez à cet utilisateur les privilèges de super administrateur pour le "
+"réseau."
+
+#: templates/form-user-edit.php:159
+msgid "Update Profile"
+msgstr "Mettre à jour le profil"
+
+#: templates/form-user-edit.php:159
+msgid "Update User"
+msgstr "Mise à jour de l'utilisateur"
+
+#: templates/form-user-login.php:16 templates/form-user-login.php:37
+msgid "Log In"
+msgstr "Se connecter"
+
+#: templates/form-user-login.php:30
+msgid "Keep me signed in"
+msgstr "Gardez-moi connecté"
+
+#: templates/form-user-lost-pass.php:16
+msgid "Lost Password"
+msgstr "Mot de passe oublié"
+
+#: templates/form-user-lost-pass.php:20
+msgid "Username or Email"
+msgstr "Nom d'utilisateur ou adresse e-mail"
+
+#: templates/form-user-lost-pass.php:30
+msgid "Reset My Password"
+msgstr "Réinitialiser mon mot de passe"
+
+#: templates/form-user-passwords.php:20
+msgid "Generate Password"
+msgstr "Générer un mot de passe"
+
+#: templates/form-user-passwords.php:23
+msgid "Cancel password change"
+msgstr "Annuler le changement de mot de passe"
+
+#: templates/form-user-passwords.php:25
+msgid "Cancel"
+msgstr "Annuler"
+
+#: templates/form-user-passwords.php:36
+msgid "Hide password"
+msgstr "Masquer le mot de passe"
+
+#: templates/form-user-passwords.php:47
+msgid "Repeat New Password"
+msgstr "Répéter le nouveau mot de passe"
+
+#: templates/form-user-passwords.php:49
+msgid "Type your new password again."
+msgstr "Saisissez à nouveau votre nouveau mot de passe."
+
+#: templates/form-user-passwords.php:53
+msgid "Confirm"
+msgstr "Confirmer"
+
+#: templates/form-user-register.php:16
+msgid "Create an Account"
+msgstr "Créer un compte"
+
+#: templates/form-user-register.php:22
+msgid "Your username must be unique, and cannot be changed later."
+msgstr ""
+"Votre nom d'utilisateur doit être unique et ne pourra pas être modifié "
+"ultérieurement."
+
+#: templates/form-user-register.php:23
+msgid ""
+"We use your email address to email you a secure password and verify your "
+"account."
+msgstr ""
+"Nous utilisons votre adresse e-mail pour vous envoyer un mot de passe "
+"sécurisé et vérifier votre compte."
+
+#: templates/form-user-register.php:41
+msgid "Register"
+msgstr "Registre"
+
+#: templates/loop-forums.php:26
+msgid "Last Post"
+msgstr "Dernier message"
+
+#: templates/loop-search-forum.php:16
+#, php-format
+msgid "Last updated %s"
+msgstr "Dernière mise à jour %s"
+
+#: templates/loop-search-reply.php:21
+msgid "In reply to: "
+msgstr "En réponse à :"
+
+#: templates/loop-search-topic.php:24 widgets/Forumax_Topic_Info.php:49
+msgid "Topic:"
+msgstr "Sujet:"
+
+#: templates/loop-search-topic.php:31
+msgid "in group forum "
+msgstr "dans le forum du groupe"
+
+#: templates/loop-search-topic.php:35
+msgid "in forum "
+msgstr "sur le forum"
+
+#: templates/loop-search.php:19 templates/loop-search.php:41
+#: templates/loop-topics-head.php:10
+msgid "Author"
+msgstr "Auteur"
+
+#: templates/loop-search.php:23 templates/loop-search.php:45
+msgid "Search Results"
+msgstr "Résultats de la recherche"
+
+#: templates/loop-topics-head.php:13
+msgid "Filter by author"
+msgstr "Filtrer par auteur"
+
+#: templates/loop-topics-head.php:15
+msgid "Search users"
+msgstr "Utilisateurs de recherche"
+
+#: templates/loop-topics-head.php:29
+msgid "Filter by label"
+msgstr "Filtrer par étiquette"
+
+#: templates/loop-topics-head.php:31
+msgid "Search label"
+msgstr "Étiquette de recherche"
+
+#: templates/loop-topics-head.php:42
+msgid "Sort"
+msgstr "Trier"
+
+#: templates/loop-topics-head.php:45
+msgid "Sort by"
+msgstr "Trier par"
+
+#: templates/loop-topics-head.php:48
+msgid "Newest"
+msgstr "Nouveautés"
+
+#: templates/loop-topics-head.php:51
+msgid "Oldest"
+msgstr "Le plus ancien"
+
+#: templates/loop-topics-head.php:53
+msgid "Most commented"
+msgstr "La plupart des commentaires"
+
+#: templates/loop-topics-head.php:56
+msgid "Least commented"
+msgstr "Les moins commentés"
+
+#: templates/loop-topics-head.php:59
+msgid "Recently updated"
+msgstr "Mise à jour récente"
+
+#: templates/loop-topics-head.php:62
+msgid "Least recently updated"
+msgstr "Dernière mise à jour"
+
+#: templates/loop-topics.php:144
+msgid "Oops! No Posts Found"
+msgstr "Oups ! Aucun message trouvé"
+
+#: templates/user-details.php:35
+#, php-format
+msgid "%s's Profile"
+msgstr "Profil de %s"
+
+#: templates/user-details.php:36 templates/user-profile.php:18
+msgid "Profile"
+msgstr "Profil"
+
+#: templates/user-details.php:43
+#, php-format
+msgid "%s's Topics Started"
+msgstr "Sujets créés par %s"
+
+#: templates/user-details.php:44
+msgid "Topics Started"
+msgstr "Sujets abordés"
+
+#: templates/user-details.php:51
+#, php-format
+msgid "%s's Replies Created"
+msgstr "Réponses de %s créées"
+
+#: templates/user-details.php:52
+msgid "Replies Created"
+msgstr "Réponses créées"
+
+#: templates/user-details.php:60
+#, php-format
+msgid "%s's Engagements"
+msgstr "Engagements de %s"
+
+#: templates/user-details.php:61
+msgid "Engagements"
+msgstr "Engagements"
+
+#: templates/user-details.php:70
+#, php-format
+msgid "%s's Favorites"
+msgstr "Les favoris de %s"
+
+#: templates/user-details.php:82
+#, php-format
+msgid "%s's Subscriptions"
+msgstr "Abonnements de %s"
+
+#: templates/user-details.php:83
+msgid "Subscriptions"
+msgstr "Abonnements"
+
+#: templates/user-details.php:91
+#, php-format
+msgid "Edit %s's Profile"
+msgstr "Modifier le profil de %s"
+
+#: templates/user-details.php:92
+msgid "Edit"
+msgstr "Modifier"
+
+#: templates/user-engagements.php:19
+msgid "Topics Engaged In"
+msgstr "Sujets abordés"
+
+#: templates/user-favorites.php:19
+msgid "Favorite Forum Topics"
+msgstr "Sujets de forum préférés"
+
+#: templates/user-profile.php:19
+#, php-format
+msgid "Registered: %s"
+msgstr "Enregistré : %s"
+
+#: templates/user-profile.php:29
+#, php-format
+msgid "Website: %s"
+msgstr "Site web : %s"
+
+#: templates/user-profile.php:38
+#, php-format
+msgid "Last Activity: %s"
+msgstr "Dernière activité : %s"
+
+#: templates/user-profile.php:42
+#, php-format
+msgid "Topics Started: %s"
+msgstr "Sujets lancés : %s"
+
+#: templates/user-profile.php:43
+#, php-format
+msgid "Replies Created: %s"
+msgstr "Réponses créées : %s"
+
+#: templates/user-profile.php:44
+#, php-format
+msgid "Forum Role: %s"
+msgstr "Rôle dans le forum : %s"
+
+#: templates/user-replies-created.php:19
+msgid "Forum Replies Created"
+msgstr "Réponses au forum créées"
+
+#: templates/user-subscriptions.php:23
+msgid "Subscribed Forums"
+msgstr "Forums auxquels je suis abonné"
+
+#: templates/user-subscriptions.php:38
+msgid "Subscribed Topics"
+msgstr "Sujets auxquels je suis abonné"
+
+#: templates/user-topics-created.php:19
+msgid "Forum Topics Started"
+msgstr "Sujets de forum créés"
+
+#: widgets/forum-info/admin-options.php:2
+msgid "Basic"
+msgstr "Basique"
+
+#: widgets/forum-info/admin-options.php:5 widgets/Forumax_Forums_List.php:152
+#: widgets/Forumax_Recent_Replies.php:172 widgets/Forumax_Recent_Topics.php:212
+#: widgets/Forumax_Topic_Info.php:69
+msgid "Title:"
+msgstr "Titre:"
+
+#: widgets/forum-info/admin-options.php:10
+msgid "Information to show"
+msgstr "Informations à afficher"
+
+#: widgets/forum-info/admin-options.php:16
+msgid "Show Topics Count"
+msgstr "Afficher le nombre de sujets"
+
+#: widgets/forum-info/admin-options.php:21
+msgid "Show replies count"
+msgstr "Afficher le nombre de réponses"
+
+#: widgets/forum-info/admin-options.php:26
+msgid "Show Icons"
+msgstr "Afficher les icônes"
+
+#: widgets/forum-info/admin-options.php:32
+msgid "Show last post user"
+msgstr "Afficher le dernier message de l'utilisateur"
+
+#: widgets/forum-info/admin-options.php:37
+msgid "Show last activity"
+msgstr "Afficher la dernière activité"
+
+#: widgets/forum-info/admin-options.php:42
+msgid "Actions to show"
+msgstr "Actions à afficher"
+
+#: widgets/forum-info/admin-options.php:46
+msgid "Show subscribe button"
+msgstr "Afficher le bouton d'abonnement"
+
+#: widgets/forum-info/Forum_Information.php:11
+msgid "(Forumax) Current Forum Info"
+msgstr "(Forumax) Informations actuelles du forum"
+
+#: widgets/forum-info/Forum_Information.php:12
+msgid ""
+"Displays the current forum's information, including the number of topics, "
+"replies, Last post by, and Last activity, as well as the Subscribe button"
+msgstr ""
+"Affiche les informations du forum actuel, notamment le nombre de sujets, de "
+"réponses, le dernier message de l'auteur et la dernière activité, ainsi que "
+"le bouton « S'abonner »."
+
+#: widgets/forum-info/Forum_Information.php:25
+msgid "Forum Informations"
+msgstr "Informations du forum"
+
+#: widgets/forum-info/Forum_Information.php:98
+msgid "Forumax Pro avatar icon"
+msgstr "Icône d'avatar Forumax Pro"
+
+#: widgets/forum-info/Forum_Information.php:101
+msgid "Last post by"
+msgstr "Dernier message de"
+
+#: widgets/forum-info/Forum_Information.php:123
+msgid "Last activity"
+msgstr "Dernière activité"
+
+#: widgets/forum-info/Forum_Information.php:142
+msgid "Actions"
+msgstr "Actes"
+
+#: widgets/forum-info/Forum_Information.php:150
+msgid "Login to subscribe"
+msgstr "Connectez-vous pour vous abonner"
+
+#: widgets/Forumax_Forums_List.php:23
+msgid "A list of forums with displaying topics count."
+msgstr "Liste des forums avec affichage du nombre de sujets."
+
+#: widgets/Forumax_Forums_List.php:27
+msgid "(Forumax) Forums List"
+msgstr "Liste des forums (Forumax)"
+
+#: widgets/Forumax_Forums_List.php:160 widgets/Forumax_Recent_Topics.php:230
+msgid "Parent Forum ID:"
+msgstr "ID du forum parent :"
+
+#: widgets/Forumax_Forums_List.php:168 widgets/Forumax_Recent_Topics.php:238
+msgid "\"0\" to show only root - \"any\" to show all"
+msgstr "« 0 » pour afficher uniquement la racine ; « any » pour tout afficher."
+
+#: widgets/Forumax_Recent_Replies.php:23
+msgid "A list of the most recent replies."
+msgstr "Liste des réponses les plus récentes."
+
+#: widgets/Forumax_Recent_Replies.php:27
+msgid "(Forumax) Recent Replies"
+msgstr "(Forumax) Réponses récentes"
+
+#: widgets/Forumax_Recent_Replies.php:181
+msgid "Maximum replies to show:"
+msgstr "Nombre maximal de réponses à afficher :"
+
+#: widgets/Forumax_Recent_Replies.php:193 widgets/Forumax_Recent_Topics.php:246
+msgid "Show post date"
+msgstr "Afficher la date de publication"
+
+#: widgets/Forumax_Recent_Replies.php:202
+msgid "Show reply author"
+msgstr "Afficher l'auteur de la réponse"
+
+#: widgets/Forumax_Recent_Topics.php:23
+msgid ""
+"A list of recent topics, sorted by: newness, popularity, or recent replies."
+msgstr ""
+"Liste des sujets récents, triés par : nouveauté, popularité ou nombre de "
+"réponses récentes."
+
+#: widgets/Forumax_Recent_Topics.php:27
+msgid "(Forumax) Recent Topics"
+msgstr "(Forumax) Sujets récents"
+
+#: widgets/Forumax_Recent_Topics.php:221
+msgid "Maximum topics to show:"
+msgstr "Nombre maximal de sujets à afficher :"
+
+#: widgets/Forumax_Recent_Topics.php:255
+msgid "Show topic author"
+msgstr "Afficher l'auteur du sujet"
+
+#: widgets/Forumax_Recent_Topics.php:260
+msgid "Order By:"
+msgstr "Trier par :"
+
+#: widgets/Forumax_Recent_Topics.php:264
+msgid "Newest Topics"
+msgstr "Sujets les plus récents"
+
+#: widgets/Forumax_Recent_Topics.php:266
+msgid "Popular Topics"
+msgstr "Sujets populaires"
+
+#: widgets/Forumax_Recent_Topics.php:268
+msgid "Topics With Recent Replies"
+msgstr "Sujets avec des réponses récentes"
+
+#: widgets/Forumax_Topic_Info.php:13
+msgid "(Forumax) Forum Topic Info"
+msgstr "(Forumax) Informations sur le sujet du forum"
+
+#: widgets/Forumax_Topic_Info.php:14
+msgid "Displays information about a bbPress forum topic"
+msgstr "Affiche des informations sur un sujet du forum bbPress"
+
+#: widgets/Forumax_Topic_Info.php:50
+msgid "Author:"
+msgstr "Auteur:"
+
+#: widgets/Forumax_Topic_Info.php:51
+msgid "Date:"
+msgstr "Date:"
+
+#: widgets/Forumax_Topic_Info.php:53
+msgid "Replies:"
+msgstr "Réponses :"
+
+#: widgets/Forumax_Topic_Info.php:54
+msgid "Voices:"
+msgstr "Voix :"
+
+#: widgets/Forumax_Topic_Info.php:77
+msgid "Topic ID:"
+msgstr "ID du sujet :"
+
+#: assets/admin/js/bbpc-el-editor.js:90
+#, js-format
+msgid "%s"
+msgstr "%s"
+
+#: assets/admin/js/bbpc-el-editor.js:91
+#, js-format
+msgid ""
+"Use %s widget and dozens more pro features to extend your toolbox and build "
+"sites faster and better."
+msgstr ""
+"Utilisez le widget %s et des dizaines d'autres fonctionnalités "
+"professionnelles pour étendre votre boîte à outils et créer des sites plus "
+"rapidement et mieux."
+
+#: includes/admin/options/options_backup.php:20
+msgid "Backup & Restore"
+msgstr "Sauvegarde et restauration"
+
+#: includes/admin/options/options_backup.php:27
+msgid "Settings Backup"
+msgstr "Sauvegarde des paramètres"
+
+#: includes/admin/options/options_backup.php:28
+msgid ""
+"Export your current settings to save a backup, or import previously saved "
+"settings to restore your configuration."
+msgstr ""
+"Exportez vos paramètres actuels pour en enregistrer une sauvegarde, ou "
+"importez des paramètres précédemment enregistrés pour restaurer votre "
+"configuration."
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Please select a forum from the block settings."
+msgstr "Veuillez sélectionner un forum dans les paramètres du bloc."
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php
+#: includes/Elementor/inc/single-forum/single-forum-3.php
+#: includes/Elementor/inc/single-forum/single-forum-4.php
+msgid "No topics found."
+msgstr "Aucun sujet trouvé."
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php
+#: includes/Elementor/inc/single-forum/single-forum-2.php
+#: includes/Elementor/inc/single-forum/single-forum-3.php
+#: includes/Elementor/inc/single-forum/single-forum-4.php
+msgid "No posts found."
+msgstr "Aucun message trouvé."
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php
+#: includes/Elementor/inc/single-forum/single-forum-2.php
+msgid "Voice"
+msgstr "Voix"
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php
+#: includes/Elementor/inc/single-forum/single-forum-2.php
+msgid "Freshness"
+msgstr "Fraîcheur"
+
+#: includes/Elementor/inc/single-forum/single-forum-3.php
+#: includes/Elementor/inc/single-forum/single-forum-4.php
+msgid "Voices"
+msgstr "Voix"
+
+#: includes/admin/options/options_replies.php:14
+msgid "AJAX Reply"
+msgstr "Réponse AJAX"
+
+#: includes/admin/options/options_replies.php:15
+msgid ""
+"Enable instant reply submission without page reload. Replies appear in real-"
+"time via AJAX."
+msgstr ""
+"Activez l'envoi instantané des réponses sans rechargement de la page. Les "
+"réponses s'affichent en temps réel via AJAX."
+
+#: src/search/edit.js
+msgid "Highlight Search Keywords"
+msgstr "Mots clés de recherche mis en évidence"
+
+#: src/search/edit.js
+msgid "Matching keywords will be highlighted in results."
+msgstr ""
+"Les mots-clés correspondants seront mis en évidence dans les résultats."
+
+#: src/search/edit.js
+msgid "Enable to highlight matching keywords in search results."
+msgstr ""
+"Activer cette option pour mettre en évidence les mots clés correspondants "
+"dans les résultats de recherche."
+
+#: src/search/edit.js
+msgid "Highlight"
+msgstr "Souligner"
+
+#: src/search/edit.js
+msgid "Highlight Background"
+msgstr "Fond en surbrillance"
+
+#: src/search/edit.js
+msgid "Highlight Text Color"
+msgstr "Couleur du texte surligné"
+
+#: src/search/edit.js
+msgid "AJAX Live Search"
+msgstr "Recherche en direct AJAX"
+
+#: src/search/edit.js
+msgid "Search results will load dynamically as you type."
+msgstr ""
+"Les résultats de la recherche se chargeront dynamiquement au fur et à mesure "
+"que vous taperez."
+
+#: src/search/edit.js
+msgid "Enable to show live search results without page reload."
+msgstr ""
+"Activer cette option pour afficher les résultats de recherche en direct sans "
+"rechargement de la page."

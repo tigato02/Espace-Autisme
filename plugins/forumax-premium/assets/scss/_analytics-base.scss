@@ -1,0 +1,413 @@
+/**
+ * Forumax Analytics Base Styles
+ *
+ * Reusable classes and mixins to reduce CSS duplication.
+ *
+ * @package Forumax_Pro
+ * @since   2.0.0
+ */
+
+ // Variables
+$primary: #6831c1;
+$primary-dark: #541fa3;
+$primary-light: #8652e0;
+$secondary: #f1bd6c;
+$success: #10b981;
+$warning: #f59e0b;
+$danger: #ef4444;
+$info: #3b82f6;
+$dark: #1e1e2f;
+$card-bg: #ffffff;
+$border: #e5e7eb;
+$text: #374151;
+$text-muted: #6b7280;
+$gradient: linear-gradient(135deg, $primary 0%, $primary-light 100%);
+
+// ============================================
+// SCSS Mixins for Reusable Patterns
+// ============================================
+
+// Flexbox center mixin
+@mixin flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+// Flex row with gap
+@mixin flex-row($gap: 12px) {
+	display: flex;
+	align-items: center;
+	gap: $gap;
+}
+
+// Flex column with gap
+@mixin flex-col($gap: 12px) {
+	display: flex;
+	flex-direction: column;
+	gap: $gap;
+}
+
+// Card base
+@mixin card-base($radius: 12px) {
+	background: $card-bg;
+	border-radius: $radius;
+	border: 1px solid $border;
+	transition: all 0.3s ease;
+}
+
+// Icon box mixin
+@mixin icon-box($size: 44px, $radius: 12px) {
+	width: $size;
+	height: $size;
+	border-radius: $radius;
+	@include flex-center;
+	flex-shrink: 0;
+	.dashicons {
+		font-size: $size * 0.5;
+		width: $size * 0.5;
+		height: $size * 0.5;
+		color: #fff;
+	}
+}
+
+// Progress bar mixin
+@mixin progress-bar($height: 6px) {
+	height: $height;
+	background: #e5e7eb;
+	border-radius: calc($height / 2);
+	overflow: hidden;
+	flex: 1;
+}
+
+@mixin progress-fill {
+	height: 100%;
+	background: $gradient;
+	border-radius: inherit;
+	transition: width 0.5s ease;
+}
+
+// List item base
+@mixin list-item-base($padding: 12px 0) {
+	@include flex-row;
+	padding: $padding;
+	border-bottom: 1px solid $border;
+	transition: all 0.2s ease;
+	&:last-child { border-bottom: none; }
+	&:hover { background: #fafafa; }
+}
+
+// Rank badge mixin
+@mixin rank-badge($size: 28px) {
+	width: $size;
+	height: $size;
+	border-radius: 8px;
+	@include flex-center;
+	font-size: 12px;
+	font-weight: 700;
+	flex-shrink: 0;
+	background: #f3f4f6;
+	color: $text-muted;
+}
+
+// Gradient header mixin
+@mixin gradient-header($from, $to) {
+	background: linear-gradient(135deg, $from 0%, $to 100%) !important;
+	h2 { color: #fff !important; .dashicons { color: rgba(255,255,255,0.9) !important; } }
+}
+
+// Responsive grid mixin
+@mixin responsive-grid($cols, $min-width: 200px, $gap: 24px) {
+	display: grid;
+	grid-template-columns: repeat($cols, 1fr);
+	gap: $gap;
+}
+
+// ============================================
+// Base Classes - Grids
+// ============================================
+
+// 2-column main/sidebar grid
+.frmx-grid-main-sidebar {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 24px;
+	@media (max-width: 1100px) { grid-template-columns: 1fr; }
+}
+
+// Auto-fit grid for stats
+.frmx-grid-auto-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: 16px;
+}
+
+// 4-column grid with breakpoints
+.frmx-grid-4col {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 16px;
+	@media (max-width: 1100px) { grid-template-columns: repeat(2, 1fr); }
+	@media (max-width: 600px) { grid-template-columns: 1fr; }
+}
+
+// 3-column grid with breakpoints
+.frmx-grid-3col {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 24px;
+	@media (max-width: 1100px) { grid-template-columns: 1fr 1fr; }
+	@media (max-width: 700px) { grid-template-columns: 1fr; }
+}
+
+// 2-column grid
+.frmx-grid-2col {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 24px;
+	@media (max-width: 900px) { grid-template-columns: 1fr; }
+}
+
+// Chart + legend grid
+.frmx-grid-chart-legend {
+	display: grid;
+	grid-template-columns: 180px 1fr;
+	gap: 24px;
+	align-items: center;
+	@media (max-width: 600px) { grid-template-columns: 1fr; }
+}
+
+// ============================================
+// Base Classes - Cards
+// ============================================
+
+// Base stat card
+.frmx-card-stat {
+	@include card-base(14px);
+	padding: 20px;
+	position: relative;
+	overflow: hidden;
+
+	&::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		height: 3px;
+	}
+
+	&:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.12);
+	}
+}
+
+// Stat card color variants
+.frmx-card-stat--primary { &::before { background: $primary; } }
+.frmx-card-stat--info { &::before { background: $info; } }
+.frmx-card-stat--success { &::before { background: $success; } }
+.frmx-card-stat--warning { &::before { background: $warning; } }
+.frmx-card-stat--purple { &::before { background: #8b5cf6; } }
+
+// ============================================
+// Base Classes - Icons
+// ============================================
+
+.frmx-icon-box {
+	@include icon-box(44px, 12px);
+}
+
+.frmx-icon-box--sm {
+	@include icon-box(36px, 10px);
+}
+
+.frmx-icon-box--lg {
+	@include icon-box(48px, 12px);
+}
+
+// Icon background colors
+.frmx-icon--primary { background: $primary; }
+.frmx-icon--info { background: $info; }
+.frmx-icon--success { background: $success; }
+.frmx-icon--warning { background: $warning; }
+.frmx-icon--danger { background: $danger; }
+.frmx-icon--purple { background: #8b5cf6; }
+.frmx-icon--gradient { background: $gradient; }
+
+// ============================================
+// Base Classes - Progress Bars
+// ============================================
+
+.frmx-progress-track {
+	@include progress-bar(6px);
+}
+
+.frmx-progress-track--sm {
+	@include progress-bar(4px);
+}
+
+.frmx-progress-fill {
+	@include progress-fill;
+}
+
+.frmx-progress-fill--success { background: $success; }
+.frmx-progress-fill--warning { background: $warning; }
+.frmx-progress-fill--info { background: $info; }
+
+// ============================================
+// Base Classes - List Items
+// ============================================
+
+.frmx-list-reset {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.frmx-list-item-base {
+	@include list-item-base;
+}
+
+.frmx-list-item-card {
+	@include flex-row(12px);
+	padding: 14px 16px;
+	background: #fff;
+	border-bottom: 1px solid $border;
+	transition: all 0.2s ease;
+	&:last-child { border-bottom: none; }
+	&:hover { background: #fafafa; }
+}
+
+// ============================================
+// Base Classes - Rank Badges
+// ============================================
+
+.frmx-rank {
+	@include rank-badge(28px);
+}
+
+.frmx-rank--top {
+	background: transparent;
+	font-size: 18px;
+}
+
+.frmx-rank--gold {
+	background: linear-gradient(135deg, #fbbf24, #f59e0b);
+	color: #fff;
+}
+
+.frmx-rank--silver {
+	background: linear-gradient(135deg, #9ca3af, #6b7280);
+	color: #fff;
+}
+
+.frmx-rank--bronze {
+	background: linear-gradient(135deg, #d97706, #b45309);
+	color: #fff;
+}
+
+// ============================================
+// Base Classes - Headers
+// ============================================
+
+.frmx-header--warning { @include gradient-header($warning, #d97706); }
+.frmx-header--success { @include gradient-header($success, #059669); }
+.frmx-header--info { @include gradient-header($info, #0284c7); }
+.frmx-header--primary { @include gradient-header($primary, #5b21b6); }
+.frmx-header--gold { @include gradient-header(#f59e0b, #d97706); }
+.frmx-header--purple { @include gradient-header($primary, #5b21b6); }
+.frmx-header--green { @include gradient-header($success, #059669); }
+
+// ============================================
+// Base Classes - Legend
+// ============================================
+
+.frmx-legend {
+	display: flex;
+	gap: 16px;
+}
+
+.frmx-legend-item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	color: $text-muted;
+}
+
+.frmx-legend-dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 3px;
+}
+
+.frmx-legend-dot--primary { background: $primary; }
+.frmx-legend-dot--info { background: $info; }
+.frmx-legend-dot--success { background: $success; }
+.frmx-legend-dot--warning { background: $warning; }
+
+// ============================================
+// Base Classes - Empty States
+// ============================================
+
+.frmx-empty-base {
+	text-align: center;
+	padding: 32px 20px;
+	color: $text-muted;
+
+	.dashicons {
+		font-size: 48px;
+		width: 48px;
+		height: 48px;
+		margin-bottom: 12px;
+		opacity: 0.3;
+	}
+
+	p { margin: 0; font-size: 14px; }
+}
+
+.frmx-empty-base--sm {
+	padding: 20px;
+	.dashicons { font-size: 32px; width: 32px; height: 32px; }
+}
+
+.frmx-empty-base--success {
+	background: rgba($success, 0.08);
+	border-radius: 12px;
+	.dashicons { color: $success; opacity: 1; }
+	p { color: $success; }
+}
+
+// ============================================
+// Base Classes - Typography
+// ============================================
+
+.frmx-text-value {
+	font-size: 28px;
+	font-weight: 800;
+	color: $dark;
+	line-height: 1;
+}
+
+.frmx-text-label {
+	font-size: 12px;
+	color: $text-muted;
+	font-weight: 500;
+}
+
+.frmx-text-title {
+	font-size: 14px;
+	font-weight: 600;
+	color: $dark;
+}
+
+// ============================================
+// Base Classes - Sidebar
+// ============================================
+
+.frmx-sidebar-col {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}

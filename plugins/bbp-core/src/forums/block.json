@@ -1,0 +1,136 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "bbp-core/forums",
+    "version": "0.1.0",
+    "title": "Forumax Forums Grid",
+    "category": "bbp-core",
+    "icon": "networking",
+    "description": "Displays a list of bbPress forums with a 'load more' option.",
+    "attributes": {
+        "ppp": {
+            "type": "number",
+            "default": 5
+        },
+        "ppp2": {
+            "type": "number",
+            "default": 10
+        },
+        "order": {
+            "type": "string",
+            "default": "ASC"
+        },
+        "orderby": {
+            "type": "string",
+            "default": "date"
+        },
+        "forum_filter_ids": {
+            "type": "string",
+            "default": ""
+        },
+        "columns": {
+            "type": "number",
+            "default": 3
+        },
+        "forum_image_size": {
+            "type": "string",
+            "default": "full"
+        },
+        "show_forum_image": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_post_count": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_reply_count": {
+            "type": "boolean",
+            "default": false
+        },
+        "show_excerpt": {
+            "type": "boolean",
+            "default": false
+        },
+        "is_more_btn": {
+            "type": "boolean",
+            "default": true
+        },
+        "more_txt": {
+            "type": "string",
+            "default": "More Communities"
+        },
+        "less_txt": {
+            "type": "string",
+            "default": "Less Communities"
+        },
+        "no_posts_message": {
+            "type": "string",
+            "default": "No forums found."
+        },
+        "enable_card_hover": {
+            "type": "boolean",
+            "default": true
+        },
+        "title_color": {
+            "type": "string"
+        },
+        "title_hover_color": {
+            "type": "string"
+        },
+        "content_color": {
+            "type": "string"
+        },
+        "more_text_color": {
+            "type": "string"
+        },
+        "card_bg_color": {
+            "type": "string"
+        },
+        "btn_color": {
+            "type": "string"
+        },
+        "btn_bg_color": {
+            "type": "string"
+        },
+        "title_font_size": {
+            "type": "number",
+            "default": 0
+        },
+        "meta_font_size": {
+            "type": "number",
+            "default": 0
+        },
+        "card_gap": {
+            "type": "number",
+            "default": 0
+        },
+        "card_border_radius": {
+            "type": "number",
+            "default": 0
+        },
+        "btn_border_radius": {
+            "type": "number",
+            "default": 0
+        },
+        "hide_image_mobile": {
+            "type": "boolean",
+            "default": false
+        },
+        "mobile_columns": {
+            "type": "number",
+            "default": 1
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "bbp-core",
+    "editorScript": "file:./index.js",
+    "editorStyle": [
+        "file:./index.css"
+    ],
+    "style": [
+        "file:./style-index.css"
+    ]
+}

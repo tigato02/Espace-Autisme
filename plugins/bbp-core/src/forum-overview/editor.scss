@@ -1,0 +1,164 @@
+// Editor styles
+// Skeleton Loader
+.bbpc-stats-skeleton {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+	padding: 20px;
+
+	&__card {
+		background: #f0f0f0;
+		border-radius: 12px;
+		padding: 24px;
+		text-align: center;
+		animation: bbpc-stats-shimmer 1.5s infinite ease-in-out;
+	}
+
+	&__icon {
+		width: 40px;
+		height: 40px;
+		background: #e0e0e0;
+		border-radius: 50%;
+		margin: 0 auto 12px;
+	}
+
+	&__count {
+		width: 60%;
+		height: 24px;
+		background: #e0e0e0;
+		border-radius: 4px;
+		margin: 0 auto 8px;
+	}
+
+	&__label {
+		width: 50%;
+		height: 14px;
+		background: #e0e0e0;
+		border-radius: 4px;
+		margin: 0 auto;
+	}
+}
+
+@keyframes bbpc-stats-shimmer {
+	0%, 100% {
+		opacity: 1;
+	}
+	50% {
+		opacity: 0.5;
+	}
+}
+
+// Color label spacing
+.bbpc-color-label {
+	margin-bottom: 4px;
+	font-weight: 500;
+}
+
+// Pro block overlay — shows mockup preview behind an overlay with upgrade CTA.
+.bbpc-pro-block-overlay-wrap {
+	position: relative;
+	border-radius: 12px;
+	overflow: hidden;
+	min-height: 160px;
+}
+
+.bbpc-pro-block-preview {
+	pointer-events: none;
+	user-select: none;
+	opacity: 0.35;
+}
+
+.bbpc-pro-block-overlay {
+	position: absolute;
+	inset: 0;
+	z-index: 10;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: rgba(255, 255, 255, 0.55);
+	backdrop-filter: blur(3px);
+	border-radius: 12px;
+
+	&__badge {
+		display: inline-block;
+		padding: 5px 16px;
+		font-size: 11px;
+		font-weight: 700;
+		line-height: 18px;
+		color: #fff;
+		background: linear-gradient(135deg, #6366f1, #8b5cf6);
+		border-radius: 6px;
+		text-transform: uppercase;
+		letter-spacing: 1.2px;
+		margin-bottom: 12px;
+		box-shadow: 0 2px 8px rgba(99, 102, 241, 0.35);
+	}
+
+	&__text {
+		font-size: 15px;
+		font-weight: 600;
+		color: #1f2937;
+		margin: 0 0 16px;
+	}
+
+	&__btn {
+		display: inline-block;
+		padding: 10px 28px;
+		background: linear-gradient(135deg, #6366f1, #8b5cf6);
+		color: #fff !important;
+		border-radius: 8px;
+		text-decoration: none !important;
+		font-weight: 600;
+		font-size: 13px;
+		transition: transform 0.2s, box-shadow 0.2s;
+		box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+
+		&:hover {
+			transform: translateY(-1px);
+			box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4);
+		}
+	}
+}
+
+// Mock stats grid behind overlay.
+.bbpc-pro-mock-stats {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+	padding: 24px;
+
+	&__card {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: 28px 16px;
+		background: #f9fafb;
+		border: 1px solid #e5e7eb;
+		border-radius: 12px;
+		text-align: center;
+	}
+
+	&__icon {
+		font-size: 28px;
+		margin-bottom: 10px;
+		line-height: 1;
+	}
+
+	&__count {
+		font-size: 28px;
+		font-weight: 700;
+		color: #111827;
+		line-height: 1.2;
+		margin-bottom: 4px;
+	}
+
+	&__label {
+		font-size: 13px;
+		font-weight: 500;
+		color: #6b7280;
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+}

@@ -1,0 +1,2621 @@
+# Copyright (C) 2026 spider-themes
+# This file is distributed under the GPL2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Forumax Pro 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/forumax-pro\n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-20T07:16:44+00:00\n"
+"PO-Revision-Date: 2026-03-12 02:14+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Domain: forumax-pro\n"
+"Language: fr_CA\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Loco-Version: 2.8.2; wp-6.9.4; php-8.3.30"
+
+#: includes/Admin/Admin_Actions.php:60 includes/Admin/Notifications.php:21
+#: includes/Admin/Notifications.php:22
+#: includes/Frontend/Frontend_Actions.php:380
+#: includes/Admin/Admin_Actions.php:271 includes/Admin/Admin_Actions.php:290
+#: includes/Frontend/Frontend_Actions.php:392
+msgid "Notifications"
+msgstr "Notifications"
+
+#: includes/Admin/Admin_Actions.php:62 includes/Admin/Admin_Actions.php:273
+msgid "Notify Icon"
+msgstr "Icône de notification"
+
+#: includes/Admin/Admin_Actions.php:75
+msgid "INBOX"
+msgstr "BOÎTE DE RÉCEPTION"
+
+#: includes/Admin/Admin_Actions.php:122 includes/Admin/Admin_Actions.php:198
+#: includes/Admin/templates/analytics-tabs/resolution.php:181
+msgid "Reply"
+msgstr "Répondre"
+
+#: includes/Admin/Admin_Actions.php:126 includes/Admin/Admin_Actions.php:200
+#: includes/Admin/templates/analytics-tabs/overview.php:147
+#: includes/Admin/templates/analytics-tabs/resolution.php:226
+#: includes/Admin/templates/analytics.php:186
+msgid "Closed"
+msgstr "Fermé"
+
+#: includes/Admin/Admin_Actions.php:129 includes/Admin/Admin_Actions.php:202
+#: includes/Admin/templates/analytics-main.php:88
+#: includes/Admin/templates/analytics-tabs/overview.php:91
+msgid "Resolved"
+msgstr "Résolu"
+
+#: includes/Admin/Admin_Actions.php:154
+msgid "No new notifications"
+msgstr "Aucune nouvelle notification"
+
+#: includes/Admin/Notifications.php:19
+msgctxt "Post Type General Name"
+msgid "Notifications"
+msgstr "Notifications"
+
+#: includes/Admin/Notifications.php:20
+msgctxt "Post Type Singular Name"
+msgid "Notification"
+msgstr "Notification"
+
+#: includes/Admin/Notifications.php:23
+msgid "Item Archives"
+msgstr "Archives des articles"
+
+#: includes/Admin/Notifications.php:24
+msgid "Item Attributes"
+msgstr "Attributs de l'article"
+
+#: includes/Admin/Notifications.php:25
+msgid "Parent Item:"
+msgstr "Élément parent :"
+
+#: includes/Admin/Notifications.php:26
+msgid "All Items"
+msgstr "Tous les articles"
+
+#: includes/Admin/Notifications.php:27
+msgid "Add New Item"
+msgstr "Ajouter un nouvel élément"
+
+#: includes/Admin/Notifications.php:28
+msgid "Add New"
+msgstr "Ajouter un nouveau"
+
+#: includes/Admin/Notifications.php:29
+msgid "New Item"
+msgstr "Article neuf"
+
+#: includes/Admin/Notifications.php:30
+msgid "Edit Item"
+msgstr "Modifier l'élément"
+
+#: includes/Admin/Notifications.php:31
+msgid "Update Item"
+msgstr "Mise à jour de l'élément"
+
+#: includes/Admin/core_installer.php:102
+msgid "You don't have permission to install the plugins"
+msgstr "Vous n'avez pas l'autorisation d'installer les plugins."
+
+#: includes/Blocks/Register.php:128 includes/Admin/Admin_Actions.php:303
+#: includes/Admin/templates/analytics-tabs/activity.php:455
+msgid "All"
+msgstr "Tous"
+
+#: includes/Blocks/Register.php:133
+msgid "Popular"
+msgstr "Populaire"
+
+#: includes/Blocks/Register.php:138
+msgid "Featured"
+msgstr "En vedette"
+
+#: includes/Blocks/Register.php:143
+msgid "Recent"
+msgstr "Récent"
+
+#: includes/Blocks/Register.php:148
+msgid "Unloved"
+msgstr "Non aimé"
+
+#: includes/Blocks/Register.php:153
+msgid "Loved"
+msgstr "Aimé"
+
+#: includes/Blocks/Register.php:184
+msgid "User circle alt icon"
+msgstr "icône alternative du cercle utilisateur"
+
+#: includes/Blocks/Register.php:201
+msgid "Time outline icon"
+msgstr "icône de contour temporel"
+
+#: includes/Blocks/Register.php:224
+msgid "Eye outline icon"
+msgstr "icône de contour de l'œil"
+
+#: includes/Blocks/Register.php:232 includes/Admin/Analytics.php:97
+#: includes/Admin/templates/analytics-tabs/views.php:40
+#: includes/Admin/templates/analytics-tabs/views.php:138
+#: includes/Admin/templates/analytics-tabs/views.php:162
+#: includes/Admin/templates/analytics.php:226
+msgid "Views"
+msgstr "Vues"
+
+#: includes/Blocks/Register.php:238
+msgid "Thumbs-up outline icon"
+msgstr "Icône de contour du pouce levé"
+
+#: includes/Blocks/Register.php:249
+msgid "Likes"
+msgstr "Goûts"
+
+#: includes/Blocks/Register.php:255
+msgid "Chat bubbles icon"
+msgstr "icône des bulles de discussion"
+
+#: includes/Blocks/Register.php:262 includes/functions.php:54
+#: includes/Admin/Admin_Actions.php:307
+#: includes/Admin/templates/analytics-main.php:84
+#: includes/Admin/templates/analytics-tabs/activity.php:119
+#: includes/Admin/templates/analytics-tabs/activity.php:209
+#: includes/Admin/templates/analytics-tabs/activity.php:298
+#: includes/Admin/templates/analytics-tabs/activity.php:457
+#: includes/Admin/templates/analytics-tabs/contributors.php:210
+#: includes/Admin/templates/analytics-tabs/engagement.php:327
+#: includes/Admin/templates/analytics-tabs/overview.php:69
+#: includes/Admin/templates/analytics-tabs/overview.php:112
+#: includes/Admin/templates/analytics-tabs/views.php:213
+#: includes/Admin/templates/analytics.php:155
+#: includes/Admin/templates/analytics.php:225
+#: includes/Admin/templates/analytics.php:290
+#: includes/Admin/templates/analytics.php:397
+msgid "Replies"
+msgstr "Réponses"
+
+#: includes/Frontend/Frontend_Actions.php:49
+#: includes/Frontend/Frontend_Actions.php:63
+msgid "I have the same question"
+msgstr "J'ai la même question"
+
+#: includes/Frontend/Frontend_Actions.php:50
+#: includes/Frontend/Frontend_Actions.php:64
+msgid "Updated vote successfully"
+msgstr "Vote mis à jour avec succès"
+
+#: includes/Frontend/Frontend_Actions.php:151
+#: includes/Frontend/Frontend_Actions.php:163
+msgid "Your topic is awaiting moderation."
+msgstr "Votre sujet est en attente de modération."
+
+#: includes/Frontend/Frontend_Actions.php:175
+#: includes/Frontend/Frontend_Actions.php:201
+#: includes/Frontend/Frontend_Actions.php:187
+#: includes/Frontend/Frontend_Actions.php:213
+msgid "Post Anonymously"
+msgstr "Publier anonymement"
+
+#: includes/Frontend/Frontend_Actions.php:189
+#: includes/Frontend/Frontend_Actions.php:201
+msgid "Anonymous"
+msgstr "Anonyme"
+
+#. translators: %s: user name
+#: includes/Frontend/Frontend_Actions.php:376
+#: includes/Frontend/Frontend_Actions.php:388
+#, php-format
+msgid "%s's notifications"
+msgstr "notifications de %s"
+
+#: includes/Frontend/Frontend_Actions.php:404
+#: includes/Frontend/Frontend_Actions.php:443
+msgid "You must login to view your notifications"
+msgstr "Vous devez vous connecter pour consulter vos notifications."
+
+#: includes/functions.php:30
+msgid "No activity"
+msgstr "Aucune activité"
+
+#: includes/functions.php:44
+msgid "Last activity:"
+msgstr "Dernière activité :"
+
+#: includes/functions.php:45
+msgid "Topics Started:"
+msgstr "Sujets abordés :"
+
+#: includes/functions.php:46
+msgid "Replies Created:"
+msgstr "Réponses créées :"
+
+#: includes/functions.php:51 includes/Admin/Admin_Actions.php:311
+#: includes/Admin/templates/analytics-main.php:80
+#: includes/Admin/templates/analytics-tabs/activity.php:109
+#: includes/Admin/templates/analytics-tabs/activity.php:205
+#: includes/Admin/templates/analytics-tabs/activity.php:294
+#: includes/Admin/templates/analytics-tabs/activity.php:456
+#: includes/Admin/templates/analytics-tabs/contributors.php:209
+#: includes/Admin/templates/analytics-tabs/engagement.php:322
+#: includes/Admin/templates/analytics-tabs/engagement.php:388
+#: includes/Admin/templates/analytics-tabs/overview.php:58
+#: includes/Admin/templates/analytics-tabs/overview.php:108
+#: includes/Admin/templates/analytics.php:151
+#: includes/Admin/templates/analytics.php:286
+#: includes/Admin/templates/analytics.php:393
+msgid "Topics"
+msgstr "Sujets"
+
+#: includes/functions.php:57
+msgid "Engagements"
+msgstr "Engagements"
+
+#: includes/functions.php:60
+msgid "Favorites"
+msgstr "Favoris"
+
+#: includes/functions.php:63
+#: includes/Admin/templates/analytics-tabs/engagement.php:379
+msgid "Subscriptions"
+msgstr "Abonnements"
+
+#: includes/functions.php:66
+msgid "Edit"
+msgstr "Modifier"
+
+#: includes/functions.php:71
+msgid "Logout"
+msgstr "Déconnexion"
+
+#. translators: %s: topic title
+#: includes/functions.php:159 includes/functions.php:164
+#, php-format
+msgid "marked your topic %s as solved"
+msgstr "J'ai marqué votre sujet %s comme résolu."
+
+#. translators: %s: topic title
+#: includes/functions.php:244 includes/functions.php:254
+#, php-format
+msgid "re-opened your topic %s"
+msgstr "J'ai rouvert votre sujet %s"
+
+#: includes/functions.php:423 includes/functions.php:433
+msgid "Alerts"
+msgstr "Alertes"
+
+#: includes/functions.php:467 includes/functions.php:477
+msgid "See previous notifications"
+msgstr "Voir les notifications précédentes"
+
+#: includes/functions.php:475 includes/functions.php:485
+msgid "You have no recent notification"
+msgstr "Vous n'avez reçu aucune notification récente."
+
+#. translators: %s: topic title
+#: includes/functions.php:605 includes/functions.php:615
+#, php-format
+msgid "subscribed your %1$s %2$s"
+msgstr "abonné à vos %1$s %2$s"
+
+#: includes/functions.php:705 includes/functions.php:721
+msgid "Post marked as read"
+msgstr "Message marqué comme lu"
+
+#: includes/notices.php:14
+msgid "Activate Now!"
+msgstr "Activez maintenant !"
+
+#: includes/notices.php:14
+msgid "Install Now!"
+msgstr "Installez maintenant !"
+
+#. Plugin Name of the plugin
+#: includes/notices.php:24 forumax.php
+msgid "Forumax Pro"
+msgstr "Forumax Pro"
+
+#: includes/notices.php:25
+msgid "requires the"
+msgstr "nécessite"
+
+#: includes/notices.php:26
+msgid "Forumax"
+msgstr "Forumax"
+
+#: forumax.php:45
+msgid " requires the "
+msgstr "nécessite"
+
+#: forumax.php:47
+msgid " plugin to be installed and activated."
+msgstr "plugin à installer et à activer."
+
+#: forumax.php:51
+msgid ""
+"Please install and activate Forumax first, then try activating Forumax Pro "
+"again."
+msgstr ""
+"Veuillez d'abord installer et activer Forumax, puis essayez de réactiver "
+"Forumax Pro."
+
+#: forumax.php:73
+msgid "Forumax Plugin Required"
+msgstr "Plugin Forumax requis"
+
+#: forumax.php:74
+msgid "Forumax Pro requires the Forumax plugin to be installed and activated."
+msgstr ""
+"Forumax Pro nécessite l'installation et l'activation du plugin Forumax."
+
+#: forumax.php:76
+msgid "Plugin Dependency Error"
+msgstr "Erreur de dépendance du plugin"
+
+#: includes/notices.php:27
+msgid ""
+"Free version plugin to be installed and activated. Please get the plugin now!"
+msgstr ""
+"Extension gratuite à installer et à activer. Téléchargez-la dès maintenant !"
+
+#: includes/template_library/templates/Api.php:21
+msgid "Forumax Library"
+msgstr "Bibliothèque Forumax"
+
+#: includes/template_library/templates/Api.php:165
+msgid "Template does not have any content"
+msgstr "Le modèle ne contient aucun contenu"
+
+#: includes/template_library/templates/Import.php:31
+msgid "Post not found"
+msgstr "Message introuvable"
+
+#: includes/template_library/templates/Import.php:37
+msgid "Template id missing"
+msgstr "Identifiant du modèle manquant"
+
+#: includes/template_library/templates/Init.php:38
+msgid "No Templates Found"
+msgstr "Aucun modèle trouvé"
+
+#: includes/template_library/templates/Init.php:39
+msgid "Try different category or sync for new templates."
+msgstr ""
+"Essayez une autre catégorie ou synchronisez pour obtenir de nouveaux modèles."
+
+#: includes/template_library/templates/Init.php:40
+msgid "No Results Found"
+msgstr "Aucun résultat trouvé"
+
+#: includes/template_library/templates/Init.php:41
+msgid ""
+"Please make sure your search is spelled correctly or try a different words."
+msgstr ""
+"Veuillez vérifier l'orthographe de votre recherche ou essayez d'autres mots."
+
+#: includes/template_library/templates/Load.php:42
+msgid "Post not found."
+msgstr "Message introuvable."
+
+#: includes/template_library/templates/views/template-library-badge.php:4
+msgid "Search Templates:"
+msgstr "Modèles de recherche :"
+
+#: includes/template_library/templates/views/template-library-badge.php:5
+#: includes/Admin/Analytics.php:102
+#: includes/Admin/templates/analytics-tabs/search.php:43
+msgid "Search"
+msgstr "Recherche"
+
+#: includes/template_library/templates/views/template-library-badge.php:15
+msgid "Filter"
+msgstr "Filtre"
+
+#: includes/template_library/templates/views/template-library-button.php:5
+msgid "Insert"
+msgstr "Insérer"
+
+#: includes/template_library/templates/views/template-library-button.php:12
+msgid "Go Pro"
+msgstr "GoPro"
+
+#: includes/template_library/templates/views/template-library-header.php:10
+msgid "Back to Library"
+msgstr "Retour à la bibliothèque"
+
+#: includes/template_library/templates/views/template-library-header.php:23
+#: includes/template_library/templates/views/template-library-header.php:24
+msgid "Sync Library"
+msgstr "Bibliothèque de synchronisation"
+
+#: includes/template_library/templates/views/template-library-loader.php:11
+msgid "Loading"
+msgstr "Chargement"
+
+#: includes/template_library/templates/views/template-library-preview.php:9
+msgid "Live Preview"
+msgstr "Aperçu en direct"
+
+#: includes/template_library/templates/views/template-library-toolbar.php:8
+msgid "Pro"
+msgstr "Pro"
+
+#: src/forum-ajax/edit.js:23
+msgid "Filter Options"
+msgstr "Options de filtrage"
+
+#: src/forum-ajax/edit.js:25
+msgid "Show Forums"
+msgstr "Afficher les forums"
+
+#: src/forum-ajax/edit.js:29
+msgid ""
+"Show the forums count at the initial view. Default is 9 forums in a row."
+msgstr ""
+"Afficher le nombre de forums dès la première consultation. Par défaut, 9 "
+"forums sont affichés à la suite."
+
+#: src/forum-ajax/edit.js:32
+msgid "Order"
+msgstr "Commande"
+
+#: src/forum-ajax/edit.js:41
+msgid "Tab Filter"
+msgstr "Filtre d'onglets"
+
+#: src/forum-ajax/edit.js:44
+msgid "Show"
+msgstr "Montrer"
+
+#: src/forum-ajax/edit.js:44
+msgid "Hide"
+msgstr "Cacher"
+
+#: src/forum-ajax/edit.js:51
+msgid "Colors"
+msgstr "Couleurs"
+
+#: src/forum-ajax/edit.js:57
+msgid "Forum Title Color"
+msgstr "Couleur du titre du forum"
+
+#: src/forum-ajax/edit.js:62
+msgid "Forum Title Hover Color"
+msgstr "Couleur de survol du titre du forum"
+
+#: src/forum-ajax/edit.js:67
+msgid "Forum Meta Color"
+msgstr "Forum Meta Color"
+
+#: src/forum-ajax/edit.js:72
+msgid "Parent Forum Color"
+msgstr "Couleur du forum des parents"
+
+#: src/forum-ajax/edit.js:77
+msgid "Parent Forum Hover Color"
+msgstr "Couleur de survol du forum des parents"
+
+#. Plugin URI of the plugin
+#: forumax.php
+msgid "https://forumax.spider-themes.net/"
+msgstr "https://forumax.spider-themes.net/"
+
+#. Description of the plugin
+#: forumax.php
+msgid "Power-up the Forumax plugin with advanced controls and features"
+msgstr ""
+"Optimisez le plugin Forumax grâce à des commandes et des fonctionnalités "
+"avancées."
+
+#. Author of the plugin
+#: forumax.php
+msgid "spider-themes"
+msgstr "thèmes d'araignées"
+
+#. Author URI of the plugin
+#: forumax.php
+msgid "http://spider-themes.net/"
+msgstr "http://spider-themes.net/"
+
+#: includes/Admin/Admin_Actions.php:293
+msgid "Mark all as read"
+msgstr "Marquer tout comme lu"
+
+#: includes/Admin/Admin_Actions.php:295
+msgid "Mark read"
+msgstr "Mark a lu"
+
+#: includes/Admin/Admin_Actions.php:326 includes/Chat/Chat_Assets.php:79
+#: includes/Chat/Chat_UI.php:66
+msgid "Loading..."
+msgstr "Chargement..."
+
+#: includes/Admin/Admin_Actions.php:331
+msgid "All caught up!"
+msgstr "Tout est à jour !"
+
+#: includes/Admin/Admin_Actions.php:339
+msgid "View all activity"
+msgstr "Afficher toutes les activités"
+
+#: includes/Admin/Admin_Actions.php:350
+msgid "No notifications yet"
+msgstr "Aucune notification pour le moment"
+
+#: includes/Admin/Admin_Actions.php:351
+msgid "When you have new replies or resolved topics, they will appear here."
+msgstr "Les nouvelles réponses ou les sujets résolus apparaîtront ici."
+
+#: includes/Admin/Analytics.php:87
+#: includes/Admin/templates/analytics-tabs/overview.php:33
+msgid "Overview"
+msgstr "Aperçu"
+
+#: includes/Admin/Analytics.php:89
+msgid "Aggregated forum statistics at a glance"
+msgstr "Statistiques agrégées du forum en un coup d'œil"
+
+#: includes/Admin/Analytics.php:92
+#: includes/Admin/templates/analytics-tabs/activity.php:72
+msgid "Activity"
+msgstr "Activité"
+
+#: includes/Admin/Analytics.php:94
+msgid "Track forum activity trends over time"
+msgstr "Suivre l'évolution de l'activité du forum au fil du temps"
+
+#: includes/Admin/Analytics.php:99
+msgid "Analyze topic and forum view patterns"
+msgstr "Analyser les tendances de consultation des sujets et des forums"
+
+#: includes/Admin/Analytics.php:104
+msgid "Understand what users are searching for"
+msgstr "Comprendre ce que les utilisateurs recherchent"
+
+#: includes/Admin/Analytics.php:107
+#: includes/Admin/templates/analytics-tabs/contributors.php:38
+#: includes/Admin/templates/analytics-tabs/contributors.php:324
+#: includes/Admin/templates/analytics-tabs/contributors.php:419
+msgid "Contributors"
+msgstr "Contributeurs"
+
+#: includes/Admin/Analytics.php:109
+msgid "Detailed contributor statistics and rankings"
+msgstr "Statistiques et classements détaillés des contributeurs"
+
+#: includes/Admin/Analytics.php:112
+#: includes/Admin/templates/analytics-tabs/resolution.php:33
+msgid "Resolution"
+msgstr "Résolution"
+
+#: includes/Admin/Analytics.php:114
+msgid "Topic resolution rates and response times"
+msgstr "Taux de résolution des sujets et temps de réponse"
+
+#: includes/Admin/Analytics.php:117
+#: includes/Admin/templates/analytics-tabs/engagement.php:35
+#: includes/Admin/templates/analytics-tabs/views.php:163
+msgid "Engagement"
+msgstr "Fiançailles"
+
+#: includes/Admin/Analytics.php:119
+msgid "User engagement and retention metrics"
+msgstr "Indicateurs d'engagement et de fidélisation des utilisateurs"
+
+#: includes/Admin/Analytics.php:151 includes/Admin/Analytics.php:152
+#: includes/Admin/templates/analytics-locked.php:31
+#: includes/Admin/templates/analytics-main.php:31
+#: includes/Admin/templates/analytics.php:40
+msgid "Analytics"
+msgstr "Analytique"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:230
+msgid "Top Contributor"
+msgstr "Contributeur principal"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:240
+msgid "Prolific Writer"
+msgstr "Écrivain prolifique"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:247
+msgid "Community Helper"
+msgstr "Aide communautaire"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:258
+msgid "Problem Solver"
+msgstr "Résolveur de problèmes"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:285
+#, php-format
+msgid ""
+"Your forum has %s contributors with an average of %s posts per active "
+"contributor."
+msgstr ""
+"Votre forum compte %s contributeurs avec une moyenne de %s messages par "
+"contributeur actif."
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:297
+#, php-format
+msgid "Great news! %s new contributors joined during this period."
+msgstr ""
+"Excellente nouvelle ! %s nouveaux contributeurs ont rejoint le groupe durant "
+"cette période."
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:308
+#, php-format
+msgid ""
+"Contributor growth is up %s%% compared to the first half of this period!"
+msgstr ""
+"La croissance des contributeurs est en hausse de %s%% par rapport à la "
+"première moitié de cette période !"
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:316
+msgid ""
+"Contributor growth has slowed. Consider engagement initiatives to attract "
+"new members."
+msgstr ""
+"La croissance du nombre de contributeurs a ralenti. Envisagez des "
+"initiatives d'engagement pour attirer de nouveaux membres."
+
+#: includes/Admin/Analytics/Contributors_Metrics.php:325
+#, php-format
+msgid ""
+"%s is your champion contributor with %s total posts. Consider featuring them!"
+msgstr ""
+"%s est votre contributeur vedette avec %s publications au total. Pensez à le "
+"mettre en avant !"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:137
+msgid "Thriving"
+msgstr "Prospère"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:141
+msgid "Growing"
+msgstr "Croissance"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:145
+msgid "Developing"
+msgstr "Développement"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:149
+msgid "Needs Attention"
+msgstr "Nécessite une attention particulière"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:365
+#, php-format
+msgid "You have %s power users (10+ posts/month) driving community engagement!"
+msgstr ""
+"Vous avez %s utilisateurs experts (plus de 10 messages/mois) qui stimulent "
+"l'engagement de la communauté !"
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:377
+#, php-format
+msgid ""
+"%s users became inactive in the last month. Consider re-engagement campaigns."
+msgstr ""
+"%s utilisateurs sont devenus inactifs le mois dernier. Envisagez des "
+"campagnes de réengagement."
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:389
+#, php-format
+msgid "Great retention! %s%% of users return to contribute again."
+msgstr ""
+"Excellent taux de fidélisation ! %s%% des utilisateurs reviennent contribuer."
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:397
+msgid ""
+"Low retention rate. Enable email notifications and consider gamification "
+"features."
+msgstr ""
+"Faible taux de rétention. Activez les notifications par e-mail et envisagez "
+"des fonctionnalités de gamification."
+
+#: includes/Admin/Analytics/Engagement_Metrics.php:407
+#, php-format
+msgid "Strong growth! %s new users joined in the last 30 days."
+msgstr ""
+"Forte croissance ! %s nouveaux utilisateurs se sont inscrits au cours des 30 "
+"derniers jours."
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:276
+msgid "Excellent"
+msgstr "Excellent"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:280
+msgid "Good"
+msgstr "Bien"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:284
+msgid "Fair"
+msgstr "Équitable"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:288
+msgid "Needs Work"
+msgstr "Nécessite des travaux"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:317
+#, php-format
+msgid ""
+"Excellent! Your forum has a %s%% resolution rate - your community is "
+"effectively finding solutions."
+msgstr ""
+"Excellent ! Votre forum a un taux de résolution de %s%% - votre communauté "
+"trouve efficacement des solutions."
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:325
+msgid ""
+"Your resolution rate is below 30%. Consider encouraging users to mark topics "
+"as solved when issues are resolved."
+msgstr ""
+"Votre taux de résolution est inférieur à 30 %. Nous vous conseillons "
+"d'inciter les utilisateurs à marquer les sujets comme résolus une fois les "
+"problèmes réglés."
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:334
+msgid "Great response time! Most topics get a reply within an hour."
+msgstr ""
+"Excellente réactivité ! La plupart des sujets reçoivent une réponse en moins "
+"d'une heure."
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:340
+msgid ""
+"Average response time is over 24 hours. Consider recruiting moderators or "
+"enabling email notifications."
+msgstr ""
+"Le délai de réponse moyen est supérieur à 24 heures. Envisagez de recruter "
+"des modérateurs ou d'activer les notifications par courriel."
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:350
+#, php-format
+msgid "You have %s topics with no replies. These users need help!"
+msgstr "Vous avez %s sujets sans réponse. Ces utilisateurs ont besoin d'aide !"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:368
+#: includes/Admin/templates/analytics-tabs/resolution.php:19
+msgid "N/A"
+msgstr "N / A"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:372
+#, php-format
+msgid "%d min"
+msgstr "%d min"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:375
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d heure"
+msgstr[1] "%d heures"
+
+#: includes/Admin/Analytics/Resolution_Metrics.php:378
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d jour"
+msgstr[1] "%d jours"
+
+#: includes/Admin/Analytics/Search_Metrics.php:227
+#, php-format
+msgid "Your forum averages %s searches per day with a %s%% success rate."
+msgstr ""
+"Votre forum enregistre en moyenne %s recherches par jour avec un taux de "
+"réussite de %s%%."
+
+#: includes/Admin/Analytics/Search_Metrics.php:238
+msgid ""
+"Excellent! Most searches find relevant results. Your content is well-"
+"optimized."
+msgstr ""
+"Excellent ! La plupart des recherches donnent des résultats pertinents. "
+"Votre contenu est bien optimisé."
+
+#: includes/Admin/Analytics/Search_Metrics.php:244
+msgid ""
+"Search success rate could be improved. Review failed searches to identify "
+"content gaps."
+msgstr ""
+"Le taux de réussite des recherches pourrait être amélioré. Analysez les "
+"recherches infructueuses afin d'identifier les lacunes en matière de contenu."
+
+#: includes/Admin/Analytics/Search_Metrics.php:250
+msgid ""
+"Many searches return no results. Consider creating content for popular "
+"failed searches."
+msgstr ""
+"De nombreuses recherches ne donnent aucun résultat. Pensez à créer du "
+"contenu pour les recherches populaires qui n'aboutissent à rien."
+
+#: includes/Admin/Analytics/Search_Metrics.php:261
+#, php-format
+msgid "Content opportunity: %s are frequently searched but return no results."
+msgstr ""
+"Opportunité de contenu : %s sont fréquemment recherchés mais ne renvoient "
+"aucun résultat."
+
+#: includes/Admin/Analytics/Search_Metrics.php:272
+#, php-format
+msgid ""
+"\"%s\" is your most popular search term with %s searches. Consider featuring "
+"this content prominently."
+msgstr ""
+"« %s » est votre terme de recherche le plus populaire avec %s de recherches. "
+"Envisagez de mettre ce contenu en évidence."
+
+#: includes/Admin/Analytics/Search_Metrics.php:285
+#, php-format
+msgid ""
+"Peak search activity occurs at %s. Schedule new content releases around this "
+"time for maximum visibility."
+msgstr ""
+"L'activité de recherche atteint son pic à %s. Programmez la publication de "
+"vos nouveaux contenus à ce moment-là pour une visibilité maximale."
+
+#: includes/Admin/Analytics/Search_Metrics.php:295
+msgid ""
+"Collect more search data to unlock actionable insights about user behavior."
+msgstr ""
+"Collectez davantage de données de recherche pour obtenir des informations "
+"exploitables sur le comportement des utilisateurs."
+
+#. translators: %1$s: topic title, %2$d: view count
+#: includes/Admin/Analytics/Views_Metrics.php:247
+#, php-format
+msgid "\"%1$s\" is your top performer with %2$s views"
+msgstr "\"%1$s\" est votre meilleur performer avec %2$s vues"
+
+#. translators: %s: growth percentage
+#: includes/Admin/Analytics/Views_Metrics.php:260
+#, php-format
+msgid "Great job! Views are up %s%% compared to last week"
+msgstr ""
+"Excellent travail ! Le nombre de vues a augmenté de %s%% par rapport à la "
+"semaine dernière."
+
+#. translators: %s: decrease percentage
+#: includes/Admin/Analytics/Views_Metrics.php:270
+#, php-format
+msgid "Views are down %s%% this week. Consider promoting popular topics."
+msgstr ""
+"Le nombre de vues a baissé de %s%% cette semaine. Pensez à promouvoir les "
+"sujets populaires."
+
+#. translators: %d: number of topics
+#: includes/Admin/Analytics/Views_Metrics.php:282
+#, php-format
+msgid ""
+"%d topics have high views but low replies - these could use more engagement"
+msgstr ""
+"%d sujets ont un nombre élevé de vues mais peu de réponses ; ils pourraient "
+"bénéficier d’une plus grande participation."
+
+#: includes/Admin/templates/analytics-locked.php:27
+#: includes/Admin/templates/analytics-main.php:27
+#: includes/Admin/templates/analytics.php:36
+msgid "Forumax Logo"
+msgstr "Logo de Forumax"
+
+#: includes/Admin/templates/analytics-locked.php:34
+#: includes/Admin/templates/analytics-main.php:32
+#: includes/Admin/templates/analytics.php:41
+msgid "Promax"
+msgstr "Promax"
+
+#: includes/Admin/templates/analytics-locked.php:37
+msgid "Unlock powerful forum insights with the Promax plan"
+msgstr ""
+"Accédez à des informations précieuses sur les forums grâce au plan Promax"
+
+#: includes/Admin/templates/analytics-locked.php:48
+msgid "Discover Deep Forum Insights"
+msgstr "Découvrez des analyses approfondies du forum"
+
+#: includes/Admin/templates/analytics-locked.php:49
+msgid ""
+"Track your forum performance, understand user engagement, and make data-"
+"driven decisions to grow your community."
+msgstr ""
+"Suivez les performances de votre forum, comprenez l'engagement des "
+"utilisateurs et prenez des décisions basées sur les données pour développer "
+"votre communauté."
+
+#: includes/Admin/templates/analytics-locked.php:52
+#: includes/Admin/templates/analytics-locked.php:165
+msgid "Upgrade to Promax"
+msgstr "Passez à Promax"
+
+#: includes/Admin/templates/analytics-locked.php:59
+msgid "What You'll Unlock"
+msgstr "Ce que vous débloquerez"
+
+#: includes/Admin/templates/analytics-locked.php:66
+msgid "Overview Dashboard"
+msgstr "Tableau de bord d'aperçu"
+
+#: includes/Admin/templates/analytics-locked.php:67
+msgid ""
+"Get a complete snapshot of your forum activity including total forums, "
+"topics, replies, users, and solved issues."
+msgstr ""
+"Obtenez un aperçu complet de l'activité de votre forum, incluant le nombre "
+"total de forums, de sujets, de réponses, d'utilisateurs et de problèmes "
+"résolus."
+
+#: includes/Admin/templates/analytics-locked.php:75
+#: includes/Admin/templates/analytics-tabs/activity.php:199
+#: includes/Admin/templates/analytics-tabs/overview.php:103
+#: includes/Admin/templates/analytics.php:146
+msgid "Activity Trends"
+msgstr "Tendances d'activité"
+
+#: includes/Admin/templates/analytics-locked.php:76
+msgid ""
+"Visualize topic and reply trends over time with interactive charts. Identify "
+"peak activity periods."
+msgstr ""
+"Visualisez l'évolution des sujets et des réponses au fil du temps grâce à "
+"des graphiques interactifs. Identifiez les périodes de forte activité."
+
+#: includes/Admin/templates/analytics-locked.php:84
+msgid "Resolution Tracking"
+msgstr "Suivi de la résolution"
+
+#: includes/Admin/templates/analytics-locked.php:85
+msgid ""
+"Monitor solution rates, unanswered topics, and closed discussions to ensure "
+"quality support."
+msgstr ""
+"Surveillez les taux de résolution, les sujets non résolus et les discussions "
+"clôturées afin de garantir un support de qualité."
+
+#: includes/Admin/templates/analytics-locked.php:93
+#: includes/Admin/templates/analytics-tabs/overview.php:285
+#: includes/Admin/templates/analytics.php:318
+msgid "User Engagement"
+msgstr "Engagement des utilisateurs"
+
+#: includes/Admin/templates/analytics-locked.php:94
+msgid ""
+"Track active users, new members, returning participants, and average posts "
+"per user."
+msgstr ""
+"Suivre les utilisateurs actifs, les nouveaux membres, les participants "
+"réguliers et le nombre moyen de messages par utilisateur."
+
+#: includes/Admin/templates/analytics-locked.php:102
+msgid "Top Topics & Forums"
+msgstr "Sujets et forums les plus populaires"
+
+#: includes/Admin/templates/analytics-locked.php:103
+msgid ""
+"Identify your most engaging content and busiest forums to understand what "
+"resonates with your community."
+msgstr ""
+"Identifiez vos contenus les plus engageants et vos forums les plus actifs "
+"pour comprendre ce qui trouve un écho auprès de votre communauté."
+
+#: includes/Admin/templates/analytics-locked.php:111
+#: includes/Admin/templates/analytics-tabs/contributors.php:108
+#: includes/Admin/templates/analytics-tabs/overview.php:244
+#: includes/Admin/templates/analytics.php:368
+msgid "Top Contributors"
+msgstr "Principaux contributeurs"
+
+#: includes/Admin/templates/analytics-locked.php:112
+msgid ""
+"Recognize your most active community members and reward their valuable "
+"contributions."
+msgstr ""
+"Mettez en valeur les membres les plus actifs de votre communauté et "
+"récompensez leurs précieuses contributions."
+
+#: includes/Admin/templates/analytics-locked.php:120
+msgid "Sneak Peek"
+msgstr "Aperçu"
+
+#: includes/Admin/templates/analytics-locked.php:121
+msgid "Here's what the Analytics dashboard looks like:"
+msgstr "Voici à quoi ressemble le tableau de bord Analytics :"
+
+#: includes/Admin/templates/analytics-locked.php:127
+#: includes/Admin/templates/analytics-tabs/views.php:470
+#: includes/Admin/templates/analytics.php:84
+msgid "Total Topics"
+msgstr "Nombre total de sujets"
+
+#: includes/Admin/templates/analytics-locked.php:131
+#: includes/Admin/templates/analytics-tabs/resolution.php:69
+msgid "Resolution Rate"
+msgstr "Taux de résolution"
+
+#: includes/Admin/templates/analytics-locked.php:135
+#: includes/Admin/templates/analytics-tabs/engagement.php:71
+#: includes/Admin/templates/analytics-tabs/engagement.php:444
+#: includes/Admin/templates/analytics-tabs/overview.php:301
+msgid "Active Users"
+msgstr "Utilisateurs actifs"
+
+#: includes/Admin/templates/analytics-locked.php:139
+msgid "Avg Replies"
+msgstr "Réponses moyennes"
+
+#: includes/Admin/templates/analytics-locked.php:152
+msgid "Upgrade to View"
+msgstr "Passez à la vue supérieure"
+
+#: includes/Admin/templates/analytics-locked.php:160
+msgid "Ready to Unlock Analytics?"
+msgstr "Prêt à débloquer les analyses ?"
+
+#: includes/Admin/templates/analytics-locked.php:161
+msgid ""
+"Upgrade to the Promax plan today and get access to powerful analytics, emoji "
+"reactions, real-time alerts, and more premium features."
+msgstr ""
+"Passez dès aujourd'hui à la formule Promax et accédez à des analyses "
+"puissantes, aux réactions emoji, aux alertes en temps réel et à bien "
+"d'autres fonctionnalités premium."
+
+#: includes/Admin/templates/analytics-locked.php:168
+msgid "Compare Plans"
+msgstr "Comparer les forfaits"
+
+#: includes/Admin/templates/analytics-locked.php:176
+msgid "More Promax Features"
+msgstr "Autres fonctionnalités Promax"
+
+#: includes/Admin/templates/analytics-locked.php:180
+msgid "Emoji Reactions"
+msgstr "Réactions en émoji"
+
+#: includes/Admin/templates/analytics-locked.php:184
+msgid "Real-Time Alerts"
+msgstr "Alertes en temps réel"
+
+#: includes/Admin/templates/analytics-locked.php:188
+msgid "Private Chat"
+msgstr "Discussion privée"
+
+#: includes/Admin/templates/analytics-locked.php:192
+msgid "Advanced Styling"
+msgstr "Style avancé"
+
+#: includes/Admin/templates/analytics-main.php:40
+#: includes/Admin/templates/analytics.php:49
+msgid "Last 7 Days"
+msgstr "7 derniers jours"
+
+#: includes/Admin/templates/analytics-main.php:41
+#: includes/Admin/templates/analytics-tabs/overview.php:286
+#: includes/Admin/templates/analytics.php:50
+msgid "Last 30 Days"
+msgstr "30 derniers jours"
+
+#: includes/Admin/templates/analytics-main.php:42
+#: includes/Admin/templates/analytics.php:51
+msgid "Last 90 Days"
+msgstr "90 derniers jours"
+
+#: includes/Admin/templates/analytics-main.php:43
+#: includes/Admin/templates/analytics.php:52
+msgid "Last Year"
+msgstr "L'année dernière"
+
+#: includes/Admin/templates/analytics-main.php:49
+#: includes/Admin/templates/analytics.php:58
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#: includes/Admin/templates/analytics-main.php:70
+msgid "Quick Stats"
+msgstr "Statistiques rapides"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:39
+msgid "Sunday"
+msgstr "Dimanche"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:40
+msgid "Monday"
+msgstr "Lundi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:41
+msgid "Tuesday"
+msgstr "Mardi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:42
+msgid "Wednesday"
+msgstr "Mercredi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:43
+msgid "Thursday"
+msgstr "Jeudi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:44
+msgid "Friday"
+msgstr "Vendredi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:45
+msgid "Saturday"
+msgstr "Samedi"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:49
+msgid "Sun"
+msgstr "Soleil"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:50
+msgid "Mon"
+msgstr "Lun"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:51
+msgid "Tue"
+msgstr "Mar"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:52
+msgid "Wed"
+msgstr "Épouser"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:53
+msgid "Thu"
+msgstr "Jeu"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:54
+msgid "Fri"
+msgstr "Ven"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:55
+msgid "Sat"
+msgstr "Assis"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:74
+msgid "Track posting activity, peak hours, and engagement patterns."
+msgstr ""
+"Suivre l'activité de publication, les heures de pointe et les tendances "
+"d'engagement."
+
+#: includes/Admin/templates/analytics-tabs/activity.php:86
+msgid "Today"
+msgstr "Aujourd'hui"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:107
+#: includes/Admin/templates/analytics-tabs/views.php:63
+msgid "This Week"
+msgstr "Cette semaine"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:140
+msgid "This Month"
+msgstr "Ce mois-ci"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:161
+msgid "Daily Avg"
+msgstr "Moyenne quotidienne"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:172
+#: includes/Admin/templates/analytics-tabs/engagement.php:268
+#: includes/Admin/templates/analytics-tabs/search.php:114
+msgid "Peak Hour"
+msgstr "Heure de pointe"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:173
+#: includes/Admin/templates/analytics-tabs/activity.php:184
+#: includes/Admin/templates/analytics-tabs/activity.php:190
+#: includes/Admin/templates/analytics-tabs/contributors.php:120
+#: includes/Admin/templates/analytics-tabs/contributors.php:144
+#: includes/Admin/templates/analytics-tabs/contributors.php:174
+#: includes/Admin/templates/analytics-tabs/overview.php:266
+msgid "posts"
+msgstr "messages"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:182
+msgid "Peak Hour:"
+msgstr "Heure de pointe :"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:188
+msgid "Busiest Day:"
+msgstr "Journée la plus chargée :"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:226
+msgid "Activity by Hour"
+msgstr "Activité par heure"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:235
+#, php-format
+msgid "Your forum is most active around %s"
+msgstr "Votre forum est le plus actif aux alentours de %s"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:248
+msgid "Activity by Day"
+msgstr "Activité par jour"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:257
+#, php-format
+msgid "%s sees the highest engagement"
+msgstr "%s enregistre le plus fort engagement"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:273
+msgid "Activity by Forum"
+msgstr "Activité du forum"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:275
+#: includes/Admin/templates/analytics-tabs/activity.php:324
+msgid "In selected period"
+msgstr "Au cours de la période sélectionnée"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:311
+msgid "No forum activity in this period."
+msgstr "Aucune activité sur le forum durant cette période."
+
+#: includes/Admin/templates/analytics-tabs/activity.php:322
+msgid "Most Active Users"
+msgstr "Utilisateurs les plus actifs"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:351
+#, php-format
+msgid "%d post"
+msgid_plural "%d posts"
+msgstr[0] "%d post"
+msgstr[1] "%d messages"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:365
+msgid "No user activity in this period."
+msgstr "Aucune activité utilisateur durant cette période."
+
+#: includes/Admin/templates/analytics-tabs/activity.php:379
+msgid "Activity Heatmap"
+msgstr "Carte thermique d'activité"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:381
+msgid "Darker colors indicate more activity"
+msgstr "Les couleurs plus foncées indiquent une activité plus importante."
+
+#: includes/Admin/templates/analytics-tabs/activity.php:430
+msgid "Less"
+msgstr "Moins"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:436
+msgid "More"
+msgstr "Plus"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:441
+msgid "Not enough data to generate heatmap."
+msgstr "Données insuffisantes pour générer une carte thermique."
+
+#: includes/Admin/templates/analytics-tabs/activity.php:452
+msgid "Recent Activity"
+msgstr "Activité récente"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:483
+msgid "replied to"
+msgstr "a répondu à"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:485
+msgid "created"
+msgstr "créé"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:500
+#: includes/Admin/templates/analytics-tabs/search.php:377
+#: includes/Admin/templates/analytics-tabs/views.php:435
+#: includes/Chat/Chat_AJAX.php:293 includes/Chat/Chat_AJAX.php:623
+#: includes/Chat/Chat_AJAX.php:773 includes/Chat/Chat_Assets.php:78
+#: includes/Chat/Chat_REST.php:293 includes/Chat/Chat_REST.php:440
+#: includes/Chat/Chat_REST.php:562
+msgid "ago"
+msgstr "il y a"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:513
+msgid "No Activity Yet"
+msgstr "Aucune activité pour le moment"
+
+#: includes/Admin/templates/analytics-tabs/activity.php:514
+msgid ""
+"Once users start creating topics and replies, activity will appear here."
+msgstr ""
+"Dès que les utilisateurs commenceront à créer des sujets et à y répondre, "
+"l'activité apparaîtra ici."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:40
+msgid "Recognize top contributors and track community growth."
+msgstr ""
+"Identifiez les meilleurs contributeurs et suivez la croissance de la "
+"communauté."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:51
+msgid "Total Contributors"
+msgstr "Nombre total de contributeurs"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:61
+msgid "New Contributors"
+msgstr "Nouveaux contributeurs"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:77
+msgid "Active This Period"
+msgstr "Actif pendant cette période"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:87
+msgid "Avg Posts/Contributor"
+msgstr "Nombre moyen de messages par contributeur"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:97
+#: includes/Admin/templates/analytics-tabs/contributors.php:286
+msgid "Problem Solvers"
+msgstr "Résolveurs de problèmes"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:199
+msgid "Full Leaderboard"
+msgstr "Classement complet"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:201
+msgid "contributors"
+msgstr "contributeurs"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:208
+msgid "Contributor"
+msgstr "Donateur"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:211
+#: includes/Admin/templates/analytics-tabs/overview.php:137
+#: includes/Admin/templates/analytics-tabs/resolution.php:120
+#: includes/Admin/templates/analytics-tabs/resolution.php:216
+#: includes/Admin/templates/analytics-tabs/resolution.php:385
+#: includes/Admin/templates/analytics.php:180
+msgid "Solved"
+msgstr "Résolu"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:212
+#: includes/Admin/templates/analytics-tabs/engagement.php:400
+#: includes/Admin/templates/analytics-tabs/search.php:278
+msgid "Total"
+msgstr "Total"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:238
+msgid "No contributor data available yet."
+msgstr "Aucune donnée de contributeur disponible pour le moment."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:252
+msgid "Newest Members"
+msgstr "Nouveaux membres"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:254
+msgid "Recently joined"
+msgstr "J'ai récemment rejoint"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:269
+#: includes/Admin/templates/analytics-tabs/contributors.php:369
+#, php-format
+msgid "Joined %s ago"
+msgstr "Inscrit il y a %s"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:319
+msgid "Contribution Activity"
+msgstr "Activité de contribution"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:328
+#: includes/Admin/templates/analytics-tabs/contributors.php:420
+msgid "Posts"
+msgstr "Messages"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:338
+msgid "No contribution activity data available for the selected period."
+msgstr ""
+"Aucune donnée relative aux contributions n'est disponible pour la période "
+"sélectionnée."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:339
+msgid ""
+"Activity will be tracked as users create topics and replies in your forum."
+msgstr ""
+"L'activité sera suivie lorsque les utilisateurs créeront des sujets et y "
+"répondront sur votre forum."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:350
+msgid "Recent Contributors"
+msgstr "Contributeurs récents"
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:378
+msgid "No new contributors in this period."
+msgstr "Aucun nouveau contributeur durant cette période."
+
+#: includes/Admin/templates/analytics-tabs/contributors.php:391
+msgid "Community Insights"
+msgstr "Perspectives de la communauté"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:37
+msgid "Understand user engagement patterns and retention metrics."
+msgstr ""
+"Comprendre les tendances d'engagement des utilisateurs et les indicateurs de "
+"fidélisation."
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:58
+msgid "Engagement Score"
+msgstr "Score d'engagement"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:73
+#: includes/Admin/templates/analytics-tabs/engagement.php:94
+msgid "Last 30 days"
+msgstr "30 derniers jours"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:82
+msgid "Retention Rate"
+msgstr "Taux de rétention"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:92
+#: includes/Admin/templates/analytics-tabs/engagement.php:445
+#: includes/Admin/templates/analytics-tabs/overview.php:310
+msgid "New Users"
+msgstr "Nouveaux utilisateurs"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:103
+#: includes/Admin/templates/analytics-tabs/overview.php:328
+#: includes/Admin/templates/analytics.php:356
+msgid "Returning Users"
+msgstr "Utilisateurs réguliers"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:118
+msgid "User Activity Trend"
+msgstr "Tendances d'activité des utilisateurs"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:123
+msgid "Active"
+msgstr "Actif"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:127
+msgid "New"
+msgstr "Nouveau"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:136
+msgid "Not enough data to show user growth trend."
+msgstr ""
+"Données insuffisantes pour dégager une tendance à la croissance du nombre "
+"d'utilisateurs."
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:147
+msgid "User Segments"
+msgstr "Segments d'utilisateurs"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:149
+msgid "active"
+msgstr "actif"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:160
+#: includes/Admin/templates/analytics-tabs/engagement.php:441
+msgid "Power Users"
+msgstr "Utilisateurs avancés"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:161
+msgid "10+ posts/month"
+msgstr "Plus de 10 publications par mois"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:169
+#: includes/Admin/templates/analytics-tabs/engagement.php:442
+msgid "Regular Users"
+msgstr "Utilisateurs réguliers"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:170
+msgid "3-9 posts/month"
+msgstr "3 à 9 publications par mois"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:178
+#: includes/Admin/templates/analytics-tabs/engagement.php:443
+msgid "Casual Users"
+msgstr "Utilisateurs occasionnels"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:179
+msgid "1-2 posts/month"
+msgstr "1 à 2 publications par mois"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:187
+msgid "Dormant"
+msgstr "Dormant"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:188
+msgid "Inactive 30+ days"
+msgstr "Inactif depuis plus de 30 jours"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:202
+msgid "Retention Analysis"
+msgstr "Analyse de la rétention"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:217
+msgid "Retained"
+msgstr "Retenu"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:224
+msgid "Excellent! Over half of your users return to contribute."
+msgstr ""
+"Excellent ! Plus de la moitié de vos utilisateurs reviennent contribuer."
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:229
+msgid "Moderate retention. Consider strategies to boost engagement."
+msgstr ""
+"Rétention modérée. Envisager des stratégies pour stimuler l'engagement."
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:234
+msgid "Low retention. Focus on user experience and reminders."
+msgstr ""
+"Faible taux de rétention. Privilégiez l'expérience utilisateur et les "
+"rappels."
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:239
+msgid "Quick Tips"
+msgstr "Conseils rapides"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:241
+msgid "Email notifications for replies"
+msgstr "Notifications par e-mail pour les réponses"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:242
+msgid "Reward active contributors"
+msgstr "Récompenser les contributeurs actifs"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:243
+msgid "Respond quickly to topics"
+msgstr "Répondez rapidement aux sujets"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:260
+msgid "Peak Activity Times"
+msgstr "Périodes de pointe"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:280
+msgid "Peak Day"
+msgstr "Journée de pointe"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:286
+msgid "Hourly Distribution"
+msgstr "Distribution horaire"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:310
+msgid "Activity Breakdown"
+msgstr "Décomposition de l'activité"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:332
+msgid "Reply Ratio:"
+msgstr "Taux de réponse :"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:345
+msgid "Most Engaged Users"
+msgstr "Utilisateurs les plus engagés"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:362
+#: includes/Admin/templates/analytics-tabs/overview.php:225
+#: includes/Admin/templates/analytics-tabs/views.php:384
+msgid "topics"
+msgstr "sujets"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:363
+#: includes/Admin/templates/analytics-tabs/overview.php:187
+msgid "replies"
+msgstr "réponses"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:395
+#: includes/Admin/templates/analytics-tabs/overview.php:47
+msgid "Forums"
+msgstr "Forums"
+
+#: includes/Admin/templates/analytics-tabs/engagement.php:414
+msgid "Engagement Insights"
+msgstr "Analyses de l'engagement"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:35
+msgid "Get a snapshot of your forum's performance at a glance."
+msgstr "Obtenez un aperçu rapide des performances de votre forum."
+
+#: includes/Admin/templates/analytics-tabs/overview.php:80
+msgid "Users"
+msgstr "Utilisateurs"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:126
+msgid "Resolution Status"
+msgstr "État de résolution"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:142
+#: includes/Admin/templates/analytics-tabs/resolution.php:221
+#: includes/Admin/templates/analytics.php:192
+msgid "Open"
+msgstr "Ouvrir"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:152
+#: includes/Admin/templates/analytics-tabs/resolution.php:231
+#: includes/Admin/templates/analytics.php:198
+msgid "No Replies"
+msgstr "Aucune réponse"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:168
+msgid "Popular Topics"
+msgstr "Sujets populaires"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:171
+#: includes/Admin/templates/analytics-tabs/overview.php:209
+#: includes/Admin/templates/analytics-tabs/overview.php:247
+#: includes/Admin/templates/analytics.php:215
+#: includes/Admin/templates/analytics.php:268
+msgid "View All"
+msgstr "Afficher tout"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:195
+msgid "No topics yet. Create your first topic!"
+msgstr "Aucun sujet pour l'instant. Créez votre premier sujet !"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:206
+msgid "Active Forums"
+msgstr "Forums actifs"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:233
+#: includes/Admin/templates/analytics.php:304
+msgid "No forums found."
+msgstr "Aucun forum trouvé."
+
+#: includes/Admin/templates/analytics-tabs/overview.php:273
+msgid "No contributors yet."
+msgstr "Aucun contributeur pour le moment."
+
+#: includes/Admin/templates/analytics-tabs/overview.php:289
+msgid "View Details"
+msgstr "Voir les détails"
+
+#: includes/Admin/templates/analytics-tabs/overview.php:319
+#: includes/Admin/templates/analytics.php:347
+msgid "Avg Posts/User"
+msgstr "Nombre moyen de messages par utilisateur"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:35
+msgid "Track how effectively topics are being resolved in your forum."
+msgstr ""
+"Suivez l'efficacité avec laquelle les sujets sont résolus dans votre forum."
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:56
+msgid "Forum Health"
+msgstr "Forum Santé"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:79
+msgid "Avg Response"
+msgstr "Réponse moyenne"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:89
+msgid "Need Replies"
+msgstr "Besoin de réponses"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:99
+msgid "Open Topics"
+msgstr "Sujets ouverts"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:115
+msgid "Resolution Activity"
+msgstr "Activité de résolution"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:124
+#: includes/Admin/templates/analytics-tabs/resolution.php:386
+msgid "New Topics"
+msgstr "Nouveaux sujets"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:133
+msgid "Not enough data to show trend."
+msgstr "Données insuffisantes pour dégager une tendance."
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:144
+msgid "Topics Needing Attention"
+msgstr "Sujets nécessitant une attention particulière"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:190
+msgid "All Caught Up!"
+msgstr "Tout est rattrapé !"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:191
+msgid "Every topic has at least one response. Great job!"
+msgstr "Chaque sujet a reçu au moins une réponse. Bravo !"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:205
+msgid "Topic Status"
+msgstr "État du sujet"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:244
+msgid "Resolution Speed"
+msgstr "Vitesse de résolution"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:252
+msgid "Within 1 Hour"
+msgstr "En moins d'une heure"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:260
+msgid "Within 24 Hours"
+msgstr "Dans les 24 heures"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:268
+msgid "Within a Week"
+msgstr "Dans une semaine"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:276
+msgid "Over a Week"
+msgstr "Plus d'une semaine"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:292
+msgid "Top Problem Solvers"
+msgstr "Les meilleurs résolveurs de problèmes"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:324
+msgid "By Forum"
+msgstr "Par Forum"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:341
+msgid "solved"
+msgstr "résolu"
+
+#: includes/Admin/templates/analytics-tabs/resolution.php:357
+msgid "Resolution Insights"
+msgstr "Perspectives de résolution"
+
+#: includes/Admin/templates/analytics-tabs/search.php:45
+msgid "Discover what users are searching for and optimize your content."
+msgstr ""
+"Découvrez ce que les utilisateurs recherchent et optimisez votre contenu."
+
+#: includes/Admin/templates/analytics-tabs/search.php:53
+msgid "Search Analytics Initialized"
+msgstr "Analyse de recherche initialisée"
+
+#: includes/Admin/templates/analytics-tabs/search.php:54
+msgid ""
+"The search analytics table has been created. Search data will be collected "
+"as users search in your forum. Check back later to see search patterns and "
+"trends."
+msgstr ""
+"Le tableau d'analyse des recherches a été créé. Les données de recherche "
+"seront collectées au fur et à mesure que les utilisateurs effectueront des "
+"recherches sur votre forum. Revenez plus tard pour consulter les tendances "
+"et les habitudes de recherche."
+
+#: includes/Admin/templates/analytics-tabs/search.php:67
+#: includes/Admin/templates/analytics-tabs/search.php:400
+msgid "Total Searches"
+msgstr "Nombre total de recherches"
+
+#: includes/Admin/templates/analytics-tabs/search.php:71
+msgid "per day"
+msgstr "par jour"
+
+#: includes/Admin/templates/analytics-tabs/search.php:81
+msgid "Success Rate"
+msgstr "Taux de réussite"
+
+#: includes/Admin/templates/analytics-tabs/search.php:94
+msgid "Unique Terms"
+msgstr "Conditions uniques"
+
+#: includes/Admin/templates/analytics-tabs/search.php:104
+msgid "Failed Queries"
+msgstr "Requêtes ayant échoué"
+
+#: includes/Admin/templates/analytics-tabs/search.php:128
+msgid "Top Search Terms"
+msgstr "Principaux termes de recherche"
+
+#: includes/Admin/templates/analytics-tabs/search.php:130
+msgid "terms"
+msgstr "termes"
+
+#: includes/Admin/templates/analytics-tabs/search.php:149
+msgid "Success rate"
+msgstr "Taux de réussite"
+
+#: includes/Admin/templates/analytics-tabs/search.php:164
+msgid ""
+"No search data available yet. Search terms will appear here as users search "
+"in your forum."
+msgstr ""
+"Aucune donnée de recherche disponible pour le moment. Les termes de "
+"recherche apparaîtront ici lorsque les utilisateurs effectueront des "
+"recherches sur votre forum."
+
+#: includes/Admin/templates/analytics-tabs/search.php:176
+msgid "Trending Searches"
+msgstr "Recherches populaires"
+
+#: includes/Admin/templates/analytics-tabs/search.php:178
+msgid "Growing in popularity"
+msgstr "De plus en plus populaire"
+
+#: includes/Admin/templates/analytics-tabs/search.php:208
+msgid "Search Cloud"
+msgstr "Cloud de recherche"
+
+#: includes/Admin/templates/analytics-tabs/search.php:223
+msgid "searches"
+msgstr "recherches"
+
+#: includes/Admin/templates/analytics-tabs/search.php:237
+msgid "Content Opportunities"
+msgstr "Opportunités de contenu"
+
+#: includes/Admin/templates/analytics-tabs/search.php:239
+msgid "Searches with no results"
+msgstr "Recherches sans résultat"
+
+#: includes/Admin/templates/analytics-tabs/search.php:253
+msgid ""
+"Create topics or documentation for these searches to improve user experience "
+"and reduce failed queries."
+msgstr ""
+"Créez des rubriques ou une documentation pour ces recherches afin "
+"d'améliorer l'expérience utilisateur et de réduire le nombre de requêtes "
+"infructueuses."
+
+#: includes/Admin/templates/analytics-tabs/search.php:258
+msgid "Excellent! All searches are finding results."
+msgstr "Excellent ! Toutes les recherches donnent des résultats."
+
+#: includes/Admin/templates/analytics-tabs/search.php:273
+msgid "Search Activity"
+msgstr "Activité de recherche"
+
+#: includes/Admin/templates/analytics-tabs/search.php:282
+#: includes/Admin/templates/analytics-tabs/search.php:401
+msgid "Successful"
+msgstr "Réussi"
+
+#: includes/Admin/templates/analytics-tabs/search.php:291
+msgid "Search trend data will appear here once users start searching."
+msgstr ""
+"Les données relatives aux tendances de recherche apparaîtront ici une fois "
+"que les utilisateurs auront commencé à effectuer des recherches."
+
+#: includes/Admin/templates/analytics-tabs/search.php:302
+msgid "Search Activity by Hour"
+msgstr "Activité de recherche par heure"
+
+#: includes/Admin/templates/analytics-tabs/search.php:310
+msgid "Peak hour data will appear here once users start searching."
+msgstr ""
+"Les données relatives aux heures de pointe apparaîtront ici dès que les "
+"utilisateurs commenceront leurs recherches."
+
+#: includes/Admin/templates/analytics-tabs/search.php:323
+msgid "Actionable Insights"
+msgstr "Informations exploitables"
+
+#: includes/Admin/templates/analytics-tabs/search.php:345
+msgid "Recent Searches"
+msgstr "Recherches récentes"
+
+#: includes/Admin/templates/analytics-tabs/search.php:351
+msgid "Search Term"
+msgstr "Terme de recherche"
+
+#: includes/Admin/templates/analytics-tabs/search.php:352
+msgid "Results"
+msgstr "Résultats"
+
+#: includes/Admin/templates/analytics-tabs/search.php:353
+msgid "User"
+msgstr "Utilisateur"
+
+#: includes/Admin/templates/analytics-tabs/search.php:354
+msgid "Time"
+msgstr "Temps"
+
+#: includes/Admin/templates/analytics-tabs/search.php:363
+msgid "found"
+msgstr "trouvé"
+
+#: includes/Admin/templates/analytics-tabs/search.php:365
+msgid "No results"
+msgstr "Aucun résultat"
+
+#: includes/Admin/templates/analytics-tabs/search.php:374
+msgid "Guest"
+msgstr "Invité"
+
+#: includes/Admin/templates/analytics-tabs/search.php:402
+msgid "Searches"
+msgstr "Recherches"
+
+#: includes/Admin/templates/analytics-tabs/views.php:42
+msgid "Analyze topic popularity and discover your most viewed content."
+msgstr ""
+"Analysez la popularité de vos sujets et découvrez vos contenus les plus "
+"consultés."
+
+#: includes/Admin/templates/analytics-tabs/views.php:53
+msgid "Total Views"
+msgstr "Nombre total de vues"
+
+#: includes/Admin/templates/analytics-tabs/views.php:79
+#: includes/Admin/templates/analytics-tabs/views.php:488
+msgid "Avg Views/Topic"
+msgstr "Vues moyennes par sujet"
+
+#: includes/Admin/templates/analytics-tabs/views.php:89
+msgid "Views/Day"
+msgstr "Vues/jour"
+
+#: includes/Admin/templates/analytics-tabs/views.php:99
+msgid "Viewed Topics"
+msgstr "Sujets consultés"
+
+#: includes/Admin/templates/analytics-tabs/views.php:121
+msgid "Top Performer"
+msgstr "Meilleur performeur"
+
+#: includes/Admin/templates/analytics-tabs/views.php:152
+msgid "Most Viewed Topics"
+msgstr "Sujets les plus consultés"
+
+#: includes/Admin/templates/analytics-tabs/views.php:154
+msgid "Top 15"
+msgstr "Top 15"
+
+#: includes/Admin/templates/analytics-tabs/views.php:161
+#: includes/Admin/templates/analytics.php:223
+msgid "Topic"
+msgstr "Sujet"
+
+#: includes/Admin/templates/analytics-tabs/views.php:228
+msgid ""
+"No view data available yet. Views will be tracked as users visit topics."
+msgstr ""
+"Aucune donnée de consultation disponible pour le moment. Le nombre de "
+"consultations sera suivi au fur et à mesure que les utilisateurs visiteront "
+"les sujets."
+
+#: includes/Admin/templates/analytics-tabs/views.php:230
+msgid "View Topics"
+msgstr "Afficher les sujets"
+
+#: includes/Admin/templates/analytics-tabs/views.php:242
+msgid "Views Distribution by Forum"
+msgstr "Répartition des vues par forum"
+
+#: includes/Admin/templates/analytics-tabs/views.php:260
+msgid "Trending This Week"
+msgstr "Les tendances de la semaine"
+
+#: includes/Admin/templates/analytics-tabs/views.php:262
+msgid "Hot"
+msgstr "Chaud"
+
+#: includes/Admin/templates/analytics-tabs/views.php:297
+msgid "No trending topics this week yet."
+msgstr "Aucun sujet tendance cette semaine pour le moment."
+
+#: includes/Admin/templates/analytics-tabs/views.php:308
+msgid "Engagement Opportunities"
+msgstr "Opportunités d'engagement"
+
+#: includes/Admin/templates/analytics-tabs/views.php:310
+msgid "Optimize"
+msgstr "Optimiser"
+
+#: includes/Admin/templates/analytics-tabs/views.php:315
+msgid "These topics are getting views but need more replies:"
+msgstr "Ces sujets génèrent des vues mais nécessitent davantage de réponses :"
+
+#: includes/Admin/templates/analytics-tabs/views.php:350
+msgid "Your topics have healthy engagement levels!"
+msgstr "Vos sujets suscitent un bon engagement !"
+
+#: includes/Admin/templates/analytics-tabs/views.php:364
+msgid "Views by Forum"
+msgstr "Avis du forum"
+
+#: includes/Admin/templates/analytics-tabs/views.php:389
+msgid "avg"
+msgstr "moyenne"
+
+#: includes/Admin/templates/analytics-tabs/views.php:405
+msgid "No forum view data available."
+msgstr "Aucune donnée de consultation du forum disponible."
+
+#: includes/Admin/templates/analytics-tabs/views.php:416
+msgid "Need Attention"
+msgstr "Besoin d'attention"
+
+#: includes/Admin/templates/analytics-tabs/views.php:418
+msgid "Low Views"
+msgstr "Vues basses"
+
+#: includes/Admin/templates/analytics-tabs/views.php:439
+msgid "views"
+msgstr "vues"
+
+#: includes/Admin/templates/analytics-tabs/views.php:450
+msgid ""
+"Consider promoting these topics or improving their titles for better "
+"visibility."
+msgstr ""
+"Pensez à promouvoir ces sujets ou à améliorer leurs titres pour une "
+"meilleure visibilité."
+
+#: includes/Admin/templates/analytics-tabs/views.php:455
+msgid "Great! All recent topics are getting good views."
+msgstr "Super ! Tous les sujets récents obtiennent de bonnes vues."
+
+#: includes/Admin/templates/analytics-tabs/views.php:479
+msgid "Topics With Views"
+msgstr "Sujets avec des opinions"
+
+#: includes/Admin/templates/analytics-tabs/views.php:497
+msgid "Daily View Rate"
+msgstr "Taux de consultation quotidien"
+
+#: includes/Admin/templates/analytics.php:43
+msgid "Track your forum performance with actionable insights"
+msgstr ""
+"Suivez les performances de votre forum grâce à des informations exploitables."
+
+#: includes/Admin/templates/analytics.php:73
+msgid "Total Forums"
+msgstr "Forums totaux"
+
+#: includes/Admin/templates/analytics.php:95
+msgid "Total Replies"
+msgstr "Nombre total de réponses"
+
+#: includes/Admin/templates/analytics.php:106
+msgid "Total Users"
+msgstr "Nombre total d'utilisateurs"
+
+#: includes/Admin/templates/analytics.php:117
+msgid "Solved Topics"
+msgstr "Sujets résolus"
+
+#: includes/Admin/templates/analytics.php:131
+msgid "Avg Replies/Topic"
+msgstr "Nombre moyen de réponses par sujet"
+
+#: includes/Admin/templates/analytics.php:169
+msgid "Topic Resolution Status"
+msgstr "État de la résolution du sujet"
+
+#: includes/Admin/templates/analytics.php:212
+msgid "Top Topics by Engagement"
+msgstr "Sujets les plus populaires selon l'engagement"
+
+#: includes/Admin/templates/analytics.php:224
+msgid "Forum"
+msgstr "Forum"
+
+#: includes/Admin/templates/analytics.php:236
+#, php-format
+msgid "by %s"
+msgstr "par %s"
+
+#: includes/Admin/templates/analytics.php:254
+msgid "No topics found with engagement data."
+msgstr "Aucun sujet ne présente de données d'engagement."
+
+#: includes/Admin/templates/analytics.php:265
+msgid "Top Forums by Activity"
+msgstr "Principaux forums par activité"
+
+#: includes/Admin/templates/analytics.php:329
+msgid "Active Users (30d)"
+msgstr "Utilisateurs actifs (30j)"
+
+#: includes/Admin/templates/analytics.php:338
+msgid "New Users (30d)"
+msgstr "Nouveaux utilisateurs (30j)"
+
+#: includes/Admin/templates/analytics.php:410
+msgid "No contributors found."
+msgstr "Aucun contributeur trouvé."
+
+#: includes/Admin/templates/analytics.php:421
+msgid "Quick Insights"
+msgstr "Aperçu rapide"
+
+#: includes/Admin/templates/analytics.php:432
+#, php-format
+msgid ""
+"%s%% of topics have no replies. Consider engaging more with unanswered "
+"questions."
+msgstr ""
+"%s%% des sujets n'ont reçu aucune réponse. N'hésitez pas à interagir "
+"davantage avec les questions restées sans réponse."
+
+#: includes/Admin/templates/analytics.php:446
+#, php-format
+msgid "Great job! %s%% resolution rate shows strong community support."
+msgstr ""
+"Excellent travail ! Le taux de résolution de %s%% témoigne d'un fort soutien "
+"de la communauté."
+
+#: includes/Admin/templates/analytics.php:460
+#, php-format
+msgid "%s users actively participated in the last 30 days."
+msgstr ""
+"%s utilisateurs ont participé activement au cours des 30 derniers jours."
+
+#: includes/Admin/templates/analytics.php:472
+msgid ""
+"Average replies per topic is low. Consider promoting discussions or sending "
+"engagement reminders."
+msgstr ""
+"Le nombre moyen de réponses par sujet est faible. Envisagez de promouvoir "
+"les discussions ou d'envoyer des rappels pour engager la conversation."
+
+#: includes/Admin/templates/analytics.php:481
+msgid "Your forum is running smoothly. Keep up the great work!"
+msgstr "Votre forum fonctionne parfaitement. Continuez comme ça !"
+
+#: includes/Chat/Chat.php:279 includes/Chat/Chat.php:281
+#: includes/Chat/Chat_Settings.php:59
+msgid "Support Team"
+msgstr "Équipe de soutien"
+
+#: includes/Chat/Chat_AJAX.php:68 includes/Chat/Chat_REST.php:209
+msgid "You must be logged in to use chat."
+msgstr "Vous devez être connecté pour utiliser le chat."
+
+#: includes/Chat/Chat_AJAX.php:75
+msgid "Security check failed."
+msgstr "Le contrôle de sécurité a échoué."
+
+#: includes/Chat/Chat_AJAX.php:102 includes/Chat/Chat_REST.php:325
+msgid "Invalid recipient."
+msgstr "Destinataire invalide."
+
+#: includes/Chat/Chat_AJAX.php:108 includes/Chat/Chat_REST.php:329
+msgid "Message cannot be empty."
+msgstr "Le message ne peut pas être vide."
+
+#: includes/Chat/Chat_AJAX.php:116 includes/Chat/Chat_REST.php:333
+msgid "You cannot send a message to yourself."
+msgstr "Vous ne pouvez pas vous envoyer un message à vous-même."
+
+#: includes/Chat/Chat_AJAX.php:158 includes/Chat/Chat_REST.php:353
+msgid "Failed to send message."
+msgstr "Échec de l'envoi du message."
+
+#: includes/Chat/Chat_AJAX.php:189 includes/Chat/Chat_Assets.php:77
+#: includes/Chat/Chat_REST.php:372
+msgid "Just now"
+msgstr "Tout à l' heure"
+
+#: includes/Chat/Chat_AJAX.php:211 includes/Chat/Chat_AJAX.php:495
+#: includes/Chat/Chat_AJAX.php:700
+msgid "Invalid user."
+msgstr "Utilisateur invalide."
+
+#: includes/Chat/Chat_AJAX.php:274 includes/Chat/Chat_AJAX.php:282
+#: includes/Chat/Chat_AJAX.php:751 includes/Chat/Chat_AJAX.php:762
+#: includes/Chat/Chat_REST.php:271 includes/Chat/Chat_REST.php:282
+#: includes/Chat/Chat_REST.php:540 includes/Chat/Chat_REST.php:551
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: includes/Chat/Chat_AJAX.php:328 includes/Chat/Chat_AJAX.php:650
+msgid "Invalid message."
+msgstr "Message invalide."
+
+#: includes/Chat/Chat_AJAX.php:345 includes/Chat/Chat_AJAX.php:663
+#: includes/Chat/Chat_REST.php:621 includes/Chat/Chat_REST.php:671
+msgid "Message not found."
+msgstr "Message introuvable."
+
+#: includes/Chat/Chat_AJAX.php:350 includes/Chat/Chat_REST.php:625
+msgid "You cannot love your own message."
+msgstr "On ne peut pas aimer son propre message."
+
+#: includes/Chat/Chat_AJAX.php:401 includes/Chat/Chat_REST.php:697
+msgid "File uploads are disabled."
+msgstr "Le téléchargement de fichiers est désactivé."
+
+#: includes/Chat/Chat_AJAX.php:406 includes/Chat/Chat_REST.php:701
+msgid "No file uploaded."
+msgstr "Aucun fichier téléchargé."
+
+#. translators: %s: Maximum file size
+#: includes/Chat/Chat_AJAX.php:419 includes/Chat/Chat_REST.php:709
+#, php-format
+msgid "File size exceeds the maximum allowed size of %s."
+msgstr "La taille du fichier dépasse la taille maximale autorisée de %s."
+
+#. translators: %s: Allowed file types
+#: includes/Chat/Chat_AJAX.php:437 includes/Chat/Chat_REST.php:718
+#, php-format
+msgid "File type not allowed. Allowed types: %s"
+msgstr "Type de fichier non autorisé. Types autorisés : %s"
+
+#: includes/Chat/Chat_AJAX.php:668
+msgid "Permission denied."
+msgstr "Accès refusé."
+
+#: includes/Chat/Chat_Assets.php:80
+msgid "No messages yet."
+msgstr "Aucun message pour l'instant."
+
+#: includes/Chat/Chat_Assets.php:81
+msgid "No conversations yet."
+msgstr "Aucune conversation pour l'instant."
+
+#: includes/Chat/Chat_Assets.php:82 includes/sociallogin/SocialLogin.php:187
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+#: includes/Chat/Chat_Assets.php:83
+msgid "Error loading content."
+msgstr "Erreur lors du chargement du contenu."
+
+#: includes/Chat/Chat_Assets.php:84
+msgid "Error sending message."
+msgstr "Erreur lors de l'envoi du message."
+
+#: includes/Chat/Chat_Assets.php:85
+msgid "Are you sure you want to delete this message?"
+msgstr "Êtes-vous sûr de vouloir supprimer ce message ?"
+
+#: includes/Chat/Chat_Assets.php:86 includes/Chat/Chat_Hover.php:147
+msgid "Message"
+msgstr "Message"
+
+#: includes/Chat/Chat_Assets.php:87 includes/Chat/Chat_UI.php:139
+msgid "Replying to"
+msgstr "En réponse à"
+
+#: includes/Chat/Chat_Assets.php:88
+msgid "Attachments"
+msgstr "Pièces jointes"
+
+#: includes/Chat/Chat_Assets.php:89
+msgid "Load more"
+msgstr "Charger plus"
+
+#: includes/Chat/Chat_Assets.php:90 includes/Frontend/Emoji_Handler.php:93
+msgid "Love"
+msgstr "Amour"
+
+#: includes/Chat/Chat_Assets.php:91
+msgid "Unlike"
+msgstr "Contrairement à"
+
+#: includes/Chat/Chat_Assets.php:92
+msgid "File is too large."
+msgstr "Le fichier est trop volumineux."
+
+#: includes/Chat/Chat_Assets.php:93
+msgid "Invalid file type."
+msgstr "Type de fichier invalide."
+
+#: includes/Chat/Chat_Assets.php:94
+msgid "Delete message"
+msgstr "Supprimer le message"
+
+#: includes/Chat/Chat_Hover.php:145
+msgid "Contributions"
+msgstr "Contributions"
+
+#: includes/Chat/Chat_Profile.php:60
+msgid "Your Messages"
+msgstr "Vos messages"
+
+#: includes/Chat/Chat_Profile.php:61
+msgid "View and manage your recent conversations."
+msgstr "Consultez et gérez vos conversations récentes."
+
+#: includes/Chat/Chat_Profile.php:65
+msgid "View All Chats"
+msgstr "Voir toutes les conversations"
+
+#: includes/Chat/Chat_Profile.php:75
+msgid "Loading your conversations..."
+msgstr "Chargement de vos conversations..."
+
+#: includes/Chat/Chat_Profile.php:81
+msgid "Load More"
+msgstr "Charger plus"
+
+#: includes/Chat/Chat_REST.php:675
+msgid "You cannot delete this message."
+msgstr "Vous ne pouvez pas supprimer ce message."
+
+#: includes/Chat/Chat_Settings.php:40
+msgid "Chat Styling"
+msgstr "Style de chat"
+
+#: includes/Chat/Chat_Settings.php:46
+msgid "Enable Chat"
+msgstr "Activer le chat"
+
+#: includes/Chat/Chat_Settings.php:52
+msgid "Enable Chat Assistants"
+msgstr "Activer les assistants de chat"
+
+#: includes/Chat/Chat_Settings.php:58
+msgid "Assistants Label"
+msgstr "Étiquette des assistants"
+
+#: includes/Chat/Chat_Settings.php:65
+msgid "Select Assistants"
+msgstr "Sélectionner les assistants"
+
+#: includes/Chat/Chat_Settings.php:68
+msgid "Select users"
+msgstr "Sélectionner les utilisateurs"
+
+#: includes/Chat/Chat_Settings.php:74
+msgid "Enable File Uploads"
+msgstr "Activer le téléchargement de fichiers"
+
+#: includes/Chat/Chat_Settings.php:80
+msgid "Enable Emoji Picker"
+msgstr "Activer le sélecteur d'émojis"
+
+#: includes/Chat/Chat_Settings.php:86
+msgid "Max File Size (MB)"
+msgstr "Taille maximale du fichier (Mo)"
+
+#: includes/Chat/Chat_Settings.php:93
+msgid "Your Bubble Color"
+msgstr "La couleur de votre bulle"
+
+#: includes/Chat/Chat_Settings.php:99
+msgid "Others Bubble Color"
+msgstr "Autres couleurs de bulles"
+
+#: includes/Chat/Chat_Settings.php:105
+msgid "Others Text Color"
+msgstr "Autres couleurs de texte"
+
+#: includes/Chat/Chat_UI.php:50 includes/Chat/Chat_UI.php:76
+msgid "Messages"
+msgstr "Messages"
+
+#: includes/Chat/Chat_UI.php:53 includes/Chat/Chat_UI.php:79
+#: includes/Chat/Chat_UI.php:117
+msgid "Close chat"
+msgstr "Fermer la conversation"
+
+#: includes/Chat/Chat_UI.php:93
+msgid "Login Required"
+msgstr "Connexion requise"
+
+#: includes/Chat/Chat_UI.php:94
+msgid "Please log in to start chatting"
+msgstr "Veuillez vous connecter pour commencer à discuter."
+
+#: includes/Chat/Chat_UI.php:96
+msgid "Log In"
+msgstr "Se connecter"
+
+#: includes/Chat/Chat_UI.php:106
+msgid "Back to conversations"
+msgstr "Retour aux conversations"
+
+#: includes/Chat/Chat_UI.php:130
+msgid "Loading messages..."
+msgstr "Chargement des messages..."
+
+#: includes/Chat/Chat_UI.php:145
+msgid "Cancel reply"
+msgstr "Annuler la réponse"
+
+#: includes/Chat/Chat_UI.php:168
+msgid "Cancel upload"
+msgstr "Annuler le téléchargement"
+
+#: includes/Chat/Chat_UI.php:180
+msgid "Attach file"
+msgstr "Joindre un fichier"
+
+#: includes/Chat/Chat_UI.php:193
+msgid "Type a message..."
+msgstr "Saisissez un message..."
+
+#: includes/Chat/Chat_UI.php:197
+msgid "Add emoji"
+msgstr "Ajouter un emoji"
+
+#: includes/Chat/Chat_UI.php:210
+msgid "Send message"
+msgstr "Envoyer un message"
+
+#: includes/Chat/Chat_UI.php:234
+msgid "Open chat"
+msgstr "Ouvrir le chat"
+
+#: includes/Frontend/Assets.php:62
+#, php-format
+msgid "See %d new topics"
+msgstr "Voir %d nouveaux sujets"
+
+#: includes/Frontend/Emoji_Handler.php:53
+#: includes/Frontend/Emoji_Handler.php:58
+#: includes/Frontend/Emoji_Handler.php:60
+#: includes/Frontend/Emoji_Handler.php:64
+#: includes/Frontend/Emoji_Handler.php:67
+#: includes/Frontend/Emoji_Handler.php:69
+#: includes/Frontend/Emoji_Handler.php:75
+msgid "React"
+msgstr "Réagir"
+
+#: includes/Frontend/Emoji_Handler.php:91
+msgid "Like"
+msgstr "Comme"
+
+#: includes/Frontend/Emoji_Handler.php:92
+msgid "Dislike"
+msgstr "Aversion"
+
+#: includes/Frontend/Emoji_Handler.php:94
+msgid "Haha"
+msgstr "Haha"
+
+#: includes/Frontend/Emoji_Handler.php:95
+msgid "Wow"
+msgstr "Ouah"
+
+#: includes/Frontend/Emoji_Handler.php:96
+msgid "Sad"
+msgstr "Triste"
+
+#: includes/Frontend/Emoji_Handler.php:97
+msgid "Angry"
+msgstr "En colère"
+
+#: includes/Frontend/Frontend_Actions.php:416
+#: includes/Frontend/Frontend_Actions.php:417
+msgid "Chat History"
+msgstr "Historique des conversations"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:53
+msgid "Facebook login is not enabled"
+msgstr "La connexion Facebook n'est pas activée."
+
+#: includes/sociallogin/providers/class-facebook-provider.php:61
+msgid "Facebook credentials are not configured"
+msgstr "Les identifiants Facebook ne sont pas configurés."
+
+#: includes/sociallogin/providers/class-facebook-provider.php:104
+#: includes/sociallogin/providers/class-google-provider.php:104
+msgid "Invalid state parameter"
+msgstr "Paramètre d'état invalide"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:120
+#: includes/sociallogin/providers/class-google-provider.php:123
+msgid "Failed to get access token"
+msgstr "Impossible d'obtenir le jeton d'accès"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:126
+#: includes/sociallogin/providers/class-google-provider.php:129
+msgid "Token error: "
+msgstr "Erreur de jeton :"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:136
+#: includes/sociallogin/providers/class-google-provider.php:140
+msgid "Failed to get user info"
+msgstr "Impossible d'obtenir les informations de l'utilisateur"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:142
+msgid "Email not provided by Facebook"
+msgstr "Adresse électronique non fournie par Facebook"
+
+#: includes/sociallogin/providers/class-facebook-provider.php:182
+#: includes/sociallogin/providers/class-google-provider.php:186
+#: includes/sociallogin/providers/class-twitter-provider.php:257
+msgid "Failed to create user account"
+msgstr "Échec de la création du compte utilisateur"
+
+#: includes/sociallogin/providers/class-google-provider.php:53
+msgid "Google login is not enabled"
+msgstr "La connexion Google n'est pas activée."
+
+#: includes/sociallogin/providers/class-google-provider.php:61
+msgid "Google credentials are not configured"
+msgstr "Les identifiants Google ne sont pas configurés."
+
+#: includes/sociallogin/providers/class-google-provider.php:146
+msgid "Email not provided by Google"
+msgstr "Adresse électronique non fournie par Google"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:53
+msgid "Twitter login is not enabled"
+msgstr "La connexion Twitter n'est pas activée."
+
+#: includes/sociallogin/providers/class-twitter-provider.php:61
+msgid "Twitter credentials are not configured"
+msgstr "Les identifiants Twitter ne sont pas configurés."
+
+#: includes/sociallogin/providers/class-twitter-provider.php:94
+msgid "Failed to get Twitter request token"
+msgstr "Impossible d'obtenir le jeton de requête Twitter"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:100
+msgid "Twitter request token not received"
+msgstr "Jeton de requête Twitter non reçu"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:133
+msgid "Twitter OAuth token secret not found or expired"
+msgstr "Clé secrète du jeton OAuth Twitter introuvable ou expirée"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:168
+msgid "Failed to get Twitter access token"
+msgstr "Impossible d'obtenir le jeton d'accès Twitter"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:174
+msgid "Twitter access token not received"
+msgstr "Jeton d'accès Twitter non reçu"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:212
+msgid "Failed to get Twitter user info"
+msgstr "Impossible d'obtenir les informations de l'utilisateur Twitter"
+
+#: includes/sociallogin/providers/class-twitter-provider.php:218
+msgid "Twitter user ID not received"
+msgstr "Identifiant utilisateur Twitter non reçu"
+
+#: includes/sociallogin/SocialLogin.php:231
+msgid "Or login with"
+msgstr "Ou connectez-vous avec"
+
+#: includes/sociallogin/SocialLogin.php:255
+msgid "Invalid provider"
+msgstr "Fournisseur invalide"
+
+#: includes/sociallogin/SocialLogin.php:260
+msgid "Provider not available"
+msgstr "Fournisseur non disponible"
+
+#: includes/Frontend/Ajax_Reply.php:50
+msgid "Security check failed. Please refresh and try again."
+msgstr ""
+"Le contrôle de sécurité a échoué. Veuillez actualiser la page et réessayer."
+
+#: includes/Frontend/Ajax_Reply.php:57
+msgid "You must be logged in to reply."
+msgstr "Vous devez être connecté pour répondre."
+
+#: includes/Frontend/Ajax_Reply.php:64
+msgid "Invalid topic."
+msgstr "Sujet invalide."
+
+#: includes/Frontend/Ajax_Reply.php:71
+msgid "Reply content cannot be empty."
+msgstr "Le contenu de la réponse ne peut pas être vide."
+
+#: includes/Frontend/Ajax_Reply.php:78
+msgid "Could not determine the forum for this topic."
+msgstr "Impossible de déterminer le forum approprié pour ce sujet."
+
+#: includes/Frontend/Ajax_Reply.php:85
+msgid "You do not have permission to reply to this topic."
+msgstr "Vous n'êtes pas autorisé à répondre à ce sujet."
+
+#: includes/Frontend/Ajax_Reply.php:92
+msgid "This topic is closed to new replies."
+msgstr "Ce sujet est fermé aux nouvelles réponses."
+
+#. translators: 1: Reply To, 2: Topic title
+#: includes/Frontend/Ajax_Reply.php:108
+#, php-format
+msgid "Reply To: %s"
+msgstr "Réponse à : %s"
+
+#: includes/Frontend/Ajax_Reply.php:118
+msgid "Failed to submit reply. Please try again."
+msgstr "Impossible d'envoyer la réponse. Veuillez réessayer."
+
+#: includes/Frontend/Ajax_Reply.php:156
+msgid "Reply submitted successfully!"
+msgstr "Réponse envoyée avec succès !"
+
+#: includes/Frontend/Assets.php:100
+msgid "Submitting..."
+msgstr "Soumission..."
+
+#: includes/Frontend/Ajax_Reply.php:100
+msgid "This topic is not available for replies."
+msgstr "Il n'est pas possible de répondre à ce sujet."
+
+#: includes/Frontend/Ajax_Reply.php:107
+msgid "This forum is closed to new replies."
+msgstr "Ce forum est fermé aux nouvelles réponses."
+
+#: includes/Frontend/Ajax_Reply.php:190
+msgid "Your reply has been submitted and is awaiting approval."
+msgstr "Votre réponse a été soumise et est en attente d'approbation."
+
+#: includes/Frontend/Assets.php:126
+msgid "+ Add another file"
+msgstr "+ Ajouter un autre fichier"

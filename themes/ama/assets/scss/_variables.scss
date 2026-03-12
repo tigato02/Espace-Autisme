@@ -1,0 +1,88 @@
+:root {
+  --rob: "Roboto", sans-serif;
+  --great: "Great Vibes", cursive;
+  --bg_gradient: linear-gradient( 45deg, #F5FDFF, #FEEFEC );
+
+  --baseColor2: #4a6ee0;
+  --hover3: #c6e7f7;
+
+  --brand_color: var(--accent_solid_color_opt, #078669);
+  --secondary_color: var(--secondary_color_opt, #1d2746);
+  --p_color: var(--paragraph_color_opt, #6b707f);
+
+  --black_25: #f9f9f9;
+  --black_50: #f2f2f2;
+  --black_75: #eeeeee;
+  --black_90: #e0e6f0;
+  --black_100: #d6d9dc;
+  --black_150: #c8ccd0;
+  --black_200: #bbc0c4;
+  --black_300: #9fa6ad;
+  --black_350: #9199a1;
+  --black_400: #848d95;
+  --black_500: #6a737c;
+  --black_600: #535a60;
+  --black_700: #3c4146;
+  --black_750: #2f3337;
+  --black_800: #242729;
+  --black_900: #0c0d0e;
+}
+
+/*font Variables*/
+$rob: var(--rob);
+$great: var(--great);
+
+$h_title: var(--secondary_color);
+$p_color: var(--p_color);
+$black_100: var(--black_100);
+$black_150: var(--black_150);
+$black_200: var(--black_200);
+$black_300: var(--black_300);
+$black_350: var(--black_350);
+$black_400: var(--black_400);
+$black_500: var(--black_500);
+$black_600: var(--black_600);
+$black_700: var(--black_700);
+$black_750: var(--black_750);
+$black_800: var(--black_800);
+$black_900: var(--black_900);
+$brand_color: var(--brand_color);
+$baseColor2: var(--baseColor2);
+$hover3: var(--hover3);
+
+// Mixins
+@mixin transition(
+  $property: all,
+  $duration: 300ms,
+  $animate: linear,
+  $delay: 0s
+) {
+  transition: $property $duration $animate $delay;
+}
+
+/**=== Functions ===**/
+@function brand_color_rgba($alpha) {
+  @return rgba(7, 134, 105, $alpha);
+}
+
+// Placeholder Mixins
+
+@mixin placeholder {
+  &.placeholder {
+    @content;
+  }
+  &:-moz-placeholder {
+    @content;
+  }
+  &::-moz-placeholder {
+    @content;
+  }
+  &::-webkit-input-placeholder {
+    @content;
+  }
+}
+
+.col-md-offset-right-1,
+.col-lg-offset-right-1 {
+  margin-right: 8.33333333%;
+}

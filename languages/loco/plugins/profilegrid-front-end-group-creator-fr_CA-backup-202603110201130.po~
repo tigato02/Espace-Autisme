@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2019-05-22 05:40+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:01+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid Frontend Group Creator\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/class-profilegrid-front-end-groups-admin.php:107
+msgid "Front End Groups Settings"
+msgstr ""
+
+#: admin/class-profilegrid-front-end-groups-admin.php:136
+#, php-format
+msgid ""
+"ProfileGrid Front End Groups work with ProfileGrid Plugin. You can install "
+"it  from <a href='%s'>Here</a>."
+msgstr ""
+
+#: admin/class-profilegrid-front-end-groups-admin.php:174
+msgid "Group Creation Form"
+msgstr ""
+
+#. Description of the plugin
+#: admin/class-profilegrid-front-end-groups-admin.php:177
+msgid ""
+"Allow registered users to create new Groups on front end. These Groups "
+"behave and work just like regular ProfileGrid groups."
+msgstr ""
+
+#: public/profile_magic_custom_group.php:90
+msgid "Create Group"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:99
+msgid "Group Name"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:113
+msgid "Group Description:"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:127
+msgid "Group Icon/ Badge"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:141
+msgid "Hide Group Card"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:154
+msgid "Membership Limit"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:169
+msgid "Max no. of Members"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:182
+msgid "Limit Reached Message"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:196
+msgid "Display a Message after Registration"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:211
+msgid "Success Message"
+msgstr ""
+
+#: public/profile_magic_custom_group.php:230
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:61
+msgid "Save"
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:31
+msgid "Frontend Group Creator Setting"
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:42
+msgid "Enable Frontend Group Creator Setting"
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:48
+msgid "Enable this setting to allow creation of Groups on the site front end."
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-admin-display.php:57
+msgid "Cancel"
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-setting-option.php:7
+msgid "Frontend Group Creator"
+msgstr ""
+
+#: admin/partials/profilegrid-front-end-groups-setting-option.php:9
+msgid "Customized Front End Groups"
+msgstr ""
+
+#. Name of the plugin
+msgid "ProfileGrid Frontend Group Creator"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr ""
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr ""

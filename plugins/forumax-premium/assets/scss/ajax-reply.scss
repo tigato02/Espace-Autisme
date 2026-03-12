@@ -1,0 +1,169 @@
+/**
+ * Forumax Pro - AJAX Reply Styles
+ *
+ * Styles for the AJAX reply feature including
+ * loading states, notices, and animations.
+ *
+ * @package Forumax_Pro
+ * @since   2.2.0
+ */
+
+// =============================================
+// Loading State
+// =============================================
+
+#bbp_reply_submit {
+	&.frmx-loading {
+		position: relative;
+		pointer-events: none;
+		opacity: 0.8;
+		cursor: not-allowed;
+	}
+}
+
+.frmx-spinner {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	border-top-color: #fff;
+	border-radius: 50%;
+	animation: frmx-spin 0.6s linear infinite;
+	vertical-align: middle;
+	margin-right: 4px;
+}
+
+@keyframes frmx-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+// =============================================
+// Reply Highlight Animation
+// =============================================
+
+.frmx-reply-highlight {
+	animation: frmx-highlight-pulse 2.5s ease-out;
+}
+
+@keyframes frmx-highlight-pulse {
+	0% {
+		background-color: rgba(59, 130, 246, 0.12);
+		box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.15);
+	}
+	50% {
+		background-color: rgba(59, 130, 246, 0.06);
+		box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.05);
+	}
+	100% {
+		background-color: transparent;
+		box-shadow: 0 0 0 0 transparent;
+	}
+}
+
+// =============================================
+// Notice Styles
+// =============================================
+
+.frmx-ajax-reply-notice {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 12px 16px;
+	margin-bottom: 16px;
+	border-radius: 8px;
+	font-size: 14px;
+	line-height: 1.5;
+	position: relative;
+	border: 1px solid;
+
+	// Success notice
+	&.frmx-notice-success {
+		background-color: #f0fdf4;
+		color: #166534;
+		border-color: #bbf7d0;
+
+		.frmx-notice-icon {
+			color: #22c55e;
+		}
+	}
+
+	// Error notice
+	&.frmx-notice-error {
+		background-color: #fef2f2;
+		color: #991b1b;
+		border-color: #fecaca;
+
+		.frmx-notice-icon {
+			color: #ef4444;
+		}
+	}
+}
+
+.frmx-notice-icon {
+	display: flex;
+	align-items: center;
+	flex-shrink: 0;
+}
+
+.frmx-notice-text {
+	flex: 1;
+	font-weight: 500;
+}
+
+.frmx-notice-close {
+	background: none;
+	border: none;
+	font-size: 20px;
+	line-height: 1;
+	cursor: pointer;
+	padding: 0 4px;
+	opacity: 0.5;
+	transition: opacity 0.2s ease;
+	flex-shrink: 0;
+	color: inherit;
+
+	&:hover {
+		opacity: 1;
+	}
+}
+
+// =============================================
+// Dark Mode Support
+// =============================================
+
+.dark,
+[data-theme="dark"],
+.bbp-dark-mode {
+	.frmx-notice-success {
+		background-color: rgba(34, 197, 94, 0.1);
+		color: #86efac;
+		border-color: rgba(34, 197, 94, 0.2);
+	}
+
+	.frmx-notice-error {
+		background-color: rgba(239, 68, 68, 0.1);
+		color: #fca5a5;
+		border-color: rgba(239, 68, 68, 0.2);
+	}
+
+	.frmx-reply-highlight {
+		animation: frmx-highlight-pulse-dark 2.5s ease-out;
+	}
+}
+
+@keyframes frmx-highlight-pulse-dark {
+	0% {
+		background-color: rgba(59, 130, 246, 0.15);
+		box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.2);
+	}
+	50% {
+		background-color: rgba(59, 130, 246, 0.08);
+		box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.05);
+	}
+	100% {
+		background-color: transparent;
+		box-shadow: 0 0 0 0 transparent;
+	}
+}

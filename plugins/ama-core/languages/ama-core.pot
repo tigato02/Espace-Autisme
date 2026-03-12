@@ -1,0 +1,2634 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2024-06-15 12:41+0600\n"
+"PO-Revision-Date: 2018-12-27 19:34+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e;"
+"esc_html_x;esc_attr_x;_x;_n\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: ama-core.php:106 ama-core.php:120
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: ama-core.php:265
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated."
+msgstr ""
+
+#: ama-core.php:266
+msgid "Ama core"
+msgstr ""
+
+#: ama-core.php:267 ama-core.php:284
+msgid "Elementor"
+msgstr ""
+
+#: ama-core.php:282 ama-core.php:301
+#, php-format
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
+msgstr ""
+
+#: ama-core.php:283 ama-core.php:302
+msgid "Ama Core"
+msgstr ""
+
+#: ama-core.php:303
+msgid "PHP"
+msgstr ""
+
+#: ama-core.php:323
+msgid "Ama Elements"
+msgstr ""
+
+#: ama-core.php:425
+msgid "Elegant Icons"
+msgstr ""
+
+#: inc/acf-rgba/acf-rgba-color-picker.php:73
+#, php-format
+msgid "%1$s requires ACF PRO v%2$s or higher to be installed and activated."
+msgstr ""
+
+#: inc/acf-rgba/acf-rgba-color-picker.php:109
+msgid "Plugins by dreihochzwo"
+msgstr ""
+
+#: inc/acf-rgba/acf-rgba-color-picker.php:129
+msgid "Thank you for using my plugins!"
+msgstr ""
+
+#: inc/acf-rgba/acf-rgba-color-picker.php:138
+msgid "Documentation"
+msgstr ""
+
+#: inc/acf-rgba/acf-rgba-color-picker.php:147
+msgid "Please consider making a small donation!"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:36
+msgid "RGBA Color Picker"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:84
+msgid "Clear"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:85
+msgid "Default"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:86
+msgid "Select Color"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:87
+msgid "Current Color"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:177
+msgid "Default Value"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:186
+msgid "Color Palette"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:187
+msgid ""
+"Enter color codes separated by semicolons. You can use HEX or RGBA color "
+"codes and can also mix them (e.g. #2ecc71; rgba(50,40,30,0.5).<br><br>This "
+"can (and is maybe) overwritten by the \"acf/acfrb_color_picker/palette\" "
+"filter."
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:194
+msgid "Hide Color Palette"
+msgstr ""
+
+#: inc/acf-rgba/fields/acf-rgba-color-picker-v5.php:195
+msgid "Don't show a color palette in the color picker"
+msgstr ""
+
+#: inc/extra.php:45
+msgid "Share:"
+msgstr ""
+
+#: inc/extra.php:74
+msgid "All"
+msgstr ""
+
+#: inc/extra.php:252
+msgid "H1"
+msgstr ""
+
+#: inc/extra.php:253
+msgid "H2"
+msgstr ""
+
+#: inc/extra.php:254
+msgid "H3"
+msgstr ""
+
+#: inc/extra.php:255
+msgid "H4"
+msgstr ""
+
+#: inc/extra.php:256
+msgid "H5"
+msgstr ""
+
+#: inc/extra.php:257
+msgid "H6"
+msgstr ""
+
+#: inc/extra.php:258
+msgid "Div"
+msgstr ""
+
+#: inc/extra.php:259
+msgid "Span"
+msgstr ""
+
+#: inc/extra.php:260 inc/icons.php:371
+msgid "Paragraph"
+msgstr ""
+
+#: inc/extra.php:373 post-type/none.pt.php:37
+msgid "None"
+msgstr ""
+
+#: inc/extra.php:374
+msgid "ID"
+msgstr ""
+
+#: inc/extra.php:375
+msgid "Author"
+msgstr ""
+
+#: inc/extra.php:376 widgets/Hero.php:65 widgets/Hero.php:168
+#: widgets/Info_box.php:50 widgets/Quote.php:53 widgets/Search.php:90
+msgid "Title"
+msgstr ""
+
+#: inc/extra.php:377
+msgid "Name"
+msgstr ""
+
+#: inc/extra.php:378
+msgid "Type"
+msgstr ""
+
+#: inc/extra.php:379
+msgid "Date"
+msgstr ""
+
+#: inc/extra.php:380
+msgid "Modified"
+msgstr ""
+
+#: inc/extra.php:381
+msgid "Parent"
+msgstr ""
+
+#: inc/extra.php:382
+msgid "Random"
+msgstr ""
+
+#: inc/extra.php:383
+msgid "Comment Count"
+msgstr ""
+
+#: inc/extra.php:384
+msgid "Relevance"
+msgstr ""
+
+#: inc/extra.php:385
+msgid "Menu Order"
+msgstr ""
+
+#: inc/forum-ajax.php:113
+msgid "Views"
+msgstr ""
+
+#: inc/forum-ajax.php:124
+msgid "Likes"
+msgstr ""
+
+#: inc/forum-ajax.php:131
+#: wp-widgets/widget_part/bbpress/content-statistics.php:28
+msgid "Replies"
+msgstr ""
+
+#: inc/icons.php:239
+msgid "Wand"
+msgstr ""
+
+#: inc/icons.php:240
+msgid "Volume"
+msgstr ""
+
+#: inc/icons.php:241
+msgid "User"
+msgstr ""
+
+#: inc/icons.php:242
+msgid "Unlock"
+msgstr ""
+
+#: inc/icons.php:243
+msgid "Unlink"
+msgstr ""
+
+#: inc/icons.php:244
+msgid "Trash"
+msgstr ""
+
+#: inc/icons.php:245
+msgid "Thought"
+msgstr ""
+
+#: inc/icons.php:246
+msgid "Target"
+msgstr ""
+
+#: inc/icons.php:247
+msgid "Tag"
+msgstr ""
+
+#: inc/icons.php:248
+msgid "Tablet"
+msgstr ""
+
+#: inc/icons.php:249
+msgid "Star"
+msgstr ""
+
+#: inc/icons.php:250
+msgid "Spray"
+msgstr ""
+
+#: inc/icons.php:251
+msgid "Shopping Cart Full"
+msgstr ""
+
+#: inc/icons.php:252
+msgid "Shopping Cart"
+msgstr ""
+
+#: inc/icons.php:253 inc/resources/bbp-topic-views/bbp-topic-views.php:206
+msgid "Settings"
+msgstr ""
+
+#: inc/icons.php:254
+msgid "Search"
+msgstr ""
+
+#: inc/icons.php:255
+msgid "Zoom In"
+msgstr ""
+
+#: inc/icons.php:256
+msgid "Zoom Out"
+msgstr ""
+
+#: inc/icons.php:257
+msgid "Cut"
+msgstr ""
+
+#: inc/icons.php:258
+msgid "Ruler"
+msgstr ""
+
+#: inc/icons.php:259
+msgid "Ruler Pencil"
+msgstr ""
+
+#: inc/icons.php:260
+msgid "Ruler alt"
+msgstr ""
+
+#: inc/icons.php:261
+msgid "Bookmark"
+msgstr ""
+
+#: inc/icons.php:262
+msgid "Bookmark Alt"
+msgstr ""
+
+#: inc/icons.php:263
+msgid "Reload"
+msgstr ""
+
+#: inc/icons.php:264
+msgid "Plus"
+msgstr ""
+
+#: inc/icons.php:265
+msgid "Pin"
+msgstr ""
+
+#: inc/icons.php:266
+msgid "Pencil"
+msgstr ""
+
+#: inc/icons.php:267
+msgid "Pencil Alt"
+msgstr ""
+
+#: inc/icons.php:268
+msgid "Paint Roller"
+msgstr ""
+
+#: inc/icons.php:269
+msgid "Paint Bucket"
+msgstr ""
+
+#: inc/icons.php:270
+msgid "Na"
+msgstr ""
+
+#: inc/icons.php:271
+msgid "Mobile"
+msgstr ""
+
+#: inc/icons.php:272
+msgid "Minus"
+msgstr ""
+
+#: inc/icons.php:273
+msgid "Medall"
+msgstr ""
+
+#: inc/icons.php:274
+msgid "Medall Alt"
+msgstr ""
+
+#: inc/icons.php:275
+msgid "Marker"
+msgstr ""
+
+#: inc/icons.php:276
+msgid "Marker Alt"
+msgstr ""
+
+#: inc/icons.php:277
+msgid "Arrow Up"
+msgstr ""
+
+#: inc/icons.php:278 widgets/Button.php:51
+msgid "Arrow Right"
+msgstr ""
+
+#: inc/icons.php:279
+msgid "Arrow Left"
+msgstr ""
+
+#: inc/icons.php:280 widgets/Button.php:50
+msgid "Arrow Down"
+msgstr ""
+
+#: inc/icons.php:281
+msgid "Lock"
+msgstr ""
+
+#: inc/icons.php:282
+msgid "Location Arrow"
+msgstr ""
+
+#: inc/icons.php:283
+msgid "Link"
+msgstr ""
+
+#: inc/icons.php:284
+msgid "Layout"
+msgstr ""
+
+#: inc/icons.php:285
+msgid "Layers"
+msgstr ""
+
+#: inc/icons.php:286
+msgid "Layers Alt"
+msgstr ""
+
+#: inc/icons.php:287
+msgid "Key"
+msgstr ""
+
+#: inc/icons.php:288
+msgid "Import"
+msgstr ""
+
+#: inc/icons.php:289
+msgid "Image"
+msgstr ""
+
+#: inc/icons.php:290
+msgid "Heart"
+msgstr ""
+
+#: inc/icons.php:291
+msgid "Heart Broken"
+msgstr ""
+
+#: inc/icons.php:292
+msgid "Hand Stop"
+msgstr ""
+
+#: inc/icons.php:293
+msgid "Hand Open"
+msgstr ""
+
+#: inc/icons.php:294
+msgid "Hand Drag"
+msgstr ""
+
+#: inc/icons.php:295
+msgid "Folder"
+msgstr ""
+
+#: inc/icons.php:296
+msgid "Flag"
+msgstr ""
+
+#: inc/icons.php:297
+msgid "Flag Alt"
+msgstr ""
+
+#: inc/icons.php:298
+msgid "Flag Alt 2"
+msgstr ""
+
+#: inc/icons.php:299
+msgid "Eye"
+msgstr ""
+
+#: inc/icons.php:300
+msgid "Export"
+msgstr ""
+
+#: inc/icons.php:301
+msgid "Exchange Vertical"
+msgstr ""
+
+#: inc/icons.php:302
+msgid "Desktop"
+msgstr ""
+
+#: inc/icons.php:303
+msgid "Cup"
+msgstr ""
+
+#: inc/icons.php:304
+msgid "Crown"
+msgstr ""
+
+#: inc/icons.php:305
+msgid "Comments"
+msgstr ""
+
+#: inc/icons.php:306
+msgid "Comment"
+msgstr ""
+
+#: inc/icons.php:307
+msgid "Comment Alt"
+msgstr ""
+
+#: inc/icons.php:308
+msgid "Close"
+msgstr ""
+
+#: inc/icons.php:309
+msgid "Clip"
+msgstr ""
+
+#: inc/icons.php:310
+msgid "Angle Up"
+msgstr ""
+
+#: inc/icons.php:311
+msgid "Angle Right"
+msgstr ""
+
+#: inc/icons.php:312
+msgid "Angle Left"
+msgstr ""
+
+#: inc/icons.php:313
+msgid "Angle Down"
+msgstr ""
+
+#: inc/icons.php:314
+msgid "Check"
+msgstr ""
+
+#: inc/icons.php:315
+msgid "Check Box"
+msgstr ""
+
+#: inc/icons.php:316
+msgid "Camera"
+msgstr ""
+
+#: inc/icons.php:317
+msgid "Announcement"
+msgstr ""
+
+#: inc/icons.php:318
+msgid "Brush"
+msgstr ""
+
+#: inc/icons.php:319
+msgid "Briefcase"
+msgstr ""
+
+#: inc/icons.php:320
+msgid "Bolt"
+msgstr ""
+
+#: inc/icons.php:321
+msgid "Bolt Alt"
+msgstr ""
+
+#: inc/icons.php:322
+msgid "Blackboard"
+msgstr ""
+
+#: inc/icons.php:323
+msgid "Bag"
+msgstr ""
+
+#: inc/icons.php:324
+msgid "Move"
+msgstr ""
+
+#: inc/icons.php:325
+msgid "Arrows Vertical"
+msgstr ""
+
+#: inc/icons.php:326
+msgid "Arrows Horizontal"
+msgstr ""
+
+#: inc/icons.php:327
+msgid "Fullscreen"
+msgstr ""
+
+#: inc/icons.php:328
+msgid "Arrow Top Right"
+msgstr ""
+
+#: inc/icons.php:329
+msgid "Arrow Top Left"
+msgstr ""
+
+#: inc/icons.php:330
+msgid "Arrow Circle Up"
+msgstr ""
+
+#: inc/icons.php:331
+msgid "Arrow Circle Right"
+msgstr ""
+
+#: inc/icons.php:332
+msgid "Arrow Circle Left"
+msgstr ""
+
+#: inc/icons.php:333
+msgid "Arrow Circle Down"
+msgstr ""
+
+#: inc/icons.php:334
+msgid "Angle Double Up"
+msgstr ""
+
+#: inc/icons.php:335
+msgid "Angle Double Right"
+msgstr ""
+
+#: inc/icons.php:336
+msgid "Angle Double Left"
+msgstr ""
+
+#: inc/icons.php:337
+msgid "Angle Double Down"
+msgstr ""
+
+#: inc/icons.php:338
+msgid "Zip"
+msgstr ""
+
+#: inc/icons.php:339
+msgid "World"
+msgstr ""
+
+#: inc/icons.php:340
+msgid "Wheelchair"
+msgstr ""
+
+#: inc/icons.php:341
+msgid "View List"
+msgstr ""
+
+#: inc/icons.php:342
+msgid "View List Alt"
+msgstr ""
+
+#: inc/icons.php:343
+msgid "View Grid"
+msgstr ""
+
+#: inc/icons.php:344
+msgid "Uppercase"
+msgstr ""
+
+#: inc/icons.php:345
+msgid "Upload"
+msgstr ""
+
+#: inc/icons.php:346
+msgid "Underline"
+msgstr ""
+
+#: inc/icons.php:347
+msgid "Truck"
+msgstr ""
+
+#: inc/icons.php:348
+msgid "Timer"
+msgstr ""
+
+#: inc/icons.php:349
+msgid "Ticket"
+msgstr ""
+
+#: inc/icons.php:350
+msgid "Thumb Up"
+msgstr ""
+
+#: inc/icons.php:351
+msgid "Thumb Down"
+msgstr ""
+
+#: inc/icons.php:352
+msgid "Text"
+msgstr ""
+
+#: inc/icons.php:353
+msgid "Stats Up"
+msgstr ""
+
+#: inc/icons.php:354
+msgid "Stats Down"
+msgstr ""
+
+#: inc/icons.php:355
+msgid "Split V"
+msgstr ""
+
+#: inc/icons.php:356
+msgid "Split-h"
+msgstr ""
+
+#: inc/icons.php:357
+msgid "Smallcap"
+msgstr ""
+
+#: inc/icons.php:358
+msgid "Shine"
+msgstr ""
+
+#: inc/icons.php:359
+msgid "Shift Right"
+msgstr ""
+
+#: inc/icons.php:360
+msgid "Shift Left"
+msgstr ""
+
+#: inc/icons.php:361
+msgid "Shield"
+msgstr ""
+
+#: inc/icons.php:362
+msgid "Notepad"
+msgstr ""
+
+#: inc/icons.php:363
+msgid "Server"
+msgstr ""
+
+#: inc/icons.php:364
+msgid "Quote Right"
+msgstr ""
+
+#: inc/icons.php:365
+msgid "Quote Left"
+msgstr ""
+
+#: inc/icons.php:366
+msgid "Pulse"
+msgstr ""
+
+#: inc/icons.php:367
+msgid "Printer"
+msgstr ""
+
+#: inc/icons.php:368
+msgid "Power Off"
+msgstr ""
+
+#: inc/icons.php:369
+msgid "Plug"
+msgstr ""
+
+#: inc/icons.php:370
+msgid "Pie Chart"
+msgstr ""
+
+#: inc/icons.php:372
+msgid "Panel"
+msgstr ""
+
+#: inc/icons.php:373
+msgid "Package"
+msgstr ""
+
+#: inc/icons.php:374
+msgid "Music"
+msgstr ""
+
+#: inc/icons.php:375
+msgid "Music Alt"
+msgstr ""
+
+#: inc/icons.php:376
+msgid "Mouse"
+msgstr ""
+
+#: inc/icons.php:377
+msgid "Mouse Alt"
+msgstr ""
+
+#: inc/icons.php:378
+msgid "Money"
+msgstr ""
+
+#: inc/icons.php:379
+msgid "Microphone"
+msgstr ""
+
+#: inc/icons.php:380
+msgid "Menu"
+msgstr ""
+
+#: inc/icons.php:381
+msgid "Menu Alt"
+msgstr ""
+
+#: inc/icons.php:382
+msgid "Map"
+msgstr ""
+
+#: inc/icons.php:383
+msgid "Map Alt"
+msgstr ""
+
+#: inc/icons.php:384
+msgid "Loop"
+msgstr ""
+
+#: inc/icons.php:385
+msgid "Location Pin"
+msgstr ""
+
+#: inc/icons.php:386
+msgid "List"
+msgstr ""
+
+#: inc/icons.php:387
+msgid "Light Bulb"
+msgstr ""
+
+#: inc/icons.php:388
+msgid "Italic"
+msgstr ""
+
+#: inc/icons.php:389
+msgid "Info"
+msgstr ""
+
+#: inc/icons.php:390
+msgid "Infinite"
+msgstr ""
+
+#: inc/icons.php:391
+msgid "Badge"
+msgstr ""
+
+#: inc/icons.php:392
+msgid "Hummer"
+msgstr ""
+
+#: inc/icons.php:393
+msgid "Home"
+msgstr ""
+
+#: inc/icons.php:394
+msgid "Help"
+msgstr ""
+
+#: inc/icons.php:395
+msgid "Headphone"
+msgstr ""
+
+#: inc/icons.php:396
+msgid "Harddrives"
+msgstr ""
+
+#: inc/icons.php:397
+msgid "Harddrive"
+msgstr ""
+
+#: inc/icons.php:398
+msgid "Gift"
+msgstr ""
+
+#: inc/icons.php:399
+msgid "Game"
+msgstr ""
+
+#: inc/icons.php:400
+msgid "Filter"
+msgstr ""
+
+#: inc/icons.php:401
+msgid "Files"
+msgstr ""
+
+#: inc/icons.php:402
+msgid "File"
+msgstr ""
+
+#: inc/icons.php:403
+msgid "Eraser"
+msgstr ""
+
+#: inc/icons.php:404
+msgid "Envelope"
+msgstr ""
+
+#: inc/icons.php:405
+msgid "Download"
+msgstr ""
+
+#: inc/icons.php:406
+msgid "Direction"
+msgstr ""
+
+#: inc/icons.php:407
+msgid "Direction Alt"
+msgstr ""
+
+#: inc/icons.php:408
+msgid "Dashboard"
+msgstr ""
+
+#: inc/icons.php:409
+msgid "Control Stop"
+msgstr ""
+
+#: inc/icons.php:410
+msgid "Control Shuffle"
+msgstr ""
+
+#: inc/icons.php:411
+msgid "Control Play"
+msgstr ""
+
+#: inc/icons.php:412
+msgid "Control Pause"
+msgstr ""
+
+#: inc/icons.php:413
+msgid "Control Forward"
+msgstr ""
+
+#: inc/icons.php:414
+msgid "Control Backward"
+msgstr ""
+
+#: inc/icons.php:415
+msgid "Cloud"
+msgstr ""
+
+#: inc/icons.php:416
+msgid "Cloud-up"
+msgstr ""
+
+#: inc/icons.php:417
+msgid "Cloud Down"
+msgstr ""
+
+#: inc/icons.php:418
+msgid "Clipboard"
+msgstr ""
+
+#: inc/icons.php:419
+msgid "Car"
+msgstr ""
+
+#: inc/icons.php:420
+msgid "Calendar"
+msgstr ""
+
+#: inc/icons.php:421
+msgid "Book"
+msgstr ""
+
+#: inc/icons.php:422
+msgid "Bell"
+msgstr ""
+
+#: inc/icons.php:423
+msgid "Basketball"
+msgstr ""
+
+#: inc/icons.php:424
+msgid "Bar Chart"
+msgstr ""
+
+#: inc/icons.php:425
+msgid "Bar Chart Alt"
+msgstr ""
+
+#: inc/icons.php:426
+msgid "Back Right"
+msgstr ""
+
+#: inc/icons.php:427
+msgid "Back Left"
+msgstr ""
+
+#: inc/icons.php:428
+msgid "Arrows Corner"
+msgstr ""
+
+#: inc/icons.php:429
+msgid "Archive"
+msgstr ""
+
+#: inc/icons.php:430
+msgid "Anchor"
+msgstr ""
+
+#: inc/icons.php:431
+msgid "Align Right"
+msgstr ""
+
+#: inc/icons.php:432
+msgid "Align Left"
+msgstr ""
+
+#: inc/icons.php:433
+msgid "Align Justify"
+msgstr ""
+
+#: inc/icons.php:434
+msgid "Align Center"
+msgstr ""
+
+#: inc/icons.php:435
+msgid "Alert"
+msgstr ""
+
+#: inc/icons.php:436
+msgid "Alarm Clock"
+msgstr ""
+
+#: inc/icons.php:437
+msgid "Agenda"
+msgstr ""
+
+#: inc/icons.php:438
+msgid "Write"
+msgstr ""
+
+#: inc/icons.php:439
+msgid "Window"
+msgstr ""
+
+#: inc/icons.php:440
+msgid "Widgetized"
+msgstr ""
+
+#: inc/icons.php:441
+msgid "Widget"
+msgstr ""
+
+#: inc/icons.php:442
+msgid "Widget Alt"
+msgstr ""
+
+#: inc/icons.php:443
+msgid "Wallet"
+msgstr ""
+
+#: inc/icons.php:444
+msgid "Video Clapper"
+msgstr ""
+
+#: inc/icons.php:445
+msgid "Video Camera"
+msgstr ""
+
+#: inc/icons.php:446
+msgid "Vector"
+msgstr ""
+
+#: inc/icons.php:447
+msgid "Themify Logo"
+msgstr ""
+
+#: inc/icons.php:448
+msgid "Themify Favicon"
+msgstr ""
+
+#: inc/icons.php:449
+msgid "Themify Favicon Alt"
+msgstr ""
+
+#: inc/icons.php:450 widgets/Hero.php:53
+msgid "Support"
+msgstr ""
+
+#: inc/icons.php:451
+msgid "Stamp"
+msgstr ""
+
+#: inc/icons.php:452
+msgid "Split V Alt"
+msgstr ""
+
+#: inc/icons.php:453
+msgid "Slice"
+msgstr ""
+
+#: inc/icons.php:454
+msgid "Shortcode"
+msgstr ""
+
+#: inc/icons.php:455
+msgid "Shift Right Alt"
+msgstr ""
+
+#: inc/icons.php:456
+msgid "Shift Left Alt"
+msgstr ""
+
+#: inc/icons.php:457
+msgid "Ruler Alt 2"
+msgstr ""
+
+#: inc/icons.php:458
+msgid "Receipt"
+msgstr ""
+
+#: inc/icons.php:459
+msgid "Pin2"
+msgstr ""
+
+#: inc/icons.php:460
+msgid "Pin Alt"
+msgstr ""
+
+#: inc/icons.php:461
+msgid "Pencil Alt2"
+msgstr ""
+
+#: inc/icons.php:462
+msgid "Palette"
+msgstr ""
+
+#: inc/icons.php:463
+msgid "More"
+msgstr ""
+
+#: inc/icons.php:464
+msgid "More Alt"
+msgstr ""
+
+#: inc/icons.php:465
+msgid "Microphone Alt"
+msgstr ""
+
+#: inc/icons.php:466
+msgid "Magnet"
+msgstr ""
+
+#: inc/icons.php:467
+msgid "Line Double"
+msgstr ""
+
+#: inc/icons.php:468
+msgid "Line Dotted"
+msgstr ""
+
+#: inc/icons.php:469
+msgid "Line Dashed"
+msgstr ""
+
+#: inc/icons.php:470
+msgid "Layout Width Full"
+msgstr ""
+
+#: inc/icons.php:471
+msgid "Layout Width Default"
+msgstr ""
+
+#: inc/icons.php:472
+msgid "Layout Width Default Alt"
+msgstr ""
+
+#: inc/icons.php:473
+msgid "Layout Tab"
+msgstr ""
+
+#: inc/icons.php:474
+msgid "Layout Tab Window"
+msgstr ""
+
+#: inc/icons.php:475
+msgid "Layout Tab V"
+msgstr ""
+
+#: inc/icons.php:476
+msgid "Layout Tab Min"
+msgstr ""
+
+#: inc/icons.php:477
+msgid "Layout Slider"
+msgstr ""
+
+#: inc/icons.php:478
+msgid "Layout Slider Alt"
+msgstr ""
+
+#: inc/icons.php:479
+msgid "Layout Sidebar Right"
+msgstr ""
+
+#: inc/icons.php:480
+msgid "Layout Sidebar None"
+msgstr ""
+
+#: inc/icons.php:481
+msgid "Layout Sidebar Left"
+msgstr ""
+
+#: inc/icons.php:482
+msgid "Layout Placeholder"
+msgstr ""
+
+#: inc/icons.php:483
+msgid "Layout Menu"
+msgstr ""
+
+#: inc/icons.php:484
+msgid "layout Menu V"
+msgstr ""
+
+#: inc/icons.php:485
+msgid "Layout Menu Separated"
+msgstr ""
+
+#: inc/icons.php:486
+msgid "Layout Menu Full"
+msgstr ""
+
+#: inc/icons.php:487
+msgid "Layout Media Right Alt"
+msgstr ""
+
+#: inc/icons.php:488
+msgid "Layout Media Right"
+msgstr ""
+
+#: inc/icons.php:489
+msgid "Layout Media Overlay"
+msgstr ""
+
+#: inc/icons.php:490
+msgid "Layout Media Overlay Alt"
+msgstr ""
+
+#: inc/icons.php:491
+msgid "Layout Media Overlay Alt 2"
+msgstr ""
+
+#: inc/icons.php:492
+msgid "Layout Media Left Alt"
+msgstr ""
+
+#: inc/icons.php:493
+msgid "Layout Media Left"
+msgstr ""
+
+#: inc/icons.php:494
+msgid "Layout Media Center Alt"
+msgstr ""
+
+#: inc/icons.php:495
+msgid "Layout Media Center"
+msgstr ""
+
+#: inc/icons.php:496
+msgid "Layout List Thumb"
+msgstr ""
+
+#: inc/icons.php:497
+msgid "Layout List Thumb Alt"
+msgstr ""
+
+#: inc/icons.php:498
+msgid "Layout List Post"
+msgstr ""
+
+#: inc/icons.php:499
+msgid "Layout List Large Image"
+msgstr ""
+
+#: inc/icons.php:500
+msgid "Layout Line Solid"
+msgstr ""
+
+#: inc/icons.php:501
+msgid "Layout Grid4"
+msgstr ""
+
+#: inc/icons.php:502
+msgid "Layout Grid3"
+msgstr ""
+
+#: inc/icons.php:503
+msgid "Layout Grid2"
+msgstr ""
+
+#: inc/icons.php:504
+msgid "Layout Grid2 Thumb"
+msgstr ""
+
+#: inc/icons.php:505
+msgid "Layout Cta Right"
+msgstr ""
+
+#: inc/icons.php:506
+msgid "Layout Cta Left"
+msgstr ""
+
+#: inc/icons.php:507
+msgid "Layout Cta Center"
+msgstr ""
+
+#: inc/icons.php:508
+msgid "Layout Cta Btn Right"
+msgstr ""
+
+#: inc/icons.php:509
+msgid "Layout Cta Btn Left"
+msgstr ""
+
+#: inc/icons.php:510
+msgid "Layout Column4"
+msgstr ""
+
+#: inc/icons.php:511
+msgid "Layout Column3"
+msgstr ""
+
+#: inc/icons.php:512
+msgid "Layout Column2"
+msgstr ""
+
+#: inc/icons.php:513
+msgid "Layout Accordion Separated"
+msgstr ""
+
+#: inc/icons.php:514
+msgid "Layout Accordion Merged"
+msgstr ""
+
+#: inc/icons.php:515
+msgid "Layout Accordion List"
+msgstr ""
+
+#: inc/icons.php:516
+msgid "Ink Pen"
+msgstr ""
+
+#: inc/icons.php:517
+msgid "Info Alt"
+msgstr ""
+
+#: inc/icons.php:518
+msgid "Help Alt"
+msgstr ""
+
+#: inc/icons.php:519
+msgid "Headphone Alt"
+msgstr ""
+
+#: inc/icons.php:520
+msgid "Hand Point Up"
+msgstr ""
+
+#: inc/icons.php:521
+msgid "Hand Point Right"
+msgstr ""
+
+#: inc/icons.php:522
+msgid "Hand Point Left"
+msgstr ""
+
+#: inc/icons.php:523
+msgid "Hand Point Down"
+msgstr ""
+
+#: inc/icons.php:524
+msgid "Gallery"
+msgstr ""
+
+#: inc/icons.php:525
+msgid "Face Smile"
+msgstr ""
+
+#: inc/icons.php:526
+msgid "Face Sad"
+msgstr ""
+
+#: inc/icons.php:527
+msgid "Credit Card"
+msgstr ""
+
+#: inc/icons.php:528
+msgid "Control Skip Forward"
+msgstr ""
+
+#: inc/icons.php:529
+msgid "Control Record"
+msgstr ""
+
+#: inc/icons.php:530
+msgid "Control Eject"
+msgstr ""
+
+#: inc/icons.php:531
+msgid "Comments Smiley"
+msgstr ""
+
+#: inc/icons.php:532
+msgid "Brush Alt"
+msgstr ""
+
+#: inc/icons.php:533
+msgid "Youtube"
+msgstr ""
+
+#: inc/icons.php:534
+msgid "Vimeo"
+msgstr ""
+
+#: inc/icons.php:535
+msgid "Twitter"
+msgstr ""
+
+#: inc/icons.php:536
+msgid "Time"
+msgstr ""
+
+#: inc/icons.php:537
+msgid "Tumblr"
+msgstr ""
+
+#: inc/icons.php:538
+msgid "Skype"
+msgstr ""
+
+#: inc/icons.php:539
+msgid "Share"
+msgstr ""
+
+#: inc/icons.php:540
+msgid "Share Alt"
+msgstr ""
+
+#: inc/icons.php:541
+msgid "Rocket"
+msgstr ""
+
+#: inc/icons.php:542
+msgid "Pinterest"
+msgstr ""
+
+#: inc/icons.php:543
+msgid "New Window"
+msgstr ""
+
+#: inc/icons.php:544
+msgid "Microsoft"
+msgstr ""
+
+#: inc/icons.php:545
+msgid "List Ol"
+msgstr ""
+
+#: inc/icons.php:546
+msgid "Linkedin"
+msgstr ""
+
+#: inc/icons.php:547
+msgid "Layout Sidebar-2"
+msgstr ""
+
+#: inc/icons.php:548
+msgid "Layout Grid4 Alt"
+msgstr ""
+
+#: inc/icons.php:549
+msgid "Layout Grid3 Alt"
+msgstr ""
+
+#: inc/icons.php:550
+msgid "Layout Grid2 Alt"
+msgstr ""
+
+#: inc/icons.php:551
+msgid "Layout Column4 Alt"
+msgstr ""
+
+#: inc/icons.php:552
+msgid "Layout Column3 Alt"
+msgstr ""
+
+#: inc/icons.php:553
+msgid "Layout Column2 Alt"
+msgstr ""
+
+#: inc/icons.php:554
+msgid "Instagram"
+msgstr ""
+
+#: inc/icons.php:555
+msgid "Google"
+msgstr ""
+
+#: inc/icons.php:556
+msgid "Github"
+msgstr ""
+
+#: inc/icons.php:557
+msgid "Flickr"
+msgstr ""
+
+#: inc/icons.php:558
+msgid "Facebook"
+msgstr ""
+
+#: inc/icons.php:559
+msgid "Dropbox"
+msgstr ""
+
+#: inc/icons.php:560
+msgid "Dribbble"
+msgstr ""
+
+#: inc/icons.php:561
+msgid "Apple"
+msgstr ""
+
+#: inc/icons.php:562
+msgid "Android"
+msgstr ""
+
+#: inc/icons.php:563
+msgid "Save"
+msgstr ""
+
+#: inc/icons.php:564
+msgid "Save Alt"
+msgstr ""
+
+#: inc/icons.php:565
+msgid "Yahoo"
+msgstr ""
+
+#: inc/icons.php:566
+msgid "Wordpress"
+msgstr ""
+
+#: inc/icons.php:567
+msgid "Vimeo Alt"
+msgstr ""
+
+#: inc/icons.php:568
+msgid "Twitter Alt"
+msgstr ""
+
+#: inc/icons.php:569
+msgid "Tumblr Alt"
+msgstr ""
+
+#: inc/icons.php:570
+msgid "Trello"
+msgstr ""
+
+#: inc/icons.php:571
+msgid "Stack Overflow"
+msgstr ""
+
+#: inc/icons.php:572
+msgid "Soundcloud"
+msgstr ""
+
+#: inc/icons.php:573
+msgid "Sharethis"
+msgstr ""
+
+#: inc/icons.php:574
+msgid "Sharethis Alt"
+msgstr ""
+
+#: inc/icons.php:575
+msgid "Reddit"
+msgstr ""
+
+#: inc/icons.php:576
+msgid "Pinterest Alt"
+msgstr ""
+
+#: inc/icons.php:577
+msgid "Microsoft Alt"
+msgstr ""
+
+#: inc/icons.php:578
+msgid "Linux"
+msgstr ""
+
+#: inc/icons.php:579
+msgid "Jsfiddle"
+msgstr ""
+
+#: inc/icons.php:580
+msgid "Joomla"
+msgstr ""
+
+#: inc/icons.php:581
+msgid "Html5"
+msgstr ""
+
+#: inc/icons.php:582
+msgid "Flickr Alt"
+msgstr ""
+
+#: inc/icons.php:583
+msgid "Email"
+msgstr ""
+
+#: inc/icons.php:584
+msgid "Drupal"
+msgstr ""
+
+#: inc/icons.php:585
+msgid "Dropbox Alt"
+msgstr ""
+
+#: inc/icons.php:586
+msgid "Css3"
+msgstr ""
+
+#: inc/icons.php:587
+msgid "Rss"
+msgstr ""
+
+#: inc/icons.php:588
+msgid "Rss-alt"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:132
+#, php-format
+msgid "%d view"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:139
+#, php-format
+msgid "Views: %d"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:193
+msgid "Topics with most views"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:223
+msgid "bbP Topic Views"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:226
+msgid "Where to add the count on forum, topic archive, tag & view pages"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:236
+msgid "Settings for the bbP Topic Views Plugin"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:252
+msgid "After the topic title"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:256
+msgid "Before the topic meta"
+msgstr ""
+
+#: inc/resources/bbp-topic-views/bbp-topic-views.php:260
+#, php-format
+msgid "Add nowhere (<a href=\"%s\">custom configuration</a>)"
+msgstr ""
+
+#: post-type/faq.pt.php:36
+msgid "Faqs"
+msgstr ""
+
+#: post-type/faq.pt.php:37
+msgid "Faq"
+msgstr ""
+
+#: post-type/faq.pt.php:38 post-type/faq.pt.php:39 post-type/none.pt.php:38
+#: post-type/none.pt.php:39
+msgid "Add New"
+msgstr ""
+
+#: post-type/faq.pt.php:40 post-type/none.pt.php:40
+msgid "Edit"
+msgstr ""
+
+#: post-type/faq.pt.php:41 post-type/none.pt.php:41 post-type/video.pt.php:40
+msgid "New "
+msgstr ""
+
+#: post-type/faq.pt.php:42 post-type/none.pt.php:42 post-type/video.pt.php:41
+msgid "All "
+msgstr ""
+
+#: post-type/faq.pt.php:43 post-type/faq.pt.php:44 post-type/none.pt.php:43
+#: post-type/none.pt.php:44 post-type/video.pt.php:42 post-type/video.pt.php:43
+msgid "View "
+msgstr ""
+
+#: post-type/faq.pt.php:45 post-type/none.pt.php:45 post-type/video.pt.php:44
+msgid "Search "
+msgstr ""
+
+#: post-type/faq.pt.php:46 post-type/faq.pt.php:47 post-type/none.pt.php:46
+#: post-type/none.pt.php:47 post-type/video.pt.php:45 post-type/video.pt.php:46
+msgid "No "
+msgstr ""
+
+#: post-type/faq.pt.php:46 post-type/none.pt.php:46 post-type/video.pt.php:45
+msgid " found"
+msgstr ""
+
+#: post-type/faq.pt.php:47 post-type/none.pt.php:47 post-type/video.pt.php:46
+msgid " found in Trash"
+msgstr ""
+
+#: post-type/faq.pt.php:77 post-type/none.pt.php:77 post-type/video.pt.php:76
+msgid " Categories"
+msgstr ""
+
+#: post-type/none.pt.php:36
+msgid "Nones"
+msgstr ""
+
+#: post-type/video.pt.php:35
+msgid "Videos"
+msgstr ""
+
+#: post-type/video.pt.php:36
+msgid "Video"
+msgstr ""
+
+#: post-type/video.pt.php:37 post-type/video.pt.php:38
+msgid "Add New "
+msgstr ""
+
+#: post-type/video.pt.php:39
+msgid "Edit "
+msgstr ""
+
+#: widgets/Blog.php:20
+msgid "Ama Blog"
+msgstr ""
+
+#: widgets/Blog.php:40 widgets/Hero.php:39
+msgid "Preset Skins"
+msgstr ""
+
+#: widgets/Blog.php:47
+msgid "Style"
+msgstr ""
+
+#: widgets/Blog.php:50
+msgid "Blog one"
+msgstr ""
+
+#: widgets/Blog.php:51
+msgid "Blog two"
+msgstr ""
+
+#: widgets/Blog.php:60
+msgid "Show Pagination"
+msgstr ""
+
+#: widgets/Blog.php:62 widgets/Hero.php:384 widgets/Titlebar.php:60
+msgid "Show"
+msgstr ""
+
+#: widgets/Blog.php:63 widgets/Hero.php:385 widgets/Titlebar.php:61
+msgid "Hide"
+msgstr ""
+
+#: widgets/Blog.php:74
+msgid "Blog Filter"
+msgstr ""
+
+#: widgets/Blog.php:81
+msgid "Show Blogs"
+msgstr ""
+
+#: widgets/Blog.php:82
+msgid "Show the number of blogs count. Default is 9 forums in a row."
+msgstr ""
+
+#: widgets/Blog.php:91
+msgid "Blog Columns"
+msgstr ""
+
+#: widgets/Blog.php:95
+msgid "Two Columns"
+msgstr ""
+
+#: widgets/Blog.php:96
+msgid "Three Columns"
+msgstr ""
+
+#: widgets/Blog.php:108
+msgid "Order"
+msgstr ""
+
+#: widgets/Blog.php:121
+msgid "Order By"
+msgstr ""
+
+#: widgets/Blog.php:133
+msgid "Blog Style"
+msgstr ""
+
+#: widgets/Blog.php:141
+msgid "Item to item margin"
+msgstr ""
+
+#: widgets/Button.php:20
+msgid "Ama Button"
+msgstr ""
+
+#: widgets/Button.php:40 widgets/Newsletter.php:39 widgets/Titlebar.php:38
+msgid "Choose Style"
+msgstr ""
+
+#: widgets/Button.php:47 widgets/Button.php:97
+msgid "Button Style"
+msgstr ""
+
+#: widgets/Button.php:64
+msgid "Button Content"
+msgstr ""
+
+#: widgets/Button.php:71
+msgid "Button Link"
+msgstr ""
+
+#: widgets/Button.php:73
+msgid "https://your-link.com"
+msgstr ""
+
+#: widgets/Button.php:85 widgets/Newsletter.php:78
+msgid "Button Label"
+msgstr ""
+
+#: widgets/Button.php:105 widgets/Info_box.php:187 widgets/Search.php:331
+msgid "Padding"
+msgstr ""
+
+#: widgets/Button.php:120 widgets/Newsletter.php:102
+msgid "Normal"
+msgstr ""
+
+#: widgets/Button.php:127 widgets/ElementorAdvance/Advance_Section.php:56
+#: widgets/Info_box.php:96 widgets/Info_box.php:129 widgets/Quote.php:189
+#: widgets/Quote.php:222 widgets/Quote.php:255 widgets/Quote.php:288
+#: widgets/Quote.php:320 widgets/Search.php:151
+msgid "Text Color"
+msgstr ""
+
+#: widgets/Button.php:139 widgets/Button.php:187 widgets/Info_box.php:107
+#: widgets/Quote.php:200 widgets/Quote.php:233 widgets/Quote.php:266
+#: widgets/Quote.php:299 widgets/Search.php:144 widgets/Search.php:324
+msgid "Typography"
+msgstr ""
+
+#: widgets/Button.php:149 widgets/Button.php:196 widgets/Hero.php:373
+msgid "Background"
+msgstr ""
+
+#: widgets/Button.php:159 widgets/Button.php:206
+msgid "Border"
+msgstr ""
+
+#: widgets/Button.php:168 widgets/Newsletter.php:132
+msgid "Hover"
+msgstr ""
+
+#: widgets/Button.php:175
+msgid "Button Color"
+msgstr ""
+
+#: widgets/Counter.php:26
+msgid "Counter Fun Facts"
+msgstr ""
+
+#: widgets/Counter.php:50
+msgid "Hero"
+msgstr ""
+
+#: widgets/Counter.php:60 widgets/Counter.php:86
+msgid "Counter"
+msgstr ""
+
+#: widgets/Counter.php:68 widgets/Counter.php:97
+msgid "Count Value"
+msgstr ""
+
+#: widgets/Counter.php:77 widgets/Counter.php:106
+msgid "Count Label"
+msgstr ""
+
+#: widgets/Counter.php:115 widgets/Info_box.php:76
+msgid "Icon Image"
+msgstr ""
+
+#: widgets/Counter.php:122 widgets/Counter.php:215
+msgid "Count Label Color"
+msgstr ""
+
+#: widgets/Counter.php:133
+msgid "Icon Shadow Color"
+msgstr ""
+
+#: widgets/Counter.php:153
+msgid "Counter Style"
+msgstr ""
+
+#: widgets/Counter.php:160 widgets/Hero.php:333
+msgid "Section padding"
+msgstr ""
+
+#: widgets/Counter.php:175 widgets/Info_box.php:176 widgets/Newsletter.php:110
+#: widgets/Newsletter.php:151 widgets/Search.php:286
+msgid "Background Color"
+msgstr ""
+
+#: widgets/Counter.php:185
+msgid "Background Color 02"
+msgstr ""
+
+#: widgets/Counter.php:195
+msgid "Count Text Color"
+msgstr ""
+
+#: widgets/Counter.php:207 widgets/Counter.php:227
+msgid "Count Text Typography"
+msgstr ""
+
+#: widgets/ElementorAdvance/Advance_Section.php:49
+msgid "Dark Mode Color"
+msgstr ""
+
+#: widgets/ElementorAdvance/Advance_Section.php:73
+msgid "Border Color"
+msgstr ""
+
+#: widgets/Hero.php:19
+msgid "Hero Search"
+msgstr ""
+
+#: widgets/Hero.php:46
+msgid "Hero Style"
+msgstr ""
+
+#: widgets/Hero.php:49
+msgid "Classic"
+msgstr ""
+
+#: widgets/Hero.php:50
+msgid "Modern"
+msgstr ""
+
+#: widgets/Hero.php:51
+msgid "Elegant"
+msgstr ""
+
+#: widgets/Hero.php:52
+msgid "Community"
+msgstr ""
+
+#: widgets/Hero.php:72
+msgid "Title Text"
+msgstr ""
+
+#: widgets/Hero.php:82
+msgid "Title Tag"
+msgstr ""
+
+#: widgets/Hero.php:92
+msgid "Subtitle Text"
+msgstr ""
+
+#: widgets/Hero.php:106
+msgid "Search Form"
+msgstr ""
+
+#: widgets/Hero.php:113 widgets/Search.php:45
+msgid "Placeholder"
+msgstr ""
+
+#: widgets/Hero.php:123
+msgid "Submit button label"
+msgstr ""
+
+#: widgets/Hero.php:135 widgets/Hero.php:142 widgets/Search.php:65
+#: widgets/Search.php:235
+msgid "Keywords"
+msgstr ""
+
+#: widgets/Hero.php:153 widgets/Search.php:76
+msgid "Keywords Label"
+msgstr ""
+
+#: widgets/Hero.php:177 widgets/Search.php:99
+msgid "Repeater List"
+msgstr ""
+
+#: widgets/Hero.php:182 widgets/Search.php:104
+msgid "Keyword #1"
+msgstr ""
+
+#: widgets/Hero.php:185 widgets/Search.php:107
+msgid "Keyword #2"
+msgstr ""
+
+#: widgets/Hero.php:204
+msgid "Peoples Images"
+msgstr ""
+
+#: widgets/Hero.php:216
+msgid "People Image"
+msgstr ""
+
+#: widgets/Hero.php:224
+msgid "Horizontal Position"
+msgstr ""
+
+#: widgets/Hero.php:242
+msgid "Vertical Position"
+msgstr ""
+
+#: widgets/Hero.php:260
+msgid "Peoples"
+msgstr ""
+
+#: widgets/Hero.php:273
+msgid "Content Style"
+msgstr ""
+
+#: widgets/Hero.php:281
+msgid "Title Color"
+msgstr ""
+
+#: widgets/Hero.php:293
+msgid "Title Typography"
+msgstr ""
+
+#: widgets/Hero.php:301
+msgid "Subtitle Color"
+msgstr ""
+
+#: widgets/Hero.php:313
+msgid "Subtitle Typography"
+msgstr ""
+
+#: widgets/Hero.php:325
+msgid "Section Style"
+msgstr ""
+
+#: widgets/Hero.php:349
+msgid "Section Height"
+msgstr ""
+
+#: widgets/Hero.php:382
+msgid "Show Banner Shapes"
+msgstr ""
+
+#: widgets/Info_box.php:23
+msgid "Info Box"
+msgstr ""
+
+#: widgets/Info_box.php:43
+msgid "Alert/Note"
+msgstr ""
+
+#: widgets/Info_box.php:59
+msgid "Link Title"
+msgstr ""
+
+#: widgets/Info_box.php:68
+msgid "Link URL"
+msgstr ""
+
+#: widgets/Info_box.php:89 widgets/Quote.php:182
+msgid "Style Title"
+msgstr ""
+
+#: widgets/Info_box.php:121
+msgid "Style Link"
+msgstr ""
+
+#: widgets/Info_box.php:140
+msgid "Hover Text Color"
+msgstr ""
+
+#: widgets/Info_box.php:156
+msgid "Style Section"
+msgstr ""
+
+#: widgets/Info_box.php:164
+msgid "Border top Color"
+msgstr ""
+
+#: widgets/Info_box.php:165
+msgid "Border top color on hover"
+msgstr ""
+
+#: widgets/Newsletter.php:19
+msgid "Ama Newsletter"
+msgstr ""
+
+#: widgets/Newsletter.php:46
+msgid "Newsletter Style"
+msgstr ""
+
+#: widgets/Newsletter.php:49
+msgid "Newsletter One"
+msgstr ""
+
+#: widgets/Newsletter.php:50
+msgid "Newsletter Two"
+msgstr ""
+
+#: widgets/Newsletter.php:59
+msgid "Input placeholder"
+msgstr ""
+
+#: widgets/Newsletter.php:61
+msgid "Enter your email here"
+msgstr ""
+
+#: widgets/Newsletter.php:68
+msgid "Action Url"
+msgstr ""
+
+#: widgets/Newsletter.php:70
+msgid ""
+"Enter here your MailChimp action URL. <a href=\"https://is.gd/BKKK7B\" "
+"target=\"_blank\"> How to </a>"
+msgstr ""
+
+#: widgets/Newsletter.php:80 widgets/Newsletter.php:167
+msgid "Subscribe"
+msgstr ""
+
+#: widgets/Newsletter.php:81
+msgid "Subscribe button text"
+msgstr ""
+
+#: widgets/Newsletter.php:90
+msgid "Subscribe Button"
+msgstr ""
+
+#: widgets/Newsletter.php:119 widgets/Newsletter.php:139
+msgid "Color"
+msgstr ""
+
+#: widgets/Quote.php:23
+msgid "Quote"
+msgstr ""
+
+#: widgets/Quote.php:46
+msgid "Quote Texts"
+msgstr ""
+
+#: widgets/Quote.php:63
+msgid "Title HTML Tag"
+msgstr ""
+
+#: widgets/Quote.php:72 widgets/Quote.php:214 widgets/Testimonial.php:77
+msgid "Quote Text"
+msgstr ""
+
+#: widgets/Quote.php:74
+msgid ""
+"Cheeky why my good sir nancy boy off his nut at public school excuse my "
+"French well bog bugger porkies, eaton he legged it owt to do with me gutted.!"
+msgstr ""
+
+#: widgets/Quote.php:81 widgets/Quote.php:247
+msgid "Quote Author Name"
+msgstr ""
+
+#: widgets/Quote.php:84
+msgid "Chaplain Mondover"
+msgstr ""
+
+#: widgets/Quote.php:91 widgets/Quote.php:280
+msgid "Quote Author Designation"
+msgstr ""
+
+#: widgets/Quote.php:94
+msgid "CEO, Ama"
+msgstr ""
+
+#: widgets/Quote.php:101 widgets/Quote.php:312
+msgid "Bottom Text"
+msgstr ""
+
+#: widgets/Quote.php:111
+msgid "Quote Icon Top"
+msgstr ""
+
+#: widgets/Quote.php:123
+msgid "Quote Icon Bottom"
+msgstr ""
+
+#: widgets/Quote.php:139
+msgid "Right Side"
+msgstr ""
+
+#: widgets/Quote.php:146
+msgid "Right Side Image"
+msgstr ""
+
+#: widgets/Quote.php:157
+msgid "Background Circle Color"
+msgstr ""
+
+#: widgets/Quote.php:165
+msgid "Background Circle Color 02"
+msgstr ""
+
+#: widgets/Quote.php:357
+msgid "quote icon left"
+msgstr ""
+
+#: widgets/Search.php:20
+msgid "Ama Search"
+msgstr ""
+
+#: widgets/Search.php:39 widgets/Search.php:126
+msgid "Form"
+msgstr ""
+
+#: widgets/Search.php:54
+msgid "Submit Button Icon"
+msgstr ""
+
+#: widgets/Search.php:133
+msgid "Placeholder Color"
+msgstr ""
+
+#: widgets/Search.php:162
+msgid "Submit Icon Color"
+msgstr ""
+
+#: widgets/Search.php:173
+msgid "Button Position"
+msgstr ""
+
+#: widgets/Search.php:177 widgets/Search.php:301
+msgid "Left"
+msgstr ""
+
+#: widgets/Search.php:181 widgets/Search.php:309
+msgid "Right"
+msgstr ""
+
+#: widgets/Search.php:196 widgets/Search.php:343
+msgid "Border Radius"
+msgstr ""
+
+#: widgets/Search.php:209
+msgid "Input Filed Padding"
+msgstr ""
+
+#: widgets/Search.php:222
+msgid "Search Icon Background"
+msgstr ""
+
+#: widgets/Search.php:242
+msgid "Margin"
+msgstr ""
+
+#: widgets/Search.php:243
+msgid "Margin around the keywords block"
+msgstr ""
+
+#: widgets/Search.php:256
+msgid "Label Color"
+msgstr ""
+
+#: widgets/Search.php:268
+msgid "Label Typography"
+msgstr ""
+
+#: widgets/Search.php:275
+msgid "Keyword Color"
+msgstr ""
+
+#: widgets/Search.php:297
+msgid "Keywords Position"
+msgstr ""
+
+#: widgets/Search.php:305
+msgid "Center"
+msgstr ""
+
+#: widgets/Status_Chart.php:23
+msgid "Status Chart"
+msgstr ""
+
+#: widgets/Status_Chart.php:50
+msgid "Chart Contents"
+msgstr ""
+
+#: widgets/Status_Chart.php:58
+msgid "Center counter value"
+msgstr ""
+
+#: widgets/Status_Chart.php:70
+msgid "Center counter suffix"
+msgstr ""
+
+#: widgets/Status_Chart.php:72 widgets/Status_Chart.php:95
+#: widgets/Status_Chart.php:127 widgets/Status_Chart.php:159
+#: widgets/Status_Chart.php:191
+msgid "%"
+msgstr ""
+
+#: widgets/Status_Chart.php:80
+msgid "Left Top Counter value"
+msgstr ""
+
+#: widgets/Status_Chart.php:93
+msgid "Left Top Counter suffix"
+msgstr ""
+
+#: widgets/Status_Chart.php:102
+msgid "Left Top Counter Text"
+msgstr ""
+
+#: widgets/Status_Chart.php:104
+msgid "90 Out of 205 issues resolved in last tow months"
+msgstr ""
+
+#: widgets/Status_Chart.php:112
+msgid "Left Bottom Counter value"
+msgstr ""
+
+#: widgets/Status_Chart.php:125
+msgid "Left Bottom Counter suffix"
+msgstr ""
+
+#: widgets/Status_Chart.php:134
+msgid "Left Counter Text"
+msgstr ""
+
+#: widgets/Status_Chart.php:136
+msgid " 20 Out of 205 issues haven't got a reply"
+msgstr ""
+
+#: widgets/Status_Chart.php:144
+msgid "Right counter top value"
+msgstr ""
+
+#: widgets/Status_Chart.php:157
+msgid "Right counter top suffix"
+msgstr ""
+
+#: widgets/Status_Chart.php:166 widgets/Status_Chart.php:198
+msgid "Right Counter Bottom"
+msgstr ""
+
+#: widgets/Status_Chart.php:168
+msgid "35 out of 205 issues unanswered"
+msgstr ""
+
+#: widgets/Status_Chart.php:176
+msgid "Right counter bottom value"
+msgstr ""
+
+#: widgets/Status_Chart.php:189
+msgid "Right counter bottom suffix"
+msgstr ""
+
+#: widgets/Status_Chart.php:200
+msgid "We are working on 42 out of 205 issues"
+msgstr ""
+
+#: widgets/Status_Chart.php:209
+msgid "Counter Center Style"
+msgstr ""
+
+#: widgets/Status_Chart.php:217
+msgid "Center Counter Typography"
+msgstr ""
+
+#: widgets/Status_Chart.php:225
+msgid "Center Counter Color"
+msgstr ""
+
+#: widgets/Status_Chart.php:239
+msgid "Left Top Counter Style"
+msgstr ""
+
+#: widgets/Status_Chart.php:247 widgets/Status_Chart.php:298
+#: widgets/Status_Chart.php:350 widgets/Status_Chart.php:402
+msgid "Value Typography"
+msgstr ""
+
+#: widgets/Status_Chart.php:255 widgets/Status_Chart.php:306
+#: widgets/Status_Chart.php:358 widgets/Status_Chart.php:410
+msgid "Value Color"
+msgstr ""
+
+#: widgets/Status_Chart.php:268 widgets/Status_Chart.php:319
+#: widgets/Status_Chart.php:371 widgets/Status_Chart.php:423
+msgid "Description Typography"
+msgstr ""
+
+#: widgets/Status_Chart.php:276
+msgid "Description color"
+msgstr ""
+
+#: widgets/Status_Chart.php:290
+msgid "Left Bottom Counter Style"
+msgstr ""
+
+#: widgets/Status_Chart.php:328 widgets/Status_Chart.php:380
+#: widgets/Status_Chart.php:432
+msgid "Description Color"
+msgstr ""
+
+#: widgets/Status_Chart.php:342
+msgid "Right Counter Top Style"
+msgstr ""
+
+#: widgets/Status_Chart.php:394
+msgid "Right Counter Bottom Style"
+msgstr ""
+
+#: widgets/Testimonial.php:19
+msgid "Ama Testimonial"
+msgstr ""
+
+#: widgets/Testimonial.php:39
+msgid "Testimonial Contents"
+msgstr ""
+
+#: widgets/Testimonial.php:48
+msgid "User Image"
+msgstr ""
+
+#: widgets/Testimonial.php:59
+msgid "Name of the user"
+msgstr ""
+
+#: widgets/Testimonial.php:61
+msgid "John Doe"
+msgstr ""
+
+#: widgets/Testimonial.php:68
+msgid "User Designation"
+msgstr ""
+
+#: widgets/Testimonial.php:70
+msgid "e.g.- Marketing Manager"
+msgstr ""
+
+#: widgets/Testimonial.php:80
+msgid ""
+"Assertively procrastinate distributed relationships whereas equity invested "
+"intellectual capital everything"
+msgstr ""
+
+#: widgets/Testimonial.php:87
+msgid "Testimonials"
+msgstr ""
+
+#: widgets/Titlebar.php:18
+msgid "Ama Titlebar"
+msgstr ""
+
+#: widgets/Titlebar.php:45
+msgid "Title Bar Style"
+msgstr ""
+
+#: widgets/Titlebar.php:48
+msgid "Bar With Title"
+msgstr ""
+
+#: widgets/Titlebar.php:49
+msgid "Bar With Search Form"
+msgstr ""
+
+#: widgets/Titlebar.php:58
+msgid "Show ornamental shapes"
+msgstr ""
+
+#: widgets/Titlebar.php:73
+msgid "Title Text Content"
+msgstr ""
+
+#: widgets/Titlebar.php:83
+msgid "Page Title"
+msgstr ""
+
+#: widgets/Titlebar.php:93
+msgid "Search content"
+msgstr ""
+
+#: widgets/Titlebar.php:101
+msgid "Search box Placeholder"
+msgstr ""
+
+#: widgets/Titlebar.php:103
+msgid "Type your keyword..."
+msgstr ""
+
+#: widgets/inc/hero/ajax-search-results.php:1 widgets/inc/hero/hero-5.php:18
+msgid "No Results Found"
+msgstr ""
+
+#: widgets/inc/hero/hero-5.php:50 widgets/inc/hero/hero-5.php:63
+msgid "particle"
+msgstr ""
+
+#: widgets/inc/hero/hero-5.php:67
+msgid "banner bottom curve shape"
+msgstr ""
+
+#: widgets/inc/hero/search-spinner.php:2
+msgid "loading"
+msgstr ""
+
+#: widgets/inc/titlebar/breadcrumb.php:12
+msgid "Updated on"
+msgstr ""
+
+#: wp-widgets/About.php:8
+msgid "(Ama) About Us"
+msgstr ""
+
+#: wp-widgets/About.php:9
+msgid "About us with logo and social links."
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:15
+msgid "(Ama) Newsletter"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:16
+msgid "Ama newsletter widget."
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:35
+msgid "Join with your email address"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:58
+msgid "email@example.com"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:60
+msgid "Join Now"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:119 wp-widgets/Forum_Statistics.php:86
+#: wp-widgets/Forums_widget.php:187 wp-widgets/Recent_posts.php:144
+msgid "Title:"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:126
+msgid "Logo:"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:128
+msgid "Upload Image"
+msgstr ""
+
+#: wp-widgets/Ama_newsletter.php:132
+msgid "Enter the Action URL here:"
+msgstr ""
+
+#: wp-widgets/Forum_Statistics.php:20
+msgid "Forum statistics"
+msgstr ""
+
+#: wp-widgets/Forum_Statistics.php:24
+msgid "Ama Forum Statistics"
+msgstr ""
+
+#: wp-widgets/Forum_Statistics.php:107
+msgid "Forum Statistics"
+msgstr ""
+
+#: wp-widgets/Forums_widget.php:24
+msgid "A list of forums with an option to set the parent."
+msgstr ""
+
+#: wp-widgets/Forums_widget.php:28
+msgid "(Ama) Forums List"
+msgstr ""
+
+#: wp-widgets/Forums_widget.php:146
+msgid "Forums"
+msgstr ""
+
+#: wp-widgets/Forums_widget.php:195
+msgid "Parent Forum ID:"
+msgstr ""
+
+#: wp-widgets/Forums_widget.php:203
+msgid "\"0\" to show only root - \"any\" to show all"
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:32
+msgid "Your site&#8217;s most recent Posts."
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:36
+msgid "(Ama) Recent Posts"
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:55
+msgid "Recent Posts"
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:98
+msgid "(no title)"
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:148
+msgid "Number of Posts to Show:"
+msgstr ""
+
+#: wp-widgets/Recent_posts.php:154
+msgid "Display Post Date?"
+msgstr ""
+
+#: wp-widgets/widget_part/bbpress/content-statistics.php:23
+msgid "Topics"
+msgstr ""
+
+#: wp-widgets/widget_part/bbpress/content-statistics.php:33
+msgid "Users"
+msgstr ""

@@ -1,0 +1,11 @@
+/**
+ * Forumax Dashboard Stylesheet
+ *
+ * Entry file for compiling dashboard-specific styles.
+ *
+ * @package Forumax
+ * @since   2.1.0
+ */
+
+@import 'abstracts/index';
+@import 'admin/_dashboard';

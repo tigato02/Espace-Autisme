@@ -1,0 +1,112 @@
+------- 1.7.1 (January 29, 2026) -------
+Added: Antimanual plugin added to required plugins list for enhanced content protection
+Fixed: Resolved unbounded query issue in AJAX post loading
+Improved: Updated required plugin name from BBP Core to Forumax for consistency
+Improved: Deprecated bbPress templates and configurations removed, forum settings migrated to Forumax
+Improved: Forumax plugin version check added with admin notice for outdated versions
+Improved: Blog category layout query optimized with proper pagination handling
+Improved: Optimized AJAX search queries by disabling unnecessary row counting
+Improved: Optimized ama_get_postTitleArray to fetch only required fields for better performance
+Improved: Optimized ama_get_page_title query using database-level filtering for faster lookups
+
+------- 1.7.0 (December 20, 2025) -------
+New: Jobus plugin bundled with the theme for seamless job management integration
+Improved: Dark mode styles refined for better visual consistency across the theme
+Improved: Dark mode compatibility extended to container layouts and additional widget types
+
+------- 1.6.0 (September 26, 2025) -------
+New: Added "Create Sign Up URL" option in Forums settings
+Fixed: Comment form design
+Tweaked: Improved Forum user profile page
+
+------- 1.5.0 (April 22, 2025) -------
+New: Docs tab added in ama search widget (now, the Docs will be show on the search result of ama)
+Fixed: Resolved some issue of quote, blog & testimonial widget
+Fixed: Some dark mode issues
+Fixed: Resolved some deprecation warning issues
+Tweaked: Improved Forum user profile edit page
+Tweaked: Improved Forum Topic page
+
+------- 1.4.2 (October 24, 2024) -------
+New: RTL (Right to Left language) compatibility added
+Fixed: Incorrect display of topics from other forums in bbp-single-forum shortcode
+Fixed: Topic tag page was showing all the topics not showing by current tag
+Fixed: Elementor Search widget resolved
+Fixed: Deprecated ACF RGBA color picker plugin code and other
+Tweaked: improved Hero search & Search widget
+Tweaked: Update demo contents
+
+------- 1.4.1 (June 15, 2024) -------
+New: Added `Spider Elements` plugin the plugins has offer 20+ more widgets
+Tweaked: Compatible with WordPress Latest Version to (6.5.4)
+Updated: Deprecated some the Elementor functions
+
+------- 1.4.0 (July 8, 2023) ------
+New: Added Dark Mode Color Controls in Elementor (You can find the dark mode controls in the Elementor Advanced Tab).
+Tweaked: Removed some unnecessary CSS & JS files.
+Removed: Pro Elements from the Ama Core plugin. If you want to use the Pro Elements, you need to install it separately.
+Updated: Deprecated demo importer plugin functions.
+Updated: Demo Contents.
+
+------- 1.1.3 (September 4, 2022) ------
+Fix: Elementor pro was conflicting with 'Ama Core' plugin
+Improved: AJAX Searching Experience
+
+------- 1.1.2 (August 21, 2022) ------
+New: Added voting feature (bbp-core plugin)
+New: Custom forum admin UI (bbp-core plugin)
+Fix: CSS issues in light and dark mode
+Removed: Purchase code validation and updating system
+
+------- 1.1.1 (August 11, 2022) ------
+New: Added custom sign up page
+
+------- 1.1.0 (August 4, 2022) ------
+Tweaked: Integrated BBP Core from official WordPress repository
+
+------- 1.0.9 (August 2, 2022) ------
+Removed: Pro Elements plugin removed from required plugins list
+Fixed: PHP errors in Ama Core plugin (need to update to v.1.0.9)
+
+------- 1.0.8 (July 24, 2022) ------
+New: BBP Core Integration
+
+------- 1.0.7 (July 17, 2022) ------
+New: EazyDocs Integration
+Fixed: Dark Mode issues
+
+------- 1.0.6 (July 14, 2022) ------
+Fixed: Forum search broken issues
+Fixed: Purchase code verification problem
+Tweaked: Forum widget
+
+------- 1.0.5 (July 5, 2022) ------
+New: Auto update system
+Fixed: Dark mode issues
+Tweaked: Ama Newsletter
+
+------- 1.0.4 (June 05, 2022) ------
+* New: Black and white logo uploader separately added
+* Fixed: Forum topics page advanced filter result
+* Fixed: Reply page header banner
+* Tweaked: Checkbox improved on contact us page
+* Tweaked: Single Forum Elementor widget (Title Length updated)
+* Tweaked: Best reply css improved
+
+------- 1.0.3 (June 2, 2022) ------
+* Tweaked: Single Forum Elementor widget (Except Length control added, design improved)
+
+------- 1.0.2 (May 24, 2022) ------
+* Fixed: Search and 404 page menu color and logo
+* Fixed: Menu active color with header type
+* Fixed: Forum replies widget icon
+* Tweaked: Forum sidebar widget improved
+* Tweaked: Forum header bar icon and label improved
+* Tweaked: One click demo import contents updated
+
+------- 1.0.1 (Mar 15, 2022) ------
+New: Home Creative
+Tweaked: Demo importer configuration
+
+------- 1.0.0 (Mar 15, 2022) ------
+Initial Release

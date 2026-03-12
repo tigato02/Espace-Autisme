@@ -1,0 +1,2678 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Forumax Sample Data</title>
+	<link>https://example.com</link>
+	<description>Sample forum data for Forumax plugin demonstration</description>
+	<pubDate>Fri, 03 Jan 2026 09:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>2</wp:author_id>
+		<wp:author_login><![CDATA[john_developer]]></wp:author_login>
+		<wp:author_email><![CDATA[john@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[John Developer]]></wp:author_display_name>
+	</wp:author>
+	<wp:author>
+		<wp:author_id>3</wp:author_id>
+		<wp:author_login><![CDATA[sarah_designer]]></wp:author_login>
+		<wp:author_email><![CDATA[sarah@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Sarah Designer]]></wp:author_display_name>
+	</wp:author>
+	<wp:author>
+		<wp:author_id>4</wp:author_id>
+		<wp:author_login><![CDATA[mike_support]]></wp:author_login>
+		<wp:author_email><![CDATA[mike@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Mike Support]]></wp:author_display_name>
+	</wp:author>
+	<wp:author>
+		<wp:author_id>5</wp:author_id>
+		<wp:author_login><![CDATA[emma_blogger]]></wp:author_login>
+		<wp:author_email><![CDATA[emma@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Emma Blogger]]></wp:author_display_name>
+	</wp:author>
+	<wp:author>
+		<wp:author_id>6</wp:author_id>
+		<wp:author_login><![CDATA[alex_coder]]></wp:author_login>
+		<wp:author_email><![CDATA[alex@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Alex Coder]]></wp:author_display_name>
+	</wp:author>
+
+	<wp:term>
+		<wp:term_id>10</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[getting-started]]></wp:term_slug>
+		<wp:term_name><![CDATA[Getting Started]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>11</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[installation]]></wp:term_slug>
+		<wp:term_name><![CDATA[Installation]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>12</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[customization]]></wp:term_slug>
+		<wp:term_name><![CDATA[Customization]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>13</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[troubleshooting]]></wp:term_slug>
+		<wp:term_name><![CDATA[Troubleshooting]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>14</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[feature-request]]></wp:term_slug>
+		<wp:term_name><![CDATA[Feature Request]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>15</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[announcement]]></wp:term_slug>
+		<wp:term_name><![CDATA[Announcement]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>16</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[discussion]]></wp:term_slug>
+		<wp:term_name><![CDATA[Discussion]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>17</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[tips-tricks]]></wp:term_slug>
+		<wp:term_name><![CDATA[Tips & Tricks]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>18</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[wordpress]]></wp:term_slug>
+		<wp:term_name><![CDATA[WordPress]]></wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>19</wp:term_id>
+		<wp:term_taxonomy><![CDATA[topic-tag]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[elementor]]></wp:term_slug>
+		<wp:term_name><![CDATA[Elementor]]></wp:term_name>
+	</wp:term>
+
+	<!-- Forum 1: General Discussion -->
+	<item>
+		<title><![CDATA[General Discussion]]></title>
+		<link>https://example.com/forums/general-discussion/</link>
+		<pubDate>Fri, 03 Jan 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=100</guid>
+		<content:encoded><![CDATA[Welcome to the General Discussion forum! This is the place to chat about anything related to our community. Share your thoughts, ask questions, and connect with other members.]]></content:encoded>
+		<wp:post_id>100</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[general-discussion]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Forum 2: Support & Help -->
+	<item>
+		<title><![CDATA[Support & Help]]></title>
+		<link>https://example.com/forums/support-help/</link>
+		<pubDate>Fri, 03 Jan 2026 09:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=101</guid>
+		<content:encoded><![CDATA[Need help? Post your questions here and our community will assist you. Please search existing topics before creating a new one.]]></content:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[support-help]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Forum 3: Feature Requests -->
+	<item>
+		<title><![CDATA[Feature Requests & Ideas]]></title>
+		<link>https://example.com/forums/feature-requests/</link>
+		<pubDate>Fri, 03 Jan 2026 09:10:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=102</guid>
+		<content:encoded><![CDATA[Have a great idea for a new feature? Share it here! We love hearing from our community about how we can improve.]]></content:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:10:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[feature-requests]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic 1: Welcome Topic in General Discussion -->
+	<item>
+		<title><![CDATA[Welcome to Our Community Forum!]]></title>
+		<link>https://example.com/forums/topic/welcome-community-forum/</link>
+		<pubDate>Fri, 03 Jan 2026 09:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=200</guid>
+		<content:encoded><![CDATA[<p>Hello everyone and welcome to our community forum powered by Forumax!</p>
+
+<p>We're excited to have you here. This forum is designed to help our community members:</p>
+<ul>
+<li>Share knowledge and experiences</li>
+<li>Ask questions and get help</li>
+<li>Connect with like-minded individuals</li>
+<li>Stay updated on the latest news</li>
+</ul>
+
+<p>Feel free to introduce yourself in this thread and let us know what brings you here!</p>
+
+<p><strong>Forum Guidelines:</strong></p>
+<ol>
+<li>Be respectful and courteous to all members</li>
+<li>Search before posting to avoid duplicates</li>
+<li>Use appropriate tags for your topics</li>
+<li>Mark topics as solved when your issue is resolved</li>
+</ol>
+
+<p>Happy posting! 🎉</p>]]></content:encoded>
+		<wp:post_id>200</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[welcome-community-forum]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[200]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="getting-started"><![CDATA[Getting Started]]></category>
+	</item>
+
+	<!-- Topic 2: How to install -->
+	<item>
+		<title><![CDATA[How to Install and Configure Forumax?]]></title>
+		<link>https://example.com/forums/topic/install-configure-forumax/</link>
+		<pubDate>Fri, 03 Jan 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=201</guid>
+		<content:encoded><![CDATA[<p>Hi everyone!</p>
+
+<p>I just installed the Forumax plugin and I'm wondering about the best way to configure it for my website. I've already activated it, but I'm not sure about the optimal settings.</p>
+
+<p>Specifically, I'd like to know:</p>
+<ol>
+<li>What are the recommended initial settings?</li>
+<li>How do I set up the forum page?</li>
+<li>Can I customize the appearance to match my theme?</li>
+</ol>
+
+<p>Any help would be greatly appreciated! Thanks in advance.</p>]]></content:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 04:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 04:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[install-configure-forumax]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[201]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="installation"><![CDATA[Installation]]></category>
+		<category domain="topic-tag" nicename="getting-started"><![CDATA[Getting Started]]></category>
+	</item>
+
+	<!-- Topic 3: Dark Mode Request -->
+	<item>
+		<title><![CDATA[Feature Request: Dark Mode Support]]></title>
+		<link>https://example.com/forums/topic/dark-mode-support/</link>
+		<pubDate>Fri, 03 Jan 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=202</guid>
+		<content:encoded><![CDATA[<p>Hello Forumax team!</p>
+
+<p>I'd love to see native dark mode support in the forum. Many websites now offer dark mode, and it would be great to have this option for users who prefer a darker interface.</p>
+
+<p>Benefits:</p>
+<ul>
+<li>Reduced eye strain during nighttime browsing</li>
+<li>Better accessibility for some users</li>
+<li>Modern look and feel</li>
+<li>Battery savings on OLED screens</li>
+</ul>
+
+<p>Is this something that could be considered for a future update?</p>]]></content:encoded>
+		<wp:post_id>202</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 05:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 05:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dark-mode-support]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>102</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[102]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[202]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="feature-request"><![CDATA[Feature Request]]></category>
+		<category domain="topic-tag" nicename="customization"><![CDATA[Customization]]></category>
+	</item>
+
+	<!-- Topic 4: Solved Topic Example -->
+	<item>
+		<title><![CDATA[[Solved] How to Mark a Topic as Resolved?]]></title>
+		<link>https://example.com/forums/topic/mark-topic-resolved/</link>
+		<pubDate>Fri, 03 Jan 2026 12:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=203</guid>
+		<content:encoded><![CDATA[<p>Quick question - how do I mark a topic as solved once my issue has been resolved?</p>
+
+<p>I've seen other topics with a "Solved" badge but I can't find the option to do this myself.</p>
+
+<p>Thanks!</p>
+
+<p><strong>UPDATE:</strong> Found it! You click the "Mark as Solved" button on any reply that solved your issue. This helps other users find solutions faster.</p>]]></content:encoded>
+		<wp:post_id>203</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 06:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 12:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 06:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mark-topic-resolved]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[203]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[forumax_topic_solved]]></wp:meta_key>
+			<wp:meta_value><![CDATA[yes]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="getting-started"><![CDATA[Getting Started]]></category>
+	</item>
+
+	<!-- Reply 1: Welcome topic reply -->
+	<item>
+		<title><![CDATA[Reply To: Welcome to Our Community Forum!]]></title>
+		<link>https://example.com/forums/topic/welcome-community-forum/#post-300</link>
+		<pubDate>Fri, 03 Jan 2026 09:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=300</guid>
+		<content:encoded><![CDATA[<p>Thanks for the warm welcome! 👋</p>
+
+<p>I'm John, a web developer from New York. I've been using bbPress forums for years and I'm excited to try Forumax. The new features look really promising, especially the voting system and solved topics functionality.</p>
+
+<p>Looking forward to being part of this community!</p>]]></content:encoded>
+		<wp:post_id>300</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-welcome-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>200</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[200]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 2: Welcome topic reply -->
+	<item>
+		<title><![CDATA[Reply To: Welcome to Our Community Forum!]]></title>
+		<link>https://example.com/forums/topic/welcome-community-forum/#post-301</link>
+		<pubDate>Fri, 03 Jan 2026 09:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=301</guid>
+		<content:encoded><![CDATA[<p>Hello everyone! 🎨</p>
+
+<p>I'm Sarah, a UI/UX designer. I'm here to learn more about forum design best practices and hopefully contribute to making this community even better.</p>
+
+<p>The forum looks great so far - love the clean interface!</p>]]></content:encoded>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-welcome-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>200</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[200]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 3: Installation help -->
+	<item>
+		<title><![CDATA[Reply To: How to Install and Configure Forumax?]]></title>
+		<link>https://example.com/forums/topic/install-configure-forumax/#post-302</link>
+		<pubDate>Fri, 03 Jan 2026 10:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=302</guid>
+		<content:encoded><![CDATA[<p>Hi John!</p>
+
+<p>Great questions. Here's a quick setup guide:</p>
+
+<p><strong>1. Initial Settings:</strong></p>
+<ul>
+<li>Go to Forumax → Settings</li>
+<li>Enable "Solved Topics" feature</li>
+<li>Configure voting if needed</li>
+<li>Set up your brand colors</li>
+</ul>
+
+<p><strong>2. Create Forum Page:</strong></p>
+<ul>
+<li>Create a new page (e.g., "Forums")</li>
+<li>Add the [bbp-forum-index] shortcode</li>
+<li>Or use the Forumax Elementor widgets</li>
+</ul>
+
+<p><strong>3. Customization:</strong></p>
+<p>The plugin works with most themes. You can customize colors through Forumax → Settings → Appearance.</p>
+
+<p>Let me know if you need more help!</p>]]></content:encoded>
+		<wp:post_id>302</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 10:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 04:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 10:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 04:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-install-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>201</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[201]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 4: Installation thanks -->
+	<item>
+		<title><![CDATA[Reply To: How to Install and Configure Forumax?]]></title>
+		<link>https://example.com/forums/topic/install-configure-forumax/#post-303</link>
+		<pubDate>Fri, 03 Jan 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=303</guid>
+		<content:encoded><![CDATA[<p>Thanks Mike! This is exactly what I needed. 🙌</p>
+
+<p>I followed your steps and everything is working perfectly now. The Elementor widgets are especially useful for my needs.</p>
+
+<p>Really appreciate the quick response!</p>]]></content:encoded>
+		<wp:post_id>303</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 05:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 05:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-install-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>201</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[201]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 5: Dark mode response -->
+	<item>
+		<title><![CDATA[Reply To: Feature Request: Dark Mode Support]]></title>
+		<link>https://example.com/forums/topic/dark-mode-support/#post-304</link>
+		<pubDate>Fri, 03 Jan 2026 11:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=304</guid>
+		<content:encoded><![CDATA[<p>Hi Sarah!</p>
+
+<p>Great suggestion! Dark mode is definitely on our roadmap. 🌙</p>
+
+<p>In the meantime, Forumax Pro includes compatibility with themes that have built-in dark mode support (like Docy theme).</p>
+
+<p>We'll keep this thread updated when dark mode is released!</p>]]></content:encoded>
+		<wp:post_id>304</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 11:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 05:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 11:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 05:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-darkmode-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>202</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[102]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[202]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 6: Solved topic reply -->
+	<item>
+		<title><![CDATA[Reply To: [Solved] How to Mark a Topic as Resolved?]]></title>
+		<link>https://example.com/forums/topic/mark-topic-resolved/#post-305</link>
+		<pubDate>Fri, 03 Jan 2026 12:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=305</guid>
+		<content:encoded><![CDATA[<p>Glad you found it! Yes, the "Mark as Solved" button appears on each reply when you're the topic author.</p>
+
+<p>This feature helps others quickly identify which topics have been resolved, making the forum more useful for everyone. ✅</p>]]></content:encoded>
+		<wp:post_id>305</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 12:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 06:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 12:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 06:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-solved-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>203</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[203]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Forum 4: Announcements -->
+	<item>
+		<title><![CDATA[Announcements]]></title>
+		<link>https://example.com/forums/announcements/</link>
+		<pubDate>Fri, 03 Jan 2026 09:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=103</guid>
+		<content:encoded><![CDATA[Official announcements from the Forumax team. Stay updated on new releases, features, and important updates.]]></content:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[announcements]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Forum 5: Off-Topic -->
+	<item>
+		<title><![CDATA[Off-Topic & Fun]]></title>
+		<link>https://example.com/forums/off-topic/</link>
+		<pubDate>Fri, 03 Jan 2026 09:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=104</guid>
+		<content:encoded><![CDATA[A place to relax and chat about anything not related to the main topics. Share jokes, interesting finds, or just have a casual conversation.]]></content:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[off-topic]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic 5: Forumax 2.0 Release -->
+	<item>
+		<title><![CDATA[🎉 Forumax 2.0 Released - Complete Rebranding!]]></title>
+		<link>https://example.com/forums/topic/forumax-2-release/</link>
+		<pubDate>Fri, 03 Jan 2026 13:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=204</guid>
+		<content:encoded><![CDATA[<p>We're thrilled to announce the release of <strong>Forumax 2.0</strong>! 🚀</p>
+
+<p>This major update includes a complete rebranding from bbp-core to Forumax, along with many improvements:</p>
+
+<h3>What's New:</h3>
+<ul>
+<li>✨ Complete rebranding with fresh new look</li>
+<li>🔧 Removed bbPress dependency - now standalone</li>
+<li>📊 New Dashboard with comprehensive statistics</li>
+<li>🎨 Improved Forum Builder UI</li>
+<li>⚡ Performance optimizations</li>
+<li>🐛 Numerous bug fixes</li>
+</ul>
+
+<p>Update now to get all these amazing features! As always, we recommend backing up your site before updating.</p>
+
+<p>Thank you for being part of our community! 💜</p>]]></content:encoded>
+		<wp:post_id>204</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 13:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 07:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 13:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 07:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[forumax-2-release]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>103</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[204]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="announcement"><![CDATA[Announcement]]></category>
+	</item>
+
+	<!-- Topic 6: Best WordPress Themes -->
+	<item>
+		<title><![CDATA[Best WordPress Themes for Community Forums]]></title>
+		<link>https://example.com/forums/topic/best-wordpress-themes-forums/</link>
+		<pubDate>Fri, 03 Jan 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=205</guid>
+		<content:encoded><![CDATA[<p>Hey everyone! 👋</p>
+
+<p>I'm planning to set up a community forum using Forumax and I'm looking for theme recommendations. What are the best WordPress themes that work well with forum plugins?</p>
+
+<p>My requirements:</p>
+<ul>
+<li>Clean, modern design</li>
+<li>Good mobile responsiveness</li>
+<li>Compatible with Elementor</li>
+<li>Active support and updates</li>
+</ul>
+
+<p>Budget isn't a huge concern - I'm willing to invest in a premium theme if it's worth it. What are your favorites?</p>]]></content:encoded>
+		<wp:post_id>205</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 14:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 08:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 14:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 08:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[best-wordpress-themes-forums]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[205]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+		<category domain="topic-tag" nicename="discussion"><![CDATA[Discussion]]></category>
+	</item>
+
+	<!-- Topic 7: Elementor Integration Tips -->
+	<item>
+		<title><![CDATA[Tips for Integrating Forumax with Elementor]]></title>
+		<link>https://example.com/forums/topic/elementor-integration-tips/</link>
+		<pubDate>Fri, 03 Jan 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=206</guid>
+		<content:encoded><![CDATA[<p>I've been using Forumax with Elementor for a few months now and wanted to share some tips I've learned:</p>
+
+<h3>1. Use the Forum Widgets Wisely</h3>
+<p>Forumax comes with several Elementor widgets. The "Forum Tabs" widget is great for homepage displays.</p>
+
+<h3>2. Custom Styling</h3>
+<p>You can override the default styles using Elementor's custom CSS feature or the theme customizer.</p>
+
+<h3>3. Mobile Optimization</h3>
+<p>Make sure to preview your forum pages on mobile. Some adjustments may be needed for responsive layouts.</p>
+
+<h3>4. Ajax Loading</h3>
+<p>The Ajax forums feature reduces page reloads and creates a smoother user experience.</p>
+
+<p>What tips do you have? Let's share our knowledge! 🤓</p>]]></content:encoded>
+		<wp:post_id>206</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 15:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 15:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[elementor-integration-tips]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[206]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="elementor"><![CDATA[Elementor]]></category>
+		<category domain="topic-tag" nicename="tips-tricks"><![CDATA[Tips & Tricks]]></category>
+	</item>
+
+	<!-- Topic 8: Forum Not Showing -->
+	<item>
+		<title><![CDATA[[Solved] Forum Not Displaying on Frontend]]></title>
+		<link>https://example.com/forums/topic/forum-not-displaying/</link>
+		<pubDate>Fri, 03 Jan 2026 16:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=207</guid>
+		<content:encoded><![CDATA[<p>I just installed Forumax but my forums aren't showing up on the frontend. I created a Forums page and added the shortcode but it's blank.</p>
+
+<p>Here's what I've tried:</p>
+<ul>
+<li>Cleared cache</li>
+<li>Switched to default theme temporarily</li>
+<li>Checked permalink settings</li>
+</ul>
+
+<p><strong>UPDATE:</strong> Fixed! The issue was that I needed to go to Settings → Permalinks and just click "Save Changes" to flush the rewrite rules. Thanks Mike!</p>]]></content:encoded>
+		<wp:post_id>207</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 16:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 10:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 16:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 10:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[forum-not-displaying]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[207]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[forumax_topic_solved]]></wp:meta_key>
+			<wp:meta_value><![CDATA[yes]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="troubleshooting"><![CDATA[Troubleshooting]]></category>
+	</item>
+
+	<!-- Topic 9: Mobile App Request -->
+	<item>
+		<title><![CDATA[Feature Request: Mobile App for Forum Management]]></title>
+		<link>https://example.com/forums/topic/mobile-app-request/</link>
+		<pubDate>Fri, 03 Jan 2026 17:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=208</guid>
+		<content:encoded><![CDATA[<p>It would be amazing to have a mobile app for managing forums on the go!</p>
+
+<p>Features I'd love to see:</p>
+<ul>
+<li>📱 Push notifications for new topics/replies</li>
+<li>🛡️ Moderate content from anywhere</li>
+<li>📊 Quick stats overview</li>
+<li>💬 Reply to topics directly</li>
+</ul>
+
+<p>Even a simple PWA would be helpful. What do others think?</p>]]></content:encoded>
+		<wp:post_id>208</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 17:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 11:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 17:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 11:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mobile-app-request]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>102</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[102]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[208]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="feature-request"><![CDATA[Feature Request]]></category>
+	</item>
+
+	<!-- Topic 10: Coffee Chat -->
+	<item>
+		<title><![CDATA[☕ Coffee Chat - What's Your Dev Setup?]]></title>
+		<link>https://example.com/forums/topic/coffee-chat-dev-setup/</link>
+		<pubDate>Fri, 03 Jan 2026 18:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=209</guid>
+		<content:encoded><![CDATA[<p>Happy Friday everyone! ☕</p>
+
+<p>I'm curious about everyone's development setup. What tools, IDEs, and workflows do you use for WordPress development?</p>
+
+<p>My current setup:</p>
+<ul>
+<li>💻 MacBook Pro M2</li>
+<li>📝 VS Code with PHP Extension Pack</li>
+<li>🐳 Local by Flywheel</li>
+<li>🎨 Figma for designs</li>
+<li>☕ Way too much coffee</li>
+</ul>
+
+<p>Share yours! Always looking to optimize my workflow.</p>]]></content:encoded>
+		<wp:post_id>209</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 18:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 18:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[coffee-chat-dev-setup]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>104</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[104]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[209]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="discussion"><![CDATA[Discussion]]></category>
+	</item>
+
+	<!-- Reply 7: Forumax 2.0 congrats -->
+	<item>
+		<title><![CDATA[Reply To: Forumax 2.0 Released]]></title>
+		<link>https://example.com/forums/topic/forumax-2-release/#post-306</link>
+		<pubDate>Fri, 03 Jan 2026 13:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=306</guid>
+		<content:encoded><![CDATA[<p>Congratulations on the release! 🎊</p>
+
+<p>The new dashboard looks amazing. I love being able to see all the stats at a glance. The rebranding is also really nice - Forumax has a much better ring to it!</p>
+
+<p>Already updated and everything is working smoothly. Great job team!</p>]]></content:encoded>
+		<wp:post_id>306</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 13:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 07:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 13:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 07:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-release-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>204</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[204]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 8: Forumax 2.0 feedback -->
+	<item>
+		<title><![CDATA[Reply To: Forumax 2.0 Released]]></title>
+		<link>https://example.com/forums/topic/forumax-2-release/#post-307</link>
+		<pubDate>Fri, 03 Jan 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=307</guid>
+		<content:encoded><![CDATA[<p>The UI improvements are fantastic! 🎨</p>
+
+<p>As a designer, I really appreciate the attention to detail in the new interface. The color scheme is cohesive and the new logo looks very professional.</p>
+
+<p>Looking forward to what's next!</p>]]></content:encoded>
+		<wp:post_id>307</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 14:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 08:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 14:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 08:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-release-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>204</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[204]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 9: Theme recommendation -->
+	<item>
+		<title><![CDATA[Reply To: Best WordPress Themes]]></title>
+		<link>https://example.com/forums/topic/best-wordpress-themes-forums/#post-308</link>
+		<pubDate>Fri, 03 Jan 2026 14:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=308</guid>
+		<content:encoded><![CDATA[<p>Hi Emma!</p>
+
+<p>Here are some themes that work great with Forumax:</p>
+
+<ol>
+<li><strong>Docy</strong> - Documentation theme with excellent forum support and dark mode</li>
+<li><strong>Flavor</strong> - Clean and minimal design</li>
+<li><strong>Hello Starter theme</strong> - Lightweight base for custom designs</li>
+</ol>
+
+<p>For the best experience, I'd recommend Docy as it's designed specifically for documentation and community sites.</p>]]></content:encoded>
+		<wp:post_id>308</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 14:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 08:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 14:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 08:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-themes-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>205</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[205]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 10: Theme thanks -->
+	<item>
+		<title><![CDATA[Reply To: Best WordPress Themes]]></title>
+		<link>https://example.com/forums/topic/best-wordpress-themes-forums/#post-309</link>
+		<pubDate>Fri, 03 Jan 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=309</guid>
+		<content:encoded><![CDATA[<p>Thanks Mike! I'll definitely check out Docy. The dark mode feature sounds perfect for my audience. 🙏</p>]]></content:encoded>
+		<wp:post_id>309</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 15:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 15:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-themes-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>205</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[205]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 11: Elementor tip -->
+	<item>
+		<title><![CDATA[Reply To: Elementor Integration Tips]]></title>
+		<link>https://example.com/forums/topic/elementor-integration-tips/#post-310</link>
+		<pubDate>Fri, 03 Jan 2026 15:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=310</guid>
+		<content:encoded><![CDATA[<p>Great tips Alex! 💡</p>
+
+<p>I'd add one more - you can use Elementor's Container feature to create really nice forum layouts. Wrap the forum shortcode in a container with some padding and a subtle background color for a polished look!</p>]]></content:encoded>
+		<wp:post_id>310</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 15:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 09:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 15:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 09:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-elementor-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>206</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[206]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 12: Forum not showing fix -->
+	<item>
+		<title><![CDATA[Reply To: Forum Not Displaying]]></title>
+		<link>https://example.com/forums/topic/forum-not-displaying/#post-311</link>
+		<pubDate>Fri, 03 Jan 2026 16:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=311</guid>
+		<content:encoded><![CDATA[<p>This is a common issue! The permalink flush usually fixes it.</p>
+
+<p>For future reference, here are the steps:</p>
+<ol>
+<li>Go to Settings → Permalinks</li>
+<li>Don't change anything</li>
+<li>Just click "Save Changes"</li>
+</ol>
+
+<p>This refreshes the rewrite rules and forums should appear! ✅</p>]]></content:encoded>
+		<wp:post_id>311</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 16:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 10:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 16:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 10:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-display-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>207</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[207]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 13: Forum fix thanks -->
+	<item>
+		<title><![CDATA[Reply To: Forum Not Displaying]]></title>
+		<link>https://example.com/forums/topic/forum-not-displaying/#post-312</link>
+		<pubDate>Fri, 03 Jan 2026 16:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=312</guid>
+		<content:encoded><![CDATA[<p>That worked perfectly! Thanks so much Mike. Marking this as solved for others who might have the same issue. 🙌</p>]]></content:encoded>
+		<wp:post_id>312</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 16:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 10:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 16:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 10:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-display-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>207</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[207]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 14: Mobile app response -->
+	<item>
+		<title><![CDATA[Reply To: Mobile App Request]]></title>
+		<link>https://example.com/forums/topic/mobile-app-request/#post-313</link>
+		<pubDate>Fri, 03 Jan 2026 17:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=313</guid>
+		<content:encoded><![CDATA[<p>Great idea, John! We've added this to our feature consideration list. 📋</p>
+
+<p>In the meantime, the WordPress admin is quite mobile-friendly, and the Forumax dashboard is designed to be responsive. You can manage most things from your phone's browser!</p>
+
+<p>We'll keep you updated on any mobile app developments.</p>]]></content:encoded>
+		<wp:post_id>313</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 17:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 11:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 17:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 11:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-mobile-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>208</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[102]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[208]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 15: Coffee chat response -->
+	<item>
+		<title><![CDATA[Reply To: Coffee Chat]]></title>
+		<link>https://example.com/forums/topic/coffee-chat-dev-setup/#post-314</link>
+		<pubDate>Fri, 03 Jan 2026 18:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=314</guid>
+		<content:encoded><![CDATA[<p>Nice setup Alex! ☕</p>
+
+<p>Mine is similar:</p>
+<ul>
+<li>💻 Windows 11 PC (for that dual monitor life)</li>
+<li>📝 PhpStorm - love the built-in database tools</li>
+<li>🐳 Docker with WordPress</li>
+<li>🎨 Adobe XD</li>
+<li>☕ Also too much coffee 😅</li>
+</ul>
+
+<p>Pro tip: I use WP-CLI for all repetitive tasks - saves hours!</p>]]></content:encoded>
+		<wp:post_id>314</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 18:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 12:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 18:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 12:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-coffee-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>209</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[104]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[209]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 16: Coffee chat response 2 -->
+	<item>
+		<title><![CDATA[Reply To: Coffee Chat]]></title>
+		<link>https://example.com/forums/topic/coffee-chat-dev-setup/#post-315</link>
+		<pubDate>Fri, 03 Jan 2026 19:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=315</guid>
+		<content:encoded><![CDATA[<p>Fun thread! 🎉</p>
+
+<p>I'm less technical but here's my content creation setup:</p>
+<ul>
+<li>💻 iPad Pro with Magic Keyboard</li>
+<li>📝 Notion for planning</li>
+<li>📷 Canva for images</li>
+<li>☕ Herbal tea actually 🍵</li>
+</ul>
+
+<p>WordPress + Elementor is my go-to for building sites!</p>]]></content:encoded>
+		<wp:post_id>315</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 19:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 13:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 19:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 13:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-coffee-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>209</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[104]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[209]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Attachment 1: Forum Banner Image -->
+	<item>
+		<title><![CDATA[forum-banner]]></title>
+		<link>https://example.com/forum-banner/</link>
+		<pubDate>Fri, 03 Jan 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?attachment_id=400</guid>
+		<wp:post_id>400</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 08:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 02:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 08:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 02:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[forum-banner]]></wp:post_name>
+		<wp:status><![CDATA[inherit]]></wp:status>
+		<wp:post_parent>103</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[attachment]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:attachment_url><![CDATA[https://example.com/wp-content/uploads/2026/01/forum-banner.jpg]]></wp:attachment_url>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2026/01/forum-banner.jpg]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic 11: Closed Topic Example (Discussion Ended) -->
+	<item>
+		<title><![CDATA[[Closed] Community Guidelines Discussion - Final Version]]></title>
+		<link>https://example.com/forums/topic/community-guidelines-closed/</link>
+		<pubDate>Thu, 02 Jan 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=210</guid>
+		<content:encoded><![CDATA[<p>After extensive community input, we've finalized our Community Guidelines! 📜</p>
+
+<h3>Final Guidelines:</h3>
+<ol>
+<li><strong>Be Respectful</strong> - Treat everyone with courtesy</li>
+<li><strong>Stay On Topic</strong> - Keep discussions relevant</li>
+<li><strong>No Spam</strong> - No promotional content without permission</li>
+<li><strong>Help Others</strong> - Share knowledge freely</li>
+<li><strong>Report Issues</strong> - Flag inappropriate content</li>
+</ol>
+
+<p>Thank you all for your valuable feedback! This topic is now closed as the guidelines are finalized.</p>]]></content:encoded>
+		<wp:post_id>210</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-02 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-02 04:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 04:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[community-guidelines-closed]]></wp:post_name>
+		<wp:status><![CDATA[closed]]></wp:status>
+		<wp:post_parent>103</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[210]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[closed]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="announcement"><![CDATA[Announcement]]></category>
+	</item>
+
+	<!-- Topic 12: Solved Topic with Threaded Replies -->
+	<item>
+		<title><![CDATA[[Solved] Custom CSS Not Loading - Need Help!]]></title>
+		<link>https://example.com/forums/topic/custom-css-not-loading/</link>
+		<pubDate>Fri, 03 Jan 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=211</guid>
+		<content:encoded><![CDATA[<p>I'm trying to add custom CSS to change the forum colors but nothing seems to work.</p>
+
+<p>I've tried:</p>
+<ul>
+<li>Adding CSS in the Customizer</li>
+<li>Using a child theme</li>
+<li>Adding inline styles</li>
+</ul>
+
+<p>The styles just don't apply. Any ideas what I'm doing wrong?</p>
+
+<p><strong>UPDATE:</strong> Alex's solution worked! I needed to use more specific selectors. Thanks everyone! ✅</p>]]></content:encoded>
+		<wp:post_id>211</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 08:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 02:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 04:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[custom-css-not-loading]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[211]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[forumax_topic_solved]]></wp:meta_key>
+			<wp:meta_value><![CDATA[yes]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="customization"><![CDATA[Customization]]></category>
+		<category domain="topic-tag" nicename="troubleshooting"><![CDATA[Troubleshooting]]></category>
+	</item>
+
+	<!-- Reply 17: First reply to CSS topic -->
+	<item>
+		<title><![CDATA[Reply To: Custom CSS Not Loading]]></title>
+		<link>https://example.com/forums/topic/custom-css-not-loading/#post-316</link>
+		<pubDate>Fri, 03 Jan 2026 08:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=316</guid>
+		<content:encoded><![CDATA[<p>Hi Emma! Can you share the CSS you're trying to add? That way we can check if there's a specificity issue.</p>
+
+<p>Also, which theme are you using?</p>]]></content:encoded>
+		<wp:post_id>316</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 08:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 02:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 08:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 02:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-css-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>211</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[211]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 18: Threaded reply (reply to reply 316) -->
+	<item>
+		<title><![CDATA[Reply To: Custom CSS Not Loading]]></title>
+		<link>https://example.com/forums/topic/custom-css-not-loading/#post-317</link>
+		<pubDate>Fri, 03 Jan 2026 08:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=317</guid>
+		<content:encoded><![CDATA[<p>@mike_support - I'm using Flavor theme. Here's my CSS:</p>
+
+<pre><code>.bbp-forum-title { color: #6831c1; }
+.bbp-topic-title { font-weight: bold; }</code></pre>
+
+<p>Neither of these are working.</p>]]></content:encoded>
+		<wp:post_id>317</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 08:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 02:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 08:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 02:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-css-2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>211</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[211]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_to]]></wp:meta_key>
+			<wp:meta_value><![CDATA[316]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 19: Solution with threaded reply -->
+	<item>
+		<title><![CDATA[Reply To: Custom CSS Not Loading]]></title>
+		<link>https://example.com/forums/topic/custom-css-not-loading/#post-318</link>
+		<pubDate>Fri, 03 Jan 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=318</guid>
+		<content:encoded><![CDATA[<p>I see the issue! The selectors need to be more specific. Try this instead:</p>
+
+<pre><code>#bbpress-forums .bbp-forum-title a { 
+    color: #6831c1 !important; 
+}
+#bbpress-forums .bbp-topic-title { 
+    font-weight: 700; 
+}</code></pre>
+
+<p>The theme CSS has higher specificity, so you need to match or exceed it. The <code>#bbpress-forums</code> container helps with that! 🎯</p>]]></content:encoded>
+		<wp:post_id>318</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-css-3]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>211</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[211]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_to]]></wp:meta_key>
+			<wp:meta_value><![CDATA[317]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply 20: Thanks (threaded) -->
+	<item>
+		<title><![CDATA[Reply To: Custom CSS Not Loading]]></title>
+		<link>https://example.com/forums/topic/custom-css-not-loading/#post-319</link>
+		<pubDate>Fri, 03 Jan 2026 09:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=319</guid>
+		<content:encoded><![CDATA[<p>@alex_coder That worked perfectly! 🎉</p>
+
+<p>I didn't realize CSS specificity was so important. Thanks for the clear explanation - marking this as solved!</p>]]></content:encoded>
+		<wp:post_id>319</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-css-4]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>211</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[211]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_to]]></wp:meta_key>
+			<wp:meta_value><![CDATA[318]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic 13: Closed old discussion -->
+	<item>
+		<title><![CDATA[[Closed] Old Plugin Compatibility Thread]]></title>
+		<link>https://example.com/forums/topic/old-compatibility-closed/</link>
+		<pubDate>Sun, 01 Dec 2025 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=212</guid>
+		<content:encoded><![CDATA[<p>This thread discussed compatibility issues with bbp-core version 1.x.</p>
+
+<p>Since Forumax 2.0 has been released with major changes, this topic is now outdated and closed.</p>
+
+<p>For current compatibility questions, please start a new topic in the Support forum.</p>]]></content:encoded>
+		<wp:post_id>212</wp:post_id>
+		<wp:post_date><![CDATA[2025-12-01 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2025-12-01 04:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 04:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[old-compatibility-closed]]></wp:post_name>
+		<wp:status><![CDATA[closed]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[212]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[closed]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="troubleshooting"><![CDATA[Troubleshooting]]></category>
+	</item>
+
+	<!-- Topic 14: Solved with Featured Image -->
+	<item>
+		<title><![CDATA[[Solved] How to Add Forum to Homepage with Elementor]]></title>
+		<link>https://example.com/forums/topic/add-forum-homepage-elementor/</link>
+		<pubDate>Fri, 03 Jan 2026 07:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=213</guid>
+		<content:encoded><![CDATA[<p>I want to display a list of recent topics on my homepage using Elementor. Is this possible with Forumax?</p>
+
+<p><strong>SOLUTION:</strong> Use the Forumax Recent Topics widget in Elementor! Just drag it to your page and configure the number of topics to show. Works great! 🎉</p>]]></content:encoded>
+		<wp:post_id>213</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 07:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 01:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 08:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 02:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[add-forum-homepage-elementor]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[213]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[forumax_topic_solved]]></wp:meta_key>
+			<wp:meta_value><![CDATA[yes]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[400]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="elementor"><![CDATA[Elementor]]></category>
+		<category domain="topic-tag" nicename="tips-tricks"><![CDATA[Tips & Tricks]]></category>
+	</item>
+
+	<!-- Reply 21: Solution reply -->
+	<item>
+		<title><![CDATA[Reply To: Add Forum to Homepage]]></title>
+		<link>https://example.com/forums/topic/add-forum-homepage-elementor/#post-320</link>
+		<pubDate>Fri, 03 Jan 2026 07:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=320</guid>
+		<content:encoded><![CDATA[<p>Yes! Forumax includes several Elementor widgets:</p>
+
+<ul>
+<li><strong>Forum Tabs</strong> - Shows forums in a tabbed layout</li>
+<li><strong>Recent Topics</strong> - Lists recent topics</li>
+<li><strong>Topic Stats</strong> - Shows forum statistics</li>
+</ul>
+
+<p>Just search for "Forumax" in the Elementor widget panel! 🔧</p>]]></content:encoded>
+		<wp:post_id>320</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 07:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 01:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 07:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 01:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-homepage-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>213</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[213]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Reply to closed topic -->
+	<item>
+		<title><![CDATA[Reply To: Community Guidelines]]></title>
+		<link>https://example.com/forums/topic/community-guidelines-closed/#post-321</link>
+		<pubDate>Thu, 02 Jan 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=321</guid>
+		<content:encoded><![CDATA[<p>Great guidelines! These will help keep our community healthy and productive. 👍</p>]]></content:encoded>
+		<wp:post_id>321</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-02 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-02 05:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-02 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-02 05:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-guidelines-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>210</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[210]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- ======================= -->
+	<!-- SUB-FORUMS SECTION -->
+	<!-- ======================= -->
+
+	<!-- Sub-Forum 1: Technical Support (under Support & Help - ID 101) -->
+	<item>
+		<title><![CDATA[Technical Support]]></title>
+		<link>https://example.com/forums/support-help/technical-support/</link>
+		<pubDate>Fri, 03 Jan 2026 09:25:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=110</guid>
+		<content:encoded><![CDATA[Get help with technical issues, error troubleshooting, and debugging. Post your technical questions here with relevant error messages and screenshots for faster resolution.]]></content:encoded>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:25:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:25:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:25:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:25:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[technical-support]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Sub-Forum 2: Getting Started Guide (under Support & Help - ID 101) -->
+	<item>
+		<title><![CDATA[Getting Started Guide]]></title>
+		<link>https://example.com/forums/support-help/getting-started-guide/</link>
+		<pubDate>Fri, 03 Jan 2026 09:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=111</guid>
+		<content:encoded><![CDATA[New to Forumax? Start here! This sub-forum contains beginner-friendly tutorials, setup guides, and FAQs to help you get up and running quickly.]]></content:encoded>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[getting-started-guide]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Sub-Forum 3: Bug Reports (under Support & Help - ID 101) -->
+	<item>
+		<title><![CDATA[Bug Reports]]></title>
+		<link>https://example.com/forums/support-help/bug-reports/</link>
+		<pubDate>Fri, 03 Jan 2026 09:35:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=112</guid>
+		<content:encoded><![CDATA[Found a bug? Report it here with detailed steps to reproduce the issue. Please check existing reports before submitting to avoid duplicates.]]></content:encoded>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:35:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:35:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:35:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:35:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bug-reports]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>101</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Sub-Forum 4: Introductions (under General Discussion - ID 100) -->
+	<item>
+		<title><![CDATA[Introductions]]></title>
+		<link>https://example.com/forums/general-discussion/introductions/</link>
+		<pubDate>Fri, 03 Jan 2026 09:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=113</guid>
+		<content:encoded><![CDATA[New to the community? Introduce yourself here! Tell us about your background, interests, and what brings you to our forum.]]></content:encoded>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[introductions]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Sub-Forum 5: Showcase & Portfolio (under General Discussion - ID 100) -->
+	<item>
+		<title><![CDATA[Showcase & Portfolio]]></title>
+		<link>https://example.com/forums/general-discussion/showcase/</link>
+		<pubDate>Fri, 03 Jan 2026 09:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=114</guid>
+		<content:encoded><![CDATA[Show off your work! Share your projects, websites, or creations that use Forumax. Get feedback and inspire others with your implementations.]]></content:encoded>
+		<wp:post_id>114</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[showcase]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Sub-Forum 6: Tips & Best Practices (under General Discussion - ID 100) -->
+	<item>
+		<title><![CDATA[Tips & Best Practices]]></title>
+		<link>https://example.com/forums/general-discussion/tips-best-practices/</link>
+		<pubDate>Fri, 03 Jan 2026 09:50:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=forum&amp;p=115</guid>
+		<content:encoded><![CDATA[Share your tips, tricks, and best practices for getting the most out of Forumax. Learn from experienced users and community contributors.]]></content:encoded>
+		<wp:post_id>115</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 09:50:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 03:50:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 09:50:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 03:50:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tips-best-practices]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>100</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[forum]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[forum]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_status]]></wp:meta_key>
+			<wp:meta_value><![CDATA[open]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- ======================= -->
+	<!-- TOPICS IN SUB-FORUMS -->
+	<!-- ======================= -->
+
+	<!-- Topic in Technical Support sub-forum -->
+	<item>
+		<title><![CDATA[404 Error on Single Topic Pages - Need Help!]]></title>
+		<link>https://example.com/forums/topic/404-error-topic-pages/</link>
+		<pubDate>Fri, 03 Jan 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=220</guid>
+		<content:encoded><![CDATA[<p>Hi everyone,</p>
+
+<p>I'm experiencing 404 errors when trying to access single topic pages. The forum index page works fine, but clicking on any topic shows a 404 error.</p>
+
+<p><strong>Environment:</strong></p>
+<ul>
+<li>WordPress: 6.4.2</li>
+<li>Forumax: 2.0.0</li>
+<li>Theme: Astra</li>
+<li>PHP: 8.2</li>
+</ul>
+
+<p><strong>What I've tried:</strong></p>
+<ol>
+<li>Saved permalinks (Settings → Permalinks → Save Changes)</li>
+<li>Deactivated other plugins</li>
+<li>Checked .htaccess file</li>
+</ol>
+
+<p>Any suggestions on what else I should check? Thanks!</p>]]></content:encoded>
+		<wp:post_id>220</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 15:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 15:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[404-error-topic-pages]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>110</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[110]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[220]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="troubleshooting"><![CDATA[Troubleshooting]]></category>
+	</item>
+
+	<!-- Reply to Technical Support topic -->
+	<item>
+		<title><![CDATA[Reply To: 404 Error on Single Topic Pages - Need Help!]]></title>
+		<link>https://example.com/forums/topic/404-error-topic-pages/#post-330</link>
+		<pubDate>Fri, 03 Jan 2026 15:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[mike_support]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=330</guid>
+		<content:encoded><![CDATA[<p>Hi John!</p>
+
+<p>This is a common issue. Try these additional steps:</p>
+
+<ol>
+<li>Go to <strong>Forumax → Settings → Pages</strong> and ensure the forum page is properly assigned</li>
+<li>Re-save permalinks twice (yes, twice in a row sometimes helps!)</li>
+<li>Check if your theme has any custom rewrite rules that might conflict</li>
+</ol>
+
+<p>If that doesn't work, try temporarily switching to a default theme like Twenty Twenty-Four to rule out theme conflicts.</p>
+
+<p>Let me know if this helps! 🛠️</p>]]></content:encoded>
+		<wp:post_id>330</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 15:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 09:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 15:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 09:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-404-error-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>220</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[110]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[220]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic in Getting Started Guide sub-forum -->
+	<item>
+		<title><![CDATA[📚 Complete Beginner's Guide to Forumax]]></title>
+		<link>https://example.com/forums/topic/beginners-guide-forumax/</link>
+		<pubDate>Fri, 03 Jan 2026 16:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=221</guid>
+		<content:encoded><![CDATA[<p>Welcome to the Complete Beginner's Guide to Forumax! 🎉</p>
+
+<p>This guide will walk you through everything you need to know to get started.</p>
+
+<h3>Step 1: Installation</h3>
+<ol>
+<li>Download Forumax from WordPress.org or upload manually</li>
+<li>Navigate to Plugins → Add New → Upload Plugin</li>
+<li>Activate the plugin</li>
+</ol>
+
+<h3>Step 2: Initial Setup</h3>
+<ol>
+<li>Go to Forumax → Dashboard</li>
+<li>Run the Setup Wizard</li>
+<li>Configure your basic settings</li>
+</ol>
+
+<h3>Step 3: Create Your First Forum</h3>
+<ol>
+<li>Navigate to Forumax → Forum Builder</li>
+<li>Click "Create Forum"</li>
+<li>Add title and description</li>
+</ol>
+
+<p>💡 <strong>Pro Tip:</strong> Take advantage of the sample data import feature to quickly see how everything works!</p>
+
+<p>Have questions? Reply to this topic or check other guides in this sub-forum.</p>]]></content:encoded>
+		<wp:post_id>221</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 16:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 10:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 16:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 10:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[beginners-guide-forumax]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>111</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[111]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[221]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="getting-started"><![CDATA[Getting Started]]></category>
+		<category domain="topic-tag" nicename="installation"><![CDATA[Installation]]></category>
+	</item>
+
+	<!-- Topic in Bug Reports sub-forum -->
+	<item>
+		<title><![CDATA[[Bug] Topic pagination not working on mobile]]></title>
+		<link>https://example.com/forums/topic/bug-pagination-mobile/</link>
+		<pubDate>Fri, 03 Jan 2026 17:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=222</guid>
+		<content:encoded><![CDATA[<p><strong>Bug Description:</strong></p>
+<p>Topic pagination buttons are not clickable on mobile devices (tested on iPhone and Android).</p>
+
+<p><strong>Steps to Reproduce:</strong></p>
+<ol>
+<li>View any topic with multiple reply pages on mobile</li>
+<li>Try to tap the pagination numbers</li>
+<li>Nothing happens</li>
+</ol>
+
+<p><strong>Expected Behavior:</strong></p>
+<p>Pagination should navigate to the selected page.</p>
+
+<p><strong>Environment:</strong></p>
+<ul>
+<li>Browser: Safari iOS 17, Chrome Android</li>
+<li>Forumax Version: 2.0.0</li>
+<li>Theme: Docy</li>
+</ul>
+
+<p>Screenshot attached. Let me know if you need more info!</p>]]></content:encoded>
+		<wp:post_id>222</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 17:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 11:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 17:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 11:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bug-pagination-mobile]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>112</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[112]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[222]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="troubleshooting"><![CDATA[Troubleshooting]]></category>
+	</item>
+
+	<!-- Topic in Introductions sub-forum -->
+	<item>
+		<title><![CDATA[👋 Hello from Australia!]]></title>
+		<link>https://example.com/forums/topic/hello-from-australia/</link>
+		<pubDate>Fri, 03 Jan 2026 18:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=223</guid>
+		<content:encoded><![CDATA[<p>G'day everyone! 🦘</p>
+
+<p>I'm Emma from Melbourne, Australia. I run a small design blog and I'm looking to add a community forum to engage more with my readers.</p>
+
+<p>A bit about me:</p>
+<ul>
+<li>🎨 Graphic designer for 8 years</li>
+<li>💻 WordPress enthusiast</li>
+<li>☕ Coffee addict (Melbourne stereotype, I know!)</li>
+<li>🌏 Love connecting with people globally</li>
+</ul>
+
+<p>I discovered Forumax through a friend's recommendation and I'm impressed with what I've seen so far. The solved topics feature is exactly what I need for my Q&A section!</p>
+
+<p>Looking forward to being part of this community. Feel free to say hi! 😊</p>]]></content:encoded>
+		<wp:post_id>223</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 18:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 12:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 18:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 12:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hello-from-australia]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>113</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[113]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[223]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="discussion"><![CDATA[Discussion]]></category>
+	</item>
+
+	<!-- Reply to Introduction topic -->
+	<item>
+		<title><![CDATA[Reply To: 👋 Hello from Australia!]]></title>
+		<link>https://example.com/forums/topic/hello-from-australia/#post-331</link>
+		<pubDate>Fri, 03 Jan 2026 18:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=331</guid>
+		<content:encoded><![CDATA[<p>Welcome Emma! 👋</p>
+
+<p>Great to have someone from the other side of the world! I'm Alex from Canada - we're basically timezone opposites! 🇨🇦</p>
+
+<p>I completely agree about the solved topics feature - it's super helpful for support-oriented forums. You'll love it!</p>
+
+<p>Pro tip: Check out the Forumax Pro version when you're ready - the notifications and analytics features are fantastic for community engagement.</p>
+
+<p>Welcome aboard! 🚀</p>]]></content:encoded>
+		<wp:post_id>331</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 18:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 12:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 18:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 12:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-hello-australia-1]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>223</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[113]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[223]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Topic in Showcase sub-forum -->
+	<item>
+		<title><![CDATA[🌟 My Community Forum Website - 10k Members!]]></title>
+		<link>https://example.com/forums/topic/my-community-forum-10k/</link>
+		<pubDate>Fri, 03 Jan 2026 19:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=224</guid>
+		<content:encoded><![CDATA[<p>Excited to share that my community forum just hit <strong>10,000 members</strong>! 🎉</p>
+
+<p>I've been running a tech support community using Forumax for the past 6 months and it's been an incredible journey.</p>
+
+<h3>Stack I'm Using:</h3>
+<ul>
+<li>WordPress 6.4</li>
+<li>Forumax Pro</li>
+<li>Docy Theme</li>
+<li>Elementor Pro</li>
+</ul>
+
+<h3>Features My Members Love:</h3>
+<ul>
+<li>✅ Solved Topics - Makes finding answers easy</li>
+<li>👍 Voting System - Highlights the best content</li>
+<li>🔔 Notifications - Keeps everyone engaged</li>
+<li>📱 Mobile Experience - Works great on all devices</li>
+</ul>
+
+<h3>My Tips for Growing a Community:</h3>
+<ol>
+<li>Be consistent with moderation</li>
+<li>Recognize helpful members</li>
+<li>Create quality seed content initially</li>
+<li>Respond quickly to new members</li>
+</ol>
+
+<p>Happy to answer any questions about my setup! 💪</p>]]></content:encoded>
+		<wp:post_id>224</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 19:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 13:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 19:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 13:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[my-community-forum-10k]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>114</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[114]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[224]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="tips-tricks"><![CDATA[Tips & Tricks]]></category>
+		<category domain="topic-tag" nicename="discussion"><![CDATA[Discussion]]></category>
+	</item>
+
+	<!-- Topic in Tips & Best Practices sub-forum -->
+	<item>
+		<title><![CDATA[🔥 Top 5 Performance Tips for Large Forums]]></title>
+		<link>https://example.com/forums/topic/performance-tips-large-forums/</link>
+		<pubDate>Fri, 03 Jan 2026 20:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[john_developer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=topic&amp;p=225</guid>
+		<content:encoded><![CDATA[<p>After managing several large-scale forums, here are my top performance optimization tips! 🚀</p>
+
+<h3>1. Enable Caching</h3>
+<p>Use a caching plugin like WP Rocket or W3 Total Cache. This alone can improve load times by 50-70%.</p>
+
+<h3>2. Optimize Database</h3>
+<p>Schedule weekly database optimization. Clean up post revisions, transients, and spam comments.</p>
+
+<h3>3. Use a CDN</h3>
+<p>Cloudflare's free plan is great for static assets. Premium CDNs like BunnyCDN are even faster.</p>
+
+<h3>4. Lazy Load Images</h3>
+<p>Enable lazy loading for user avatars and embedded images. WordPress has this built-in now!</p>
+
+<h3>5. Consider Redis Object Cache</h3>
+<p>For forums with 10k+ topics, Redis object caching is a game-changer for reducing database queries.</p>
+
+<p><strong>Bonus:</strong> Monitor your performance with Query Monitor plugin - it's invaluable for identifying bottlenecks!</p>
+
+<p>What are your go-to performance tips? Share below! 👇</p>]]></content:encoded>
+		<wp:post_id>225</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-03 20:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-03 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-03 20:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-03 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[performance-tips-large-forums]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>115</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[topic]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[115]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[225]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_reply_count]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[forumax_topic_solved]]></wp:meta_key>
+			<wp:meta_value><![CDATA[yes]]></wp:meta_value>
+		</wp:postmeta>
+		<category domain="topic-tag" nicename="tips-tricks"><![CDATA[Tips & Tricks]]></category>
+		<category domain="topic-tag" nicename="wordpress"><![CDATA[WordPress]]></category>
+	</item>
+	<!-- Pending Reply 1: Pending reply on Welcome topic -->
+	<item>
+		<title><![CDATA[Reply To: Welcome to Our Community Forum!]]></title>
+		<link>https://example.com/forums/topic/welcome-community-forum/#post-400</link>
+		<pubDate>Sat, 04 Jan 2026 08:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=400</guid>
+		<content:encoded><![CDATA[<p>Hello everyone! I'm new here and excited to join this community.</p>
+
+<p>I've been developing WordPress plugins for about 3 years now and I'm really impressed with Forumax's codebase. Looking forward to contributing to discussions here!</p>
+
+<p>Quick question: Is there a Discord or Slack channel for real-time discussions?</p>]]></content:encoded>
+		<wp:post_id>400</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-04 08:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-04 02:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-04 08:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-04 02:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-welcome-pending-1]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>200</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[200]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Pending Reply 2: Pending reply on Installation topic -->
+	<item>
+		<title><![CDATA[Reply To: How to Install and Configure Forumax?]]></title>
+		<link>https://example.com/forums/topic/install-configure-forumax/#post-401</link>
+		<pubDate>Sat, 04 Jan 2026 09:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=401</guid>
+		<content:encoded><![CDATA[<p>I also had some trouble with the initial setup. Here's what worked for me:</p>
+
+<ol>
+<li>Make sure bbPress is installed and activated first</li>
+<li>Then activate Forumax</li>
+<li>Go through the Setup Wizard - it makes everything so much easier!</li>
+</ol>
+
+<p>The wizard literally takes 2 minutes and configures everything perfectly. Highly recommend using it instead of manual configuration.</p>]]></content:encoded>
+		<wp:post_id>401</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-04 09:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-04 03:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-04 09:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-04 03:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-install-pending-1]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>201</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[101]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[201]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Pending Reply 3: Pending reply on Dark Mode topic -->
+	<item>
+		<title><![CDATA[Reply To: Feature Request: Dark Mode Support]]></title>
+		<link>https://example.com/forums/topic/dark-mode-support/#post-402</link>
+		<pubDate>Sat, 04 Jan 2026 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[alex_coder]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=402</guid>
+		<content:encoded><![CDATA[<p>+1 for dark mode! It's a must-have feature in 2026.</p>
+
+<p>I'd also love to see:</p>
+<ul>
+<li>Auto dark mode based on system preferences</li>
+<li>Customizable dark mode colors</li>
+<li>Per-user preference settings</li>
+</ul>
+
+<p>Would be happy to contribute to the development if it's open source! 🌙</p>]]></content:encoded>
+		<wp:post_id>402</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-04 10:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-04 04:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-04 10:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-04 04:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-darkmode-pending-1]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>202</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[102]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[202]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Pending Reply 4: Pending reply on Forumax 2.0 Release topic -->
+	<item>
+		<title><![CDATA[Reply To: 🎉 Forumax 2.0 Released - Complete Rebranding!]]></title>
+		<link>https://example.com/forums/topic/forumax-2-release/#post-403</link>
+		<pubDate>Sat, 04 Jan 2026 11:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[emma_blogger]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=403</guid>
+		<content:encoded><![CDATA[<p>Congratulations on the 2.0 release! 🎊</p>
+
+<p>I've been using bbp-core for a while and I'm super excited about this rebranding. The new dashboard looks absolutely amazing - much more modern and user-friendly.</p>
+
+<p>Quick question: Will there be a migration guide for existing bbp-core users? I want to make sure I don't lose any data when updating.</p>
+
+<p>Keep up the great work! 👏</p>]]></content:encoded>
+		<wp:post_id>403</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-04 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-04 05:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-04 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-04 05:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-release-pending-1]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>204</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[103]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[204]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<!-- Pending Reply 5: Another pending reply on Performance Tips topic -->
+	<item>
+		<title><![CDATA[Reply To: 🔥 Top 5 Performance Tips for Large Forums]]></title>
+		<link>https://example.com/forums/topic/performance-tips-large-forums/#post-404</link>
+		<pubDate>Sat, 04 Jan 2026 12:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[sarah_designer]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?post_type=reply&amp;p=404</guid>
+		<content:encoded><![CDATA[<p>Thanks for sharing these tips, John! Very helpful for my upcoming project.</p>
+
+<p>I'd add one more tip: <strong>Image Optimization</strong></p>
+
+<p>Many forums get slow because users upload huge images. Consider:</p>
+<ul>
+<li>Setting max upload dimensions</li>
+<li>Using WebP format for better compression</li>
+<li>Implementing automatic image optimization on upload</li>
+</ul>
+
+<p>Plugins like ShortPixel or Imagify work great for this! 📸</p>]]></content:encoded>
+		<wp:post_id>404</wp:post_id>
+		<wp:post_date><![CDATA[2026-01-04 12:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-01-04 06:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-01-04 12:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-01-04 06:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[reply-performance-pending-1]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>225</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[reply]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_forum_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[115]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_bbp_topic_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[225]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+</channel>
+</rss>

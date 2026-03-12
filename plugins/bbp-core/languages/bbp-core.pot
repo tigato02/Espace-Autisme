@@ -1,0 +1,3483 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-09-24 20:31+0600\n"
+"PO-Revision-Date: 2025-06-26 14:59+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.4.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e;"
+"esc_html_x;_n_noop;_n;_x;_ex;_nx;esc_attr_x;_nx_noop;__ngettext_noop\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: assets\n"
+
+#: bbp-core.php:270
+msgid "Documentation"
+msgstr ""
+
+#: includes/Elementor/BBP_Widgets.php:68 includes/admin/Menu.php:17
+#: includes/admin/menu/statistics.php:8
+#: includes/admin/notices/bbPress-required.php:30
+msgid "BBP Core"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:19
+#: includes/admin/Pro_Widget_Service.php:20
+msgid "BBPC Ajax Forums"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:46 includes/Elementor/Forum_posts.php:54
+#: includes/Elementor/Forums.php:54 includes/Elementor/Single_forum.php:104
+msgid "Filter Options"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:52 includes/Elementor/Forum_Tab.php:55
+#: includes/Elementor/Forum_Tab.php:62 includes/Elementor/Forum_Tab.php:148
+#: includes/Elementor/Forums.php:60
+msgid "Show Forums"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:53 includes/Elementor/Forum_Tab.php:63
+#: includes/Elementor/Forum_Tab.php:149
+msgid ""
+"Show the forums count at the initial view. Default is 9 forums in a row."
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:61 includes/Elementor/Forum_Tab.php:70
+#: includes/Elementor/Forum_Tab.php:157 includes/Elementor/Forum_posts.php:68
+#: includes/Elementor/Forums.php:80 includes/Elementor/Single_forum.php:119
+msgid "Order"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:75
+msgid "Tab Filter"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:77 includes/Elementor/Forum_Tab.php:93
+#: includes/Elementor/Forum_Tab.php:180
+#: includes/admin/options/options_admin_ui.php:39
+#: includes/admin/options/options_attachments.php:40
+msgid "Show"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:78 includes/Elementor/Forum_Tab.php:94
+#: includes/Elementor/Forum_Tab.php:181
+#: includes/admin/options/options_admin_ui.php:40
+#: includes/admin/options/options_attachments.php:39
+#: includes/admin/options/options_voting.php:59
+msgid "Hide"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:91
+msgid "Title Style"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:99
+msgid "Forum Title"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:109 includes/Elementor/Forum_Ajax.php:149
+#: includes/Elementor/Forum_Ajax.php:179
+#: includes/admin/options/options_topics.php:121
+#: includes/admin/options/options_topics.php:170
+#: vendor/csf/fields/background/background.php:278
+msgid "Color"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:120
+msgid "Hover Color"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:140
+msgid "Forum Meta"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:170
+msgid "Parent Forum"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:190
+msgid "Hover color"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:228
+msgid "All"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:233
+msgid "Popular"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:238
+msgid "Featured"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:243
+msgid "Recent"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:248
+#: includes/admin/menu/admin_ui/tab_filters.php:65
+#: includes/admin/options/options_admin_ui.php:9
+#: includes/admin/options/options_admin_ui.php:20
+msgid "Unsolved"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:253
+#: includes/admin/menu/admin_ui/tab_filters.php:57
+#: includes/admin/options/options_admin_ui.php:8
+#: includes/admin/options/options_admin_ui.php:19
+msgid "Solved"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:277
+msgid "User circle alt icon"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:291
+#: includes/Elementor/inc/forum-ajax.php:120
+msgid "Time outline icon"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:305
+#: includes/Elementor/inc/forum-ajax.php:134
+msgid "Eye outline icon"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:310
+msgid "Views"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:315
+msgid "Thumbs-up outline icon"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:325
+#: includes/Elementor/inc/forum-ajax.php:154
+msgid "Likes"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:330
+msgid "Chat bubbles icon"
+msgstr ""
+
+#: includes/Elementor/Forum_Ajax.php:334
+#: includes/Elementor/inc/forum-ajax.php:163
+#: includes/Elementor/inc/single-forum/single-forum-1.php:16
+#: includes/Elementor/inc/single-forum/single-forum-1.php:66
+#: includes/Elementor/inc/single-forum/single-forum-2.php:14
+#: includes/admin/menu/admin_ui/header.php:45
+#: widgets/forum-info/Forum_Information.php:79
+msgid "Replies"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:19 includes/admin/Pro_Widget_Service.php:38
+msgid "BBPC Forum Tabs"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:47
+msgid "Forum Filter Options"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:53 includes/Elementor/Forum_Tab.php:221
+msgid "Forum Tab Title"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:56 includes/Elementor/Forum_Tab.php:142
+msgid "Enter the tab title"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:83 includes/Elementor/Forum_Tab.php:170
+msgid "View More Button"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:91 includes/Elementor/Forum_Tab.php:178
+msgid "Button (Show/Hide)"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:102 includes/Elementor/Forum_Tab.php:190
+msgid "Button Label"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:105 includes/Elementor/Forum_Tab.php:193
+msgid "View More"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:114 includes/Elementor/Forum_Tab.php:202
+msgid "Button URL"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:133
+msgid "Topic Filter Options"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:139
+msgid "Topics Tab Title"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:141
+#: includes/Elementor/inc/forum/forum_tab.php:3
+msgid "Show Topics"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:231
+msgid "Tab Label Typography"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:239
+msgid "Tab Label Color"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:252
+msgid "Forum Tab Button"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:259 includes/Elementor/Search.php:418
+msgid "Margin"
+msgstr ""
+
+#: includes/Elementor/Forum_Tab.php:270
+msgid "Tab button padding"
+msgstr ""
+
+#: includes/Elementor/Forum_posts.php:29
+#: includes/admin/Pro_Widget_Service.php:29
+msgid "BBPC Forum Topics"
+msgstr ""
+
+#: includes/Elementor/Forum_posts.php:60
+msgid "Show Forum Topics"
+msgstr ""
+
+#: includes/Elementor/Forum_posts.php:115
+msgid "Last active: "
+msgstr ""
+
+#: includes/Elementor/Forums.php:29 includes/admin/Pro_Widget_Service.php:47
+msgid "BBPC Forums"
+msgstr ""
+
+#: includes/Elementor/Forums.php:61
+msgid ""
+"Show the forums count at the initial view. Default is 5 forums in a row."
+msgstr ""
+
+#: includes/Elementor/Forums.php:70
+msgid "Hidden Forums"
+msgstr ""
+
+#: includes/Elementor/Forums.php:71
+msgid "Hidden forums will show on clicking on the More button."
+msgstr ""
+
+#: includes/Elementor/Forums.php:92 includes/Elementor/Single_forum.php:142
+msgid "Read More Text"
+msgstr ""
+
+#: includes/Elementor/Forums.php:104
+msgid "Forum Style"
+msgstr ""
+
+#: includes/Elementor/Forums.php:113
+msgid "Forum Title Typography"
+msgstr ""
+
+#: includes/Elementor/Forums.php:123
+msgid "More text typography"
+msgstr ""
+
+#: includes/Elementor/Forums.php:132
+msgid "More text color"
+msgstr ""
+
+#: includes/Elementor/Forums.php:164 includes/Elementor/Forums.php:205
+#: includes/Elementor/inc/forum/forum_tab.php:34
+msgid " Posts"
+msgstr ""
+
+#: includes/Elementor/Search.php:21 includes/admin/Pro_Widget_Service.php:56
+msgid "BBPC Search"
+msgstr ""
+
+#: includes/Elementor/Search.php:44 includes/Elementor/Search.php:201
+msgid "Form"
+msgstr ""
+
+#: includes/Elementor/Search.php:50
+msgid "Placeholder"
+msgstr ""
+
+#: includes/Elementor/Search.php:60
+msgid "Search Type"
+msgstr ""
+
+#: includes/Elementor/Search.php:64
+#: includes/admin/options/options_notification.php:74
+msgid "Icon"
+msgstr ""
+
+#: includes/Elementor/Search.php:65
+#: includes/admin/options/options_topics.php:163
+msgid "Text"
+msgstr ""
+
+#: includes/Elementor/Search.php:72
+msgid "Submit Button Icon"
+msgstr ""
+
+#: includes/Elementor/Search.php:86
+msgid "Submit Button Text"
+msgstr ""
+
+#: includes/Elementor/Search.php:89
+msgid "Search"
+msgstr ""
+
+#: includes/Elementor/Search.php:98
+msgid "Submit Alignment"
+msgstr ""
+
+#: includes/Elementor/Search.php:102 includes/Elementor/Search.php:144
+#: vendor/csf/fields/typography/typography.php:171
+msgid "Left"
+msgstr ""
+
+#: includes/Elementor/Search.php:106 includes/Elementor/Search.php:152
+#: vendor/csf/fields/typography/typography.php:173
+msgid "Right"
+msgstr ""
+
+#: includes/Elementor/Search.php:117 includes/Elementor/Search.php:411
+msgid "Keywords"
+msgstr ""
+
+#: includes/Elementor/Search.php:128
+msgid "Keywords Label"
+msgstr ""
+
+#: includes/Elementor/Search.php:140
+msgid "Keywords Alignment"
+msgstr ""
+
+#: includes/Elementor/Search.php:148
+#: vendor/csf/fields/typography/typography.php:172
+msgid "Center"
+msgstr ""
+
+#: includes/Elementor/Search.php:165
+msgid "Title"
+msgstr ""
+
+#: includes/Elementor/Search.php:174
+msgid "Repeater List"
+msgstr ""
+
+#: includes/Elementor/Search.php:179
+msgid "Keyword #1"
+msgstr ""
+
+#: includes/Elementor/Search.php:182
+msgid "Keyword #2"
+msgstr ""
+
+#: includes/Elementor/Search.php:208
+msgid "Input"
+msgstr ""
+
+#: includes/Elementor/Search.php:215
+msgid "Text Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:225
+msgid "Placeholder Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:236
+msgid "Border"
+msgstr ""
+
+#: includes/Elementor/Search.php:243 includes/Elementor/Search.php:473
+#: includes/Elementor/Search.php:503
+msgid "Background Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:254 includes/Elementor/Search.php:399
+#: includes/Elementor/Search.php:517
+msgid "Typography"
+msgstr ""
+
+#: includes/Elementor/Search.php:261 includes/Elementor/Search.php:313
+#: includes/Elementor/Search.php:524
+msgid "Padding"
+msgstr ""
+
+#: includes/Elementor/Search.php:272 includes/Elementor/Search.php:324
+#: includes/Elementor/Search.php:536
+#: includes/admin/options/options_mini_profile.php:115
+msgid "Border Radius"
+msgstr ""
+
+#: includes/Elementor/Search.php:283
+msgid "Submit"
+msgstr ""
+
+#: includes/Elementor/Search.php:291
+msgid "Button Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:303
+#: includes/admin/options/options_topics.php:130
+#: includes/admin/options/options_topics.php:183
+msgid "Background"
+msgstr ""
+
+#: includes/Elementor/Search.php:336
+msgid "Icon Size"
+msgstr ""
+
+#: includes/Elementor/Search.php:357 includes/Elementor/Search.php:378
+msgid "Spacing"
+msgstr ""
+
+#: includes/Elementor/Search.php:419
+msgid "Margin around the keywords block"
+msgstr ""
+
+#: includes/Elementor/Search.php:432
+msgid "Label Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:444
+msgid "Label Typography"
+msgstr ""
+
+#: includes/Elementor/Search.php:456
+#: vendor/csf/fields/background/background.php:270
+#: vendor/csf/fields/link_color/link_color.php:36
+#: vendor/csf/fields/typography/typography.php:186
+msgid "Normal"
+msgstr ""
+
+#: includes/Elementor/Search.php:462 includes/Elementor/Search.php:493
+msgid "Keyword Color"
+msgstr ""
+
+#: includes/Elementor/Search.php:487
+#: includes/admin/options/options_voting.php:57
+#: vendor/csf/fields/link_color/link_color.php:37
+msgid "Hover"
+msgstr ""
+
+#: includes/Elementor/Search/ajax-sarch-results.php:1
+#: includes/Elementor/inc/hero/ajax-search-results.php:1
+msgid "No Results Found"
+msgstr ""
+
+#: includes/Elementor/Search/search-spinner.php:2
+#: includes/Elementor/inc/hero/search-spinner.php:2
+msgid "loading"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:25
+#: includes/admin/Pro_Widget_Service.php:65
+msgid "BBPC Single Forum"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:50
+msgid "Preset Skins"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:56
+msgid "Select Forum"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:65
+msgid "Forums Style"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:70
+msgid "01 : Single Forum With Topics"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:74
+msgid "02 : Single Forum"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:87
+msgid "Thumbnail"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:93
+msgid "Custom Cover Image"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:95
+msgid "If this is not set, the featured image will be used by default"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:110
+#: includes/Elementor/inc/single-forum/single-forum-1.php:10
+#: includes/Elementor/inc/single-forum/single-forum-2.php:8
+#: includes/admin/menu/admin_ui/header.php:42 includes/ajax_actions.php:82
+#: includes/ajax_actions.php:141 widgets/forum-info/Forum_Information.php:61
+msgid "Topics"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:111
+msgid "Maximum number of topics."
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:132
+msgid "Number of Words"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:134
+msgid "Number of words to show as forum content"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:145
+msgid "View All"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:154
+msgid "Single Forum Style"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:171
+msgid "Title Typography"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:180
+msgid "Title Color"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:194
+msgid "Excerpt Typography"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:202
+msgid "Excerpt Color"
+msgstr ""
+
+#: includes/Elementor/Single_forum.php:232
+msgid "Please select a forum."
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:83
+msgid "No featured (sticky) topics found"
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:108
+msgid "User circle icon"
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:139
+msgid "Views dddddd"
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:144
+msgid "Thumbs up icon"
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:158
+msgid "Chatbubbles outline icon"
+msgstr ""
+
+#: includes/Elementor/inc/forum-ajax.php:173
+msgid "no posts found"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:2
+msgid "Show Forum"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:36
+#: includes/Elementor/inc/forum/forum_tab.php:130
+#: includes/admin/menu/statistics.php:60
+msgid " Replies"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:75
+msgid "User circle"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:88
+msgid "Time outline"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:112
+msgid "View icon"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:114
+msgid " Views"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:117
+msgid "Like icon"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:124
+msgid " Likes"
+msgstr ""
+
+#: includes/Elementor/inc/forum/forum_tab.php:127
+msgid "Comment icon"
+msgstr ""
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php:46
+#: includes/admin/options/options_general.php:46
+msgid "Topic"
+msgstr ""
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php:49
+msgid "Voice"
+msgstr ""
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php:75
+msgid "Freshness"
+msgstr ""
+
+#: includes/Elementor/inc/single-forum/single-forum-1.php:126
+msgid "No posts found."
+msgstr ""
+
+#: includes/admin/Assets.php:65
+msgid "Enter Forum Title"
+msgstr ""
+
+#: includes/admin/Assets.php:66
+msgid "Enter Topic Title"
+msgstr ""
+
+#: includes/admin/Assets.php:67
+msgid "Are you sure to delete?"
+msgstr ""
+
+#: includes/admin/Assets.php:68
+msgid ""
+"This forum will be deleted with all the topics and you won't be able to "
+"revert!"
+msgstr ""
+
+#: includes/admin/Assets.php:69
+msgid "This topic will be deleted and you won't be able to revert!"
+msgstr ""
+
+#: includes/admin/Menu.php:18 includes/admin/options/options_admin_ui.php:29
+msgid "Forum Builder"
+msgstr ""
+
+#: includes/admin/Pro_Widget_Map.php:29
+msgid "See it in Action"
+msgstr ""
+
+#: includes/admin/menu/admin_ui.php:132
+msgid "Add Topic"
+msgstr ""
+
+#: includes/admin/menu/admin_ui.php:147
+msgid "Folder Open"
+msgstr ""
+
+#: includes/admin/menu/admin_ui.php:148
+msgid "No forum has been found . Perhaps"
+msgstr ""
+
+#: includes/admin/menu/admin_ui.php:151
+msgid "Create Forum"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/forums.php:45
+msgid "Edit this forum."
+msgstr ""
+
+#: includes/admin/menu/admin_ui/forums.php:53
+msgid "View this forum in new tab"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/forums.php:60
+msgid "Move this forum to the Trash"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:7
+#: includes/admin/menu/admin_ui/header.php:39 includes/ajax_actions.php:62
+#: includes/ajax_actions.php:121
+msgid "Forums"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:12
+msgid "Add Forum"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:19
+msgid "Search on ..."
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:26
+msgid "Settings Icon"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:36
+msgid "Choose classic UI"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:57
+msgid "Notifications"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:59
+msgid "Notify Icon"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/header.php:60
+msgid "Pro Icon"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:17
+#: includes/admin/options/options_admin_ui.php:10
+#: includes/admin/options/options_admin_ui.php:21
+msgid "All Topics"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:24
+#: includes/admin/menu/admin_ui/topics.php:52
+msgid "Open icon"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:25
+#: includes/admin/options/options_admin_ui.php:4
+#: includes/admin/options/options_admin_ui.php:15
+msgid "Open"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:33
+#: includes/admin/options/options_admin_ui.php:5
+#: includes/admin/options/options_admin_ui.php:16
+msgid "Closed"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:39
+msgid "Spam & Pending Topics"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:41
+#: includes/admin/options/options_admin_ui.php:6
+#: includes/admin/options/options_admin_ui.php:17
+msgid "Hidden"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:49
+#: includes/admin/options/options_admin_ui.php:7
+#: includes/admin/options/options_admin_ui.php:18
+msgid "No Reply"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:75
+msgid "Trash icons"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/tab_filters.php:76
+msgid "Trashed"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:25
+#: includes/admin/menu/admin_ui/topics.php:178
+msgid "Approve this topic"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:47
+msgid "Status: Closed."
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:50
+msgid "Status: Topic"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:52
+msgid "Open Topic"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:66
+msgid "&nbsp; By: "
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:111
+#, php-format
+msgid "%d Published replies"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:126
+#, php-format
+msgid "%d Pending replies"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:139
+msgid "View this reply in new tab"
+msgstr ""
+
+#: includes/admin/menu/admin_ui/topics.php:146
+msgid "Move this topic to the Trash"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:10
+msgid "Expand bbPress powered forums with useful features."
+msgstr ""
+
+#: includes/admin/menu/statistics.php:17
+msgid "BBP Core Logo"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:20
+#: includes/admin/options/options_topics.php:104
+#: includes/features/bbpc_attachments/code/admin.php:31
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:43
+msgid "User Stats"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:50
+msgid " Forums"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:55
+msgid " Topics"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:65
+msgid " Topic Tags"
+msgstr ""
+
+#: includes/admin/menu/statistics.php:71
+msgid " Empty Topic Tags"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:34
+msgid "Give BBP Core a review"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:36
+msgid ""
+"Thank you for choosing BBP Core. We hope you love it. Could you take a "
+"couple of seconds posting a nice review to share your happy experience?"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:39
+msgid "We will be forever grateful. Thank you in advance."
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:42
+msgid "Rate now"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:43
+msgid "Later"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:44
+msgid "Already did"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:59
+msgid "Wrong nonce validate!"
+msgstr ""
+
+#: includes/admin/notices/asking-for-review.php:70
+msgid "Update fail!"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:22
+msgid "Activate Now!"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:23
+msgid "Install Now!"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:31
+msgid "requires"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:32
+msgid "bbPress"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:33
+msgid "plugin to be installed and active. Please install or activate it now!"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:50
+msgid "Installing..."
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:61
+msgid "Installed"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:64
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:65
+msgid "Failed"
+msgstr ""
+
+#: includes/admin/notices/bbPress-required.php:95
+msgid "You don't have permission to install plugins."
+msgstr ""
+
+#: includes/admin/notices/offer.php:21
+msgid "Upgrade to Bbp Core Pro"
+msgstr ""
+
+#: includes/admin/notices/offer.php:22
+msgid "Massive discount"
+msgstr ""
+
+#: includes/admin/notices/offer.php:27 includes/admin/notices/offer.php:35
+msgid "Coupon"
+msgstr ""
+
+#: includes/admin/notices/offer.php:29
+msgid "Up to 40% Off"
+msgstr ""
+
+#: includes/admin/notices/offer.php:30
+msgid "This is limited time offer!"
+msgstr ""
+
+#: includes/admin/notices/offer.php:37
+msgid "Grab the deal"
+msgstr ""
+
+#: includes/admin/notices/offer.php:38
+msgid "Before it expires!"
+msgstr ""
+
+#: includes/admin/notices/offer.php:43
+msgid "Coupon Code:"
+msgstr ""
+
+#: includes/admin/notices/offer.php:46
+msgid "Coupon copied."
+msgstr ""
+
+#: includes/admin/notices/offer.php:47
+msgid "Copy"
+msgstr ""
+
+#: includes/admin/notices/offer.php:52
+msgid "Claim Discount"
+msgstr ""
+
+#: includes/admin/notices/offer.php:110
+msgid "Notice dismissed for this user."
+msgstr ""
+
+#: includes/admin/notices/offer.php:112
+msgid "User not logged in."
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:11
+msgid "Trash"
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:36
+msgid "Classic bbPress post types"
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:37
+msgid ""
+"Since you can manage the Forums from our unified forums UI, you can hide or "
+"disable the classic bbPress menus."
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:38
+msgid "Native Forum, Topics and Replies post types menus will be hidden. "
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:47
+msgid "Choose default filter"
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:48
+#: includes/admin/options/options_voting.php:55
+msgid "Select an option"
+msgstr ""
+
+#: includes/admin/options/options_admin_ui.php:56
+msgid "Filters to show on admin page."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:6
+#: includes/features/bbpc_attachments/code/front.php:263
+#: includes/features/bbpc_attachments/code/meta.php:106
+#: includes/features/bbpc_attachments/forms/uploader.php:16
+msgid "Attachments"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:13
+msgid "Show attachments on topic replies."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:19
+msgid "Maximum File Size"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:20
+msgid "Input the values in Kilo Bytes (KB)"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:29
+msgid "Maximum number of file to upload at once"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:38
+msgid "Hide Attachment from visitors"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:46
+msgid "Who can upload files "
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:52
+msgid "Users who can upload attachments."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:54
+msgid "Keymaster"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:55
+msgid "Moderator"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:56
+msgid "Participant"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:57
+msgid "Spectator"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:58
+msgid "Blocked"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:65
+msgid "When an associated Topic or Reply has been deleted"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:72
+msgid "Delete the attachment along with forum/topic."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:78
+msgid "Forums integration"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:83
+msgid ""
+"With these options you can modify the forums to include attachment elements."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:89
+msgid "Attachment Icon"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:96
+msgid "File type Icons"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:102
+msgid "Display of image attachments"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:107
+msgid ""
+"Attached images can be displayed as thumbnails, and from here you can "
+"control this."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:113
+msgid "With Caption"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:120
+msgid "Image Link Type"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:122
+msgid "Download"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:123
+msgid "Lightbox"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:132
+msgid "Image thumbnails size"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:137
+msgid ""
+"Changing thumbnails size affects only new image attachments. To use new size "
+"for old attachments, resize them using Regenerate Thumbnails plugin."
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:143
+msgid "Thumbnail width"
+msgstr ""
+
+#: includes/admin/options/options_attachments.php:150
+msgid "Thumbnail height"
+msgstr ""
+
+#: includes/admin/options/options_general.php:22
+msgid "General"
+msgstr ""
+
+#: includes/admin/options/options_general.php:28
+msgid "Frontend Brand Color"
+msgstr ""
+
+#: includes/admin/options/options_general.php:36
+msgid "Options Visibility on Customizer"
+msgstr ""
+
+#: includes/admin/options/options_general.php:37
+#: vendor/csf/fields/sorter/sorter.php:21
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin/options/options_general.php:38
+#: vendor/csf/fields/sorter/sorter.php:22
+msgid "Disabled"
+msgstr ""
+
+#: includes/admin/options/options_general.php:44
+msgid "Customizer Options"
+msgstr ""
+
+#: includes/admin/options/options_general.php:45
+msgid "Forum"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:6
+#: includes/admin/options/options_mini_profile.php:11
+msgid "Mini Profile"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:18
+#: includes/admin/options/options_notification.php:20
+msgid "Show / Hide"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:24
+#: includes/admin/options/options_notification.php:26
+msgid "Avatar"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:31
+#: includes/admin/options/options_notification.php:33
+msgid "Select Location"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:32
+msgid "Select the menu location to display the mini profile."
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:39
+#: includes/admin/options/options_notification.php:42
+msgid "Menu Location"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:41
+msgid "To insert the mini profile into this location."
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:47
+#: includes/admin/options/options_notification.php:51
+msgid "<b>Or</b> Selector"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:48
+#: includes/admin/options/options_notification.php:52
+msgid "To insert end of this selector. Ex: <code>.parent_selector</code>"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:56
+#: includes/admin/options/options_mini_profile.php:89
+#: includes/admin/options/options_notification.php:60
+#: includes/admin/options/options_notification.php:112
+msgid "Gap"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:58
+msgid ""
+"Set the gap between the menu and the Mini Profile's avatar image. The gap "
+"will be applied to Left side of the Avatar image."
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:69
+msgid "Dropdown Profile Box"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:76
+#: includes/admin/options/options_notification.php:99
+msgid "Width"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:90
+msgid ""
+"Set the gap between the Avatar image and the Mini Profile's dropdwon box. "
+"This option is helpful to adjust the menu height with the Mini Profile's "
+"dropdwon box"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:126
+#: includes/admin/options/options_notification.php:216
+msgid "Color Management"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:134
+#: includes/admin/options/options_notification.php:224
+msgid "Content"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:135
+msgid "Change the color of the information at the top of the mini profile."
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:140
+msgid "Author name"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:154
+msgid "Author Role"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:164
+msgid "Summery"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:187
+msgid "Links"
+msgstr ""
+
+#: includes/admin/options/options_mini_profile.php:188
+msgid "Change the color of the information at the bottom of the mini profile."
+msgstr ""
+
+#: includes/admin/options/options_notification.php:8
+#: includes/admin/options/options_notification.php:13
+msgid "Notification"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:34
+msgid "Select the menu location to display the notification."
+msgstr ""
+
+#: includes/admin/options/options_notification.php:45
+msgid "To insert the notification into this location."
+msgstr ""
+
+#: includes/admin/options/options_notification.php:62
+msgid ""
+"Set the gap between the menu and the Notification's avatar image. The gap "
+"will be applied to Left side of the Avatar image."
+msgstr ""
+
+#: includes/admin/options/options_notification.php:84
+msgid "Unread Counter"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:92
+msgid "Dropdown notification Box"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:113
+msgid ""
+"Set the gap between the Avatar image and the Notification's dropdwon box. "
+"This option is helpful to adjust the menu height with the Notification's "
+"dropdwon box"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:149
+msgid "Head"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:157
+#: includes/admin/options/options_topics.php:98
+msgid "Enable / Disable"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:165
+msgid "Alerts"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:166
+msgid "Heading Text"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:206
+msgid "Head Sticky"
+msgstr ""
+
+#: includes/admin/options/options_notification.php:225
+msgid "Change the color of the information at the top of the Notification."
+msgstr ""
+
+#: includes/admin/options/options_replies.php:6
+msgid "Topic Replies"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:13
+msgid "BBPC Insert Media"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:14
+msgid ""
+"Enable/Disable the custom image insert button with upload & URL modal for "
+"bbPress editors."
+msgstr ""
+
+#: includes/admin/options/options_replies.php:21
+#: includes/admin/options/options_topics.php:22
+msgid "Auto Approval"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:22
+#: includes/admin/options/options_topics.php:23
+msgid "Enable/ Disable Auto Approval feature."
+msgstr ""
+
+#: includes/admin/options/options_replies.php:28
+msgid "Replies with Attachments"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:29
+msgid "Approve or Unapprove if attachment is added with the reply"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:42
+msgid "Private Replies"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:43
+msgid "Enable/ Disable Private Replies feature."
+msgstr ""
+
+#: includes/admin/options/options_replies.php:48
+msgid "Anonymous Reply"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:49
+msgid "Allow anonymous to reply a topic."
+msgstr ""
+
+#: includes/admin/options/options_replies.php:55
+#: includes/admin/options/options_topics.php:44
+msgid "Anonymous Label"
+msgstr ""
+
+#: includes/admin/options/options_replies.php:56
+#: includes/admin/options/options_topics.php:45
+msgid "Post Anonymously"
+msgstr ""
+
+#: includes/admin/options/options_shortcode.php:6
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/admin/options/options_shortcode.php:12
+msgid "My Profile URL"
+msgstr ""
+
+#: includes/admin/options/options_shortcode.php:13
+msgid "Use this shortcode to get the user's own profile URL"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:7
+msgid "Forum Topics"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:15
+msgid "Solved Topics"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:16
+msgid "Enable/ Disable Solved Topics feature."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:29
+msgid "Pending Notice"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:30
+msgid "Your topic is awaiting for moderation."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:37
+msgid "Anonymous Topic"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:38
+msgid "Allow anonymous to create topics."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:52
+msgid "Reaction"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:58
+msgid "Agree/Disagree"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:59
+msgid "To enable or disable the agree/disagree reactions."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:67
+msgid "Display Condition"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:68
+msgid "Select the condition to display the reaction buttons."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:70
+msgid "Always"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:71
+msgid "Has Replies"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:81
+msgid "Display Condition Count"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:82
+msgid "Number of replies to display the reaction buttons."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:93
+msgid "Same Topic Voting"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:105
+msgid "Customize voting button text and color for single topic."
+msgstr ""
+
+#: includes/admin/options/options_topics.php:109
+msgid "Button"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:114
+msgid "Label"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:115
+msgid "I have the same question"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:144
+#: includes/admin/options/options_topics.php:200
+msgid "Hover Background"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:158
+msgid "Success"
+msgstr ""
+
+#: includes/admin/options/options_topics.php:164
+msgid "Updated vote successfully"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:6
+msgid "Voting"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:13
+msgid "Enable BBP Voting Features?"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:18
+msgid "Voting Labels"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:26
+msgid "Show Labels"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:27
+msgid "Show the labels that describe what up and down mean?"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:34
+msgid "Upvote Label."
+msgstr ""
+
+#: includes/admin/options/options_voting.php:35
+msgid "Upvote"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:36
+msgid "Change the upvote label from \"Upvote\" to something else."
+msgstr ""
+
+#: includes/admin/options/options_voting.php:43
+msgid "Downvote Label."
+msgstr ""
+
+#: includes/admin/options/options_voting.php:44
+msgid "Downvote"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:45
+msgid "Change the downvote label from \"Downvote\" to something else."
+msgstr ""
+
+#: includes/admin/options/options_voting.php:52
+msgid "Display Vote Numbers"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:53
+msgid "Choose how to display the number of up votes and down votes"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:58
+msgid "Always Show"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:67
+msgid "Voting Buttons"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:75
+msgid "Voting on Topics"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:76
+#: includes/admin/options/options_voting.php:85
+msgid "You can override this at the forum level"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:84
+msgid "Voting on Replies"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:93
+msgid "Down Votes"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:94
+msgid "Only Allow Up Votes"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:100
+msgid "View-Only Scores"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:108
+msgid "Disable voting for visitors who are not logged in"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:109
+msgid ""
+"Scores will display (if configured to), but voting will be disabled if not "
+"logged in"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:118
+msgid "Disable adding new votes after a topic is closed"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:119
+msgid ""
+"Scores will display (if configured to), but new votes for the topic or the "
+"topic's replies will be disabled"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:128
+msgid "Don't allow authors to vote on their own topic/reply"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:129
+msgid "They can still vote on other people's topics/replies"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:136
+msgid "Admin Voting"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:144
+msgid "Allow any administrator user to vote as much as they want?"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:151
+msgid "Sort by Voting Scores"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:159
+msgid "Sort topics in a forum using their voting scores?"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:160
+msgid "Highest voted topics on top"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:169
+msgid "Sort replies on a topic using their voting scores?"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:170
+msgid "Highest voted replies on top"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:179
+msgid " Break out the lead topic to separate it from the replies"
+msgstr ""
+
+#: includes/admin/options/options_voting.php:180
+msgid ""
+"Simply enabled the built-in bbPress hook, bbp_show_lead_topic. This is "
+"useful to resolve a bug in bbPress when sort order is messed up when "
+"Threaded Replies are enabled in bbPress."
+msgstr ""
+
+#: includes/admin/options/settings.php:11
+msgid "BBP Core Settings"
+msgstr ""
+
+#: includes/admin/options/settings.php:15
+msgid "BBPC Settings"
+msgstr ""
+
+#: includes/features/bbp-private-replies.php:87
+msgid "Set author's post as private."
+msgstr ""
+
+#: includes/features/bbp-private-replies.php:91
+msgid "Set as private reply"
+msgstr ""
+
+#: includes/features/bbp-private-replies.php:205
+msgid "This reply has been marked as private."
+msgstr ""
+
+#: includes/features/bbp-private-replies.php:207
+msgid "This is a private reply."
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:58
+#: includes/features/bbp_solved_topic.php:66
+msgid "Mark as solved"
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:61
+#: includes/features/bbp_solved_topic.php:64
+msgid "Mark as unsolved"
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:80
+#: includes/features/bbp_solved_topic.php:92
+msgid "You do not have the permission to do that!"
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:137
+msgid "Set this reply as Best Answer."
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:157
+msgid "Set this post as solved."
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:342
+msgid "Best Answer"
+msgstr ""
+
+#: includes/features/bbp_solved_topic.php:375 includes/hooks/actions.php:27
+msgid "Resolved"
+msgstr ""
+
+#: includes/features/bbp_voting/agree-disagree/init.php:20
+#, php-format
+msgid "%s's Votings"
+msgstr ""
+
+#: includes/features/bbp_voting/agree-disagree/init.php:25
+msgid "Reactions"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:23
+#: vendor/csf/fields/typography/typography.php:119
+#: vendor/csf/fields/typography/typography.php:132
+#: vendor/csf/fields/typography/typography.php:145
+#: vendor/csf/fields/typography/typography.php:160
+#: vendor/csf/fields/typography/typography.php:176
+#: vendor/csf/fields/typography/typography.php:189
+#: vendor/csf/fields/typography/typography.php:203
+#: vendor/csf/fields/typography/typography.php:221
+msgid "Default"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:24
+msgid "Enable"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:25
+msgid "Disable"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:29
+msgid "Enable or disable voting on topics or replies, only for this forum."
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:33
+msgid "Voting on Topics:"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:50
+msgid "Voting on Replies:"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:67
+msgid ""
+"Enable or disable sorting based on votes on topics or replies, only for this "
+"forum."
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:71
+msgid "Sort Topics by Votes:"
+msgstr ""
+
+#: includes/features/bbp_voting/metabox.php:88
+msgid "Sort Replies by Votes:"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:40
+msgid "Upgrade to GD bbPress Toolbox Pro"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:52
+msgid "Website"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:53
+msgid "On Twitter"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:54
+msgid "On Facebook"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:60
+msgid "Get Help"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:61
+msgid "General Plugin Information"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:62
+msgid "Home Page on Dev4Press.com"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:63
+msgid "Home Page on WordPress.org"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:64
+msgid "Getting Plugin Support"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:65
+msgid "Support Forum on Dev4Press.com"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:66
+msgid "Support Forum on WordPress.org"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:75
+msgid ""
+"On Dev4Press website you can find many useful plugins, themes and tutorials, "
+"all for WordPress. Please, take a few minutes to browse some of these "
+"resources, you might find some of them very useful."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:76
+msgid "Plugins"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:76
+msgid ""
+"We have more than 10 plugins available, some of them are commercial and some "
+"are available for free."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:77
+msgid "Knowledge Base"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:77
+msgid ""
+"Premium and free tutorials for our plugins themes, and many general and "
+"practical WordPress tutorials."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:78
+msgid "Support Forums"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/admin.php:78
+msgid ""
+"Premium support forum for all with valid licenses to get help. Also, report "
+"bugs and leave suggestions."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:13
+msgid "File exceeds allowed file size."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:14
+msgid "File not uploaded."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:15
+msgid "Upload file size exceeds PHP maximum file size allowed."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:16
+msgid "Upload file size exceeds FORM specified file size."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:17
+msgid "Upload file only partially uploaded."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:18
+msgid "Can't write file to the disk."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:19
+msgid "Temporary folder for upload is missing."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/defaults.php:20
+msgid "Server extension restriction stopped upload."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:89
+msgid "This operation is not reversible. Are you sure?"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:248
+msgid "attachment"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:269
+#, php-format
+msgid "You must be <a href='%s'>logged in</a> to view attached files."
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:298
+msgid "delete"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:302
+msgid "detach"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/front.php:395
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:34
+msgid "Upload Errors"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/meta.php:120
+msgid "Attachments Settings"
+msgstr ""
+
+#: includes/features/bbpc_attachments/code/meta.php:121
+#: includes/features/bbpc_attachments/code/meta.php:122
+msgid "Attachments List"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:5
+msgid "No attachments here."
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_files.php:23
+msgid "edit"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:3
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:4
+msgid "Disable Attachments"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:14
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:15
+msgid "Override Defaults"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:24
+msgid "Settings to override"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:26
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:27
+msgid "Maximum file size"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:32
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:33
+msgid "Maximum files to upload"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:35
+msgid "at once"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:38
+msgid "Hide list of attachments"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:39
+msgid "Hide From Visitors"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/attachments/meta_forum.php:47
+msgid "From visitors"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/uploader.php:2
+msgid "Upload Attachments"
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/uploader.php:8
+#, php-format
+msgid "Maximum file size allowed is %s."
+msgstr ""
+
+#: includes/features/bbpc_attachments/forms/uploader.php:21
+msgid "+ Add another file"
+msgstr ""
+
+#: includes/functions.php:196
+msgid "Select Menu Location"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:169
+msgid "Error while saving the changes."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:229
+msgid "Settings successfully imported."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:241
+#: vendor/csf/classes/admin-options.class.php:257
+msgid "Default settings restored."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:328
+msgid "Settings saved."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:509
+msgid "You have unsaved changes, save your changes!"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:511
+msgid "show all settings"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:513
+#: vendor/csf/fields/icon/icon.php:57 vendor/csf/fields/map/map.php:23
+msgid "Search..."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:516
+#: vendor/csf/classes/admin-options.class.php:639
+msgid "Save"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:516
+#: vendor/csf/classes/admin-options.class.php:639
+msgid "Saving..."
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:517
+#: vendor/csf/classes/admin-options.class.php:640
+msgid "Reset Section"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:517
+#: vendor/csf/classes/admin-options.class.php:640
+msgid "Are you sure to reset this section options?"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:518
+#: vendor/csf/classes/admin-options.class.php:641
+msgid "Reset All"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:518
+#: vendor/csf/classes/admin-options.class.php:641
+#: vendor/csf/classes/comment-options.class.php:201
+#: vendor/csf/classes/metabox-options.class.php:280
+#: vendor/csf/fields/backup/backup.php:31
+msgid "Reset"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:518
+#: vendor/csf/classes/admin-options.class.php:641
+msgid "Are you sure you want to reset all settings to default values?"
+msgstr ""
+
+#: vendor/csf/classes/admin-options.class.php:616
+#: vendor/csf/classes/comment-options.class.php:184
+#: vendor/csf/classes/metabox-options.class.php:263
+#: vendor/csf/fields/button_set/button_set.php:56
+#: vendor/csf/fields/checkbox/checkbox.php:82
+#: vendor/csf/fields/radio/radio.php:75 vendor/csf/fields/select/select.php:113
+#: vendor/csf/functions/actions.php:41
+msgid "No data available."
+msgstr ""
+
+#: vendor/csf/classes/comment-options.class.php:202
+#: vendor/csf/classes/metabox-options.class.php:281
+msgid "update post"
+msgstr ""
+
+#: vendor/csf/classes/comment-options.class.php:202
+#: vendor/csf/classes/metabox-options.class.php:281
+msgid "Cancel"
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:617
+msgid "Are you sure?"
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:618
+#, php-format
+msgid "Please enter %s or more characters"
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:619
+msgid "Searching..."
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:620
+msgid "No results found."
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:721
+msgid "Oops! Not allowed."
+msgstr ""
+
+#: vendor/csf/classes/setup.class.php:789
+#: vendor/csf/classes/setup.class.php:793
+msgid "Field not found!"
+msgstr ""
+
+#: vendor/csf/classes/shortcode-options.class.php:210
+#: vendor/csf/fields/group/group.php:23
+msgid "Add New"
+msgstr ""
+
+#: vendor/csf/classes/shortcode-options.class.php:247
+#: vendor/csf/functions/actions.php:16 vendor/csf/functions/actions.php:68
+#: vendor/csf/functions/actions.php:106 vendor/csf/functions/actions.php:141
+#: vendor/csf/functions/actions.php:170
+msgid "Error: Invalid nonce verification."
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:36
+#: vendor/csf/fields/media/media.php:59
+msgid "Not selected"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:72
+#: vendor/csf/fields/date/date.php:31
+#: vendor/csf/fields/datetime/datetime.php:36
+msgid "From"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:90
+#: vendor/csf/fields/date/date.php:32
+#: vendor/csf/fields/datetime/datetime.php:37
+msgid "To"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:108
+msgid "Direction"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:114
+msgid "Gradient Direction"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:115
+msgid "&#8659; top to bottom"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:116
+msgid "&#8658; left to right"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:117
+msgid "&#8664; corner top to right"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:118
+msgid "&#8665; corner top to left"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:161
+msgid "Background Position"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:162
+msgid "Left Top"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:163
+msgid "Left Center"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:164
+msgid "Left Bottom"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:165
+msgid "Center Top"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:166
+msgid "Center Center"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:167
+msgid "Center Bottom"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:168
+msgid "Right Top"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:169
+msgid "Right Center"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:170
+msgid "Right Bottom"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:184
+msgid "Background Repeat"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:185
+msgid "Repeat"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:186
+msgid "No Repeat"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:187
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:188
+msgid "Repeat Vertically"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:202
+msgid "Background Attachment"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:203
+msgid "Scroll"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:204
+msgid "Fixed"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:218
+msgid "Background Size"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:219
+msgid "Cover"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:220
+msgid "Contain"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:221
+msgid "Auto"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:235
+msgid "Background Origin"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:236
+#: vendor/csf/fields/background/background.php:254
+msgid "Padding Box"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:237
+#: vendor/csf/fields/background/background.php:253
+msgid "Border Box"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:238
+#: vendor/csf/fields/background/background.php:255
+msgid "Content Box"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:252
+msgid "Background Clip"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:269
+msgid "Background Blend Mode"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:271
+msgid "Multiply"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:272
+msgid "Screen"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:273
+msgid "Overlay"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:274
+msgid "Darken"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:275
+msgid "Lighten"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:276
+msgid "Color Dodge"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:277
+msgid "Saturation"
+msgstr ""
+
+#: vendor/csf/fields/background/background.php:279
+msgid "Luminosity"
+msgstr ""
+
+#: vendor/csf/fields/backup/backup.php:26
+msgid "Import"
+msgstr ""
+
+#: vendor/csf/fields/backup/backup.php:29
+msgid "Export & Download"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:25
+#: vendor/csf/fields/spacing/spacing.php:25
+msgid "top"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:26
+#: vendor/csf/fields/spacing/spacing.php:26
+msgid "right"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:27
+#: vendor/csf/fields/spacing/spacing.php:27
+msgid "bottom"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:28
+#: vendor/csf/fields/spacing/spacing.php:28
+msgid "left"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:29
+#: vendor/csf/fields/spacing/spacing.php:29
+msgid "all"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:51
+#: vendor/csf/fields/typography/typography.php:214
+msgid "Solid"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:52
+#: vendor/csf/fields/typography/typography.php:217
+msgid "Dashed"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:53
+#: vendor/csf/fields/typography/typography.php:216
+msgid "Dotted"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:54
+#: vendor/csf/fields/typography/typography.php:215
+msgid "Double"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:55
+msgid "Inset"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:56
+msgid "Outset"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:57
+msgid "Groove"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:58
+msgid "ridge"
+msgstr ""
+
+#: vendor/csf/fields/border/border.php:59
+#: vendor/csf/fields/typography/typography.php:199
+#: vendor/csf/fields/typography/typography.php:213
+msgid "None"
+msgstr ""
+
+#: vendor/csf/fields/checkbox/checkbox.php:23
+msgid "Check/Uncheck All"
+msgstr ""
+
+#: vendor/csf/fields/dimensions/dimensions.php:22
+msgid "width"
+msgstr ""
+
+#: vendor/csf/fields/dimensions/dimensions.php:23
+msgid "height"
+msgstr ""
+
+#: vendor/csf/fields/gallery/gallery.php:20
+msgid "Add Gallery"
+msgstr ""
+
+#: vendor/csf/fields/gallery/gallery.php:21
+msgid "Edit Gallery"
+msgstr ""
+
+#: vendor/csf/fields/gallery/gallery.php:22
+msgid "Clear"
+msgstr ""
+
+#: vendor/csf/fields/group/group.php:41
+#: vendor/csf/fields/repeater/repeater.php:27
+msgid "Error: Field ID conflict."
+msgstr ""
+
+#: vendor/csf/fields/group/group.php:52 vendor/csf/fields/group/group.php:107
+#: vendor/csf/fields/repeater/repeater.php:48
+#: vendor/csf/fields/repeater/repeater.php:76
+msgid "Are you sure to delete this item?"
+msgstr ""
+
+#: vendor/csf/fields/group/group.php:141
+#: vendor/csf/fields/repeater/repeater.php:89
+msgid "You cannot add more."
+msgstr ""
+
+#: vendor/csf/fields/group/group.php:142
+#: vendor/csf/fields/repeater/repeater.php:90
+msgid "You cannot remove more."
+msgstr ""
+
+#: vendor/csf/fields/icon/icon.php:20 vendor/csf/fields/icon/icon.php:53
+msgid "Add Icon"
+msgstr ""
+
+#: vendor/csf/fields/icon/icon.php:21
+msgid "Remove Icon"
+msgstr ""
+
+#: vendor/csf/fields/link/link.php:20
+msgid "Add Link"
+msgstr ""
+
+#: vendor/csf/fields/link/link.php:21
+msgid "Edit Link"
+msgstr ""
+
+#: vendor/csf/fields/link/link.php:22
+msgid "Remove Link"
+msgstr ""
+
+#: vendor/csf/fields/link_color/link_color.php:38
+msgid "Active"
+msgstr ""
+
+#: vendor/csf/fields/link_color/link_color.php:39
+msgid "Visited"
+msgstr ""
+
+#: vendor/csf/fields/link_color/link_color.php:40
+msgid "Focus"
+msgstr ""
+
+#: vendor/csf/fields/map/map.php:24
+msgid "Latitude"
+msgstr ""
+
+#: vendor/csf/fields/map/map.php:25
+msgid "Longitude"
+msgstr ""
+
+#: vendor/csf/fields/media/media.php:25 vendor/csf/fields/upload/upload.php:24
+msgid "Upload"
+msgstr ""
+
+#: vendor/csf/fields/media/media.php:26 vendor/csf/fields/upload/upload.php:25
+msgid "Remove"
+msgstr ""
+
+#: vendor/csf/fields/switcher/switcher.php:20
+msgid "On"
+msgstr ""
+
+#: vendor/csf/fields/switcher/switcher.php:21
+msgid "Off"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:96
+msgid "Font Family"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:97
+msgid "Select a font"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:105
+msgid "Backup Font Family"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:130
+msgid "Font Style"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:144
+#: vendor/csf/fields/typography/typography.php:145
+msgid "Load Extra Styles"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:158
+msgid "Subset"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:168
+msgid "Text Align"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:170
+msgid "Inherit"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:174
+msgid "Justify"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:175
+msgid "Initial"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:184
+msgid "Font Variant"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:187
+msgid "Small Caps"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:188
+msgid "All Small Caps"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:197
+msgid "Text Transform"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:200
+msgid "Capitalize"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:201
+msgid "Uppercase"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:202
+msgid "Lowercase"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:211
+msgid "Text Decoration"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:218
+msgid "Wavy"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:219
+msgid "Overline"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:220
+msgid "Line-through"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:233
+msgid "Font Size"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:245
+msgid "Line Height"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:257
+msgid "Letter Spacing"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:269
+msgid "Word Spacing"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:284
+msgid "Font Color"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:295
+msgid "Custom Style"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:362
+msgid "Custom Web Fonts"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:368
+msgid "Safe Web Fonts"
+msgstr ""
+
+#: vendor/csf/fields/typography/typography.php:388
+msgid "Google Web Fonts"
+msgstr ""
+
+#: vendor/csf/functions/actions.php:72 vendor/csf/functions/actions.php:110
+msgid "Error: Invalid key."
+msgstr ""
+
+#: vendor/csf/functions/actions.php:114
+msgid "Error: The response is not a valid JSON response."
+msgstr ""
+
+#: vendor/csf/functions/actions.php:174
+msgid "Error: Invalid term ID."
+msgstr ""
+
+#: vendor/csf/functions/actions.php:180
+msgid "Error: You do not have permission to do that."
+msgstr ""
+
+#: vendor/csf/functions/validate.php:14 vendor/csf/functions/validate.php:86
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: vendor/csf/functions/validate.php:32 vendor/csf/functions/validate.php:106
+msgid "Please enter a valid number."
+msgstr ""
+
+#: vendor/csf/functions/validate.php:50 vendor/csf/functions/validate.php:126
+msgid "This field is required."
+msgstr ""
+
+#: vendor/csf/functions/validate.php:68 vendor/csf/functions/validate.php:146
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: vendor/fs/assets/js/pricing/freemius-pricing.js:2
+msgid "display"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:11
+msgid "(BBPC) Forum Topic Info"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:12
+msgid "Displays information about a bbPress forum topic"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:45
+msgid "Forum:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:46
+msgid "Topic:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:47
+msgid "Author:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:48
+msgid "Date:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:49
+msgid "Status:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:50
+msgid "Replies:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:51
+msgid "Voices:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:65 widgets/forum-info/admin-options.php:5
+msgid "Title:"
+msgstr ""
+
+#: widgets/Forum_Topic_Info.php:71
+msgid "Topic ID:"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:9
+msgid "(BBPC) Current Forum Info"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:10
+msgid ""
+"Displays the current forum's information, including the number of topics, "
+"replies, Last post by, and Last activity, as well as the Subscribe button"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:22
+msgid "Forum Informations"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:94
+msgid "BBP Core Pro avatar icon"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:97
+msgid "Last post by"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:119
+msgid "Last activity"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:138
+msgid "Actions"
+msgstr ""
+
+#: widgets/forum-info/Forum_Information.php:146
+msgid "Login to subscribe"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:2
+msgid "Basic"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:10
+msgid "Information to show"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:16
+msgid "Show Topics Count"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:21
+msgid "Show replies count"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:26
+msgid "Show Icons"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:32
+msgid "Show last post user"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:37
+msgid "Show last activity"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:42
+msgid "Actions to show"
+msgstr ""
+
+#: widgets/forum-info/admin-options.php:46
+msgid "Show subscribe button"
+msgstr ""
+
+#: src/forum-tab/edit.js
+#: includes/Blocks/Blocks_Register.php
+msgid "Date"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Modified"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Menu Order"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "ID"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Maximum number of forums to show."
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Order By"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Filter by Forum IDs"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Comma-separated forum IDs. Leave empty to show all."
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Forum Image Size"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Medium"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Large"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Full"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show \"View More\" Button"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Maximum number of topics to show."
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "General"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Default Active Tab"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Forum Grid Columns"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "\"No Posts Found\" Message"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Visibility"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Forum Tab"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Forum Image"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Post Count"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Reply Count"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Forum Excerpt"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Topic Tab"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Author Avatar"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Post Info"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Tags"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Show Post Reach (Voices/Replies)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Enable Card Hover Animation"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Responsive"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Controls for mobile devices (< 768px)."
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Mobile Columns (Forum Grid)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Hide Forum Image on Mobile"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Hide Post Reach on Mobile"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Colors"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Forums Tab Label Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Topics Tab Label Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Tab Active Border Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Forums Content Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Topics Content Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Title Hover Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Card Background Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Button Color"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Button Background"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Tab Title Font Size (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Card Title Font Size (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Meta Font Size (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Tab Padding (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Card Gap (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Section Padding Top (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Card Border Radius (px)"
+msgstr ""
+
+#: src/forum-tab/edit.js
+msgid "Button Border Radius (px)"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "No posts found."
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Posts"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "User"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Time"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid " Views"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid " Likes"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid " Replies"
+msgstr ""
+
+#: src/forums/edit.js
+#: includes/Blocks/Blocks_Register.php
+msgid "More Communities"
+msgstr ""
+
+#: src/forums/edit.js
+#: includes/Blocks/Blocks_Register.php
+msgid "Less Communities"
+msgstr ""
+
+#: src/forums/edit.js
+#: includes/Blocks/Blocks_Register.php
+msgid "No forums found."
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Forums count at initial view."
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Additional forums shown on clicking \"More\" button."
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Grid Columns"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "More Button"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Show \"More\" Button"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "More Text"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Less Text"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Show Forum Excerpt"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "\"No Forums Found\" Message"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Mobile Columns"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Content Color"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "More Text Color"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Title Font Size (px)"
+msgstr ""
+
+#: src/forums/edit.js
+msgid "Error loading block preview."
+msgstr ""
+
+#: src/forums/edit.js
+msgid "BBPC Forums Grid"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Number of topics to show initially."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Topics"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Order By"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Comment Count"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Tab Filters"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Filter Bar"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Toggle individual filters and customize labels:"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "All Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Popular Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Featured Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Recent Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Unloved Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Loved Label"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Author"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Time"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Parent Forum"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Views"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Likes"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Replies"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Enable Card Hover Animation"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "\"No Topics Found\" Message"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+#: includes/Blocks/Blocks_Register.php
+msgid "No topics found."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Hide Views/Likes/Replies on Mobile"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Topic Title Color"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Topic Title Hover Color"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Meta Color"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Card Background"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Filter Bar Background"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Active Filter Color"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Views/Likes/Replies Color"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "BBPC Forums with Ajax Filters"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Required constants missing."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Forum IDs (Include)"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Comma-separated forum IDs to include topics from."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Forum IDs (Exclude)"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Comma-separated forum IDs to exclude topics from."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Topic Excerpt"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Excerpt Words"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Author Avatar"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Show Topic Status Badge"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Displays Open, Closed, or Resolved badge."
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Enable Load More Button"
+msgstr ""
+
+#: src/forum-ajax/edit.js
+msgid "Button Text"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Resolved"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Closed"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Open"
+msgstr ""
+
+#: includes/Blocks/Blocks_Register.php
+msgid "Load More"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Search Post Type"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Documentation"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Topics"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Forums"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Posts"
+msgstr ""
+
+#: src/search/edit.js
+msgid "All"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Button Type"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Button Alignment"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Enter keyword…"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Remove"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Add Keyword"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Layout"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Max Width (px)"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Input Field"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Border Radius (px)"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Border Width (px)"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Height (px)"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Input Border Color"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Input Focus Border Color"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Input Background Color"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Button Hover Color"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Button Hover Background"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Search Results"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Search Results Colors"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Hover Background"
+msgstr ""
+
+#: src/search/edit.js
+msgid "Border Color"
+msgstr ""
+
+#. ========== Forum Stats Block ==========
+
+#: src/forum-overview/edit.js
+msgid "Layout"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Layout Style"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Grid"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Inline Row"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Columns"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Visibility"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Forums Count"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Topics Count"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Replies Count"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Members Count"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Active Members"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Show Icons"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Enable Counter Animation"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Custom Labels"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Forums Label"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Topics Label"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Replies Label"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Members Label"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Active Members Label"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Count Color"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Label Color"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Icon Color"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Card Background"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Card Border Color"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Card Hover Background"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Count Font Size (px)"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Label Font Size (px)"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Icon Size (px)"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Card Gap (px)"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "Card Padding (px)"
+msgstr ""
+
+#: src/forum-overview/edit.js
+msgid "BBPC Forum Overview"
+msgstr ""
+
+#: includes/Blocks/Render/forum-stats.php
+msgid "Active Members"
+msgstr ""
+
+#: includes/Blocks/Render/forum-overview.php
+msgid "No statistics to display."
+msgstr ""

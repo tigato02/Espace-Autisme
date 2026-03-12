@@ -1,0 +1,3010 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ama\n"
+"POT-Creation-Date: 2025-04-15 18:02+0600\n"
+"PO-Revision-Date: 2026-03-11 01:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _e;esc_html_e;esc_html_x;__;esc_attr_e;esc_html__;"
+"esc_attr__\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: .git\n"
+"X-Poedit-SearchPathExcluded-1: assets\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: 404.php:8 options/opt_404.php:12
+msgid "Error. We can’t find the page you’re looking for."
+msgstr "Erreur. Nous ne trouvons pas la page que vous recherchez."
+
+#: 404.php:9
+msgid "We can't seem to find the page you're looking for"
+msgstr "Nous ne parvenons pas à trouver la page que vous recherchez."
+
+#: 404.php:10
+msgid "Go Back to home Page"
+msgstr "Retour à la page d'accueil"
+
+#: 404.php:22
+msgid "404 page background shape."
+msgstr "Forme de fond de la page 404."
+
+#: 404.php:24 404.php:30
+msgid "4 illustration"
+msgstr "4 illustrations"
+
+#: 404.php:27
+msgid "0 illustration"
+msgstr "0 illustration"
+
+#: 404.php:40 bbpress/form-search.php:21 searchform.php:6
+msgid "Search"
+msgstr "Recherche"
+
+#: bbpress/alert-topic-lock.php:21
+msgid "Leave"
+msgstr "Partir"
+
+#: bbpress/alert-topic-lock.php:22
+msgid "Stay"
+msgstr "Rester"
+
+#: bbpress/content-single-topic-lead.php:73
+msgid "Subscribed"
+msgstr "Abonné"
+
+#: bbpress/content-single-topic-lead.php:108
+msgid "Tagged:"
+msgstr "Étiqueté :"
+
+#: bbpress/content-single-topic.php:29
+msgid "All Replies"
+msgstr "Toutes les réponses"
+
+#: bbpress/content-statistics.php:20
+msgid "Registered Users"
+msgstr "Utilisateurs enregistrés"
+
+#: bbpress/content-statistics.php:25 bbpress/user-profile.php:34
+#: inc/ajax_actions.php:139 inc/ajax_actions.php:225 options/opt_forum.php:5
+#: options/opt_forum.php:157 options/opt_forum.php:167
+msgid "Forums"
+msgstr "Forums"
+
+#: bbpress/content-statistics.php:30 bbpress/loop-forums.php:24
+#: inc/ajax_actions.php:165 inc/ajax_actions.php:259
+msgid "Topics"
+msgstr "Sujets"
+
+#: bbpress/content-statistics.php:36 bbpress/loop-forums.php:25
+msgid "Replies"
+msgstr "Réponses"
+
+#: bbpress/content-statistics.php:42
+msgid "Topic Tags"
+msgstr "Étiquettes thématiques"
+
+#: bbpress/content-statistics.php:49
+msgid "Empty Topic Tags"
+msgstr "Étiquettes de sujet vides"
+
+#: bbpress/content-statistics.php:58
+msgid "Hidden Topics"
+msgstr "Sujets cachés"
+
+#: bbpress/content-statistics.php:69
+msgid "Hidden Replies"
+msgstr "Réponses cachées"
+
+#: bbpress/feedback-logged-in.php:17
+msgid "You are already logged in."
+msgstr "Vous êtes déjà connecté."
+
+#: bbpress/feedback-no-access.php:16
+msgid "Private"
+msgstr "Privé"
+
+#: bbpress/feedback-no-access.php:20
+msgid "You do not have permission to view this forum."
+msgstr "Vous n'êtes pas autorisé à consulter ce forum."
+
+#: bbpress/feedback-no-forums.php:17
+msgid "Oh, bother! No forums were found here."
+msgstr "Zut ! Aucun forum n'a été trouvé ici."
+
+#: bbpress/feedback-no-replies.php:17
+msgid "Oh, bother! No replies were found here."
+msgstr "Zut ! Aucune réponse n'a été trouvée."
+
+#: bbpress/feedback-no-search.php:17
+msgid "Oh, bother! No search results were found here."
+msgstr "Zut ! Aucun résultat de recherche n'a été trouvé."
+
+#: bbpress/feedback-no-topics.php:17
+msgid "Oh, bother! No topics were found here."
+msgstr "Zut ! Aucun sujet n'a été trouvé ici."
+
+#: bbpress/form-anonymous.php:18
+msgid "Author Information"
+msgstr "Informations sur l'auteur"
+
+#: bbpress/form-anonymous.php:18
+msgid "Your information:"
+msgstr "Vos informations :"
+
+#: bbpress/form-anonymous.php:23
+msgid "Name (required):"
+msgstr "Nom (obligatoire) :"
+
+#: bbpress/form-anonymous.php:28
+msgid "Mail (will not be published) (required):"
+msgstr "Courriel (ne sera pas publié) (obligatoire) :"
+
+#: bbpress/form-anonymous.php:33
+msgid "Website:"
+msgstr "Site web:"
+
+#: bbpress/form-forum.php:36 bbpress/form-topic.php:38
+#, php-format
+msgid "Now Editing &ldquo;%s&rdquo;"
+msgstr "Modification en cours de « %s »"
+
+#: bbpress/form-forum.php:39
+#, php-format
+msgid "Create New Forum in &ldquo;%s&rdquo;"
+msgstr "Créer un nouveau forum dans « %s »"
+
+#: bbpress/form-forum.php:40
+msgid "Create New Forum"
+msgstr "Créer un nouveau forum"
+
+#: bbpress/form-forum.php:52 bbpress/form-reply.php:46
+msgid ""
+"This forum is closed to new content, however your posting capabilities still "
+"allow you to post."
+msgstr ""
+"Ce forum est fermé aux nouveaux messages, mais vous pouvez toujours publier "
+"des messages grâce à vos droits d'auteur."
+
+#: bbpress/form-forum.php:62 bbpress/form-reply.php:56
+#: bbpress/form-topic.php:64
+msgid "Your account has the ability to post unrestricted HTML content."
+msgstr "Votre compte vous permet de publier du contenu HTML sans restriction."
+
+#: bbpress/form-forum.php:75
+#, php-format
+msgid "Forum Name (Maximum Length: %d):"
+msgstr "Nom du forum (longueur maximale : %d) :"
+
+#: bbpress/form-forum.php:90 bbpress/form-reply.php:77
+msgid ""
+"You may use these <abbr title=\"HyperText Markup Language\">HTML</abbr> tags "
+"and attributes:"
+msgstr ""
+"Vous pouvez utiliser ces balises et attributs <abbr title=\"Langage de "
+"balisage hypertexte\">HTML</abbr> :"
+
+#: bbpress/form-forum.php:101
+msgid "Forum Moderators:"
+msgstr "Modérateurs du forum :"
+
+#: bbpress/form-forum.php:112
+msgid "Forum Type:"
+msgstr "Type de forum :"
+
+#: bbpress/form-forum.php:121
+msgid "Status:"
+msgstr "Statut:"
+
+#: bbpress/form-forum.php:130
+msgid "Visibility:"
+msgstr "Visibilité:"
+
+#: bbpress/form-forum.php:139
+msgid "Parent Forum:"
+msgstr "Forum des parents :"
+
+#: bbpress/form-forum.php:144
+msgid "&mdash; No parent &mdash;"
+msgstr "— Aucun parent —"
+
+#: bbpress/form-forum.php:160 bbpress/form-reply-move.php:86
+#: bbpress/form-reply.php:174 bbpress/form-topic-merge.php:107
+#: bbpress/form-topic-split.php:112 bbpress/form-topic.php:207
+msgid "Submit"
+msgstr "Soumettre"
+
+#: bbpress/form-forum.php:185
+#, php-format
+msgid "The forum &#8216;%s&#8217; is closed to new content."
+msgstr "Le forum &#39;%s&#39; est fermé aux nouveaux contenus."
+
+#: bbpress/form-forum.php:196
+msgid "You cannot create new forums."
+msgstr "Vous ne pouvez pas créer de nouveaux forums."
+
+#: bbpress/form-forum.php:197
+msgid "You must be logged in to create new forums."
+msgstr "Vous devez être connecté pour créer de nouveaux forums."
+
+#: bbpress/form-protected.php:17
+msgid "Protected"
+msgstr "Protégé"
+
+#: bbpress/form-reply-move.php:27
+#, php-format
+msgid "Move reply \"%s\""
+msgstr "Déplacer la réponse « %s »"
+
+#: bbpress/form-reply-move.php:33
+msgid ""
+"You can either make this reply a new topic with a new title, or merge it "
+"into an existing topic."
+msgstr ""
+"Vous pouvez soit créer un nouveau sujet avec un nouveau titre pour cette "
+"réponse, soit la fusionner avec un sujet existant."
+
+#: bbpress/form-reply-move.php:39
+msgid ""
+"If you choose an existing topic, replies will be ordered by the time and "
+"date they were created."
+msgstr ""
+"Si vous choisissez un sujet existant, les réponses seront classées par date "
+"et heure de création."
+
+#: bbpress/form-reply-move.php:44
+msgid "Move Method"
+msgstr "Méthode de déplacement"
+
+#: bbpress/form-reply-move.php:48 bbpress/form-topic-split.php:48
+#, php-format
+msgid "New topic in %s titled:"
+msgstr "Nouveau sujet dans %s intitulé :"
+
+#: bbpress/form-reply-move.php:49
+#, php-format
+msgid "Moved: %s"
+msgstr "Déplacé : %s"
+
+#: bbpress/form-reply-move.php:61 bbpress/form-topic-split.php:61
+msgid "Use an existing topic in this forum:"
+msgstr "Utilisez un sujet existant dans ce forum :"
+
+#: bbpress/form-reply-move.php:81 bbpress/form-topic-merge.php:102
+#: bbpress/form-topic-split.php:107
+msgid "This process cannot be undone."
+msgstr "Ce processus est irréversible."
+
+#: bbpress/form-reply-move.php:100
+msgid "You do not have permission to edit this reply."
+msgstr "Vous n'êtes pas autorisé à modifier cette réponse."
+
+#: bbpress/form-reply-move.php:101
+msgid "You cannot edit this reply."
+msgstr "Vous ne pouvez pas modifier cette réponse."
+
+#: bbpress/form-reply-search.php:17
+msgid "Search replies:"
+msgstr "Réponses à la recherche :"
+
+#: bbpress/form-reply-search.php:18
+msgid "Search in replies"
+msgstr "Recherche dans les réponses"
+
+#: bbpress/form-reply.php:28
+#, php-format
+msgid "Reply To: %s"
+msgstr "Réponse à : %s"
+
+#: bbpress/form-reply.php:28
+#, php-format
+msgid "Reply #%1$s in %2$s"
+msgstr "Réponse #%1$s dans %2$s"
+
+#: bbpress/form-reply.php:36
+msgid ""
+"This topic is marked as closed to new replies, however your posting "
+"capabilities still allow you to reply."
+msgstr ""
+"Ce sujet est marqué comme fermé aux nouvelles réponses, mais vous pouvez "
+"toujours y répondre grâce à vos droits de publication."
+
+#: bbpress/form-reply.php:88
+msgid "Tags:"
+msgstr "Étiquettes :"
+
+#: bbpress/form-reply.php:106 bbpress/form-topic.php:192
+msgid "Notify the author of follow-up replies via email"
+msgstr "Informer l'auteur des réponses de suivi par courriel"
+
+#: bbpress/form-reply.php:110 bbpress/form-topic.php:196
+msgid "Notify me of follow-up replies via email"
+msgstr "M'avertir des réponses de suivi par courriel"
+
+#: bbpress/form-reply.php:127
+msgid "Reply To:"
+msgstr "Répondre à :"
+
+#: bbpress/form-reply.php:136
+msgid "Reply Status:"
+msgstr "Statut de la réponse :"
+
+#: bbpress/form-reply.php:151 bbpress/form-topic.php:166
+msgid "Keep a log of this edit:"
+msgstr "Conservez une trace de cette modification :"
+
+#: bbpress/form-reply.php:155 bbpress/form-topic.php:170
+msgid "Optional reason for editing:"
+msgstr "Motif facultatif de la modification :"
+
+#: bbpress/form-reply.php:198
+#, php-format
+msgid "The topic &#8216;%s&#8217; is closed to new replies."
+msgstr "Le sujet « %s » est fermé aux nouvelles réponses."
+
+#: bbpress/form-reply.php:208 bbpress/form-topic.php:231
+#, php-format
+msgid "The forum &#8216;%s&#8217; is closed to new topics and replies."
+msgstr "Le forum &#39;%s&#39; est fermé aux nouveaux sujets et aux réponses."
+
+#: bbpress/form-reply.php:219
+msgid "You cannot reply to this topic."
+msgstr "Vous ne pouvez pas répondre à ce sujet."
+
+#: bbpress/form-reply.php:220
+msgid "You must be logged in to reply to this topic."
+msgstr "Vous devez être connecté pour répondre à ce sujet."
+
+#: bbpress/form-search.php:18
+msgid "Search for:"
+msgstr "Rechercher:"
+
+#: bbpress/form-topic-merge.php:27
+#, php-format
+msgid "Merge topic \"%s\""
+msgstr "Fusionner le sujet « %s »"
+
+#: bbpress/form-topic-merge.php:33
+msgid ""
+"Select the topic to merge this one into. The destination topic will remain "
+"the lead topic, and this one will change into a reply."
+msgstr ""
+"Sélectionnez le sujet dans lequel fusionner ce message. Le sujet de "
+"destination restera le sujet principal et celui-ci deviendra une réponse."
+
+#: bbpress/form-topic-merge.php:34
+msgid ""
+"To keep this topic as the lead, go to the other topic and use the merge tool "
+"from there instead."
+msgstr ""
+"Pour que ce sujet reste le sujet principal, rendez-vous sur l'autre sujet et "
+"utilisez l'outil de fusion à partir de là."
+
+#: bbpress/form-topic-merge.php:40
+msgid ""
+"Replies to both topics are merged chronologically, ordered by the time and "
+"date they were published. Topics may be updated to a 1 second difference to "
+"maintain chronological order based on the merge direction."
+msgstr ""
+"Les réponses aux deux sujets sont fusionnées par ordre chronologique, selon "
+"leur date et heure de publication. Un décalage d'une seconde peut être "
+"observé entre les sujets afin de préserver l'ordre chronologique en fonction "
+"du sens de la fusion."
+
+#: bbpress/form-topic-merge.php:45
+msgid "Destination"
+msgstr "Destination"
+
+#: bbpress/form-topic-merge.php:53
+msgid "Merge with this topic:"
+msgstr "Fusionner avec ce sujet :"
+
+#: bbpress/form-topic-merge.php:68
+msgid "There are no other topics in this forum to merge with."
+msgstr "Il n'y a pas d'autres sujets dans ce forum avec lesquels fusionner."
+
+#: bbpress/form-topic-merge.php:76 bbpress/form-topic-split.php:81
+msgid "Topic Extras"
+msgstr "Suppléments thématiques"
+
+#: bbpress/form-topic-merge.php:83
+msgid "Merge topic subscribers"
+msgstr "Fusionner les abonnés au sujet"
+
+#: bbpress/form-topic-merge.php:88
+msgid "Merge topic favoriters"
+msgstr "Fusionner les favoris du sujet"
+
+#: bbpress/form-topic-merge.php:93
+msgid "Merge topic tags"
+msgstr "Fusionner les balises de sujet"
+
+#: bbpress/form-topic-merge.php:121 bbpress/form-topic-split.php:126
+msgid "You do not have permission to edit this topic."
+msgstr "Vous n'êtes pas autorisé à modifier ce sujet."
+
+#: bbpress/form-topic-merge.php:122 bbpress/form-topic-split.php:127
+msgid "You cannot edit this topic."
+msgstr "Vous ne pouvez pas modifier ce sujet."
+
+#: bbpress/form-topic-search.php:17
+msgid "Search topics:"
+msgstr "Sujets de recherche :"
+
+#: bbpress/form-topic-search.php:18
+msgid "Search in Topics"
+msgstr "Recherche par sujet"
+
+#: bbpress/form-topic-split.php:27
+#, php-format
+msgid "Split topic \"%s\""
+msgstr "Sujet divisé \"%s\""
+
+#: bbpress/form-topic-split.php:33
+msgid ""
+"When you split a topic, you are slicing it in half starting with the reply "
+"you just selected. Choose to use that reply as a new topic with a new title, "
+"or merge those replies into an existing topic."
+msgstr ""
+"Lorsque vous divisez un sujet, vous le coupez en deux en commençant par la "
+"réponse que vous venez de sélectionner. Vous pouvez alors choisir d'utiliser "
+"cette réponse comme nouveau sujet avec un nouveau titre, ou fusionner ces "
+"réponses avec un sujet existant."
+
+#: bbpress/form-topic-split.php:39
+msgid ""
+"If you use the existing topic option, replies within both topics will be "
+"merged chronologically. The order of the merged replies is based on the time "
+"and date they were posted."
+msgstr ""
+"Si vous utilisez l'option « Sujet existant », les réponses des deux sujets "
+"seront fusionnées par ordre chronologique. L'ordre des réponses fusionnées "
+"est basé sur la date et l'heure de leur publication."
+
+#: bbpress/form-topic-split.php:44
+msgid "Split Method"
+msgstr "Méthode de séparation"
+
+#: bbpress/form-topic-split.php:49
+#, php-format
+msgid "Split: %s"
+msgstr "Fractionnement : %s"
+
+#: bbpress/form-topic-split.php:88
+msgid "Copy subscribers to the new topic"
+msgstr "Copier les abonnés au nouveau sujet"
+
+#: bbpress/form-topic-split.php:93
+msgid "Copy favoriters to the new topic"
+msgstr "Copier les favoris dans le nouveau sujet"
+
+#: bbpress/form-topic-split.php:98
+msgid "Copy topic tags to the new topic"
+msgstr "Copiez les étiquettes du sujet vers le nouveau sujet."
+
+#: bbpress/form-topic-tag.php:19
+#, php-format
+msgid "Manage Tag: \"%s\""
+msgstr "Gérer l'étiquette : « %s »"
+
+#: bbpress/form-topic-tag.php:23
+msgid "Rename"
+msgstr "Rebaptiser"
+
+#: bbpress/form-topic-tag.php:27
+msgid "Leave the slug empty to have one automatically generated."
+msgstr ""
+"Laissez le champ slug vide pour qu'un slug soit généré automatiquement."
+
+#: bbpress/form-topic-tag.php:33
+msgid ""
+"Changing the slug affects its permalink. Any links to the old slug will stop "
+"working."
+msgstr ""
+"Modifier l'identifiant (slug) affecte le lien permanent. Tous les liens "
+"pointant vers l'ancien identifiant (slug) deviendront inactifs."
+
+#: bbpress/form-topic-tag.php:40
+msgid "Name:"
+msgstr "Nom:"
+
+#: bbpress/form-topic-tag.php:45
+msgid "Slug:"
+msgstr "Limace:"
+
+#: bbpress/form-topic-tag.php:50
+msgid "Description:"
+msgstr "Description:"
+
+#: bbpress/form-topic-tag.php:56 inc/tgm/class-tgm-plugin-activation.php:2781
+msgid "Update"
+msgstr "Mise à jour"
+
+#: bbpress/form-topic-tag.php:70 bbpress/form-topic-tag.php:87
+msgid "Merge"
+msgstr "Fusionner"
+
+#: bbpress/form-topic-tag.php:74
+msgid "Merging tags together cannot be undone."
+msgstr "La fusion des balises est irréversible."
+
+#: bbpress/form-topic-tag.php:81
+msgid "Existing tag:"
+msgstr "Balise existante :"
+
+#: bbpress/form-topic-tag.php:87
+#, php-format
+msgid ""
+"Are you sure you want to merge the \"%s\" tag into the tag you specified?"
+msgstr ""
+"Êtes-vous sûr de vouloir fusionner la balise « %s » avec la balise que vous "
+"avez spécifiée ?"
+
+#: bbpress/form-topic-tag.php:102 bbpress/form-topic-tag.php:120
+msgid "Delete"
+msgstr "Supprimer"
+
+#: bbpress/form-topic-tag.php:106
+msgid "This does not delete your topics. Only the tag itself is deleted."
+msgstr ""
+"Vos sujets ne sont pas supprimés. Seule l'étiquette elle-même est supprimée."
+
+#: bbpress/form-topic-tag.php:111
+msgid "Deleting a tag cannot be undone."
+msgstr "La suppression d'une étiquette est irréversible."
+
+#: bbpress/form-topic-tag.php:112
+msgid "Any links to this tag will no longer function."
+msgstr "Tout lien vers cette étiquette ne fonctionnera plus."
+
+#: bbpress/form-topic-tag.php:120
+#, php-format
+msgid ""
+"Are you sure you want to delete the \"%s\" tag? This is permanent and cannot "
+"be undone."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer la balise « %s » ? Cette action est "
+"définitive et ne peut être annulée."
+
+#: bbpress/form-topic.php:41
+#, php-format
+msgid "Create New Topic in &ldquo;%s&rdquo;"
+msgstr "Créer un nouveau sujet dans « %s »"
+
+#: bbpress/form-topic.php:42
+msgid "Create New Topic"
+msgstr "Créer un nouveau sujet"
+
+#: bbpress/form-topic.php:54
+msgid ""
+"This forum is marked as closed to new topics, however your posting "
+"capabilities still allow you to create a topic."
+msgstr ""
+"Ce forum est fermé aux nouveaux sujets, mais vous pouvez toujours créer un "
+"sujet grâce à vos droits de publication."
+
+#: bbpress/form-topic.php:79
+#, php-format
+msgid "Topic Title (Maximum Length: %d):"
+msgstr "Titre du sujet (Longueur maximale : %d) :"
+
+#: bbpress/form-topic.php:94
+#, php-format
+msgid "You may use these %s tags and attributes:"
+msgstr "Vous pouvez utiliser ces balises et attributs %s :"
+
+#: bbpress/form-topic.php:105
+msgid "Topic Tags:"
+msgstr "Étiquettes thématiques :"
+
+#: bbpress/form-topic.php:118 bbpress/loop-search-forum.php:25
+msgid "Forum:"
+msgstr "Forum:"
+
+#: bbpress/form-topic.php:121
+msgid "&mdash; No forum &mdash;"
+msgstr "— Pas de forum —"
+
+#: bbpress/form-topic.php:137
+msgid "Topic Type:"
+msgstr "Type de sujet :"
+
+#: bbpress/form-topic.php:149
+msgid "Topic Status:"
+msgstr "État du sujet :"
+
+#: bbpress/form-topic.php:242
+msgid "You cannot create new topics."
+msgstr "Vous ne pouvez pas créer de nouveaux sujets."
+
+#: bbpress/form-topic.php:243
+msgid "You must be logged in to create new topics."
+msgstr "Vous devez être connecté pour créer de nouveaux sujets."
+
+#: bbpress/form-user-edit.php:20
+msgid "Name"
+msgstr "Nom"
+
+#: bbpress/form-user-edit.php:27
+msgid "First Name"
+msgstr "Prénom"
+
+#: bbpress/form-user-edit.php:28
+msgid "Enter First Name"
+msgstr "Entrez le prénom"
+
+#: bbpress/form-user-edit.php:32
+msgid "Last Name"
+msgstr "Nom de famille"
+
+#: bbpress/form-user-edit.php:33
+msgid "Enter Last Name"
+msgstr "Entrez le nom de famille"
+
+#: bbpress/form-user-edit.php:37
+msgid "Nickname"
+msgstr "Surnom"
+
+#: bbpress/form-user-edit.php:38
+msgid "Enter Nickname"
+msgstr "Saisissez le surnom"
+
+#: bbpress/form-user-edit.php:42
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#: bbpress/form-user-edit.php:52
+msgid "Website"
+msgstr "Site web"
+
+#: bbpress/form-user-edit.php:53
+msgid "Enter Website URL"
+msgstr "Saisissez l'URL du site Web"
+
+#: bbpress/form-user-edit.php:69
+msgid "Biographical Info"
+msgstr "Informations biographiques"
+
+#: bbpress/form-user-edit.php:70
+msgid "Write about yourself"
+msgstr "Parlez de vous"
+
+#: bbpress/form-user-edit.php:81
+msgid "Account"
+msgstr "Compte"
+
+#: bbpress/form-user-edit.php:87 bbpress/form-user-login.php:19
+#: bbpress/form-user-login.php:21 bbpress/form-user-register.php:28
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+#: bbpress/form-user-edit.php:92 bbpress/form-user-register.php:33
+msgid "Email"
+msgstr "E-mail"
+
+#: bbpress/form-user-edit.php:100
+msgid "Language"
+msgstr "Langue"
+
+#: bbpress/form-user-edit.php:111
+msgid "User Role"
+msgstr "Rôle de l'utilisateur"
+
+#: bbpress/form-user-edit.php:118
+msgid "Network Role"
+msgstr "Rôle au sein du réseau"
+
+#: bbpress/form-user-edit.php:121
+msgid "Grant this user super admin privileges for the Network."
+msgstr ""
+"Accordez à cet utilisateur les privilèges de super administrateur pour le "
+"réseau."
+
+#: bbpress/form-user-edit.php:141
+msgid "Update Profile"
+msgstr "Mettre à jour le profil"
+
+#: bbpress/form-user-edit.php:141
+msgid "Update User"
+msgstr "Mise à jour de l'utilisateur"
+
+#: bbpress/form-user-login.php:16 bbpress/form-user-login.php:39
+msgid "Log In"
+msgstr "Se connecter"
+
+#: bbpress/form-user-login.php:25 bbpress/form-user-passwords.php:19
+msgid "Password"
+msgstr "Mot de passe"
+
+#: bbpress/form-user-login.php:27
+msgid "Your Password"
+msgstr "Votre mot de passe"
+
+#: bbpress/form-user-login.php:32
+msgid "Keep me signed in"
+msgstr "Gardez-moi connecté"
+
+#: bbpress/form-user-lost-pass.php:16
+msgid "Lost Password"
+msgstr "Mot de passe oublié"
+
+#: bbpress/form-user-lost-pass.php:20
+msgid "Username or Email"
+msgstr "Nom d'utilisateur ou adresse e-mail"
+
+#: bbpress/form-user-lost-pass.php:29
+msgid "Reset My Password"
+msgstr "Réinitialiser mon mot de passe"
+
+#: bbpress/form-user-passwords.php:20
+msgid "Generate Password"
+msgstr "Générer un mot de passe"
+
+#: bbpress/form-user-passwords.php:23
+msgid "Cancel password change"
+msgstr "Annuler le changement de mot de passe"
+
+#: bbpress/form-user-passwords.php:25
+msgid "Cancel"
+msgstr "Annuler"
+
+#: bbpress/form-user-passwords.php:36
+msgid "Hide password"
+msgstr "Masquer le mot de passe"
+
+#: bbpress/form-user-passwords.php:47
+msgid "Repeat New Password"
+msgstr "Répéter le nouveau mot de passe"
+
+#: bbpress/form-user-passwords.php:49
+msgid "Type your new password again."
+msgstr "Saisissez à nouveau votre nouveau mot de passe."
+
+#: bbpress/form-user-passwords.php:53
+msgid "Confirm"
+msgstr "Confirmer"
+
+#: bbpress/form-user-register.php:22
+msgid "Your username must be unique, and cannot be changed later."
+msgstr ""
+"Votre nom d'utilisateur doit être unique et ne pourra pas être modifié "
+"ultérieurement."
+
+#: bbpress/form-user-register.php:23
+msgid ""
+"We use your email address to email you a secure password and verify your "
+"account."
+msgstr ""
+"Nous utilisons votre adresse e-mail pour vous envoyer un mot de passe "
+"sécurisé et vérifier votre compte."
+
+#: bbpress/form-user-register.php:41
+msgid "Register"
+msgstr "Registre"
+
+#: bbpress/form-user-roles.php:16
+msgid "Blog Role"
+msgstr "Rôle du blogueur"
+
+#: bbpress/form-user-roles.php:23
+msgid "Forum Role"
+msgstr "Rôle au sein du forum"
+
+#: bbpress/loop-forums.php:19 inc/ajax_actions.php:63 search.php:25
+msgid "Forum"
+msgstr "Forum"
+
+#: bbpress/loop-forums.php:25
+msgid "Posts"
+msgstr "Messages"
+
+#: bbpress/loop-forums.php:26
+msgid "Last Post"
+msgstr "Dernier message"
+
+#: bbpress/loop-search-forum.php:17
+#, php-format
+msgid "Last updated %s"
+msgstr "Dernière mise à jour %s"
+
+#: bbpress/loop-search-reply.php:22
+msgid "In reply to: "
+msgstr "En réponse à :"
+
+#: bbpress/loop-search-topic.php:25
+msgid "Topic:"
+msgstr "Sujet:"
+
+#: bbpress/loop-search-topic.php:32
+msgid "in group forum "
+msgstr "dans le forum du groupe"
+
+#: bbpress/loop-search-topic.php:36
+msgid "in forum "
+msgstr "sur le forum"
+
+#: bbpress/loop-search.php:19 bbpress/loop-search.php:41
+#: bbpress/loop-topics-head.php:19 options/opt_blog.php:127
+msgid "Author"
+msgstr "Auteur"
+
+#: bbpress/loop-search.php:23 bbpress/loop-search.php:45
+msgid "Search Results"
+msgstr "Résultats de la recherche"
+
+#: bbpress/loop-topics-head.php:22
+msgid "Filter by author"
+msgstr "Filtrer par auteur"
+
+#: bbpress/loop-topics-head.php:24
+msgid "Search users"
+msgstr "Utilisateurs de recherche"
+
+#: bbpress/loop-topics-head.php:35
+msgid "Label"
+msgstr "Étiquette"
+
+#: bbpress/loop-topics-head.php:38
+msgid "Filter by label"
+msgstr "Filtrer par étiquette"
+
+#: bbpress/loop-topics-head.php:40
+msgid "Search label"
+msgstr "Étiquette de recherche"
+
+#: bbpress/loop-topics-head.php:51
+msgid "Sort"
+msgstr "Trier"
+
+#: bbpress/loop-topics-head.php:54
+msgid "Sort by"
+msgstr "Trier par"
+
+#: bbpress/loop-topics-head.php:57
+msgid "Newest"
+msgstr "Nouveautés"
+
+#: bbpress/loop-topics-head.php:59
+msgid "Oldest"
+msgstr "Le plus ancien"
+
+#: bbpress/loop-topics-head.php:61
+msgid "Most commented"
+msgstr "La plupart des commentaires"
+
+#: bbpress/loop-topics-head.php:63
+msgid "Least commented"
+msgstr "Les moins commentés"
+
+#: bbpress/loop-topics-head.php:65
+msgid "Recently updated"
+msgstr "Mise à jour récente"
+
+#: bbpress/loop-topics-head.php:67
+msgid "Least recently updated"
+msgstr "Dernière mise à jour"
+
+#: bbpress/loop-topics.php:88
+msgid "Oops! No Post Found"
+msgstr "Oups ! Aucun message trouvé"
+
+#: bbpress/user-details.php:31
+#, php-format
+msgid "%s's Profile"
+msgstr "Profil de %s"
+
+#: bbpress/user-details.php:32 bbpress/user-profile.php:18
+msgid "Profile"
+msgstr "Profil"
+
+#: bbpress/user-details.php:39
+#, php-format
+msgid "%s's Topics Started"
+msgstr "Sujets créés par %s"
+
+#: bbpress/user-details.php:39
+msgid "Topics Started"
+msgstr "Sujets abordés"
+
+#: bbpress/user-details.php:46
+#, php-format
+msgid "%s's Replies Created"
+msgstr "Réponses de %s créées"
+
+#: bbpress/user-details.php:46
+msgid "Replies Created"
+msgstr "Réponses créées"
+
+#: bbpress/user-details.php:54
+#, php-format
+msgid "%s's Engagements"
+msgstr "Engagements de %s"
+
+#: bbpress/user-details.php:54
+msgid "Engagements"
+msgstr "Engagements"
+
+#: bbpress/user-details.php:63
+#, php-format
+msgid "%s's Favorites"
+msgstr "Les favoris de %s"
+
+#: bbpress/user-details.php:63 inc/classes/Ama_Forum_Class.php:142
+msgid "Favorites"
+msgstr "Favoris"
+
+#: bbpress/user-details.php:74
+#, php-format
+msgid "%s's Subscriptions"
+msgstr "Abonnements de %s"
+
+#: bbpress/user-details.php:74
+msgid "Subscriptions"
+msgstr "Abonnements"
+
+#: bbpress/user-details.php:82
+#, php-format
+msgid "Edit %s's Profile"
+msgstr "Modifier le profil de %s"
+
+#: bbpress/user-details.php:82
+msgid "Edit"
+msgstr "Modifier"
+
+#: bbpress/user-engagements.php:19
+msgid "Topics Engaged In"
+msgstr "Sujets abordés"
+
+#: bbpress/user-favorites.php:19
+msgid "Favorite Forum Topics"
+msgstr "Sujets de forum préférés"
+
+#: bbpress/user-profile.php:19
+#, php-format
+msgid "Registered: %s"
+msgstr "Enregistré : %s"
+
+#: bbpress/user-profile.php:29
+#, php-format
+msgid "Website: %s"
+msgstr "Site web : %s"
+
+#: bbpress/user-profile.php:38
+#, php-format
+msgid "Last Activity: %s"
+msgstr "Dernière activité : %s"
+
+#: bbpress/user-profile.php:42
+#, php-format
+msgid "Topics Started: %s"
+msgstr "Sujets lancés : %s"
+
+#: bbpress/user-profile.php:43
+#, php-format
+msgid "Replies Created: %s"
+msgstr "Réponses créées : %s"
+
+#: bbpress/user-profile.php:44
+#, php-format
+msgid "Forum Role: %s"
+msgstr "Rôle dans le forum : %s"
+
+#: bbpress/user-replies-created.php:19
+msgid "Forum Replies Created"
+msgstr "Réponses au forum créées"
+
+#: bbpress/user-subscriptions.php:23
+msgid "Subscribed Forums"
+msgstr "Forums auxquels je suis abonné"
+
+#: bbpress/user-subscriptions.php:38
+msgid "Subscribed Topics"
+msgstr "Sujets auxquels je suis abonné"
+
+#: bbpress/user-topics-created.php:20
+msgid "Forum Topics Started"
+msgstr "Sujets de forum créés"
+
+#: comments.php:46
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: comments.php:58
+msgid "Full Name *"
+msgstr "Nom et prénom *"
+
+#: comments.php:60
+msgid "Email *"
+msgstr "E-mail *"
+
+#: comments.php:62
+msgid "Website (Optional)"
+msgstr "Site Web (facultatif)"
+
+#: comments.php:70
+msgid "Leave a Comment"
+msgstr "Laissez un commentaire"
+
+#: comments.php:73
+msgid "Comment"
+msgstr "Commentaire"
+
+#: functions.php:54
+msgid "Main Menu"
+msgstr "Menu principal"
+
+#: inc/ajax_actions.php:59 search.php:21
+#: template-parts/contents/blog-cats.php:21
+msgid "All"
+msgstr "Tous"
+
+#: inc/ajax_actions.php:67 inc/classes/Ama_helper.php:92
+#: inc/template-functions.php:171 inc/template-functions.php:220
+#: inc/template-functions.php:241 inc/template-functions.php:287 search.php:29
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/ajax_actions.php:71
+msgid "Docs"
+msgstr "Documents"
+
+#: inc/ajax_actions.php:87 inc/ajax_actions.php:305
+msgid "Blog Posts"
+msgstr "Articles de blog"
+
+#: inc/ajax_actions.php:113 inc/ajax_actions.php:351
+msgid "Docs Posts"
+msgstr "Documents et publications"
+
+#: inc/ajax_actions.php:488 inc/ajax_actions.php:607 inc/ajax_actions.php:751
+#: inc/ajax_actions.php:842
+msgid "Oops! No results matched your search."
+msgstr "Oups ! Aucun résultat ne correspond à votre recherche."
+
+#: inc/ajax_actions.php:489 inc/ajax_actions.php:608 inc/ajax_actions.php:752
+#: inc/ajax_actions.php:843
+msgid "You could search again."
+msgstr "Vous pouvez effectuer une nouvelle recherche."
+
+#: inc/classes/Ama_Forum_Class.php:137
+msgid "TOPIC"
+msgstr "SUJET"
+
+#: inc/classes/Ama_Forum_Class.php:141
+msgid "Comments"
+msgstr "Commentaires"
+
+#: inc/classes/Ama_Forum_Class.php:152
+msgid " Open"
+msgstr " Ouvrir"
+
+#: inc/classes/Ama_Forum_Class.php:159
+msgid " Closed"
+msgstr " Fermé"
+
+#: inc/classes/Ama_Forum_Class.php:166
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#: inc/classes/Ama_Forum_Class.php:177
+msgid "Sticky"
+msgstr "Collant"
+
+#: inc/classes/Ama_Forum_Class.php:182
+msgid "Closed"
+msgstr "Fermé"
+
+#: inc/classes/Ama_Walker_Comment.php:48
+msgid "Your comment is awaiting moderation."
+msgstr "Votre commentaire est en attente de modération."
+
+#: inc/classes/Ama_Walker_Comment.php:53
+msgid "Reply"
+msgstr "Répondre"
+
+#: inc/classes/Ama_helper.php:101
+msgid "Search result for: “"
+msgstr "Résultat de la recherche pour : «"
+
+#: inc/demo_config.php:26
+msgid "Install and activate all "
+msgstr "Installez et activez tout"
+
+#: inc/demo_config.php:28
+msgid "required plugins"
+msgstr "plugins requis"
+
+#: inc/demo_config.php:29
+msgid "before you click on the \"Import\" button."
+msgstr "avant de cliquer sur le bouton « Importer »."
+
+#: inc/demo_config.php:34
+msgid "After importing a demo, you will find all the pages in "
+msgstr "Après avoir importé une démo, vous trouverez toutes les pages dans"
+
+#: inc/demo_config.php:36
+msgid "Pages."
+msgstr "Pages."
+
+#: inc/demo_config.php:37
+msgid "Other pages will be imported along with the main Homepage demo."
+msgstr ""
+"D'autres pages seront importées en même temps que la démo de la page "
+"d'accueil principale."
+
+#: inc/demo_config.php:43
+msgid "If you fail to import the demo data, follow the alternative way"
+msgstr ""
+"Si vous ne parvenez pas à importer les données de démonstration, suivez la "
+"méthode alternative."
+
+#: inc/demo_config.php:45 options/opt_typo.php:25
+msgid "here."
+msgstr "ici."
+
+#: inc/demo_config.php:60
+msgid "Home Classic"
+msgstr "Maison Classique"
+
+#: inc/demo_config.php:74
+msgid "Home Modern"
+msgstr "Maison moderne"
+
+#: inc/demo_config.php:88
+msgid "Home Creative"
+msgstr "Accueil Créatif"
+
+#: inc/demo_config.php:102
+msgid "Home Support"
+msgstr "Soutien à domicile"
+
+#: inc/enqueue.php:14
+msgid "on"
+msgstr "sur"
+
+#: inc/filter_actions.php:141
+msgid "Clear"
+msgstr "Clair"
+
+#: inc/filter_actions.php:142
+msgid "Clear color"
+msgstr "Couleur transparente"
+
+#: inc/filter_actions.php:143 inc/template-functions.php:98
+msgid "Default"
+msgstr "Défaut"
+
+#: inc/filter_actions.php:144
+msgid "Select default color"
+msgstr "Sélectionner la couleur par défaut"
+
+#: inc/filter_actions.php:145
+msgid "Select Color"
+msgstr "Sélectionnez une couleur"
+
+#: inc/filter_actions.php:146
+msgid "Color value"
+msgstr "Valeur de couleur"
+
+#: inc/filter_actions.php:197
+msgid "Changelogs Settings"
+msgstr "Journal des modifications Paramètres"
+
+#: inc/filter_actions.php:198
+msgid "Settings"
+msgstr "Paramètres"
+
+#: inc/sidebars.php:6
+msgid "Primary Sidebar"
+msgstr "Barre latérale principale"
+
+#: inc/sidebars.php:7
+msgid "Place widgets in sidebar widgets area."
+msgstr "Placez les widgets dans la zone des widgets de la barre latérale."
+
+#: inc/sidebars.php:17
+msgid "Forum Sidebar"
+msgstr "Barre latérale du forum"
+
+#: inc/sidebars.php:18
+msgid "Add widgets here for the Forum Archive Sidebar area"
+msgstr ""
+"Ajoutez ici des widgets pour la zone de la barre latérale des archives du "
+"forum"
+
+#: inc/sidebars.php:30
+msgid "Footer Widgets"
+msgstr "Widgets de pied de page"
+
+#: inc/sidebars.php:31
+msgid "Add widgets here for Footer widgets area"
+msgstr "Ajoutez ici des widgets pour la zone des widgets du pied de page"
+
+#: inc/template-functions.php:30
+msgid "Search ..."
+msgstr "Recherche ..."
+
+#: inc/template-functions.php:34
+msgid "Back to home Page"
+msgstr "Retour à la page d'accueil"
+
+#: inc/template-functions.php:45
+msgid "No Comments"
+msgstr "Sans commentaires"
+
+#: inc/template-functions.php:47
+msgid "1 Comment"
+msgstr "1 commentaire"
+
+#: inc/template-functions.php:49
+msgid " Comments"
+msgstr "Commentaires"
+
+#: inc/template-functions.php:185 inc/template-functions.php:194
+#: inc/template-functions.php:255 inc/template-functions.php:264
+msgid "Home"
+msgstr "Maison"
+
+#: inc/template-functions.php:310
+msgid " minute read"
+msgstr "lecture en une minute"
+
+#: inc/template-functions.php:312
+msgid " minutes read"
+msgstr "minutes de lecture"
+
+#: inc/tgm/class-tgm-plugin-activation.php:301
+msgid "Install Required Plugins"
+msgstr "Installer les plugins requis"
+
+#: inc/tgm/class-tgm-plugin-activation.php:302
+msgid "Install Plugins"
+msgstr "Installer les plugins"
+
+#: inc/tgm/class-tgm-plugin-activation.php:304
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr "Installation du plugin : %s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:306
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr "Mise à jour du plugin : %s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:307
+msgid "Something went wrong with the plugin API."
+msgstr "Un problème est survenu avec l'API du plugin."
+
+#: inc/tgm/class-tgm-plugin-activation.php:359
+msgid "Return to Required Plugins Installer"
+msgstr "Retour à l'installateur de plugins requis"
+
+#: inc/tgm/class-tgm-plugin-activation.php:360
+#: inc/tgm/class-tgm-plugin-activation.php:885
+#: inc/tgm/class-tgm-plugin-activation.php:2591
+#: inc/tgm/class-tgm-plugin-activation.php:3638
+msgid "Return to the Dashboard"
+msgstr "Retour au tableau de bord"
+
+#: inc/tgm/class-tgm-plugin-activation.php:361
+#: inc/tgm/class-tgm-plugin-activation.php:3217
+msgid "Plugin activated successfully."
+msgstr "Plugin activé avec succès."
+
+#: inc/tgm/class-tgm-plugin-activation.php:362
+msgid "The following plugin was activated successfully:"
+msgstr "Le plugin suivant a été activé avec succès :"
+
+#: inc/tgm/class-tgm-plugin-activation.php:364
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "Aucune action n'a été entreprise. Le plugin %1$s était déjà actif."
+
+#: inc/tgm/class-tgm-plugin-activation.php:366
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+"Extension non activée. Une version plus récente de %s est requise pour ce "
+"thème. Veuillez mettre à jour l'extension."
+
+#: inc/tgm/class-tgm-plugin-activation.php:368
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Tous les plugins ont été installés et activés avec succès. %1$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:369
+msgid "Dismiss this notice"
+msgstr "Ignorer cet avis"
+
+#: inc/tgm/class-tgm-plugin-activation.php:370
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+"Il existe un ou plusieurs plugins obligatoires ou recommandés à installer, "
+"mettre à jour ou activer."
+
+#: inc/tgm/class-tgm-plugin-activation.php:371
+msgid "Please contact the administrator of this site for help."
+msgstr "Veuillez contacter l'administrateur de ce site pour obtenir de l'aide."
+
+#: inc/tgm/class-tgm-plugin-activation.php:574
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "Ce plugin doit être mis à jour pour être compatible avec votre thème."
+
+#: inc/tgm/class-tgm-plugin-activation.php:575
+msgid "Update Required"
+msgstr "Mise à jour requise"
+
+#: inc/tgm/class-tgm-plugin-activation.php:692
+msgid "Set the parent_slug config variable instead."
+msgstr "Définissez plutôt la variable de configuration parent_slug."
+
+#: inc/tgm/class-tgm-plugin-activation.php:992
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+"Le package du plugin distant ne contient pas de dossier portant le slug "
+"souhaité et le renommage n'a pas fonctionné."
+
+#: inc/tgm/class-tgm-plugin-activation.php:992
+#: inc/tgm/class-tgm-plugin-activation.php:995
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+"Veuillez contacter le fournisseur du plugin et lui demander de conditionner "
+"son plugin conformément aux directives WordPress."
+
+#: inc/tgm/class-tgm-plugin-activation.php:995
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+"Le package du plugin distant se compose de plusieurs fichiers, mais ces "
+"fichiers ne sont pas regroupés dans un dossier."
+
+#: inc/tgm/class-tgm-plugin-activation.php:1179
+#: inc/tgm/class-tgm-plugin-activation.php:3006
+msgid "and"
+msgstr "et"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2040
+#, php-format
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2331
+msgid "Required"
+msgstr "Requis"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2334
+msgid "Recommended"
+msgstr "Recommandé"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2350
+msgid "WordPress Repository"
+msgstr "Dépôt WordPress"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2353
+msgid "External Source"
+msgstr "Source externe"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2356
+msgid "Pre-Packaged"
+msgstr "Préemballé"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2373
+msgid "Not Installed"
+msgstr "Non installé"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2377
+msgid "Installed But Not Activated"
+msgstr "Installé mais non activé"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2379
+msgid "Active"
+msgstr "Actif"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2385
+msgid "Required Update not Available"
+msgstr "Mise à jour requise non disponible"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2388
+msgid "Requires Update"
+msgstr "Nécessite une mise à jour"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2391
+msgid "Update recommended"
+msgstr "Mise à jour recommandée"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2548
+msgid "Installed version:"
+msgstr "Version installée :"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2556
+msgid "Minimum required version:"
+msgstr "Version minimale requise :"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2568
+msgid "Available version:"
+msgstr "Version disponible :"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2591
+msgid "No plugins to install, update or activate."
+msgstr "Aucun plugin à installer, mettre à jour ou activer."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2605
+msgid "Plugin"
+msgstr "Plugin"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2606
+msgid "Source"
+msgstr "Source"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2607
+msgid "Type"
+msgstr "Taper"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2611
+msgid "Version"
+msgstr "Version"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2612
+msgid "Status"
+msgstr "Statut"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2661
+#, php-format
+msgid "Install %2$s"
+msgstr "Installer %2$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2666
+#, php-format
+msgid "Update %2$s"
+msgstr "Mise à jour %2$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2672
+#, php-format
+msgid "Activate %2$s"
+msgstr "Activer %2$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2742
+msgid "Upgrade message from the plugin author:"
+msgstr "Message de mise à jour de l'auteur du plugin :"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2775
+msgid "Install"
+msgstr "Installer"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2784
+msgid "Activate"
+msgstr "Activer"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2815
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+"Aucun plugin n'a été sélectionné pour l'installation. Aucune action n'a été "
+"entreprise."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2817
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+"Aucun plugin n'a été sélectionné pour être mis à jour. Aucune action n'a été "
+"entreprise."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2858
+msgid "No plugins are available to be installed at this time."
+msgstr "Aucun plugin n'est disponible pour l'installation actuellement."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2860
+msgid "No plugins are available to be updated at this time."
+msgstr "Aucune mise à jour de plugin n'est disponible pour le moment."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2966
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+"Aucun plugin n'a été sélectionné pour être activé. Aucune action n'a été "
+"entreprise."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2992
+msgid "No plugins are available to be activated at this time."
+msgstr "Aucun plugin n'est disponible pour l'activation actuellement."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3216
+msgid "Plugin activation failed."
+msgstr "L'activation du plugin a échoué."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3556
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Mise à jour du plugin %1$s (%2$d/%3$d)"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3559
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+"Une erreur s'est produite lors de l'installation de %1$s : <strong>"
+"%2$s</strong>."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3561
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr "L'installation de %1$s a échoué."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3565
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+"L'installation et l'activation sont en cours. Ce processus peut prendre un "
+"certain temps sur certains hôtes ; veuillez patienter."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3567
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s installé et activé avec succès."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3567
+#: inc/tgm/class-tgm-plugin-activation.php:3575
+msgid "Show Details"
+msgstr "Afficher les détails"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3567
+#: inc/tgm/class-tgm-plugin-activation.php:3575
+msgid "Hide Details"
+msgstr "Masquer les détails"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3568
+msgid "All installations and activations have been completed."
+msgstr "Toutes les installations et activations ont été effectuées."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3570
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Installation et activation du plugin %1$s (%2$d/%3$d)"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3573
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+"L'installation est en cours. Ce processus peut prendre un certain temps sur "
+"certains hôtes, veuillez patienter."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3575
+#, php-format
+msgid "%1$s installed successfully."
+msgstr "%1$s installé avec succès."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3576
+msgid "All installations have been completed."
+msgstr "Toutes les installations sont terminées."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3578
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Installation du plugin %1$s (%2$d/%3$d)"
+
+#: inc/tgm/plugin_activation.php:40
+msgid "Elementor"
+msgstr "Élémentaire"
+
+#: inc/tgm/plugin_activation.php:46
+msgid "Ama Core"
+msgstr "Ama Core"
+
+#: inc/tgm/plugin_activation.php:54
+msgid "Advanced Custom Fields Pro"
+msgstr "Champs personnalisés avancés Pro"
+
+#: inc/tgm/plugin_activation.php:61
+msgid "BBP Core"
+msgstr "Noyau BBP"
+
+#: inc/tgm/plugin_activation.php:67
+msgid "Redux Framework"
+msgstr "Cadre Redux"
+
+#: inc/tgm/plugin_activation.php:73
+msgid "Pro Elements"
+msgstr "Éléments professionnels"
+
+#: inc/tgm/plugin_activation.php:80
+msgid "One Click Demo Import"
+msgstr "Importation de démo en un clic"
+
+#: inc/tgm/plugin_activation.php:86
+msgid "bbPress"
+msgstr "bbPress"
+
+#: inc/tgm/plugin_activation.php:92
+msgid "EazyDocs"
+msgstr "EazyDocs"
+
+#: inc/tgm/plugin_activation.php:98
+msgid "Spider Elements"
+msgstr "Éléments d'araignée"
+
+#: options/opt-config.php:47
+msgid "Theme Settings"
+msgstr "Paramètres du thème"
+
+#: options/opt-config.php:48
+msgid "Ama Theme Settings"
+msgstr "Paramètres du thème Ama"
+
+#: options/opt-config.php:118
+msgid "Copyright Ama &copy; 2022"
+msgstr "Droits d&#39;auteur Ama © 2022"
+
+#: options/opt_404.php:4
+msgid "404 Error Settings"
+msgstr "Paramètres d'erreur 404"
+
+#: options/opt_404.php:9
+msgid "Title Text"
+msgstr "Texte du titre"
+
+#: options/opt_404.php:16 options/opt_forum.php:60
+msgid "Subtitle"
+msgstr "Sous-titre"
+
+#: options/opt_404.php:19
+msgid ""
+"Sorry for the inconvenience. Go to our homepage or check out our latest "
+"collections for Fashion, Chair, Decoration..."
+msgstr ""
+"Veuillez nous excuser pour la gêne occasionnée. Rendez-vous sur notre page "
+"d'accueil ou découvrez nos dernières collections Mode, Chaises, Décoration…"
+
+#: options/opt_404.php:23
+msgid "Home Button Title"
+msgstr "Titre du bouton Accueil"
+
+#: options/opt_404.php:26
+msgid "Back to Home Page"
+msgstr "Retour à la page d'accueil"
+
+#: options/opt_404.php:32
+msgid "Button Text Color"
+msgstr "Couleur du texte du bouton"
+
+#: options/opt_404.php:41
+msgid "Button Background Color"
+msgstr "Couleur de fond du bouton"
+
+#: options/opt_404.php:48
+msgid "Background shape"
+msgstr "Forme de fond"
+
+#: options/opt_404.php:49
+msgid "Upload here the default background shape image"
+msgstr "Téléchargez ici l'image de forme d'arrière-plan par défaut"
+
+#: options/opt_blog.php:3
+msgid "Blog Pages"
+msgstr "Pages de blog"
+
+#: options/opt_blog.php:12
+msgid "Blog archive"
+msgstr "Archives du blog"
+
+#: options/opt_blog.php:18
+msgid "Blog page title"
+msgstr "Titre de la page du blog"
+
+#: options/opt_blog.php:19
+msgid ""
+"Controls the title text that displays in the page title bar only if your "
+"front page displays your latest post in \"Settings > Reading\"."
+msgstr ""
+"Contrôle le texte du titre qui s'affiche dans la barre de titre de la page "
+"uniquement si votre page d'accueil affiche votre dernier article dans "
+"« Paramètres > Lecture »."
+
+#: options/opt_blog.php:22
+msgid "Blog List"
+msgstr "Liste de blogs"
+
+#: options/opt_blog.php:25
+msgid "Blog Layout"
+msgstr "Mise en page du blog"
+
+#: options/opt_blog.php:26
+msgid "The Blog layout will also apply on the blog category and tag pages."
+msgstr ""
+"La mise en page du blog s'appliquera également aux pages de catégories et "
+"d'étiquettes du blog."
+
+#: options/opt_blog.php:31
+msgid "List Layout"
+msgstr "Mise en page en liste"
+
+#: options/opt_blog.php:35
+msgid "Grid Layout"
+msgstr "Mise en page en grille"
+
+#: options/opt_blog.php:39
+msgid "Grid Category Tab"
+msgstr "Onglet Catégorie de la grille"
+
+#: options/opt_blog.php:46
+msgid "Column"
+msgstr "Colonne"
+
+#: options/opt_blog.php:50
+msgid "Two"
+msgstr "Deux"
+
+#: options/opt_blog.php:51
+msgid "Three"
+msgstr "Trois"
+
+#: options/opt_blog.php:52
+msgid "Four"
+msgstr "Quatre"
+
+#: options/opt_blog.php:60
+msgid "Post title length"
+msgstr "longueur du titre de l'article"
+
+#: options/opt_blog.php:61
+msgid "Blog post title length in character"
+msgstr "longueur du titre de l'article de blog en caractères"
+
+#: options/opt_blog.php:71
+msgid "Post word excerpt"
+msgstr "Extrait du texte"
+
+#: options/opt_blog.php:72
+msgid ""
+"If post excerpt empty, the excerpt content will take from the post content. "
+"Define here how much word you want to show along with the each posts in the "
+"blog page."
+msgstr ""
+"Si le champ « Extrait » est vide, son contenu sera extrait de l'article. "
+"Indiquez ici la longueur de l'extrait à afficher pour chaque article sur la "
+"page du blog."
+
+#: options/opt_blog.php:82
+msgid "Continue Reading Label"
+msgstr "Lire la suite de l'étiquette"
+
+#: options/opt_blog.php:85 template-parts/contents/content-quote.php:11
+#: template-parts/contents/content-search.php:4
+#: template-parts/contents/content-sticky.php:4
+#: template-parts/contents/content-video.php:4
+#: template-parts/contents/content.php:4
+msgid "Continue Reading"
+msgstr "Lire la suite"
+
+#: options/opt_blog.php:91 options/opt_blog.php:178
+msgid "Post meta"
+msgstr "Post meta"
+
+#: options/opt_blog.php:92
+msgid "Show/hide post meta on blog archive page"
+msgstr ""
+"Afficher/masquer les métadonnées de l'article sur la page d'archive du blog"
+
+#: options/opt_blog.php:95 options/opt_blog.php:103 options/opt_blog.php:112
+#: options/opt_blog.php:121 options/opt_blog.php:130 options/opt_blog.php:173
+#: options/opt_blog.php:182 options/opt_blog.php:190 options/opt_blog.php:199
+#: options/opt_blog.php:208 options/opt_blog.php:217 options/opt_blog.php:226
+#: options/opt_dark_mode.php:13 options/opt_forum.php:26
+#: options/opt_forum.php:92 options/opt_forum.php:161 options/opt_forum.php:183
+#: options/opt_general.php:131 options/opt_header.php:96
+#: options/opt_header.php:293 options/opt_header.php:302
+#: options/opt_header.php:357
+msgid "Show"
+msgstr "Montrer"
+
+#: options/opt_blog.php:96 options/opt_blog.php:104 options/opt_blog.php:113
+#: options/opt_blog.php:122 options/opt_blog.php:131 options/opt_blog.php:174
+#: options/opt_blog.php:183 options/opt_blog.php:191 options/opt_blog.php:200
+#: options/opt_blog.php:209 options/opt_blog.php:218 options/opt_blog.php:227
+#: options/opt_dark_mode.php:14 options/opt_forum.php:27
+#: options/opt_forum.php:93 options/opt_forum.php:162 options/opt_forum.php:184
+#: options/opt_general.php:132 options/opt_header.php:97
+#: options/opt_header.php:294 options/opt_header.php:303
+#: options/opt_header.php:358
+msgid "Hide"
+msgstr "Cacher"
+
+#: options/opt_blog.php:100
+msgid "Post date"
+msgstr "Date de publication"
+
+#: options/opt_blog.php:109
+msgid "Post Reading Time"
+msgstr "Temps de lecture des articles"
+
+#: options/opt_blog.php:118
+msgid "Post category"
+msgstr "Catégorie de publication"
+
+#: options/opt_blog.php:142
+msgid "Blog single"
+msgstr "Blog célibataire"
+
+#: options/opt_blog.php:148 options/opt_footer.php:112
+#: options/opt_general.php:155 options/opt_general.php:187
+#: options/opt_header.php:170 options/opt_menu.php:140
+msgid "Background Color"
+msgstr "Couleur de fond"
+
+#: options/opt_blog.php:155
+msgid "Title Color"
+msgstr "Couleur du titre"
+
+#: options/opt_blog.php:162
+msgid "Social Share"
+msgstr "Partage social"
+
+#: options/opt_blog.php:165
+msgid "Enabled"
+msgstr "Activé"
+
+#: options/opt_blog.php:166
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: options/opt_blog.php:170
+msgid "Post Tag"
+msgstr "Étiquette de publication"
+
+#: options/opt_blog.php:179
+msgid "Show/hide post meta on blog single page"
+msgstr ""
+"Afficher/masquer les métadonnées de l'article sur la page unique du blog"
+
+#: options/opt_blog.php:187
+msgid "Categories"
+msgstr "Catégories"
+
+#: options/opt_blog.php:196
+msgid "Post Author Name"
+msgstr "Nom de l'auteur du message"
+
+#: options/opt_blog.php:205
+msgid "Comment Count Text"
+msgstr "Nombre de commentaires Texte"
+
+#: options/opt_blog.php:214
+msgid "Post Date"
+msgstr "Date de publication"
+
+#: options/opt_blog.php:223
+msgid "Related posts "
+msgstr "Articles similaires"
+
+#: options/opt_blog.php:230
+msgid "Posts section title"
+msgstr "Titre de la section Articles"
+
+#: options/opt_blog.php:233
+msgid "Related Post"
+msgstr "Article connexe"
+
+#: options/opt_blog.php:237
+msgid "Related posts count"
+msgstr "Nombre d'articles similaires"
+
+#: options/opt_color.php:4
+msgid "Color Scheme"
+msgstr "Schéma de couleurs"
+
+#: options/opt_color.php:11 options/opt_dark_mode.php:28
+msgid "Accent Color"
+msgstr "Couleur d'accent"
+
+#: options/opt_color.php:18
+msgid "Secondary Color"
+msgstr "Couleur secondaire"
+
+#: options/opt_color.php:19
+msgid "Normally used in Titles (H1-H6), Gradient Colors"
+msgstr "Utilisé généralement dans les titres (H1-H6), couleurs dégradées"
+
+#: options/opt_color.php:26
+msgid "Paragraph Color"
+msgstr "Couleur du paragraphe"
+
+#: options/opt_color.php:27
+msgid "Normally used in meta content, paragraph, doc lists, subtitles, icon"
+msgstr ""
+"Utilisé généralement dans les métadonnées, les paragraphes, les listes de "
+"documents, les sous-titres et les icônes."
+
+#: options/opt_custom_code.php:3
+msgid "Custom Code"
+msgstr "Code personnalisé"
+
+#: options/opt_custom_code.php:10
+msgid "CSS Code"
+msgstr "Code CSS"
+
+#: options/opt_custom_code.php:11
+msgid "Paste your CSS code here."
+msgstr "Collez votre code CSS ici."
+
+#: options/opt_custom_code.php:18
+msgid "JS Code"
+msgstr "Code JS"
+
+#: options/opt_custom_code.php:19
+msgid "Paste your JS code here."
+msgstr "Collez votre code JS ici."
+
+#: options/opt_dark_mode.php:4
+msgid "Dark Mode"
+msgstr "Mode sombre"
+
+#: options/opt_dark_mode.php:9
+msgid "Dark Mode Switcher"
+msgstr "Commutateur de mode sombre"
+
+#: options/opt_dark_mode.php:10
+msgid "Show/Hide the Dark Mode Switcher on the Header navigation bar."
+msgstr ""
+"Afficher/Masquer le sélecteur de mode sombre dans la barre de navigation "
+"d'en-tête."
+
+#: options/opt_dark_mode.php:18
+msgid "Active Dark Mode"
+msgstr "Mode sombre actif"
+
+#: options/opt_dark_mode.php:19
+msgid "Activate the Dark Mode by default."
+msgstr "Activer le mode sombre par défaut."
+
+#: options/opt_dark_mode.php:29
+msgid "Accent Color for dark mode"
+msgstr "Couleur d'accentuation pour le mode sombre"
+
+#: options/opt_footer.php:4
+msgid "Footer"
+msgstr "Pied de page"
+
+#: options/opt_footer.php:12
+msgid "Preset Columns"
+msgstr "Colonnes prédéfinies"
+
+#: options/opt_footer.php:13
+msgid ""
+"If you enable this switcher, the Footer Widget columns will set as preset "
+"(33.33% + 16.66% + 25% + 25%) on the demo of Ama."
+msgstr ""
+"Si vous activez ce commutateur, les colonnes du widget de pied de page "
+"seront définies comme prédéfinies (33,33 % + 16,66 % + 25 % + 25 %) sur la "
+"démo d'Ama."
+
+#: options/opt_footer.php:14 options/opt_header.php:367
+#: options/opt_header.php:377 options/opt_header.php:439
+msgid "Yes"
+msgstr "Oui"
+
+#: options/opt_footer.php:15 options/opt_header.php:368
+#: options/opt_header.php:378 options/opt_header.php:440
+msgid "No"
+msgstr "Non"
+
+#: options/opt_footer.php:20
+msgid "Footer Column"
+msgstr "Colonne de pied de page"
+
+#: options/opt_footer.php:25
+msgid "Two Column"
+msgstr "Deux colonnes"
+
+#: options/opt_footer.php:26
+msgid "Three Column"
+msgstr "Trois colonnes"
+
+#: options/opt_footer.php:27
+msgid "Four Column"
+msgstr "Quatre colonnes"
+
+#: options/opt_footer.php:39 options/opt_header.php:71
+#: options/opt_header.php:414
+msgid "Padding"
+msgstr "Rembourrage"
+
+#: options/opt_footer.php:40
+msgid "Padding around the footer columns (Top Right Bottom Left)"
+msgstr ""
+"Marge intérieure autour des colonnes de pied de page (Haut Droite Bas Gauche)"
+
+#: options/opt_footer.php:57
+msgid "Font colors"
+msgstr "Couleurs de police"
+
+#: options/opt_footer.php:63
+msgid "Widget Title Color"
+msgstr "Couleur du titre du widget"
+
+#: options/opt_footer.php:69
+msgid "Normal Font color"
+msgstr "Couleur de police normale"
+
+#: options/opt_footer.php:75
+msgid "Hover Font color"
+msgstr "Couleur de police au survol"
+
+#: options/opt_footer.php:85 options/opt_header.php:425
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: options/opt_footer.php:92
+msgid "Object 01"
+msgstr "Objet 01"
+
+#: options/opt_footer.php:93
+msgid "This object positioned at the left side of the footer."
+msgstr "Cet objet est positionné à gauche du pied de page."
+
+#: options/opt_footer.php:102
+msgid "Object 02"
+msgstr "Objet 02"
+
+#: options/opt_footer.php:103
+msgid "This object positioned at the right side of the footer."
+msgstr "Cet objet est positionné à droite du pied de page."
+
+#: options/opt_footer.php:124
+msgid "Footer Bottom"
+msgstr "Pied de page"
+
+#: options/opt_footer.php:130
+msgid "Copyright Text"
+msgstr "Texte relatif aux droits d'auteur"
+
+#: options/opt_footer.php:133
+msgid "© 2022 All Rights Reserved by Spider-Themes"
+msgstr "© 2022 Tous droits réservés par Spider-Themes"
+
+#: options/opt_footer.php:143 options/opt_footer.php:146
+msgid "Links"
+msgstr "Links"
+
+#: options/opt_forum.php:17
+msgid "Forum Archive"
+msgstr "Archives du forum"
+
+#: options/opt_forum.php:23 options/opt_forum.php:179
+msgid "Top Call to Action"
+msgstr "Appel à l'action principal"
+
+#: options/opt_forum.php:35
+msgid "Top Call to Action Controls"
+msgstr "Commandes d'appel à l'action principales"
+
+#: options/opt_forum.php:43 options/opt_forum.php:105
+msgid "Left Featured Image"
+msgstr "Image mise en avant à gauche"
+
+#: options/opt_forum.php:53 options/opt_forum.php:124
+msgid "Title"
+msgstr "Titre"
+
+#: options/opt_forum.php:56
+msgid "Can’t find an answer?"
+msgstr "Vous ne trouvez pas la réponse ?"
+
+#: options/opt_forum.php:63
+msgid "Make use of a qualified tutor to get the answer"
+msgstr "Faites appel à un tuteur qualifié pour obtenir la réponse."
+
+#: options/opt_forum.php:67 options/opt_forum.php:131
+msgid "Button Title"
+msgstr "Titre du bouton"
+
+#: options/opt_forum.php:70
+msgid "Ask a Question"
+msgstr "Poser une question"
+
+#: options/opt_forum.php:73 options/opt_header.php:110
+msgid "Button URL"
+msgstr "URL du bouton"
+
+#: options/opt_forum.php:89 options/opt_forum.php:97
+msgid "Bottom Call to Action"
+msgstr "Appel à l'action en bas de page"
+
+#: options/opt_forum.php:98
+msgid "Control here the bottom Call to Action area of the Forum archive pages."
+msgstr ""
+"Contrôlez ici la zone d'appel à l'action située en bas des pages d'archives "
+"du forum."
+
+#: options/opt_forum.php:114
+msgid "Background Image"
+msgstr "Image de fond"
+
+#: options/opt_forum.php:127
+msgid "New to Communities?"
+msgstr "Nouveau dans les communautés ?"
+
+#: options/opt_forum.php:134
+msgid "Join the community "
+msgstr "Rejoignez la communauté"
+
+#: options/opt_forum.php:151
+msgid "Topics Archive"
+msgstr "Archives des sujets"
+
+#: options/opt_forum.php:159
+msgid "Forums at the top of topics archive page."
+msgstr "Forums en haut de la page d'archives des sujets."
+
+#: options/opt_forum.php:168
+msgid "Forums to show above the topics list."
+msgstr "Forums à afficher au-dessus de la liste des sujets."
+
+#: options/opt_forum.php:181
+msgid "Call to action at the top of the page"
+msgstr "Appel à l'action en haut de la page"
+
+#: options/opt_forum.php:198
+msgid "Topic Details"
+msgstr "Détails du sujet"
+
+#: options/opt_forum.php:204
+msgid "Replies Order"
+msgstr "Réponses à la commande"
+
+#: options/opt_forum.php:209
+msgid "Ascending"
+msgstr "Ascendant"
+
+#: options/opt_forum.php:210
+msgid "Descending"
+msgstr "Descendant"
+
+#: options/opt_general.php:3
+msgid "General"
+msgstr "Général"
+
+#: options/opt_general.php:9
+msgid "Preloader"
+msgstr "Préchargeur"
+
+#: options/opt_general.php:17
+msgid "Pre-loader"
+msgstr "Préchargeur"
+
+#: options/opt_general.php:18 options/opt_general.php:223
+msgid "Enable"
+msgstr "Activer"
+
+#: options/opt_general.php:19 options/opt_general.php:224
+msgid "Disable"
+msgstr "Désactiver"
+
+#: options/opt_general.php:24
+msgid "Enable Pre-loader on"
+msgstr "Activer le préchargeur sur"
+
+#: options/opt_general.php:28
+msgid "All Pages"
+msgstr "Toutes les pages"
+
+#: options/opt_general.php:29
+msgid "Specific Pages"
+msgstr "Pages spécifiques"
+
+#: options/opt_general.php:38
+msgid "Page IDs"
+msgstr "Identifiants de page"
+
+#: options/opt_general.php:39
+msgid "Input the multiple page IDs in comma separated format."
+msgstr ""
+"Saisissez les identifiants des différentes pages au format séparé par des "
+"virgules."
+
+#: options/opt_general.php:40
+#, php-format
+msgid "%s How to find page ID %s"
+msgstr "%s Comment trouver l'ID de la page %s"
+
+#: options/opt_general.php:56
+msgid "Pre-loader Logo"
+msgstr "Logo du préchargeur"
+
+#: options/opt_general.php:66
+msgid "Logo Title"
+msgstr "Titre du logo"
+
+#: options/opt_general.php:71
+msgid "Logo Title Color"
+msgstr "Couleur du titre du logo"
+
+#: options/opt_general.php:84
+msgid "Preloader Title"
+msgstr "Titre du préchargeur"
+
+#: options/opt_general.php:89
+msgid "Preloader Title Color"
+msgstr "Couleur du titre du préchargeur"
+
+#: options/opt_general.php:102
+msgid "Quotes"
+msgstr "Citations"
+
+#: options/opt_general.php:103
+msgid "The quotes will display randomly under the title."
+msgstr "Les citations s'afficheront aléatoirement sous le titre."
+
+#: options/opt_general.php:108
+msgid "Preloader Quotes Color"
+msgstr "Citations de préchargement Couleur"
+
+#: options/opt_general.php:121
+msgid "Back to Top"
+msgstr "Retour en haut de page"
+
+#: options/opt_general.php:127
+msgid "Back to Top Button"
+msgstr "Bouton Retour en haut"
+
+#: options/opt_general.php:128
+msgid "Show/hide back to top button globally settings"
+msgstr "Afficher/masquer le bouton Retour en haut de page (paramètres globaux)"
+
+#: options/opt_general.php:142
+msgid "Normal Color"
+msgstr "Couleur normale"
+
+#: options/opt_general.php:147 options/opt_general.php:179
+msgid "Icon Color"
+msgstr "Couleur de l'icône"
+
+#: options/opt_general.php:174
+msgid "Hover Color"
+msgstr "Couleur au survol"
+
+#: options/opt_general.php:206
+msgid "Ajax Search"
+msgstr "Recherche Ajax"
+
+#: options/opt_general.php:212
+msgid "Ajax Search Result Limit"
+msgstr "Limite des résultats de recherche Ajax"
+
+#: options/opt_general.php:213
+msgid ""
+"This will limit the doc sections and articles in Ajax live search results. "
+"Input -1 for show all results."
+msgstr ""
+"Cela limitera les sections de documentation et les articles affichés dans "
+"les résultats de recherche en direct Ajax. Saisissez -1 pour afficher tous "
+"les résultats."
+
+#: options/opt_general.php:221
+msgid "Tab Filters"
+msgstr "Filtres d'onglets"
+
+#: options/opt_general.php:222
+msgid "If you disable it, all results will be shown by default"
+msgstr ""
+"Si vous désactivez cette option, tous les résultats seront affichés par "
+"défaut."
+
+#: options/opt_header.php:4
+msgid "Header"
+msgstr "En-tête"
+
+#: options/opt_header.php:12
+msgid "Logo"
+msgstr "Logo"
+
+#: options/opt_header.php:18
+msgid "Black Logo"
+msgstr "Logo noir"
+
+#: options/opt_header.php:19
+msgid "Upload here the black version of your logo."
+msgstr "Veuillez télécharger ici la version noire de votre logo."
+
+#: options/opt_header.php:29
+msgid "White Logo"
+msgstr "Logo blanc"
+
+#: options/opt_header.php:30
+msgid "Upload here the white version of your logo."
+msgstr "Veuillez télécharger ici la version blanche de votre logo."
+
+#: options/opt_header.php:40
+msgid "Black Retina Logo"
+msgstr "Logo Retina noir"
+
+#: options/opt_header.php:41 options/opt_header.php:52
+msgid "The retina logo should be double (2x) of your original logo size."
+msgstr ""
+"Le logo Retina doit être le double (2x) de la taille de votre logo original."
+
+#: options/opt_header.php:51
+msgid "White Retina Logo"
+msgstr "Logo Retina blanc"
+
+#: options/opt_header.php:62
+msgid "Logo dimensions"
+msgstr "Dimensions du logo"
+
+#: options/opt_header.php:63
+msgid "Set a custom height width for your upload logo."
+msgstr ""
+"Définissez une hauteur et une largeur personnalisées pour votre logo à "
+"télécharger."
+
+#: options/opt_header.php:72
+msgid ""
+"Padding around the logo. Input the padding as clockwise (Top Right Bottom "
+"Left)"
+msgstr ""
+"Marge autour du logo. Indiquez la marge dans le sens horaire (Haut Droite "
+"Bas Gauche)."
+
+#: options/opt_header.php:87
+msgid "Action Button"
+msgstr "Bouton d'action"
+
+#: options/opt_header.php:93
+msgid "Button Visibility"
+msgstr "Visibilité des boutons"
+
+#: options/opt_header.php:101
+msgid "Button label"
+msgstr "Étiquette du bouton"
+
+#: options/opt_header.php:102
+msgid "Leave the button label field empty to hide the menu action button."
+msgstr ""
+"Laissez le champ « Étiquette du bouton » vide pour masquer le bouton "
+"d'action du menu."
+
+#: options/opt_header.php:105
+msgid "Get Started"
+msgstr "Commencer"
+
+#: options/opt_header.php:118
+msgid "Button URL Target"
+msgstr "URL cible du bouton"
+
+#: options/opt_header.php:122
+msgid "Blank (Open in new tab)"
+msgstr "Vide (Ouvrir dans un nouvel onglet)"
+
+#: options/opt_header.php:123
+msgid "Self (Open in the same tab)"
+msgstr "Soi-même (Ouvrir dans le même onglet)"
+
+#: options/opt_header.php:130
+msgid "Button padding"
+msgstr "Rembourrage des boutons"
+
+#: options/opt_header.php:131
+msgid "Padding around the menu action button."
+msgstr "Marge intérieure autour du bouton d'action du menu."
+
+#: options/opt_header.php:146
+msgid "Button Colors"
+msgstr "Couleurs des boutons"
+
+#: options/opt_header.php:147
+msgid "Button style attributes on normal (non sticky) mode."
+msgstr "Attributs de style des boutons en mode normal (non collant)."
+
+#: options/opt_header.php:155 options/opt_header.php:230
+msgid "Font color"
+msgstr "Couleur de la police"
+
+#: options/opt_header.php:162 options/opt_menu.php:149
+msgid "Border Color"
+msgstr "Couleur de la bordure"
+
+#: options/opt_header.php:179
+msgid "Hover Font Color"
+msgstr "Couleur de police au survol"
+
+#: options/opt_header.php:180
+msgid "Font color on hover stats."
+msgstr "Couleur de la police des statistiques au survol."
+
+#: options/opt_header.php:186
+msgid "Hover Border Color"
+msgstr "Couleur de bordure au survol"
+
+#: options/opt_header.php:187
+msgid "Border color on hover stats."
+msgstr "Couleur de la bordure des statistiques au survol."
+
+#: options/opt_header.php:194 options/opt_header.php:254
+msgid "Hover background color"
+msgstr "couleur de fond au survol"
+
+#: options/opt_header.php:195
+msgid "Background color on hover stats."
+msgstr "Couleur de fond des statistiques affichées au survol."
+
+#: options/opt_header.php:214
+msgid "Sticky Button Style"
+msgstr "Style de bouton adhésif"
+
+#: options/opt_header.php:215
+msgid "Button colors on sticky mode."
+msgstr "Couleurs des boutons en mode persistant."
+
+#: options/opt_header.php:222
+msgid "Border color"
+msgstr "Couleur de la bordure"
+
+#: options/opt_header.php:223
+msgid "Border color on header sticky mode."
+msgstr "Couleur de la bordure en mode fixe de l'en-tête."
+
+#: options/opt_header.php:231
+msgid "Font color on header sticky mode."
+msgstr "Couleur de police en mode d'en-tête fixe."
+
+#: options/opt_header.php:237
+msgid "Background color"
+msgstr "Couleur de fond"
+
+#: options/opt_header.php:238
+msgid "Background color on header sticky mode."
+msgstr "Couleur de fond en mode d'en-tête fixe."
+
+#: options/opt_header.php:247
+msgid "Hover font color"
+msgstr "couleur de police au survol"
+
+#: options/opt_header.php:248
+msgid "Font hover color on Header sticky mode."
+msgstr "Couleur de la police au survol de la souris en mode en-tête fixe."
+
+#: options/opt_header.php:255 options/opt_header.php:264
+msgid "Background hover color on Header sticky mode.."
+msgstr "Couleur de fond au survol de la souris en mode en-tête fixe..."
+
+#: options/opt_header.php:263
+msgid "Hover border color"
+msgstr "couleur de bordure au survol"
+
+#: options/opt_header.php:284
+msgid "Title-bar"
+msgstr "Barre de titre"
+
+#: options/opt_header.php:290
+msgid "Visibility"
+msgstr "Visibilité"
+
+#: options/opt_header.php:299
+msgid "Title Bar Ornaments"
+msgstr "Ornements de la barre de titre"
+
+#: options/opt_header.php:309
+msgid "Title-bar padding"
+msgstr "Marge intérieure de la barre de titre"
+
+#: options/opt_header.php:310
+msgid "Padding around the Title-bar."
+msgstr "Marge intérieure autour de la barre de titre."
+
+#: options/opt_header.php:323
+msgid "Alignment"
+msgstr "Alignement"
+
+#: options/opt_header.php:325
+msgid "Left"
+msgstr "Gauche"
+
+#: options/opt_header.php:326
+msgid "Center"
+msgstr "Centre"
+
+#: options/opt_header.php:327
+msgid "Right"
+msgstr "Droite"
+
+#: options/opt_header.php:339 options/opt_header.php:354
+msgid "Search Banner"
+msgstr "Bannière de recherche"
+
+#: options/opt_header.php:348 options/opt_typo.php:11 options/opt_typo.php:45
+msgid "Important Note:"
+msgstr "Remarque importante :"
+
+#: options/opt_header.php:350
+msgid ""
+"Search Banner is located on the Blog page, Blog details page, Forum page and "
+"Topic page"
+msgstr ""
+"La bannière de recherche se trouve sur la page Blog, la page de détails du "
+"blog, la page Forum et la page Sujet."
+
+#: options/opt_header.php:363
+msgid "Focus Search by /"
+msgstr "Recherche ciblée par /"
+
+#: options/opt_header.php:364
+msgid ""
+"If you enable this setting, your website visitors can focus (enter the mouse "
+"cursor) on the search form by pressing the \"/\" key of the keyboard."
+msgstr ""
+"Si vous activez ce paramètre, les visiteurs de votre site Web pourront se "
+"concentrer (placer le curseur de la souris) sur le formulaire de recherche "
+"en appuyant sur la touche « / » du clavier."
+
+#: options/opt_header.php:374
+msgid "Search Keywords"
+msgstr "Mots clés de recherche"
+
+#: options/opt_header.php:382
+msgid "Keywords Label"
+msgstr "Étiquette des mots-clés"
+
+#: options/opt_header.php:385
+msgid "Popular topics:"
+msgstr "Sujets populaires :"
+
+#: options/opt_header.php:390
+msgid "Keywords"
+msgstr "Mots clés"
+
+#: options/opt_header.php:393
+msgid "Add Keyword"
+msgstr "Ajouter un mot-clé"
+
+#: options/opt_header.php:400 options/opt_header.php:409
+msgid "Search Placeholder"
+msgstr "Espace réservé à la recherche"
+
+#: options/opt_header.php:401
+msgid "Search (\"/\" to focus)"
+msgstr "Recherche (« /» pour mettre au point)"
+
+#: options/opt_header.php:410
+msgid "Type your search keyword..."
+msgstr "Saisissez votre mot-clé de recherche..."
+
+#: options/opt_header.php:415
+msgid ""
+"Padding around the Search Banner. Input the padding as clockwise (Top Right "
+"Bottom Left)"
+msgstr ""
+"Marge intérieure autour de la bannière de recherche. Saisissez la marge "
+"intérieure dans le sens horaire (Haut Droite Bas Gauche)."
+
+#: options/opt_header.php:436
+msgid "Background Shapes"
+msgstr "Formes d'arrière-plan"
+
+#: options/opt_header.php:445
+msgid "Background Gradient"
+msgstr "Gradient de fond"
+
+#: options/opt_menu.php:4
+msgid "Menu"
+msgstr "Menu"
+
+#: options/opt_menu.php:13
+msgid "Classic Menu"
+msgstr "Menu classique"
+
+#: options/opt_menu.php:23
+msgid "Normal menu colors"
+msgstr "Couleurs normales du menu"
+
+#: options/opt_menu.php:24
+msgid "The following settings will only apply on the normal header mode.."
+msgstr "Les paramètres suivants ne s'appliqueront qu'en mode d'en-tête normal."
+
+#: options/opt_menu.php:29
+msgid "Item Color"
+msgstr "Couleur de l'article"
+
+#: options/opt_menu.php:30
+msgid "This is the menu item font color."
+msgstr "Il s'agit de la couleur de police des éléments du menu."
+
+#: options/opt_menu.php:39
+msgid "Item Hover Color"
+msgstr "Couleur au survol de l'élément"
+
+#: options/opt_menu.php:40
+msgid "Menu item's font color on hover stats."
+msgstr ""
+"Couleur de police des éléments de menu dans les statistiques au survol."
+
+#: options/opt_menu.php:49
+msgid "Item Active Color"
+msgstr "Couleur active de l'élément"
+
+#: options/opt_menu.php:50
+msgid "Menu item's font color on active stats."
+msgstr "Couleur de police des éléments de menu dans les statistiques actives."
+
+#: options/opt_menu.php:69
+msgid "Sticky menu colors"
+msgstr "Couleurs du menu fixe"
+
+#: options/opt_menu.php:70
+msgid "The following settings will only apply on the sticky header mode.."
+msgstr "Les paramètres suivants ne s'appliqueront qu'en mode d'en-tête fixe."
+
+#: options/opt_menu.php:75 options/opt_menu.php:121
+msgid "Menu Color"
+msgstr "Couleur du menu"
+
+#: options/opt_menu.php:76
+msgid "Menu item font color on sticky menu mode."
+msgstr "Couleur de la police des éléments de menu en mode menu fixe."
+
+#: options/opt_menu.php:85
+msgid "Menu Hover Color"
+msgstr "Couleur au survol du menu"
+
+#: options/opt_menu.php:86
+msgid "Menu item hover font color on header sticky mode"
+msgstr ""
+"Couleur de police au survol des éléments de menu en mode fixe de l'en-tête"
+
+#: options/opt_menu.php:95
+msgid "Menu Active Color"
+msgstr "Couleur active du menu"
+
+#: options/opt_menu.php:96
+msgid "Menu item active font color on header sticky mode"
+msgstr ""
+"Couleur de police active des éléments de menu en mode fixe dans l'en-tête"
+
+#: options/opt_menu.php:115
+msgid "Dropdown menu colors"
+msgstr "Couleurs du menu déroulant"
+
+#: options/opt_menu.php:116
+msgid "The following settings will only apply on the dropdown header mode.."
+msgstr ""
+"Les paramètres suivants s'appliqueront uniquement au mode d'en-tête "
+"déroulant."
+
+#: options/opt_menu.php:130
+msgid "Menu Hover/Active Color"
+msgstr "Couleur au survol/actif du menu"
+
+#: options/opt_menu.php:165
+msgid "Menu item padding"
+msgstr "marge intérieure des éléments de menu"
+
+#: options/opt_menu.php:166
+msgid ""
+"Padding around menu item. Default is 37px 0px 37px 0px. You can reduce the "
+"top and bottom padding to make the menu bar height smaller."
+msgstr ""
+"Marge intérieure autour des éléments de menu. Par défaut : 37 px 0 px 37 px "
+"0 px. Vous pouvez réduire la marge intérieure supérieure et inférieure pour "
+"diminuer la hauteur de la barre de menu."
+
+#: options/opt_menu.php:176
+msgid "Menu item margin"
+msgstr "marge des éléments de menu"
+
+#: options/opt_menu.php:177
+msgid "Margin around menu item."
+msgstr "Marge autour de l'élément de menu."
+
+#: options/opt_menu.php:193
+msgid "Dual Title Menu"
+msgstr "Menu à double titre"
+
+#: options/opt_menu.php:203
+msgid "Menu Items title settings"
+msgstr "Paramètres du titre des éléments de menu"
+
+#: options/opt_menu.php:208
+msgid "Dropdown Item Hover/Active Color"
+msgstr "Couleur au survol/actif de l'élément du menu déroulant"
+
+#: options/opt_menu.php:226
+msgid "Menu Items subtitle settings"
+msgstr "Paramètres des sous-titres des éléments de menu"
+
+#: options/opt_menu.php:231
+msgid "Dropdown Items Hover/Active Color"
+msgstr "Couleur des éléments du menu déroulant au survol/actif"
+
+#: options/opt_privacy.php:3
+msgid "Privacy"
+msgstr "Confidentialité"
+
+#: options/opt_privacy.php:10
+msgid "Privacy Bar"
+msgstr "Barre de confidentialité"
+
+#: options/opt_privacy.php:11
+msgid "Turn on to enable a privacy bar at the bottom of the page."
+msgstr ""
+"Activez cette option pour faire apparaître une barre de confidentialité en "
+"bas de la page."
+
+#: options/opt_privacy.php:12
+msgid "On"
+msgstr "Sur"
+
+#: options/opt_privacy.php:13
+msgid "Off"
+msgstr "Désactivé"
+
+#: options/opt_privacy.php:22
+msgid "Privacy Bar Text"
+msgstr "Texte de la barre de confidentialité"
+
+#: options/opt_privacy.php:25
+msgid "By using this website, you automatically accept that we use cookies."
+msgstr ""
+"En utilisant ce site web, vous acceptez automatiquement l'utilisation de "
+"cookies."
+
+#: options/opt_privacy.php:36
+msgid "Privacy Bar Button Text"
+msgstr "Texte du bouton de la barre de confidentialité"
+
+#: options/opt_privacy.php:39
+msgid "Understood"
+msgstr "Compris"
+
+#: options/opt_privacy.php:44
+msgid "Privacy Bar Padding"
+msgstr "Rembourrage de la barre de confidentialité"
+
+#: options/opt_privacy.php:54
+msgid "Privacy Bar Background Color"
+msgstr "Couleur de fond de la barre de confidentialité"
+
+#: options/opt_social_links.php:3
+msgid "Social links"
+msgstr "Liens sociaux"
+
+#: options/opt_social_links.php:11
+msgid "Facebook"
+msgstr "Facebook"
+
+#: options/opt_social_links.php:18
+msgid "Twitter"
+msgstr "Gazouillement"
+
+#: options/opt_social_links.php:25
+msgid "Instagram"
+msgstr "Instagram"
+
+#: options/opt_social_links.php:31
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: options/opt_social_links.php:38
+msgid "Youtube"
+msgstr "YouTube"
+
+#: options/opt_social_links.php:44
+msgid "Dribbble"
+msgstr "Dribbble"
+
+#: options/opt_social_links.php:50
+msgid "GitHub"
+msgstr "GitHub"
+
+#: options/opt_typo.php:3
+msgid "Typography Settings"
+msgstr "Paramètres de typographie"
+
+#: options/opt_typo.php:13 options/opt_typo.php:47
+msgid ""
+"This tab contains general typography options. Additional typography options "
+"for specific areas can be found within other tabs. Example: For menu "
+"typography options go to the Menu Settings tab."
+msgstr ""
+"Cet onglet contient les options de typographie générales. Des options "
+"supplémentaires pour des zones spécifiques se trouvent dans d'autres onglets."
+" Exemple : pour les options de typographie des menus, rendez-vous dans "
+"l'onglet « Paramètres des menus »."
+
+#: options/opt_typo.php:19
+msgid "Body Typography"
+msgstr "Typographie corporelle"
+
+#: options/opt_typo.php:20
+msgid "These settings control the typography for the body text globally."
+msgstr ""
+"Ces paramètres contrôlent globalement la typographie du texte principal."
+
+#: options/opt_typo.php:23
+msgid "You can add your own custom font"
+msgstr "Vous pouvez ajouter votre propre police personnalisée"
+
+#: options/opt_typo.php:26
+msgid "You can get the custom fonts in the Typography's Font Family list."
+msgstr ""
+"Vous pouvez trouver les polices personnalisées dans la liste des familles de "
+"polices de la section Typographie."
+
+#: options/opt_typo.php:36
+msgid "Headers Typography"
+msgstr "Typographie des titres"
+
+#: options/opt_typo.php:53
+msgid "H1 Headers Typography"
+msgstr "Typographie des titres H1"
+
+#: options/opt_typo.php:54
+msgid "These settings control the typography for all H1 Headers."
+msgstr "Ces paramètres contrôlent la typographie de tous les titres H1."
+
+#: options/opt_typo.php:61
+msgid "H2 Headers Typography"
+msgstr "Typographie des titres H2"
+
+#: options/opt_typo.php:62
+msgid ""
+"These settings control the typography for all H2 Headers. The h2 title tag "
+"used in the most section title."
+msgstr ""
+"Ces paramètres contrôlent la typographie de tous les titres H2. La balise de "
+"titre H2 est utilisée dans la plupart des titres de section."
+
+#: options/opt_typo.php:68
+msgid "H3 Headers Typography"
+msgstr "Typographie des titres H3"
+
+#: options/opt_typo.php:69
+msgid "These settings control the typography for all H3 Headers."
+msgstr "Ces paramètres contrôlent la typographie de tous les titres H3."
+
+#: options/opt_typo.php:76
+msgid "H4 Headers Typography"
+msgstr "Typographie des titres H4"
+
+#: options/opt_typo.php:77
+msgid "These settings control the typography for all H4 Headers."
+msgstr "Ces paramètres contrôlent la typographie de tous les titres H4."
+
+#: options/opt_typo.php:84
+msgid "H5 Headers Typography"
+msgstr "Typographie des titres H5"
+
+#: options/opt_typo.php:85
+msgid "These settings control the typography for all H5 Headers."
+msgstr "Ces paramètres contrôlent la typographie de tous les titres H5."
+
+#: options/opt_typo.php:92
+msgid "H6 Headers Typography"
+msgstr "Typographie des titres H6"
+
+#: options/opt_typo.php:93
+msgid "These settings control the typography for all H6 Headers."
+msgstr "Ces paramètres contrôlent la typographie de tous les titres H6."
+
+#: page.php:37 single.php:31
+msgid "Pages:"
+msgstr "Pages :"
+
+#: page.php:41 single.php:35
+msgid "Page"
+msgstr "Page"
+
+#: search.php:45
+msgid "Please type a keyword."
+msgstr "Veuillez saisir un mot-clé."
+
+#: single.php:46
+msgid "Tags : "
+msgstr "Étiquettes :"
+
+#: template-parts/contents/content-none.php:14
+msgid "Nothing Found"
+msgstr "Rien trouvé"
+
+#: template-parts/contents/content-none.php:20
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"Prêt à publier votre premier article ? <a href=\"%1$s\">Commencez ici</a> ."
+
+#: template-parts/contents/content-none.php:24
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Désolé, aucun résultat ne correspond à votre recherche. Veuillez réessayer "
+"avec d'autres mots-clés."
+
+#: template-parts/contents/content-none.php:29
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Il semble que nous ne trouvions pas ce que vous cherchez. Une recherche "
+"pourrait peut-être vous aider."
+
+#: template-parts/contents/content-search.php:15
+#: template-parts/contents/content.php:20
+msgid "Featured"
+msgstr "En vedette"
+
+#: template-parts/footers/footer.php:3
+msgid "© 2022 Spider-Themes. All rights reserved"
+msgstr "© 2022 Spider-Themes. Tous droits réservés."
+
+#: template-parts/footers/footer.php:20
+msgid "footer shape 1"
+msgstr "forme du pied de page 1"
+
+#: template-parts/footers/footer.php:26
+msgid "footer shape 2"
+msgstr "forme du pied de page 2"
+
+#: template-parts/forum/forums-grid.php:22
+msgid " Posts"
+msgstr "Messages"
+
+#: template-parts/header-elements/action-button.php:60
+msgid "Toggle dark mode"
+msgstr "Activer/désactiver le mode sombre"
+
+#: template-parts/header-elements/breadcrumb.php:12
+#: template-parts/header-elements/search-banner/breadcrumb.php:12
+msgid "Updated on"
+msgstr "Mise à jour le"
+
+#: template-parts/header-elements/search-banner/ajax-search-results.php:1
+msgid "No Results Found"
+msgstr "Aucun résultat trouvé"
+
+#: template-parts/header-elements/search-banner/sbnr-aesthetic.php:5
+msgid "Type your keyword..."
+msgstr "Saisissez votre mot-clé..."
+
+#: template-parts/header-elements/search-banner/search-spinner.php:2
+msgid "loading"
+msgstr "chargement"
+
+#: template-parts/header-elements/search-form.php:4
+msgid "Search for"
+msgstr "Rechercher"
+
+#: template-parts/header-elements/titlebar-badges.php:5
+#: template-parts/header-elements/titlebar-badges.php:9
+#: template-parts/header-elements/titlebar-badges.php:13
+#: template-parts/header-elements/titlebar-badges.php:17
+#: template-parts/header-elements/titlebar.php:28
+#: template-parts/header-elements/titlebar.php:31
+#: template-parts/header-elements/titlebar.php:34
+#: template-parts/header-elements/titlebar.php:37
+msgid "shape"
+msgstr "forme"
+
+#: template-parts/header-elements/titlebar-badges.php:24
+msgid "Badges"
+msgstr "badges"
+
+#: template-parts/header-elements/titlebar-badges.php:25
+msgid ""
+"It is a long established fact that a reader will be distracted by the "
+"readable content of a page when \n"
+"                looking at its layout."
+msgstr ""
+"Il est de notoriété publique qu'un lecteur sera distrait par le contenu "
+"lisible d'une page lorsqu'il regarde sa mise en page."

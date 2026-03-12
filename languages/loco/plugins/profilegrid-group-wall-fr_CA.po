@@ -1,0 +1,284 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2019-05-18 17:30+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:02+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid Group Wall\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/class-profilegrid-group-wall-admin.php:121
+#: admin/partials/profilegrid-group-wall-admin-display.php:32
+msgid "Group Wall Settings"
+msgstr "Paramètres du mur de groupe"
+
+#: admin/class-profilegrid-group-wall-admin.php:150
+#, php-format
+msgid ""
+"ProfileGrid Group Wall work with ProfileGrid Plugin. You can install it  "
+"from <a href='%s'>Here</a>."
+msgstr ""
+"Le module ProfileGrid Group Wall fonctionne avec le plugin ProfileGrid. Vous "
+"pouvez l&#39;installer <a href='%s'>ici</a> ."
+
+#: admin/class-profilegrid-group-wall-admin.php:161
+msgid "Wall Post Submission Form"
+msgstr "Formulaire de soumission de poteau mural"
+
+#: admin/class-profilegrid-group-wall-admin.php:164
+msgid ""
+"Allows group members to write and submit posts to their group wall. Users "
+"can also upload and attach images to their wall posts."
+msgstr ""
+"Permet aux membres du groupe de rédiger et de publier des messages sur le "
+"mur du groupe. Les utilisateurs peuvent également télécharger et joindre des "
+"images à leurs publications."
+
+#: admin/class-profilegrid-group-wall-admin.php:174
+msgid "User Group(s)"
+msgstr "Groupe(s) d'utilisateurs"
+
+#: includes/class-profilegrid-group-wall-functions.php:51
+msgid "Posted on"
+msgstr "Publié le"
+
+#: includes/class-profilegrid-group-wall-functions.php:74
+#: includes/class-profilegrid-group-wall-functions.php:95
+msgid "Add Comment"
+msgstr "Ajouter un commentaire"
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "0 Comment"
+msgstr "0 commentaire"
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "1 Comment"
+msgstr "1 commentaire"
+
+#: includes/class-profilegrid-group-wall-functions.php:94
+msgid "% Comments"
+msgstr "% Commentaires"
+
+#: includes/class-profilegrid-group-wall-functions.php:109
+msgid "Load More"
+msgstr "Charger plus"
+
+#: includes/class-profilegrid-group-wall-functions.php:119
+msgid "This group does not have any wall post yet."
+msgstr "Ce groupe n'a pas encore de publication sur son mur."
+
+#: includes/class-profilegrid-group-wall-functions.php:139
+msgid "Delete Post"
+msgstr "Supprimer le message"
+
+#: includes/class-profilegrid-group-wall-functions.php:139
+msgid ""
+"Are you sure you wish to delete this post? This action cannot be reversed."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer ce message ? Cette action est "
+"irréversible."
+
+#: includes/class-profilegrid-group-wall-functions.php:162
+msgid "Delete This comment"
+msgstr "Supprimer ce commentaire"
+
+#: includes/class-profilegrid-group-wall-functions.php:162
+msgid ""
+"Are you sure you wish to delete this comment? This action cannot be reversed."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer ce commentaire ? Cette action est "
+"irréversible."
+
+#: includes/class-profilegrid-group-wall-functions.php:203
+#, php-format
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr "il y a %s"
+
+#: includes/class-profilegrid-group-wall-functions.php:220
+msgid "See all comments"
+msgstr "Voir tous les commentaires"
+
+#: public/class-profilegrid-group-wall-public.php:102
+msgid "More"
+msgstr "Plus"
+
+#: public/class-profilegrid-group-wall-public.php:103
+msgid "Less"
+msgstr "Moins"
+
+#: public/class-profilegrid-group-wall-public.php:114
+#: public/class-profilegrid-group-wall-public.php:115
+#: admin/partials/profilegrid-group-wall-setting-option.php:7
+msgid "Group Wall"
+msgstr "Mur du groupe"
+
+#: public/class-profilegrid-group-wall-public.php:136
+msgid "Discussions"
+msgstr "Discussions"
+
+#: public/class-profilegrid-group-wall-public.php:170
+msgid ""
+"Admin has disabled Wall submissions. You cannot submit a new blog post at "
+"the moment."
+msgstr ""
+"L'administrateur a désactivé la publication d'articles sur le mur. Vous ne "
+"pouvez pas soumettre de nouvel article de blog pour le moment."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:43
+msgid "Enable Group Wall"
+msgstr "Activer le mur de groupe"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:49
+msgid ""
+"Turn on group wall where members of the group can post and comment on "
+"others' posts."
+msgstr ""
+"Activez le mur du groupe pour que les membres puissent publier et commenter "
+"les publications des autres."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:56
+msgid "Add Group Wall Page:"
+msgstr "Ajouter une page de mur de groupe :"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:61
+msgid "Select Page"
+msgstr "Sélectionner la page"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:67
+msgid "Select the page that will be used to create new posts for Group wall."
+msgstr ""
+"Sélectionnez la page qui sera utilisée pour créer de nouveaux messages pour "
+"le mur du groupe."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:73
+msgid "Default Group Wall post Status"
+msgstr "Statut par défaut des publications du mur de groupe"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:77
+msgid "Published"
+msgstr "Publié"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:78
+msgid "Pending"
+msgstr "En attente"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:79
+msgid "Draft"
+msgstr "Brouillon"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:82
+msgid ""
+"Status of the wall post after user submits it. You can allow it to be "
+"automatically approved or save it as Pending for moderation."
+msgstr ""
+"Statut de la publication après sa soumission par l'utilisateur. Vous pouvez "
+"autoriser son approbation automatique ou la laisser en attente de modération."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:87
+msgid "Feature Image"
+msgstr "Image principale"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:93
+msgid ""
+"Turn on to allow users to add featured image to their post. A featured image "
+"is displayed prominently above the wall post."
+msgstr ""
+"Activez cette option pour permettre aux utilisateurs d'ajouter une image à "
+"la une à leur publication. L'image à la une s'affiche alors en évidence au-"
+"dessus de la publication."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:100
+msgid "Use Tinymce Editor"
+msgstr "Utilisez l'éditeur TinyMCE"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:106
+msgid ""
+"Turn it on to allow users to use WordPress' rich text editor for post "
+"formatting. Keep it off if you only wish to allow users to post content in "
+"plain text."
+msgstr ""
+"Activez cette option pour permettre aux utilisateurs d'utiliser l'éditeur de "
+"texte enrichi de WordPress pour la mise en forme de leurs articles. "
+"Désactivez-la si vous souhaitez uniquement autoriser la publication de "
+"contenu en texte brut."
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:113
+#: public/partials/themes/default/add-wall-tpl.php:66
+msgid "Cancel"
+msgstr "Annuler"
+
+#: admin/partials/profilegrid-group-wall-admin-display.php:117
+msgid "Save"
+msgstr "Sauvegarder"
+
+#: admin/partials/profilegrid-group-wall-setting-option.php:9
+msgid "Configuration for Group Wall Extension."
+msgstr "Configuration pour l'extension du mur mitoyen."
+
+#: public/partials/pg-groupwalls.php:10 public/partials/pg-groupwalls.php:17
+#: public/partials/profile-magic-add-wall.php:29
+msgid "Failed security check"
+msgstr "Échec du contrôle de sécurité"
+
+#: public/partials/pg-groupwalls.php:27
+msgid "Write New Post"
+msgstr "Écrire un nouvel article"
+
+#: public/partials/profile-magic-add-wall.php:36
+msgid "This is required field"
+msgstr "Ce champ est obligatoire."
+
+#: public/partials/profile-magic-add-wall.php:66
+msgid ""
+"Adding Group Wall posts is only available to Group members. Join a User "
+"Group now to begin posting your updates to the Group Wall."
+msgstr ""
+"Seuls les membres du groupe peuvent publier des messages sur son mur. "
+"Rejoignez un groupe d'utilisateurs dès maintenant pour commencer à y "
+"afficher vos mises à jour."
+
+#: public/partials/themes/default/add-wall-tpl.php:13
+msgid "Description"
+msgstr "Description"
+
+#: public/partials/themes/default/add-wall-tpl.php:29
+msgid "Image"
+msgstr "Image"
+
+#: public/partials/themes/default/add-wall-tpl.php:44
+msgid "Select Group(s)"
+msgstr "Sélectionner un ou plusieurs groupes"
+
+#: public/partials/themes/default/add-wall-tpl.php:65
+msgid "Submit"
+msgstr "Soumettre"
+
+#. Name of the plugin
+msgid "ProfileGrid Group Wall"
+msgstr "Mur du groupe ProfileGrid"
+
+#. Description of the plugin
+msgid ""
+"Add social activity to your User Groups. Now users can create new posts, "
+"comment on other users' posts and browse Group timeline."
+msgstr ""
+"Ajoutez une dimension sociale à vos groupes d'utilisateurs. Désormais, les "
+"utilisateurs peuvent créer de nouvelles publications, commenter celles des "
+"autres et consulter le fil d'actualité du groupe."
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr "http://profilegrid.co"
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr "grille de profil"

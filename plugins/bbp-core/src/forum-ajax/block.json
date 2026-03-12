@@ -1,0 +1,194 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "bbp-core/forum-ajax",
+    "version": "0.1.0",
+    "title": "BBPC Forums with Ajax Filters",
+    "category": "bbp-core",
+    "icon": "admin-generic",
+    "description": "Displays a list of bbPress topics with filtering options.",
+    "attributes": {
+        "ppp2": {
+            "type": "number",
+            "default": 9
+        },
+        "order": {
+            "type": "string",
+            "default": "ASC"
+        },
+        "orderby": {
+            "type": "string",
+            "default": "date"
+        },
+        "filter_btns": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_all": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_popular": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_featured": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_recent": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_unloved": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_filter_loved": {
+            "type": "boolean",
+            "default": true
+        },
+        "label_all": {
+            "type": "string",
+            "default": "All"
+        },
+        "label_popular": {
+            "type": "string",
+            "default": "Popular"
+        },
+        "label_featured": {
+            "type": "string",
+            "default": "Featured"
+        },
+        "label_recent": {
+            "type": "string",
+            "default": "Recent"
+        },
+        "label_unloved": {
+            "type": "string",
+            "default": "Unloved"
+        },
+        "label_loved": {
+            "type": "string",
+            "default": "Loved"
+        },
+        "show_views": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_likes": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_replies": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_author": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_time": {
+            "type": "boolean",
+            "default": true
+        },
+        "show_parent_forum": {
+            "type": "boolean",
+            "default": true
+        },
+        "enable_card_hover": {
+            "type": "boolean",
+            "default": true
+        },
+        "no_posts_message": {
+            "type": "string",
+            "default": "No topics found."
+        },
+        "forum_title_color": {
+            "type": "string"
+        },
+        "forum_title_hover_color": {
+            "type": "string"
+        },
+        "forum_meta_color": {
+            "type": "string"
+        },
+        "parent_forum_color": {
+            "type": "string"
+        },
+        "parent_forum_color_hover": {
+            "type": "string"
+        },
+        "card_bg_color": {
+            "type": "string"
+        },
+        "filter_bar_bg_color": {
+            "type": "string"
+        },
+        "active_filter_color": {
+            "type": "string"
+        },
+        "reach_color": {
+            "type": "string"
+        },
+        "title_font_size": {
+            "type": "number",
+            "default": 0
+        },
+        "meta_font_size": {
+            "type": "number",
+            "default": 0
+        },
+        "card_border_radius": {
+            "type": "number",
+            "default": 0
+        },
+        "card_gap": {
+            "type": "number",
+            "default": 0
+        },
+        "hide_reach_mobile": {
+            "type": "boolean",
+            "default": false
+        },
+        "forum_filter_ids": {
+            "type": "string",
+            "default": ""
+        },
+        "exclude_forum_ids": {
+            "type": "string",
+            "default": ""
+        },
+        "show_excerpt": {
+            "type": "boolean",
+            "default": false
+        },
+        "excerpt_length": {
+            "type": "number",
+            "default": 20
+        },
+        "show_avatar": {
+            "type": "boolean",
+            "default": false
+        },
+        "show_status_badge": {
+            "type": "boolean",
+            "default": false
+        },
+        "load_more": {
+            "type": "boolean",
+            "default": false
+        },
+        "load_more_text": {
+            "type": "string",
+            "default": "Load More"
+        }
+    },
+    "supports": {
+        "html": false
+    },
+    "textdomain": "bbp-core",
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./index.css",
+    "style": "file:./style-index.css"
+}

@@ -1,0 +1,656 @@
+/*!***********************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/search/editor.scss ***!
+  \***********************************************************************************************************************************************************************************************************************************************/
+:root {
+  --rob: "Roboto", sans-serif;
+  --great: "Great Vibes", cursive;
+  --bg_gradient: linear-gradient(45deg, #F5FDFF, #FEEFEC);
+  --bbpc_brand_color: var(--bbpc_brand_color_opt,#0866ff);
+  --h_title: #1d2746;
+  --p_color: #6b707f;
+  --bs-white: #fff;
+  --black_25: #f9f9f9;
+  --black_50: #f2f2f2;
+  --black_75: #eeeeee;
+  --black_90: #e0e6f0;
+  --black_100: #d6d9dc;
+  --black_150: #c8ccd0;
+  --black_200: #bbc0c4;
+  --black_300: #9fa6ad;
+  --black_350: #9199a1;
+  --black_400: #848d95;
+  --black_500: #6a737c;
+  --black_600: #535a60;
+  --black_700: #3c4146;
+  --black_750: #2f3337;
+  --black_800: #242729;
+  --black_900: #0c0d0e;
+  --bbpc_color: #078669;
+  --baseColor2: #4a6ee0;
+  --bs_white: #fff;
+}
+
+/*font Variables*/
+
+/**=== Functions ===**/
+
+.col-md-offset-right-1,
+.col-lg-offset-right-1 {
+  margin-left: 8.33333333%;
+}
+
+.ama-search-widget {
+  position: relative;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.ama-search-widget .header_search_keyword {
+  text-align: right;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  font-weight: 500;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.ama-search-widget .header_search_keyword span {
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.ama-search-widget .header_search_keyword ul {
+  margin: 0;
+}
+
+.ama-search-widget .header_search_keyword ul li {
+  display: inline-block;
+  margin: 0 3px 0;
+}
+
+.ama-search-widget .header_search_keyword ul li a {
+  display: block;
+  font-size: 13px;
+  padding: 0 19px;
+  border-radius: 45px;
+  background: var(--bbpc_color);
+  color: #fff;
+  font-weight: normal;
+}
+
+.ama-search-widget .header_search_keyword ul li a.header-search-form__keywords-label {
+  color: var(--black_800);
+}
+
+.ama-search-widget .search-box {
+  z-index: 99;
+  position: relative;
+}
+
+.ama-search-widget .search-box svg {
+  position: absolute;
+  left: 8px;
+  top: 49.59999%;
+  transform: translateY(-50%);
+  line-height: 22px;
+  padding: 10px;
+  border-radius: 4px;
+  border-right-color: transparent;
+  box-sizing: border-box;
+  color: var(--bbpc_brand_color);
+}
+
+.ama-search-widget .search-box input#searchInput {
+  border: 0 solid transparent;
+  box-shadow: none;
+}
+
+.ama-search-widget .search-box input {
+  width: 100%;
+  border-radius: 4px;
+  line-height: 35px;
+  text-indent: 15px;
+  padding-left: 43px;
+}
+
+.ama-search-widget .search-box #searchInput + .spinner {
+  position: absolute;
+  left: 45px;
+  top: 50% !important;
+  transform: translateY(-55%);
+  display: none;
+  background: #fff;
+  z-index: 999;
+}
+
+.ama-search-widget .search-box #searchInput + .spinner img {
+  width: 22px;
+}
+
+.ama-search-widget .elementor img {
+  height: auto;
+  max-width: 100%;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+ul.list-unstyled {
+  padding-right: 0;
+}
+
+.ama-search-keyword-wrapper .header_search_keyword ul li a {
+  color: var(--black_600);
+  background: var(--black_50);
+  font-weight: normal;
+}
+
+/* ------- Forum & Search -------- */
+
+.single-forum-post-widget .post-category img {
+  width: 15px;
+  height: auto;
+}
+
+.single-filter-item a {
+  color: var(--black_600);
+}
+
+/** === Doc search form result === **/
+
+#bbpc-search-result {
+  position: absolute;
+  width: 100%;
+  background: var(--bs-white);
+  font-size: 14px;
+  font-weight: 400;
+  display: none;
+  transition: all 0.4s;
+  margin-top: 2px;
+  border: 1px solid var(--black_50);
+  border-radius: 4px;
+  box-shadow: 0 3px 4px 0 rgba(4, 73, 89, 0.06);
+  padding: 20px 25px;
+  top: 45px;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+#bbpc-search-result::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: var(--bs-white);
+  position: absolute;
+  top: -6px;
+  transform: rotate(-45deg);
+  right: 40px;
+  border-right: 1px solid var(--black_50);
+  border-top: 1px solid var(--black_50);
+}
+
+#bbpc-search-result .searchbar-tabs {
+  padding: 0 0 15px 10px;
+}
+
+#bbpc-search-result a {
+  text-decoration: none;
+}
+
+#bbpc-search-result.ajax-search {
+  display: block;
+}
+
+#bbpc-search-result .not-found-text,
+#bbpc-search-result .bbpc-not-found-text {
+  display: none;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 12px 0 5px;
+  letter-spacing: 0.1px;
+}
+
+.search-results-tab .bbpc-search-title {
+  font-size: 16px;
+  color: var(--h_title);
+  display: block;
+  border-bottom: 1px solid var(--black_50);
+  font-weight: 500;
+  text-align: right;
+  padding-right: 8px;
+  margin: 12px 0 0;
+  padding-bottom: 8px;
+  text-transform: capitalize;
+}
+
+/*
+ keywords
+ */
+
+.bbpc-search-keyword {
+  display: block;
+  text-align: center;
+  margin: 15px 0 5px;
+}
+
+.bbpc-search-keyword.left {
+  text-align: right;
+}
+
+.bbpc-search-keyword.right {
+  text-align: left;
+}
+
+.bbpc-search-keyword ul {
+  list-style: none;
+  margin: 0 2px;
+  padding: 0;
+  display: inline-block;
+}
+
+.bbpc-search-keyword ul li {
+  list-style: none;
+  margin: 0 2px;
+  padding: 0;
+  display: inline-block;
+}
+
+.bbpc-search-keyword ul li a {
+  color: #fff;
+  background: rgba(2, 1, 1, 0.2117647059);
+  font-size: 14px;
+  text-transform: capitalize;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-weight: 400;
+  text-decoration: none !important;
+}
+
+.bbpc_search_form_wrapper {
+  position: relative;
+}
+
+.bbpc_search_form_wrapper .input-wrapper {
+  position: relative;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .spinner {
+  position: absolute;
+  left: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: none;
+  z-index: 999;
+  gap: 4px;
+  align-items: center;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .spinner.show {
+  display: flex;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .spinner .bounce1,
+.bbpc_search_form_wrapper .input-wrapper .spinner .bounce2,
+.bbpc_search_form_wrapper .input-wrapper .spinner .bounce3 {
+  width: 8px;
+  height: 8px;
+  background-color: #999;
+  border-radius: 50%;
+  display: inline-block;
+  animation: bbpc-bounce 1.4s infinite ease-in-out both;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .spinner .bounce1 {
+  animation-delay: -0.32s;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .spinner .bounce2 {
+  animation-delay: -0.16s;
+}
+
+.bbpc_search_form_wrapper .input-wrapper input {
+  width: 100%;
+  padding: 0.75em;
+}
+
+.bbpc_search_form_wrapper .input-wrapper input::-webkit-search-cancel-button {
+  -webkit-appearance: auto;
+  position: absolute;
+  left: 30px;
+}
+
+.bbpc_search_form_wrapper .input-wrapper {
+  /* When button is on right, push cancel icon further left. */
+}
+
+.bbpc_search_form_wrapper .input-wrapper.left input::-webkit-search-cancel-button {
+  left: 60px;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .submit-btn-left {
+  position: absolute;
+  right: 20px;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  margin: auto;
+  align-items: center;
+}
+
+.bbpc_search_form_wrapper .input-wrapper .submit-btn-right {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  margin: auto;
+  align-items: center;
+}
+
+.bbpc_search_form_wrapper .input-wrapper button {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  color: black;
+}
+
+.bbpc_search_form_wrapper .input-wrapper button svg {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.bbpc_search_form_wrapper .search-result-item {
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  flex: 100%;
+  transition: all 0.3s;
+}
+
+.bbpc_search_form_wrapper .search-result-item a {
+  color: var(--p_color);
+}
+
+.bbpc_search_form_wrapper .search-result-item:hover {
+  background: rgba(143, 187, 237, 0.1);
+}
+
+.bbpc_search_form_wrapper {
+  /* Search keyword highlight styling. */
+}
+
+.bbpc_search_form_wrapper .frmx-search-highlight {
+  background-color: #fff3cd;
+  color: inherit;
+  padding: 1px 3px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.searchbar-tabs .tab-item {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 11px 8px;
+  margin-left: 20px;
+  border: none;
+  background: 100% 0;
+  color: var(--black_400);
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.searchbar-tabs .tab-item.active {
+  color: var(--bbpc_brand_color);
+  border-bottom: 3px solid var(--bbpc_brand_color);
+}
+
+.searchbar-tabs .tab-item:hover {
+  text-decoration: none;
+  outline: none;
+}
+
+.searchbar-tabs .tab-item:focus {
+  text-decoration: none;
+  outline: none;
+}
+
+.forum-card .forum-card-thumbnail-area {
+  padding: 0 !important;
+}
+
+body.body_dark input#searchInput.input_focused {
+  background: #fff;
+}
+
+body.body_dark .not-found-text, body.body_dark .bbpc-not-found-text {
+  color: black;
+}
+
+/** === Focus Search Form === **/
+
+body.bbpc-search-overlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+body:not(.bbpc-search-overlay) #bbpc-search-result.ajax-search {
+  display: none;
+}
+
+.bbpc-search-overlay.active {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Semi-transparent black overlay */
+  justify-content: center;
+  align-items: center;
+  z-index: 99;
+  transition: 0.3s all;
+}
+
+/* Bounce animation for search spinner. */
+
+@keyframes bbpc-bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+.bbpc-search-keyword-upsell {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15px auto 0;
+  background: #f9f9f9;
+  padding: 10px;
+  border: 1px dashed #ddd;
+  border-radius: 8px;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.bbpc-search-keyword-upsell img {
+  max-width: 100%;
+  height: auto;
+  opacity: 0.5;
+  display: block;
+}
+
+.bbpc-search-keyword-upsell .upsell-btn-wrapper {
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  z-index: 10;
+}
+
+.bbpc-search-keyword-upsell .upsell-btn-wrapper.bbpc-upgrade-btn {
+  display: inline-block;
+}
+
+.bbpc-search-keyword-upsell .upsell-btn-wrapper.bbpc-upgrade-btn a {
+  padding: 10px 20px;
+  background: linear-gradient(-90deg, #172473, #0fa2d0) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  border: none !important;
+  border-radius: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.bbpc-search-keyword-upsell .upsell-btn-wrapper.bbpc-upgrade-btn a:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  color: #fff !important;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.bbpc-keywords-repeater {
+  margin-top: 8px;
+}
+
+.bbpc-keywords-repeater .bbpc-keyword-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.bbpc-keywords-repeater .bbpc-keyword-item .components-base-control {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.bbpc-keywords-repeater .bbpc-keyword-item .components-button {
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.bbpc-keywords-repeater > .components-button {
+  margin-top: 8px;
+}
+
+.bbpc-color-controls-group {
+  margin-top: 16px;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 12px;
+}
+
+.bbpc-color-control {
+  margin-bottom: 0 !important;
+}
+
+.bbpc-color-control .bbpc-color-control__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.bbpc-color-control .bbpc-color-control__label {
+  font-size: 12px;
+  color: #1e1e1e;
+  flex: 1;
+}
+
+.bbpc-color-control .bbpc-color-indicator-btn {
+  padding: 0 !important;
+  min-width: unset !important;
+  width: 28px;
+  height: 28px;
+  border-radius: 50% !important;
+  border: 1px solid #ddd !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  background: transparent !important;
+}
+
+.bbpc-color-control .bbpc-color-indicator-btn .component-color-indicator {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: block;
+}
+
+.bbpc-color-control .bbpc-color-indicator-btn:hover {
+  border-color: #007cba !important;
+}
+
+.bbpc-color-popover .components-color-picker {
+  width: 260px;
+}
+
+.bbpc-pro-badge {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 7px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 18px;
+  color: #fff;
+  background: linear-gradient(-90deg, #172473, #0fa2d0);
+  border-radius: 3px;
+  vertical-align: middle;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bbpc-pro-gated {
+  position: relative;
+  overflow: visible !important;
+  padding: 10px 12px;
+  border: 1px solid #e2e2e2;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.02);
+  margin-bottom: 8px;
+}
+
+.bbpc-pro-gated .components-base-control {
+  pointer-events: none;
+  opacity: 0.55;
+  overflow: visible !important;
+}
+
+.bbpc-pro-gated .components-base-control__field {
+  overflow: visible !important;
+}
+
+.bbpc-pro-watermark {
+  position: absolute;
+  top: -8px;
+  left: 8px;
+  z-index: 2;
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 16px;
+  color: #fff;
+  background: linear-gradient(-135deg, #6366f1, #8b5cf6);
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  box-shadow: 0 1px 3px rgba(99, 102, 241, 0.4);
+}

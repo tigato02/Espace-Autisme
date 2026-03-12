@@ -1,0 +1,119 @@
+
+/*bbPress Vertical Menu*/
+
+.pmagic .pg-bbpress-container { 
+    width: 100%;
+    margin: 20px 0px;
+    min-height: 500px;
+}
+
+.pmagic #bbpress_forum .pm-section-nav-vertical  {
+    overflow: hidden;
+    max-width: 250px;
+    width: 30%;
+}
+
+.pmagic #bbpress_forum .pm-section-nav-vertical ul {margin: 0px !important; padding: 0px !important;}
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li {
+    list-style: none; 
+    margin: 0px !important; 
+    transition: 0.2s; 
+    cursor: pointer;
+    padding: 1em;
+}
+
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li::before{ display:none;}
+
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li a {text-decoration: none;}
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li:last-child {border-bottom: 0px;}
+
+
+
+    
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li.ui-state-active, 
+.pmagic #bbpress_forum .pm-section-nav-vertical ul li.ui-state-hover {
+    background-color: #fafafa;
+    margin: 0px !important;
+}
+    
+    
+/* ------- bbPress Content Sections ------*/
+    
+.pmagic .pg-bbpress-sections-warp {    
+    border-left: 1px solid #e1e1e1;
+    border-left: 1px solid rgb(225, 225, 225);
+    min-height: 230px;
+}
+
+.pmagic .pg-bbpress-sections-warp {
+    width: 69%;
+    margin: 0px;
+}
+.pmagic .pg-bbpress-sections-warp .pg-bbpress-sections {  
+    width: 98%;
+    float: left;
+    margin: 0px 0px 0px 4%;
+    min-height: 200px;
+    
+}
+
+/* ------- bbPress List Sections ------*/
+
+.pmagic .pg-bbpress-list {
+    padding: 0px 20px 0px 0px;
+    margin-bottom: 8px;
+    position: relative;
+    width: 100%;
+}
+.pmagic .pg-bbpress-list:not(:first-child) {
+     border-top: 1px solid #eee;
+     padding: 10px 20px 0px 0px;
+}
+
+.pmagic .pg-bbpress-title {
+    padding-right: 40px;
+}
+
+.pmagic .pg-bbpress-title a {
+    color: #333;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.pmagic .pg-bbpress-remove a {   
+    text-decoration: underline;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.pmagic .pg-bbpress-remove a:hover {text-decoration: none;}
+
+.pmagic .pg-bbpress-item-meta {
+    color: #888;
+}
+
+.pmagic .pg-bbpress-item-meta span {
+    font-size: 13px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.pmagic .pg-bbpress-item-meta a {
+    font-weight: 700;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.pmagic .pg-bbpress-item-meta span:not(:last-child):after {
+    position: relative;
+    padding: 0 4px 0 7px;
+    content: " ";
+}
+
+.pmagic #bbpress_forum .pg-bbpress-container svg.pg-left-panel-icon { display: none;}
+
+/*--- Errors---*/
+
+.pg-bbpress-sections .pg-info span {    
+    font-style: italic;
+    font-size: 12px;
+}

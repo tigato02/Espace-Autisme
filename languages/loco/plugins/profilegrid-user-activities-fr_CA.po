@@ -1,0 +1,490 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2023-07-21 08:01+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:00+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid User Activities\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: public/class-profilegrid-user-activities-public.php:556
+msgid " added a text status "
+msgstr "ajout d'un statut textuel"
+
+#: public/class-profilegrid-user-activities-public.php:530
+msgid " are assigned to "
+msgstr "sont affectés à"
+
+#: public/class-profilegrid-user-activities-public.php:614
+msgid " on profile"
+msgstr "sur le profil"
+
+#: public/class-profilegrid-user-activities-public.php:494
+msgid " points"
+msgstr "points"
+
+#: public/class-profilegrid-user-activities-public.php:553
+msgid " uploaded a image on status "
+msgstr "a téléchargé une image sur le statut"
+
+#: public/class-profilegrid-user-activities-public.php:298
+msgid "a group photo"
+msgstr "une photo de groupe"
+
+#: public/class-profilegrid-user-activities-public.php:257
+msgid "a post"
+msgstr "un message"
+
+#: public/class-profilegrid-user-activities-public.php:579
+msgid "added a new photo"
+msgstr "ajout d'une nouvelle photo"
+
+#: public/class-profilegrid-user-activities-public.php:201
+msgid "added a new photo to"
+msgstr "ajout d'une nouvelle photo à"
+
+#: public/class-profilegrid-user-activities-public.php:586
+msgid "added a new photo to album "
+msgstr "J'ai ajouté une nouvelle photo à l'album."
+
+#: widgets/profilegrid-user-activities-widgets.php:83
+msgid "All"
+msgstr "Tous"
+
+#: public/class-profilegrid-user-activities-public.php:494
+msgid "awarded by "
+msgstr "décerné par"
+
+#: public/class-profilegrid-user-activities-public.php:257
+#: public/class-profilegrid-user-activities-public.php:298
+#: public/class-profilegrid-user-activities-public.php:469
+msgid "by"
+msgstr "par"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:386
+msgid "Cancel"
+msgstr "Annuler"
+
+#: widgets/profilegrid-user-activities-widgets.php:81
+msgid "Choose Group:"
+msgstr "Choisir un groupe :"
+
+#: public/class-profilegrid-user-activities-public.php:298
+msgid "commented on "
+msgstr "commenté"
+
+#: widgets/profilegrid-user-activities-widgets.php:66
+msgid "Count:"
+msgstr "Compter:"
+
+#: public/class-profilegrid-user-activities-public.php:147
+#: public/class-profilegrid-user-activities-public.php:439
+msgid "created a"
+msgstr "a créé un"
+
+#: public/class-profilegrid-user-activities-public.php:614
+msgid "created a album "
+msgstr "a créé un album"
+
+#: public/class-profilegrid-user-activities-public.php:223
+msgid "created a album for group "
+msgstr "a créé un album pour le groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:99
+msgid "Display Group Icon Updates"
+msgstr "Mises à jour des icônes du groupe d'affichage"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:164
+msgid "Display Group Manager Exits"
+msgstr "Sorties du gestionnaire de groupes d'affichage"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:131
+msgid "Display Group Membership Limit Reached"
+msgstr "Afficher la limite d'adhésion au groupe atteinte"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:110
+msgid "Display Group Name Changes"
+msgstr "Afficher les modifications du nom du groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:250
+msgid "Display Group Photo Comments"
+msgstr "Afficher les commentaires sur la photo de groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:306
+msgid "Display labels assigned to user"
+msgstr "Afficher les étiquettes attribuées à l'utilisateur"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:175
+msgid "Display Member Count Milestones"
+msgstr "Afficher les étapes clés du nombre de membres"
+
+#: admin/class-profilegrid-user-activities-admin.php:106
+msgid "Display Name Settings"
+msgstr "Paramètres d'affichage du nom"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:87
+msgid "Display New Blog Posts"
+msgstr "Afficher les nouveaux articles de blog"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:239
+msgid "Display New Group Album create"
+msgstr "Afficher le nouvel album de groupe créer"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:142
+msgid "Display New Groups Added"
+msgstr "Afficher les nouveaux groupes ajoutés"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:228
+msgid "Display New Photo Uploads on Group"
+msgstr "Afficher les nouvelles photos téléchargées dans le groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:76
+msgid "Display New Registrations"
+msgstr "Afficher les nouvelles inscriptions"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:153
+msgid "Display Updates to Group Managers"
+msgstr "Afficher les mises à jour aux gestionnaires de groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:332
+msgid "Display user add text status"
+msgstr "Afficher le statut d'ajout de texte de l'utilisateur"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:291
+msgid "Display user awarded by points"
+msgstr "Afficher l'utilisateur récompensé par des points"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:360
+msgid "Display user created a new album"
+msgstr "Afficher l'utilisateur a créé un nouvel album"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:266
+msgid "Display user created a new bbPress topic"
+msgstr "L'utilisateur a créé un nouveau sujet bbPress"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:120
+msgid "Display User Exits"
+msgstr "Afficher les sorties utilisateur"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:276
+msgid "Display user replied to bbPress topic."
+msgstr "L'utilisateur a répondu au sujet bbPress."
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:321
+msgid "Display user upload image status"
+msgstr "Afficher l'état du téléchargement de l'image par l'utilisateur"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:349
+msgid "Display user uploaded new photo"
+msgstr "Afficher la nouvelle photo téléchargée par l'utilisateur"
+
+#. Description of the plugin
+msgid ""
+"Display various activities by different users inside a beautiful widget, "
+"that can fit any widget area of your website."
+msgstr ""
+"Affichez les activités de différents utilisateurs dans un widget élégant, "
+"adaptable à n'importe quelle zone de widgets de votre site web."
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:213
+msgid "Display Wall Post Comments"
+msgstr "Commentaires sur le mur d'affichage"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:202
+msgid "Display Wall Posts"
+msgstr "Poteaux muraux d'affichage"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:137
+msgid ""
+"Enable to display an update when group membership reaches its admin "
+"prescribed limit. (eg.: Group membership limit reached)"
+msgstr ""
+"Activer cette option pour afficher une notification lorsque le nombre de "
+"membres du groupe atteint la limite fixée par l'administrateur (ex. : Limite "
+"de membres du groupe atteinte)."
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:272
+msgid ""
+"Enable to display bbPress topic created. (eg.: John Doe created a Topic )"
+msgstr ""
+"Activer l'affichage des sujets bbPress créés. (Exemple : John Doe a créé un "
+"sujet)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:170
+msgid ""
+"Enable to display Group Managers leaving the group. (eg.: John Doe is no "
+"longer manager of the group)"
+msgstr ""
+"Activer cette option pour afficher les responsables de groupe qui quittent "
+"le groupe. (Exemple : John Doe n’est plus responsable du groupe)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:159
+msgid ""
+"Enable to display members recently promoted as group mangers. (eg.: John Doe "
+"is now manager of the group)"
+msgstr ""
+"Activer l'affichage des membres récemment promus gestionnaires de groupe. "
+"(Exemple : John Doe est désormais gestionnaire du groupe)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:82
+msgid ""
+"Enable to display newly registered users. (eg.: John Doe joined the Group.)"
+msgstr ""
+"Activer l'affichage des nouveaux utilisateurs inscrits. (Exemple : John Doe "
+"a rejoint le groupe.)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:126
+msgid ""
+"Enable to display recent user exits from the group. (eg.: John Doe left the "
+"group)"
+msgstr ""
+"Activer cette option pour afficher les départs récents des utilisateurs du "
+"groupe. (Ex. : John Doe a quitté le groupe)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:93
+msgid ""
+"Enable to display recently added blog posts. ( eg.: John Doe published a new "
+"post How to... )"
+msgstr ""
+"Activer cette option pour afficher les articles de blog récemment ajoutés. "
+"(Exemple : John Doe a publié un nouvel article intitulé « Comment… »)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:234
+#: admin/partials/profilegrid-user-activities-admin-display.php:245
+#: admin/partials/profilegrid-user-activities-admin-display.php:256
+msgid ""
+"Enable to display recently added photos to group albums. (eg.: John Doe "
+"added a new photo to Beach Party )"
+msgstr ""
+"Activer l'affichage des photos récemment ajoutées aux albums de groupe. (Ex."
+" : John Doe a ajouté une nouvelle photo à « Fête sur la plage »)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:208
+msgid ""
+"Enable to display recently added wall posts. (eg.: John Doe created a new "
+"post"
+msgstr ""
+"Activer cette option pour afficher les publications récemment ajoutées au "
+"mur. (Ex. : John Doe a créé une nouvelle publication)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:148
+msgid ""
+"Enable to display recently created groups. (eg.: Group started by John Doe "
+"on 23rd Jan 2019)"
+msgstr ""
+"Activer cette option pour afficher les groupes récemment créés. (Exemple : "
+"Groupe créé par John Doe le 23 janvier 2019)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:219
+msgid ""
+"Enable to display recently posted comments on the group wall. (eg.: John Doe "
+"replied to a post by Jane Doe)"
+msgstr ""
+"Activer l'affichage des commentaires récemment publiés sur le mur du groupe. "
+"(Exemple : John Doe a répondu à une publication de Jane Doe)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:282
+msgid ""
+"Enable to display replies on bbPress Topic. (eg.: John Doe replied to a "
+"topic )"
+msgstr ""
+"Activer l'affichage des réponses aux sujets bbPress. (Ex. : John Doe a "
+"répondu à un sujet)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:105
+msgid ""
+"Enable to display updates to the group icon/ badge. (eg.: Group icon was "
+"updated)"
+msgstr ""
+"Activer cette option pour afficher les mises à jour de l'icône/du badge du "
+"groupe. (Ex. : L'icône du groupe a été mise à jour.)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:116
+msgid ""
+"Enable to display updates to the group name. (eg.: Group name was changed to "
+"New Name)"
+msgstr ""
+"Activer cette option pour afficher les mises à jour du nom du groupe. (Ex. : "
+"Le nom du groupe a été modifié en Nouveau nom)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:181
+msgid ""
+"Enable to display updates whenever the member count reaches a predefined "
+"limit, or multiples thereof. (eg.: Group now has 100 members!)"
+msgstr ""
+"Activer cette option pour afficher les mises à jour lorsque le nombre de "
+"membres atteint une limite prédéfinie, ou un multiple de celle-ci. (Exemple :"
+" Le groupe compte désormais 100 membres !)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:297
+#: admin/partials/profilegrid-user-activities-admin-display.php:312
+msgid ""
+"Enable to display user awarded by points. (eg.: John Doe awarded by points )"
+msgstr ""
+"Activer l'affichage des points attribués à l'utilisateur. (Ex. : John Doe a "
+"reçu [nombre de points] points)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:366
+msgid ""
+"Enable to display user created new album. (eg.: John Doe added a image on "
+"status )"
+msgstr ""
+"Activer l'affichage des nouveaux albums créés par l'utilisateur. (Exemple : "
+"John Doe a ajouté une image à son statut.)"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:327
+#: admin/partials/profilegrid-user-activities-admin-display.php:338
+msgid ""
+"Enable to display user uploaded image status. (eg.: John Doe added a image "
+"on status )"
+msgstr ""
+"Activer l'affichage du statut des images téléchargées par l'utilisateur. "
+"(Exemple : John Doe a ajouté une image : statut )"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:355
+msgid ""
+"Enable to display user uploaded new photo. (eg.: John Doe added a image on "
+"status )"
+msgstr ""
+"Activer l'affichage des nouvelles photos téléchargées par l'utilisateur. "
+"(Exemple : John Doe a ajouté une image à son statut.)"
+
+#: public/class-profilegrid-user-activities-public.php:314
+msgid "Group icon was updated."
+msgstr "L'icône du groupe a été mise à jour."
+
+#: public/class-profilegrid-user-activities-public.php:402
+msgid "Group membership limit reached"
+msgstr "Limite de membres du groupe atteinte"
+
+#: public/class-profilegrid-user-activities-public.php:355
+msgid "Group started by"
+msgstr "Groupe créé par"
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr "http://profilegrid.co"
+
+#: public/class-profilegrid-user-activities-public.php:368
+msgid "is no longer manager of the group"
+msgstr "n'est plus le gérant du groupe"
+
+#: public/class-profilegrid-user-activities-public.php:381
+msgid "is now manager of the group"
+msgstr "est désormais le gérant du groupe"
+
+#: public/class-profilegrid-user-activities-public.php:121
+msgid "joined the Group"
+msgstr "a rejoint le Groupe"
+
+#: public/class-profilegrid-user-activities-public.php:530
+msgid "Labels "
+msgstr "Étiquettes"
+
+#: widgets/profilegrid-user-activities-widgets.php:73
+msgid "Latest"
+msgstr "Dernier"
+
+#: public/class-profilegrid-user-activities-public.php:339
+msgid "left the group"
+msgstr "a quitté le groupe"
+
+#: admin/partials/profilegrid-user-activities-setting-option.php:9
+msgid "Manage user activities"
+msgstr "Gérer les activités des utilisateurs"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:187
+msgid "Members reach multiply of"
+msgstr "Les membres atteignent plusieurs fois plus de"
+
+#: public/class-profilegrid-user-activities-public.php:323
+msgid "name changed to."
+msgstr "nom changé en."
+
+#: public/class-profilegrid-user-activities-public.php:147
+msgid "new post"
+msgstr "nouveau post"
+
+#: widgets/profilegrid-user-activities-widgets.php:74
+msgid "Oldest"
+msgstr "Le plus ancien"
+
+#: public/class-profilegrid-user-activities-public.php:355
+msgid "on"
+msgstr "sur"
+
+#: widgets/profilegrid-user-activities-widgets.php:71
+msgid "Order:"
+msgstr "Commande:"
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr "grille de profil"
+
+#. Name of the plugin
+#: widgets/profilegrid-user-activities-widgets.php:19
+msgid "ProfileGrid User Activities"
+msgstr "Activités des utilisateurs de ProfileGrid"
+
+#: admin/class-profilegrid-user-activities-admin.php:135
+#, php-format
+msgid ""
+"ProfileGrid User Activities work with ProfileGrid Plugin. You can install it "
+" from <a href='%s'>Here</a>."
+msgstr ""
+"Les activités utilisateur de ProfileGrid fonctionnent avec le plugin "
+"ProfileGrid. Vous pouvez l&#39;installer <a href='%s'>ici</a> ."
+
+#: public/class-profilegrid-user-activities-public.php:177
+msgid "published a new post"
+msgstr "a publié un nouveau message"
+
+#: public/class-profilegrid-user-activities-public.php:469
+msgid "replied on a"
+msgstr "a répondu sur un"
+
+#: public/class-profilegrid-user-activities-public.php:257
+msgid "replied to"
+msgstr "a répondu à"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:390
+msgid "Save"
+msgstr "Sauvegarder"
+
+#: widgets/profilegrid-user-activities-widgets.php:17
+msgid "Show users activities based on Group"
+msgstr "Afficher les activités des utilisateurs en fonction du groupe"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:373
+#: admin/partials/profilegrid-user-activities-admin-display.php:379
+msgid "Speed of activities displayed in widget"
+msgstr "Vitesse des activités affichées dans le widget"
+
+#: includes/class-profilegrid-user-activities-functions.php:71
+msgid "There is no activity track yet."
+msgstr "Il n'y a pas encore de suivi d'activité."
+
+#: widgets/profilegrid-user-activities-widgets.php:61
+msgid "Title:"
+msgstr "Titre:"
+
+#: public/class-profilegrid-user-activities-public.php:439
+#: public/class-profilegrid-user-activities-public.php:469
+msgid "topic"
+msgstr "sujet"
+
+#: admin/partials/profilegrid-user-activities-setting-option.php:7
+msgid "User Activities"
+msgstr "Activités des utilisateurs"
+
+#: admin/partials/profilegrid-user-activities-admin-display.php:65
+msgid "User Activities Settings"
+msgstr "Paramètres des activités de l'utilisateur"

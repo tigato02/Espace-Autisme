@@ -1,0 +1,21 @@
+/*!*************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/forum-tab/style.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************/
+.community-area .community-topic-widget-box a {
+  text-decoration: none;
+}
+.community-area .single-forum-post-widget a {
+  text-decoration: none;
+}
+.community-area ul {
+  padding-right: 0px !important;
+}
+.community-area ul li {
+  list-style: none;
+}
+.community-area .show-more-btn {
+  text-decoration: none;
+}
+.single-forum-post-widget .author a:hover {
+  text-decoration-thickness: 0;
+}

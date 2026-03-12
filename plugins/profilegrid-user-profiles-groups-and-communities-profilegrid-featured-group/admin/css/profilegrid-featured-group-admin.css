@@ -1,0 +1,18 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 10 May, 2017, 10:30:46 AM
+    Author     : ProfileGrid
+*/
+div[id*="pg_featured_group_widget"] .widget-top {
+    background: #0DB14B;
+    color: #fff;
+}
+
+div[id*="pg_featured_group_widget"] .widget-top .widget-title h3,
+div[id*="pg_featured_group_widget"] .widget-top .widget-title h3 span.in-widget-title {
+    color: #fff;
+}

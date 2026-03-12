@@ -1,0 +1,46 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 10 May, 2017, 10:30:46 AM
+    Author     : ProfileGrid
+*/
+
+
+
+#pm_menu_integration_settings #pm_menu_integration_html ul.uimradio .childfieldsrow{
+    padding: 6px 0;
+}
+
+#pm_menu_integration_settings #pm_menu_integration_html ul.uimradio .childfieldsrow .uimfield{
+    width: 106px;
+    margin: 10px 0px 14px 8px;
+}
+
+#pm_menu_integration_settings #pm_menu_integration_html ul.uimradio .childfieldsrow .uiminput {
+    margin: 10px 0px 14px 8px;
+}
+
+
+.pg-sortable-profile-tabs-wrap {
+    margin: 0px auto;
+    width: 92%;
+}
+
+.pg-sortable-profile-tabs-wrap #pm_sortable_profile_tabs li .pm-custom-field-page-slab {
+    background-color: #fff;
+    margin-bottom: 0px;
+}
+
+.pg-sortable-profile-tabs-wrap #pm_sortable_profile_tabs .pg_profile_tab-setting {
+    background-color: #fff;
+    float: left;
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-top: 0px;
+    margin-top: -1px;
+    padding-top: 24px;
+}
+

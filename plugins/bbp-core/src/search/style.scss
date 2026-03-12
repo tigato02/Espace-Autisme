@@ -1,0 +1,38 @@
+.form-group {
+    .input-wrapper {
+        input#searchInput {
+            border-radius: 50px;
+            padding: 15px 25px 15px 60px;
+        }
+
+        /* Button on left — add left padding for input. */
+        &.right input#searchInput {
+            padding-left: 60px;
+        }
+
+        /* Button on right — add right padding for input. */
+        &.left input#searchInput {
+            padding-right: 60px;
+        }
+    }
+}
+
+.bbpc-search-keyword {
+    .bbpc-keywords-wrapper {
+        ul {
+            padding-left: 0px !important;
+        }
+    }
+}
+
+.input-wrapper {
+    .submit-btn-left {
+        left: 30px;
+        right: unset !important;
+    }
+
+    .submit-btn-right {
+        right: 30px;
+        left: unset !important;
+    }
+}

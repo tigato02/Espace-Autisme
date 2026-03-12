@@ -1,0 +1,223 @@
+msgid ""
+msgstr ""
+"Language: fr_CA\n"
+"POT-Creation-Date: 2023-07-26 12:02+0000\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"PO-Revision-Date: 2026-03-11 02:00+0000\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Project-Id-Version: ProfileGrid bbPress Integration\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: Français du Canada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Loco-Version: 2.8.2; wp-6.9.3; php-8.3.30"
+
+#: admin/partials/profilegrid-bbpress-group-option.php:31
+msgid "Allow members of this group to reply to topics in forums."
+msgstr "Autoriser les membres de ce groupe à répondre aux sujets des forums."
+
+#: admin/partials/profilegrid-bbpress-group-option.php:20
+msgid "Allow members of this group to start new forum topics."
+msgstr ""
+"Autoriser les membres de ce groupe à créer de nouveaux sujets de forum."
+
+#: admin/partials/profilegrid-bbpress-setting-option.php:7
+msgid "bbPress Integration"
+msgstr "Intégration bbPress"
+
+#: admin/class-profilegrid-bbpress-admin.php:113
+msgid "bbPress SETTING"
+msgstr "bbPress PARAMÈTRES"
+
+#: admin/partials/profilegrid-bbpress-admin-display.php:31
+msgid "bbPress SETTINGS"
+msgstr "bbPress PARAMÈTRES"
+
+#: admin/class-profilegrid-bbpress-admin.php:113
+msgid "bbPress Settings"
+msgstr "Paramètres bbPress"
+
+#: admin/partials/profilegrid-bbpress-admin-display.php:57
+msgid "Cancel"
+msgstr "Annuler"
+
+#: admin/partials/profilegrid-bbpress-setting-option.php:9
+msgid "Configure bbPress related settings."
+msgstr "Configurez les paramètres liés à bbPress."
+
+#: admin/partials/profilegrid-bbpress-group-option.php:9
+msgid "Display Forums tab in user profile area for members of this group."
+msgstr ""
+"Afficher l'onglet Forums dans la zone de profil utilisateur pour les membres "
+"de ce groupe."
+
+#: admin/partials/profilegrid-bbpress-admin-display.php:42
+msgid "Enable bbPress"
+msgstr "Activer bbPress"
+
+#: admin/partials/profilegrid-bbpress-group-option.php:3
+msgid "Enable Forums Tab"
+msgstr "Activer l'onglet Forums"
+
+#: public/partials/pg-forum-content.php:11
+msgid "Favorites"
+msgstr "Favoris"
+
+#: admin/class-profilegrid-bbpress-admin.php:204
+msgid "Forum"
+msgstr "Forum"
+
+#: public/class-profilegrid-bbpress-public.php:245
+msgid "hasn't replied to any topics yet."
+msgstr "n'a encore répondu à aucun sujet."
+
+#: public/class-profilegrid-bbpress-public.php:407
+msgid "hasn't subscribed to any topics."
+msgstr "ne s'est abonné à aucun sujet."
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "http://profilegrid.co"
+msgstr "http://profilegrid.co"
+
+#. Description of the plugin
+msgid ""
+"Integrate ProfileGrid user profile properties and sign up system with the "
+"ever popular bbPress community forums plugin."
+msgstr ""
+"Intégrez les propriétés des profils utilisateurs et le système d'inscription "
+"de ProfileGrid avec le plugin de forums communautaires bbPress, toujours "
+"aussi populaire."
+
+#: public/class-profilegrid-bbpress-public.php:168
+#: public/class-profilegrid-bbpress-public.php:290
+#: public/class-profilegrid-bbpress-public.php:369
+#: public/class-profilegrid-bbpress-public.php:377
+#, php-format
+msgid "Last active %s"
+msgstr "Dernière activité %s"
+
+#: public/class-profilegrid-bbpress-public.php:178
+#: public/class-profilegrid-bbpress-public.php:233
+#: public/class-profilegrid-bbpress-public.php:307
+#: public/class-profilegrid-bbpress-public.php:395
+msgid "Load More"
+msgstr "Charger plus"
+
+#: admin/partials/profilegrid-bbpress-group-option.php:25
+msgid "Member Can Create New Replies"
+msgstr "Les membres peuvent créer de nouvelles réponses"
+
+#: admin/partials/profilegrid-bbpress-group-option.php:14
+msgid "Member Can Create New Topics"
+msgstr "Les membres peuvent créer de nouveaux sujets."
+
+#: public/class-profilegrid-bbpress-public.php:319
+msgid "No topics marked favorite by"
+msgstr "Aucun sujet marqué comme favori par"
+
+#: public/class-profilegrid-bbpress-public.php:190
+msgid "No topics started by"
+msgstr "Aucun sujet créé par"
+
+#. Author of the plugin
+msgid "profilegrid"
+msgstr "grille de profil"
+
+#: admin/class-profilegrid-bbpress-admin.php:161
+#, php-format
+msgid ""
+"ProfileGrid bbPress Extension works with ProfileGrid Plugin. <a href='%s'>"
+"Click here to install it.</a>"
+msgstr ""
+"L&#39;extension ProfileGrid pour bbPress fonctionne avec le plugin "
+"ProfileGrid. <a href='%s'>Cliquez ici pour l&#39;installer.</a>"
+
+#. Name of the plugin
+msgid "ProfileGrid bbPress Integration"
+msgstr "Intégration ProfileGrid bbPress"
+
+#: public/class-profilegrid-bbpress-public.php:295
+#: public/class-profilegrid-bbpress-public.php:383
+msgid "Remove"
+msgstr "Retirer"
+
+#: public/class-profilegrid-bbpress-public.php:167
+#: public/class-profilegrid-bbpress-public.php:289
+msgid "Replies"
+msgstr "Réponses"
+
+#: public/partials/pg-forum-content.php:10
+msgid "Replies Created"
+msgstr "Réponses créées"
+
+#: public/class-profilegrid-bbpress-public.php:376
+msgid "Replies:"
+msgstr "Réponses :"
+
+#: admin/partials/profilegrid-bbpress-admin-display.php:61
+msgid "Save"
+msgstr "Sauvegarder"
+
+#: admin/class-profilegrid-bbpress-admin.php:147
+msgid ""
+"Since you have deactivated bbPress, the ProfileGrid bbPress Extension has "
+"been automatically deactivated. You will have to manually turn it on when "
+"you activate bbPress."
+msgstr ""
+"Comme vous avez désactivé bbPress, l'extension ProfileGrid bbPress a été "
+"automatiquement désactivée. Vous devrez la réactiver manuellement lorsque "
+"vous réactiverez bbPress."
+
+#: public/partials/pg-forum-content.php:12
+msgid "Subscriptions"
+msgstr "Abonnements"
+
+#: public/class-profilegrid-bbpress-public.php:223
+#, php-format
+msgid "This topic has %s more replies"
+msgstr "Ce sujet a %s de réponses supplémentaires"
+
+#: public/partials/pg-forum-content.php:9
+msgid "Topics Started"
+msgstr "Sujets abordés"
+
+#: public/class-profilegrid-bbpress-public.php:367
+msgid "Topics:"
+msgstr "Sujets :"
+
+#: admin/partials/profilegrid-bbpress-admin-display.php:48
+msgid "Turn bbPress integration on/ off."
+msgstr "Activer/désactiver l'intégration bbPress."
+
+#: public/class-profilegrid-bbpress-public.php:166
+#: public/class-profilegrid-bbpress-public.php:288
+msgid "Voices"
+msgstr "Voix"
+
+#: public/class-profilegrid-bbpress-public.php:375
+msgid "Voices:"
+msgstr "Voix :"
+
+#: public/class-profilegrid-bbpress-public.php:317
+msgid "You haven't marked any topic favorite."
+msgstr "Vous n'avez marqué aucun sujet comme favori."
+
+#: public/class-profilegrid-bbpress-public.php:243
+msgid "You haven't replied to any topics yet."
+msgstr "Vous n'avez encore répondu à aucun sujet."
+
+#: public/class-profilegrid-bbpress-public.php:188
+#, php-format
+msgid ""
+"You haven't started any topic yet. You can start one now by going to the <a "
+"href='%s'>forums</a>."
+msgstr ""
+"Vous n&#39;avez encore créé aucun sujet. Vous pouvez en créer un maintenant "
+"en vous rendant sur les <a href='%s'>forums</a> ."
+
+#: public/class-profilegrid-bbpress-public.php:405
+msgid "You haven't subscribed to any topic."
+msgstr "Vous n'êtes abonné à aucun sujet."

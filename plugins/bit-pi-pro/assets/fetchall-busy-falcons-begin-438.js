@@ -1,0 +1,1 @@
+import{aa as e}from"./_applist-busy-falcons-begin-636.js";globalThis.jotaiAtomCache=globalThis.jotaiAtomCache||{cache:new Map,get(a,t){return this.cache.has(a)?this.cache.get(a):(this.cache.set(a,t),t)}};const h=e(()=>({states:{components:[]},actions:{}}));export{h as f};

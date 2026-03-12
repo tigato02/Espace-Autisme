@@ -1,0 +1,84 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 22 October, 2019, 10:30:46 AM
+    Author     : ProfileGrid
+*/
+
+.pm-popup.pm-assign-labels-to-users {   
+    min-height: 34%;
+}
+
+.pm-assign-labels-to-users .select2-container--default .select2-selection--multiple {
+    background-color: #fff;
+    border: 1px solid #8d96a0 !important;
+    border-radius: 4px;
+    box-shadow: 0 0 0 transparent;
+    padding: 6px 8px; 
+    min-height: 98px; 
+}
+
+.pm-assign-labels-to-users .select2-container--default.select2-container--open .select2-selection--multiple {
+    border-color: #00a0d2 !important;
+    box-shadow: 0px 0px 0px 0px #00a0d2;
+}
+
+.select2-container--default #select2-pm_lables-results .select2-results__option {  
+    border-radius: 3px;
+    padding: 5px 8px !important;
+}
+
+.select2-container--default #select2-pm_lables-results .select2-results__option--highlighted[aria-selected]:hover { color: #fff !important;}
+
+.pm-assign-labels-to-users .select2-container--default .select2-selection--multiple ul.select2-selection__rendered li.select2-selection__choice {}
+.pm-assign-labels-to-users .select2-container--default .select2-selection--multiple ul.select2-selection__rendered li.select2-selection__choice .select2-selection__choice__remove {  
+    color: rgba(255, 255, 255, 0.65);
+    padding-right: 5px;
+}
+
+
+
+.pm-popup.pm-assign-labels-to-users .pm-popup-field-name input[type="submit"]{  
+    float: left;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 26px;
+    height: 28px;
+    margin: 0 10px 0 0;
+    padding: 0 10px 1px !important;
+    cursor: pointer;
+    border-width: 1px;
+    border-style: solid;
+    -webkit-appearance: none;
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
+    white-space: nowrap;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    color: #FFF;
+    border-color: #3c8db5;
+    background: #4bafe1;
+    vertical-align: top;
+    transition: .1s;
+    outline: 0px;
+    margin-top: 15px;
+}
+
+.form-table.pg-user-profile-label ul.select2-selection__rendered li.select2-selection__choice {}
+
+.form-table.pg-user-profile-label ul.select2-selection__rendered li.select2-selection__choice .select2-selection__choice__remove { 
+    color: rgba(255, 255, 255, 0.65);
+    padding-right: 5px;
+}
+
+.select2-container--open.pm_select2_dropdown .select2-results__option {border-radius: 3px;}
+
+.form-table.pg-user-profile-label .select2-container .select2-selection--multiple {
+    min-height: 78px;
+}
